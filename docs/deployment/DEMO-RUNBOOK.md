@@ -31,6 +31,8 @@ Their emails and fixed passwords are in `backend/.env.demo-logins` (git ignores 
 10. Follow-ups: turn on "May FEMME point things out to you?".
 11. Documents, from Today: six values are waiting from her December report. Tap Check them now, choose 3 December, say yes to one, then show LH/FSH Ratio, which had no unit printed. Say that nothing counts until she agrees.
 12. Back in Documents: open the ultrasound report or the prescription photo with See the file.
+13. Lab results, from Today: tap HbA1c. March was above the range on that report, September inside it. If "Fasting Blood Glucose" asks to be chosen, choose Fasting glucose and its two results join into a line. Lakshmi's TSH shows four results.
+14. Timeline, from Today: the big moments of her history. Tap "8 test results", then "Choose a time or condition" and Migraine.
 
 Once the six values are answered they stay answered. To show it again, remove `asha-december.pdf` in Documents and run `npm run demo:women`; results she kept stay in her records unless removed first.
 

@@ -2401,4 +2401,7 @@ M0.3 and M0.5 remain **Implemented**, not Tested.
 - [W28-STAGE.md](W28-STAGE.md): W28 Perimenopause and menopause, built 2026-12-25, waiting for review; one-tap hot flushes on the same months as her periods; one rare save clash found and fixed for every save
 - [W29-STAGE.md](W29-STAGE.md): W29 Documents, built 2026-12-25, waiting for review; upload, see, label and remove papers on web and phone; fixes a crash after typed sign-in and tokens in the phone's debug log
 - [W30-STAGE.md](W30-STAGE.md): W30 Check extracted values, built 2026-12-25, waiting for review; one value at a time beside what was printed; only her yes makes it a result
+- [W31-STAGE.md](W31-STAGE.md): W31 Lab trends, built 2026-12-25, waiting for review; each test over time beside the range its report printed
+- [W32-STAGE.md](W32-STAGE.md): W32 Timeline, built 2026-12-25, waiting for review; her whole history on one line, big moments first
+- [EVALUATOR-DOCKER-STAGE.md](EVALUATOR-DOCKER-STAGE.md): one-command demonstration for evaluators and the phone view, 2026-12-25
 - [W33-STAGE.md](W33-STAGE.md): W33 Insights and How FEMME knows (screens 33 and 34), built 2026-12-25, waiting for review; no backend change

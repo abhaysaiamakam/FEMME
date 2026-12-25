@@ -27,7 +27,7 @@ const Paper = ({ type }) => (
 );
 
 /** Every report, prescription and scan in one place. FEMME reads values only when she lets it, and none counts until she has checked it. */
-export default function Documents({ today, night, covered, stamp, start, onConditions, onLog, onChanged, onClose, onSignedOut }) {
+export default function Documents({ today, night, covered, stamp, start, onConditions, onLabs, onLog, onChanged, onClose, onSignedOut }) {
   const [data, setData] = useState(null), [failed, setFailed] = useState(''), [show, setShow] = useState(''), [check, setCheck] = useState(''), [file, setFile] = useState(null), [form, setForm] = useState(null), [info, setInfo] = useState(null), [words, setWords] = useState(''), [redate, setRedate] = useState('');
   const turnNo = useRef(0), pickFile = useRef(null), pickPhoto = useRef(null), sent = useRef(''), polls = useRef(0), touch = native() || (typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches);
   const load = async (quietly) => {
@@ -132,10 +132,11 @@ export default function Documents({ today, night, covered, stamp, start, onCondi
     <section className="pcs c2"><h2>Reading your reports</h2>{!permit ? <p className="foot">This could not be read just now.</p> : allowed ? <><button className="sws" role="switch" aria-checked disabled={wait} onClick={stop}><span><b>FEMME may read files I ask it to</b><span className="s">You check every value it finds.</span></span><span className="sk" aria-hidden="true" /></button></> : <p className="foot">FEMME can keep your files without reading them. If you want it to find the values for you, turn that on when you add one.</p>}<p className="foot">Your files are kept privately. No one else can see them unless you share them.</p>
       {data?.asks.length ? <div className="ban"><b>{data.asks.length === 1 ? `One of your documents names ${data.asks[0].conditionName}` : `Your documents name ${many(data.asks.length, 'condition')}`}</b>Should FEMME add {data.asks.length === 1 ? 'it' : 'them'} to your conditions? Nothing is added without your yes. <button className="txt" onClick={onConditions}>Answer in Conditions</button></div> : null}</section>
   );
+  const over = docs.some((d) => d.status === 'CONFIRMED') ? <button className="txt" onClick={onLabs}>See your results over time</button> : null;
   const page = !docs.length ? (
     <><section className="pcs dce"><span className="dcz" aria-hidden="true"><Paper type="SCAN_REPORT" /><Paper type="PRESCRIPTION" /><Paper type="LAB_REPORT" /></span><h2>Keep your reports in one place</h2><p className="cdo">Blood tests, prescriptions, scans and hospital papers. Take a photo or add a PDF. When a doctor asks, everything is here.</p>{adding}<p className="foot">PDF, JPEG, PNG or WebP, up to 25 MB.</p></section>{about}</>
   ) : (
-    <>{hero ? <div className="whole">{hero}</div> : null}<section className="pcs dcm">{adding}
+    <>{hero ? <div className="whole">{hero}</div> : null}<section className="pcs dcm">{adding}{over}
       {kinds.length > 1 || tags.length ? <div className="chips dcf" role="group" aria-label="Show only">{[['', 'All'], ...(kinds.length > 1 ? kinds.map(([k, , n]) => [k, n]) : [])].map(([k, n]) => <button key={n} className="chip" aria-pressed={show === k} onClick={() => setShow(k)}>{n}</button>)}{tags.map((t) => <button key={t.id} className="chip" aria-pressed={show === t.id} onClick={() => filter(t)}>{tagName(t)}</button>)}</div> : null}
       {tags.some((t) => t.id === show) && !byTag ? <p className="cdo" role="status">Opening…</p> : shelves.map((s) => <div className="dcy" key={s.year}><h2>{s.year}</h2><ul className="dcw">{s.list.map(row)}</ul></div>)}
       {reading && polls.current >= LONGEST ? <p className="foot">Reading is taking longer than usual. You can leave. It will be here when you come back.</p> : null}</section>{about}</>

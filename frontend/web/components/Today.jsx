@@ -16,6 +16,7 @@ import Measures from './Measures.jsx';
 import Conditions from './Conditions.jsx';
 import Documents from './Documents.jsx';
 import History from './History.jsx';
+import Labs from './Labs.jsx';
 import Insights from './Insights.jsx';
 import Meds from './Meds.jsx';
 import Mood from './Mood.jsx';
@@ -23,6 +24,7 @@ import Notices from './Notices.jsx';
 import Endo from './Endo.jsx';
 import Migraine from './Migraine.jsx';
 import Thyroid from './Thyroid.jsx';
+import Timeline from './Timeline.jsx';
 import Pmdd from './Pmdd.jsx';
 import Adeno from './Adeno.jsx';
 import Meno from './Meno.jsx';
@@ -41,7 +43,7 @@ const localDay = (value) => { const d = new Date(value); return iso(d.getTime() 
 
 /** Today: one screen from her own records, in the order that fits her stage and her choices. */
 export default class Today extends Component {
-  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
+  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, labs: false, time: false, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
 
   componentDidMount() {
     this.live = true;
@@ -193,7 +195,7 @@ export default class Today extends Component {
   /** Calendar lies over Today, so coming back is instant. */
   calendar(edit = false, day = null) { this.calFrom = document.activeElement; this.set({ cal: { edit, day }, sheet: '', toast: '' }); }
   /** What closed the Calendar may lead on: Today is home, unless something under it has to close as well. */
-  dated = (next) => { if (this.live) this.setState((s) => ({ cal: null, calStamp: s.calStamp + (s.space || s.ins ? 1 : 0) }), () => { this.calFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  dated = (next) => { if (this.live) this.setState((s) => ({ cal: null, calStamp: s.calStamp + (s.space || s.ins || s.time ? 1 : 0) }), () => { this.calFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   /** Insights is a tab of its own; the Calendar, Log and the body map open on top of it. */
   insights = () => { this.insFrom = document.activeElement; this.set({ ins: true, sheet: '', toast: '' }); };
   insighted = (next) => { if (this.live) this.setState({ ins: false }, () => { this.insFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
@@ -207,7 +209,7 @@ export default class Today extends Component {
   signs = (day = null) => { this.sgnFrom = document.activeElement; this.set({ signs: { day }, toast: '' }); };
   signed = (next) => { if (this.live) this.setState({ signs: null }, () => { this.sgnFrom?.focus?.({ preventScroll: true }); if (this.state.trying && next) { this.onward = next; setTimeout(() => window.history.back(), 0); } else this.lead(next); }); };
   /** Where a tab pressed on a screen that lay over others leads, once that screen has closed. */
-  lead(next) { const s = this.state, on = next === 'insights'; if (next && (s.space || s.conds || s.hist || s.docs || (s.ins && !on) || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
+  lead(next) { const s = this.state, on = next === 'insights'; if (next && (s.space || s.conds || s.hist || s.docs || s.labs || s.time || (s.ins && !on) || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
   /** The body map: from a pain button, or from Log once Log has closed. */
   body = (day = null, map, kind, marked = false) => { this.bodyFrom = document.activeElement; this.set({ body: { day, map, kind, marked }, sheet: '', toast: '' }); };
   bodied = (next) => { if (this.live) this.setState({ body: null }, () => { this.bodyFrom?.focus?.({ preventScroll: true }); this.lead(next); }); };
@@ -225,16 +227,22 @@ export default class Today extends Component {
   /** Her medicines: from Today, Log, a notification or a follow-up. */
   meds = () => { this.medFrom = document.activeElement; this.set({ meds: true, sheet: '', toast: '' }); };
   conditions = () => { this.condFrom = document.activeElement; this.set({ conds: true, sheet: '', toast: '' }); };
-  conditioned = (next, changed) => { if (!this.live) return; this.setState({ conds: false }, () => { this.condFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); if (changed) this.load(true); };
+  conditioned = (next, changed) => { if (!this.live) return; this.setState((s) => ({ conds: false, calStamp: s.calStamp + (changed ? 1 : 0) }), () => { this.condFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); if (changed) this.load(true); };
   /** Her PCOS space, over Conditions; other screens open on top of it. */
   space = (key) => { this.spaceFrom = document.activeElement; this.set({ space: key, sheet: '', toast: '' }); };
   spaced = (next) => { if (!this.live) return; this.setState({ space: '' }, () => { this.spaceFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   /** Her health history; Conditions and Medicines open from it once it has closed. */
   past = () => { this.histFrom = document.activeElement; this.set({ hist: true, sheet: '', toast: '' }); };
-  pasted = (next, changed) => { if (!this.live) return; this.setState({ hist: false }, () => { this.histFrom?.focus?.({ preventScroll: true }); if (next === 'conditions') this.conditions(); else if (next === 'medicines') this.meds(); else if (!this.pass()) this.lead(next); }); if (changed) this.load(true); };
+  pasted = (next, changed) => { if (!this.live) return; this.setState((s) => ({ hist: false, calStamp: s.calStamp + (changed ? 1 : 0) }), () => { this.histFrom?.focus?.({ preventScroll: true }); if (next === 'conditions') this.conditions(); else if (next === 'medicines') this.meds(); else if (!this.pass()) this.lead(next); }); if (changed) this.load(true); };
   /** Her documents, from Today or from a space that shows results; Conditions opens from it once it has closed. */
   papers = (start = '') => { this.docFrom = document.activeElement; this.set({ docs: { start }, sheet: '', toast: '' }); };
   papered = (next) => { if (!this.live) return; this.setState((s) => ({ docs: null, calStamp: s.calStamp + 1 }), () => { this.docFrom?.focus?.({ preventScroll: true }); if (next === 'conditions') { if (this.state.space) window.history.back(); else this.conditions(); } else if (!this.pass()) this.lead(next); }); };
+  /** Her results over time, from Today, Documents, the timeline or a space. "Add a report" goes to her documents once it has closed. */
+  labs = () => { this.labFrom = document.activeElement; this.set({ labs: true, sheet: '', toast: '' }); };
+  labbed = (next) => { if (!this.live) return; this.setState((s) => ({ labs: false, calStamp: s.calStamp + 1 }), () => { this.labFrom?.focus?.({ preventScroll: true }); if (next === 'docs') { if (!this.state.docs) this.papers('add'); } else if (!this.pass()) this.lead(next); }); };
+  /** Her whole history on one line. Whatever she opens from it lies on top, and it is read again when that closes. */
+  history = () => { this.timeFrom = document.activeElement; this.set({ time: true, sheet: '', toast: '' }); };
+  timed = (next) => { if (!this.live) return; this.setState({ time: false }, () => { this.timeFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   dosed = (next, changed) => { if (!this.live) return; this.setState((s) => ({ meds: false, calStamp: s.calStamp + (changed ? 1 : 0) }), () => { this.medFrom?.focus?.({ preventScroll: true }); if (next && (this.state.notes || this.state.follow)) { this.onward = next; setTimeout(() => window.history.back(), 0); } else this.lead(next); }); if (changed) this.load(true); };
   /** Trying to conceive: from Today or from the Calendar. */
   trying = () => { this.tryFrom = document.activeElement; this.onward = ''; this.set({ trying: true, sheet: '', toast: '' }); };
@@ -310,7 +318,7 @@ export default class Today extends Component {
 
   // ---- what she sees
   render() {
-    const s = this.state, d = s.day, hidden = s.sheet || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.space || s.ins ? { inert: true } : {};
+    const s = this.state, d = s.day, hidden = s.sheet || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins ? { inert: true } : {};
     return (
       <>
       <div className={`fm${d?.baby ? ' preg' : ''}${this.night() ? ' night' : ''}`}>
@@ -332,7 +340,9 @@ export default class Today extends Component {
         {s.toast ? <div className="toast" role="status">{s.toast}</div> : null}
       </div>
       {s.ins ? <Insights today={this.today.date} stage={this.today.stage} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} night={this.night()} covered={!!s.cal || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} leaving={() => !!this.onward} onLog={() => this.log()} onDay={(day) => this.calendar(false, day)} onPeriods={() => this.calendar(true)} onBody={(map) => this.body(null, map)} onClose={this.insighted} onSignedOut={this.props.onSignedOut} /> : null}
-      {s.docs ? <Documents start={s.docs.start} today={this.today.date} night={this.night()} covered={!!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={0} onConditions={() => { this.onward = ''; this.docNext = true; window.history.back(); }} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={(next) => { const to = this.docNext ? 'conditions' : next; this.docNext = false; this.papered(to); }} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.time ? <Timeline today={this.today.date} night={this.night()} covered={!!s.docs || !!s.labs || !!s.cal || !!s.hist || !!s.conds || !!s.space || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} onOpen={(to) => ({ docs: () => this.papers(), labs: this.labs, meds: this.meds, conditions: this.conditions, history: this.past })[to]()} onDay={(day) => this.calendar(false, day)} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.timed} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.docs ? <Documents start={s.docs.start} today={this.today.date} night={this.night()} covered={!!s.labs || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={0} onLabs={this.labs} onConditions={() => { this.onward = ''; this.docNext = true; window.history.back(); }} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={(next) => { const to = this.docNext ? 'conditions' : next; this.docNext = false; this.papered(to); }} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.labs ? <Labs today={this.today.date} night={this.night()} covered={!!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={0} onDocs={() => { this.onward = ''; this.labNext = true; window.history.back(); }} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={(next) => { const to = this.labNext ? 'docs' : next; this.labNext = false; this.labbed(to); }} onSignedOut={this.props.onSignedOut} /> : null}
       {s.hist ? <History today={this.today.date} night={this.night()} covered={!!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} onLog={() => this.log()} onClose={this.pasted} onSignedOut={this.props.onSignedOut} /> : null}
       {s.conds ? <Conditions today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.space || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} onSpace={this.space} onLog={() => this.log()} onClose={this.conditioned} onSignedOut={this.props.onSignedOut} /> : null}
       {s.space === 'pcos' ? <Pcos today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.docs || !!s.cal || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} onBody={(kind) => this.body(null, 'pcos', kind)} onPeriods={() => this.calendar(true)} onMeds={this.meds} onDocs={() => this.papers('add')} onMeasure={() => this.measure('', 'kg')} onEvery={() => this.every()} onMind={() => this.mind()} onConditions={() => window.history.back()} onLog={() => this.log()} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.spaced} onSignedOut={this.props.onSignedOut} /> : null}
@@ -443,7 +453,7 @@ export default class Today extends Component {
             </div>
           ) : null}
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 20px' }}><button className="txt" onClick={() => this.mind()}>Energy, stress and journal</button><button className="txt" onClick={() => this.every()}>Sleep, water, food and activity</button><button className="txt" onClick={() => this.measure()}>Blood pressure, weight and more</button><button className="txt" onClick={this.meds}>Medicines</button><button className="txt" onClick={this.conditions}>Conditions</button><button className="txt" onClick={this.past}>Health history</button><button className="txt" onClick={() => this.papers()}>Documents</button></div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 20px' }}><button className="txt" onClick={() => this.mind()}>Energy, stress and journal</button><button className="txt" onClick={() => this.every()}>Sleep, water, food and activity</button><button className="txt" onClick={() => this.measure()}>Blood pressure, weight and more</button><button className="txt" onClick={this.meds}>Medicines</button><button className="txt" onClick={this.conditions}>Conditions</button><button className="txt" onClick={this.past}>Health history</button><button className="txt" onClick={() => this.papers()}>Documents</button><button className="txt" onClick={this.labs}>Lab results</button><button className="txt" onClick={this.history}>Timeline</button></div>
       </section>
     );
   }

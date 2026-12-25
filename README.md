@@ -48,7 +48,7 @@ Good places to start: Asha (PCOS and migraines) for Conditions, Insights and Doc
 | `docker-compose.yml` | All of FEMME with one command, for trying it out | see above |
 | `docker-compose.dev.yml` | For working on the code: PostgreSQL 17 (development and test servers), Redis 7, Mailpit and the intelligence service | — |
 | `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | defined; runs once the repo has a GitHub remote |
-| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 30 of 65 planned screens |
+| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 32 of 65 planned screens |
 
 ## Local development
 
