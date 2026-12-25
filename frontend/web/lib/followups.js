@@ -105,12 +105,12 @@ export const plain = (text) => text.replace(/\b(\d{4}-\d{2}-\d{2})\b/g, (day) =>
 export const whyOf = (item) => upper(plain(item.why.replace(/^Why you see this:\s*/, '')));
 
 // what each kind leads to: `log` a part of Quick log, `end` the symptom, `periods` her period days, `calendar`, or a screen still to come
-const AI = ['Look at it with FEMME', { soon: 'Talking with FEMME AI' }], SUMMARY = ['Prepare a summary', { soon: 'Preparing a summary' }];
+const AI = ['Look at it with FEMME', { ai: true }], SUMMARY = ['Prepare a summary', { doctor: true }];
 const STEPS = {
   NOTICE_CHANGE: [AI], REVIEW_PATTERN: [AI, SUMMARY], ANALYSIS_READY: [AI], PATTERN_HEADS_UP: [['See my calendar', { calendar: true }], AI],
   FOLLOW_UP_EPISODE: [['It has stopped', { end: true }], ['Still there', { week: true }]], INCOMPLETE_RECORD: [['Add the end day', { periods: true }]],
   MILESTONE_EDUCATION: [['See the articles', { soon: 'Help and learn' }]], PERIODIC_SUMMARY: [SUMMARY], UPCOMING_EXPECTED: [['See my calendar', { calendar: true }]],
-  DOCUMENT_REVIEW_PENDING: [['Check it', { soon: 'Checking a report' }]], MEDICATION_LIST_CHECK: [['Look at my list', { meds: true }]], GOAL_PROGRESS: [AI],
+  DOCUMENT_REVIEW_PENDING: [['Check it', { docs: true }]], MEDICATION_LIST_CHECK: [['Look at my list', { meds: true }]], GOAL_PROGRESS: [AI],
   APPOINTMENT_PREP: [['Prepare for it', { visit: true }], ['See my calendar', { calendar: true }]], MORE_NEEDED: [['Log something', { log: '' }]], ROUTINE_CHANGE: [['Log my sleep', { log: 'sleep' }]],
 };
 export const stepsOf = (item) => STEPS[item.kind] ?? [AI];

@@ -26,7 +26,7 @@ const Small = ({ mood }) => (
 );
 
 /** Calendar: what she recorded, day by day, with estimates always drawn and named as estimates. */
-export default function Calendar({ onVisit, today, stage, cycle, due, pregnancyId, night, startEdit, startDay, covered, stamp, onClose, onLog, onSigns, onTrying, onMind, onEvery, onChanged, onSignedOut }) {
+export default function Calendar({ onVisit, onDoctor, today, stage, cycle, due, pregnancyId, night, startEdit, startDay, covered, stamp, onClose, onLog, onSigns, onTrying, onMind, onEvery, onChanged, onSignedOut }) {
   const [years, setYears] = useState({}), [records, setRecords] = useState(null), [visits, setVisits] = useState([]), [birth, setBirth] = useState(null);
   const [failed, setFailed] = useState(''), [missing, setMissing] = useState(false), [withdrawn, setWithdrawn] = useState(false), [waiting, setWaiting] = useState(false);
   const [month, setMonth] = useState(monthOf(startDay ?? today)), [sel, setSel] = useState(startDay ?? today), [year, setYear] = useState(false), [lens, setLens] = useState(''), [sym, setSym] = useState('');
@@ -355,7 +355,7 @@ export default function Calendar({ onVisit, today, stage, cycle, due, pregnancyI
       ) : null}
       {toast ? <div className="toast" role="status">{toast}</div> : null}
     </div>
-    {past ? <Cycles today={today} stage={stage} due={due} birth={birth} night={night} covered={covered} stamp={stamp} onLog={() => onLog(today)} onClose={pastClosed} onSignedOut={onSignedOut} /> : null}
+    {past ? <Cycles onVisit={onVisit} onDoctor={onDoctor} today={today} stage={stage} due={due} birth={birth} night={night} covered={covered} stamp={stamp} onLog={() => onLog(today)} onClose={pastClosed} onSignedOut={onSignedOut} /> : null}
     {full ? <Day onVisit={onVisit} onMind={() => onMind(sel)} onEvery={() => onEvery(sel)} day={sel} today={today} stage={stage} cycle={cycle} due={due} birth={birth} spans={spans} est={est} days={days} visits={visits} pregnancyId={pregnancyId} night={night} covered={covered} stamp={stamp} onDay={(d) => { setSel(d); setMonth(monthOf(d)); }} onLog={onLog} onPeriods={() => { afterDay.current = 'edit'; window.history.back(); }} onChanged={() => { if (live.current) load(true); onChanged(); }} onFail={(words) => live.current && tell(words)} onClose={dayClosed} onSignedOut={onSignedOut} /> : null}
     </>
   );

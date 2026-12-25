@@ -110,7 +110,7 @@ Then what she asks and the records chosen for it are sent to Anthropic. FEMME st
 | `docker-compose.yml` | All of FEMME with one command, for trying it out | see above |
 | `docker-compose.dev.yml` | For working on the code: PostgreSQL 17 (development and test servers), Redis 7, Mailpit and the intelligence service | — |
 | `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | runs on every push |
-| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 46 of 65 planned screens |
+| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 49 of 65 planned screens |
 
 ## Local development
 

@@ -16,7 +16,7 @@ const sleep = (ms) => new Promise((done) => { setTimeout(done, ms); });
 const reach = (error, words) => `${words} ${error.status && error.status !== 502 ? error.message : 'FEMME can’t be reached right now.'}`;
 
 /** Her cycles side by side: how long each was, what changed, and any symptom laid over all of them. It lies over the Calendar. */
-export default function Cycles({ today, stage, due, birth, night, covered, stamp, onLog, onClose, onSignedOut }) {
+export default function Cycles({ today, stage, due, birth, night, covered, stamp, onVisit, onDoctor, onLog, onClose, onSignedOut }) {
   const [got, setGot] = useState(null), [failed, setFailed] = useState(''), [marks, setMarks] = useState({}), [noMarks, setNoMarks] = useState(false), [size, setSize] = useState(FIRST), [over, setOver] = useState('');
   const [sheet, setSheet] = useState(''), [one, setOne] = useState(null), [busy, setBusy] = useState(false), [looking, setLooking] = useState(false), [err, setErr] = useState(''), [toast, setToast] = useState(''), [help, setHelp] = useState([]);
   const live = useRef(true), timer = useRef(0), from = useRef(null), box = useRef(null), head = useRef(null), closed = useRef(false), then = useRef(null), leave = useRef(null), turn = useRef(0), asked = useRef(false), reading = useRef(new Set());
@@ -155,7 +155,7 @@ export default function Cycles({ today, stage, due, birth, night, covered, stamp
             : !got ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your cycles</p></section> : (
               <>
                 <section className="l" aria-label="In short"><h2 className="lead1">{words.lead}</h2><p className="foot">{words.sub}</p>
-                  {words.note ? <><p className="flag">{words.note}</p><div className="acts2"><button className="small" onClick={() => soon('Preparing for a visit')}>Prepare for a visit</button></div></> : null}
+                  {words.note ? <><p className="flag">{words.note}</p><div className="acts2"><button className="small" onClick={() => onVisit()}>Prepare for a visit</button></div></> : null}
                   {blind ? <p className="flag" role="status">FEMME can’t work out changes right now. Your periods are all here. <button className="txt" onClick={() => load(true)}>Try again</button></p> : null}
                   {words.first ? <div className="acts2"><button className="go" onClick={addOld}>{every.length ? 'Add an earlier period' : 'Add a period'}</button></div> : null}
                 </section>
@@ -186,7 +186,7 @@ export default function Cycles({ today, stage, due, birth, night, covered, stamp
                         {looking ? <li className="li"><p className="cr" role="status" style={{ margin: 0 }}><Icon d={SIGN.loop} size={24} width={1.7} /><span className="grow"><b>What repeats</b><span className="s">FEMME is looking…</span></span></p></li> : null}
                       </ul></>
                   ) : null}
-                  {every.length > 1 ? <div className="acts2"><button className="small" onClick={() => soon('Your doctor summary')}>Show my doctor</button><button className="small" onClick={addOld}>Add an earlier period</button></div> : null}
+                  {every.length > 1 ? <div className="acts2"><button className="small" onClick={() => onDoctor()}>Show my doctor</button><button className="small" onClick={addOld}>Add an earlier period</button></div> : null}
                   {every.length ? <button className="txt" style={{ marginTop: 14 }} onClick={() => open('based')}>What this is based on</button> : null}
                 </div></section>
               </>

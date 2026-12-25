@@ -48,6 +48,16 @@ const IGNORED = new Set(['id', 'userId', 'revision', 'source', 'verification', '
 /** The plain values of a record, for a table cell: only short text, in the order it has them. Never a note, never a long free text. */
 const summarise = (row: Rec, take = 3): string => Object.entries(row).filter(([key, value]) => !IGNORED.has(key) && typeof value === 'string' && value.length > 0 && value.length <= 60 && !/^\d{4}-\d{2}-\d{2}T/.test(value) && !/^c[a-z0-9]{20,}$/.test(value) && !key.endsWith('Id') && !/notes?|description|text/i.test(key)).slice(0, take).map(([, value]) => plainWords(value as string, 60)).join(' · ');
 
+/** A stored number as she wrote it: the database gives an exact decimal object, not a plain number. */
+const amount = (value: unknown): string => (value && typeof value === 'object' ? plainWords(String(value as { toString(): string }), 40) : text(value, 40));
+/** What a measurement line says: always the number with its unit. */
+export const measurementText = (m: Rec): string => [amount(m.value), m.systolic && m.diastolic ? `${amount(m.systolic)}/${amount(m.diastolic)}` : '', text(m.unit)].filter(Boolean).join(' ');
+/** What a family history line says: who, and what they had. Her note is never in it. */
+export const familyText = (f: Rec): string => {
+  const who = text(f.relativeDetail) || text(f.relative).toLowerCase().replace(/_/g, ' ');
+  return `${who}: ${text(f.conditionText)}${typeof f.onsetAgeYears === 'number' ? `, from age ${f.onsetAgeYears}` : ''}`;
+};
+
 const MONTH = (isoDay: string) => isoDay.slice(0, 7);
 const PRINTED = /^\s*([\d.]+)\s*[-–to]+\s*([\d.]+)/i;
 
@@ -181,7 +191,7 @@ export class ReportAssemblyService {
           for (const item of items) {
             const source: Source = { table, id: String(item.id), revision: typeof item.revision === 'number' ? item.revision : null };
             if (!claim(key, source)) continue;
-            rows.push({ key: `${table}:${String(item.id)}`, cells: [summarise(item, 3)], date: day(item.createdAt), provenance: prov(item), source });
+            rows.push({ key: `${table}:${String(item.id)}`, cells: [key === 'ALLERGIES' ? summarise(item, 3) : familyText(item)], date: day(item.createdAt), provenance: prov(item), source });
           }
           const { shown, more } = cap(rows);
           blocks.push(shown.length ? { type: 'table', columns: ['colName'], rows: shown } : { type: 'note', code: 'NOTHING_RECORDED' }, ...truncated(more));
@@ -236,7 +246,7 @@ export class ReportAssemblyService {
             if (!inRange(when, selection.range)) continue;
             const source: Source = { table: 'Measurement', id: String(m.id), revision: typeof m.revision === 'number' ? m.revision : null };
             if (!claim(key, source)) continue;
-            rows.push({ key: `${source.table}:${source.id}`, cells: [text(m.type ?? m.kind ?? m.name), [text(m.value), m.systolic && m.diastolic ? `${text(m.systolic)}/${text(m.diastolic)}` : '', text(m.unit)].filter(Boolean).join(' '), when ?? ''], date: when, provenance: prov(m), source });
+            rows.push({ key: `${source.table}:${source.id}`, cells: [text(m.type ?? m.kind ?? m.name), measurementText(m), when ?? ''], date: when, provenance: prov(m), source });
           }
           const { shown, more } = cap(rows);
           blocks.push(shown.length ? { type: 'table', columns: ['colType', 'colValue', 'colDate'], rows: shown } : { type: 'note', code: 'NOTHING_RECORDED' }, ...truncated(more));

@@ -125,7 +125,7 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
   const clear = (list, words) => work(async () => { await drop(list); if (sheet) shut(); tell(words); }, 'That didn’t clear.');
   const rest = fresh.filter((n) => n.type !== SIGN_IN);
   const act = async (n, to) => {
-    if (to === 'docs') return soon('Your documents');
+    if (to === 'docs') return go('docs');
     if (to === 'mine') return clear([n], 'Thank you. Nothing else to do.');
     if (!n.dismissedAt) await work(() => drop([n]), 'That didn’t clear.');
     if (!live.current) return undefined;

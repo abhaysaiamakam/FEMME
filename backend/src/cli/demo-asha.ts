@@ -124,6 +124,10 @@ export async function completeAsha({ baseUrl, token, lastDay, reportsDir = 'src/
   if (cycle?.menarcheAgeYears == null) await send('PUT', `${ME}/reproductive-history`, { menarcheAgeYears: 13, ...(cycle?.revision ? { expectedRevision: cycle.revision } : {}) });
   if (!(await get(`${ME}/pregnancies`)).items.length) await send('PUT', `${ME}/sections/pregnancies/assertion`, { kind: 'NONE_KNOWN' });
 
+  // her everyday life in general
+  const life = await get(`${ME}/lifestyle`);
+  if (!life.item && !life.assertion) { await send('PUT', `${ME}/lifestyle`, { activityLevel: 'LIGHT', dietPattern: 'VEGETARIAN', sleepQuality: 'FAIR', occupationStress: 'MODERATE', smokingStatus: 'NEVER', alcoholUse: 'NONE' }); did.push('everyday life'); }
+
   // a visit to get ready for
   if (!(await get('/health/appointments')).data.length) { await send('POST', '/health/appointments', { kind: 'OTHER', title: 'Gynaecologist, about PCOS', day: back(-11), startTime: '11:00', place: 'Sample Women’s Clinic', clinicianName: 'Dr. Sample (made up)' }); did.push('a coming visit'); }
 

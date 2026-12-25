@@ -185,5 +185,5 @@ export function buildDay(data) {
   const tiles = [...new Set([...lead, ...TILES])].filter((key) => !(stage === 'PREGNANT' && key === 'log-period')).slice(0, 9);
   const { rows, title: listTitle } = rowsFor({ today, card, experience });
   const items = card('noticed')?.items ?? [];
-  return { ...hero, date: long(today.date), go, go2, own: chosen ? own : [], tiles, rows, listTitle, note: items[0] ?? null, reasons: reasonsFor({ today, experience }), birthId: overview?.birth?.pregnancyId ?? null, feeding: overview?.birth?.outcome === 'LIVE_BIRTH', missing: today.unavailable.length > 0 };
+  return { ...hero, date: long(today.date), go, go2, own: chosen ? own : [], tiles, rows, listTitle, note: items[0] ?? null, reasons: reasonsFor({ today, experience }), birthId: overview?.birth?.pregnancyId ?? null, feeding: overview?.birth?.outcome === 'LIVE_BIRTH', missing: today.unavailable.length > 0, layout: experience?.layout ?? null };
 }

@@ -47,6 +47,7 @@ To change person: tap the round letter at the top of Today, then sign out.
 7. **Today, Conditions, PCOS** and **Migraine**.
 8. **FEMME AI:** ask "When do my headaches come?". Then type "I have had a headache since morning": it prepares an entry, asks how strong it was, and saves only when you say so.
 9. **FEMME AI, the clock button:** her chats, what FEMME AI remembers, and which records it may read. Switch one off and ask again.
+10. **The "A" at the top left:** *Doctor summary* makes a PDF from her records, and she leaves out what she likes. *Make FEMME yours* changes the buttons and the order of Today.
 
 FEMME AI has no LLM API key in this copy, so it shows her records instead of writing its own answers. [How it works](../README.md#femme-ai).
 
@@ -65,7 +66,7 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **Light or dark:** the welcome is always dark. Inside, FEMME starts light at every hour; the button at the top right changes it.
 
 ## Not there yet
-- 46 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions.
+- 49 of 65 planned screens are built. The others say "coming soon", among them Privacy and permissions, and sharing with a doctor by code.
 - FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.
