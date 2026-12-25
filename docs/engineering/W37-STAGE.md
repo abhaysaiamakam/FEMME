@@ -32,5 +32,5 @@ The FEMME AI tab now opens from every screen.
 - A real microphone (the listening screen was opened with a pretend one), the Android app, and a screen reader.
 - While an entry waits for a day, "I slept 7 hours last night" is taken as the day of that entry, not as a new one. One sentence with a symptom and a dose prepares only the symptom.
 - The urgent-symptom check on her words has no approved rules in the demonstration, so it reports that it could not run.
-- **Found in older code, not changed, needs the owner's decision:** `linkFacts` finds a record by its id, but a timeline summary line (`timelineFacts`) carries the id of the newest record it counts. When that newest record is a medicine, its dose is linked to the summary line instead. A language model would read a wrong link; the screens do not show it. `test/ai-orchestrator.e2e-spec.ts` ("links a dose to its medicine") fails for this reason between midnight and 5:30 in India, and passes at other times.
-- Whole test suites, 2026-12-26: unit 3,667 passed; end-to-end 3,169 passed and 3 failed (the one above, and the 2 in `security-probes` that wait for the owner).
+- **Fault in older code, fixed on the owner's approval, 2026-12-26:** a dose could be linked to a timeline summary line instead of its medicine, when that medicine was the newest record the line counts. `linkFacts` now links only to records.
+- Whole test suites, 2026-12-26: unit 3,667 passed; end-to-end 3,169 passed and 3 failed (the one above, and 2 in `security-probes`; all three are fixed since).

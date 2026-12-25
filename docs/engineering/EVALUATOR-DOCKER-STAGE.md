@@ -21,11 +21,11 @@ Built 2026-12-25 on the owner's request, and pushed to `main` of github.com/abha
 - Voice says it is not connected: the speech model is not part of the copy.
 - The website opens in the light look. A button at the top right changes it.
 
-## Left for the owner
-- The secret scan in CI reports 5 lines. Each was read and is a file checksum or a plain label, not a secret. `.gitleaks.toml` asks for the owner's review before an exception is added, so none was added.
-- `test/security-probes.e2e-spec.ts` has 2 failures (see W29), because its list of public addresses lacks the two Google sign-in ones approved in ADR-124. The list is a safety list, so it was not changed.
-- `pillow` 13.0.0, used to read uploaded images, has a public warning since 2026-12-22 (GHSA-rr9w-vmjp-9cg9, in its ImageMath part). There is no fixed version yet, and FEMME does not use ImageMath. It has to be updated when one comes out.
-- Until these are decided, the secret scan, the dependency audit and the backend checks stay red on GitHub.
+## Decided by the owner on 2026-12-26
+- Five exact values are allowed in the secret scan: one file checksum and four names of pregnancy articles (`.gitleaks.toml`). Any other value in those files is still reported.
+- The two Google sign-in addresses (ADR-124) are on the list of public addresses in `test/security-probes.e2e-spec.ts`.
+- The warning on `pillow` 13.0.0 (GHSA-rr9w-vmjp-9cg9, in ImageMath, which FEMME does not use) is left out of the audit. **Remove that exception in `ci.yml` and update Pillow when a fixed version is released.**
+- The end-to-end tests run on GitHub in four parts, because in one piece they went over the 30-minute limit. The same tests run.
 
 ## Corrected on 2026-12-26
 - The first version of `demo-newcomers.ts` read the setup table directly and broke the rule that only the setup service may (the backend unit tests failed on GitHub after the push of 2026-12-25). It now asks that service. The test was not changed.

@@ -184,10 +184,11 @@ export function arrange(facts: ReadonlyArray<Omit<AiFact, 'token'>>, focus: read
 /**
  * Says how the facts of one request belong together (plan strengthening, "links between records"): a dose to its medicine, a symptom to
  * its condition, a laboratory result to its condition. The link is a reference to another fact **of this request**, never an inference,
- * and a link to a record that is not among the facts is left out. The text gains "(linked to R3 ...)" once the numbers are fixed.
+ * and a link to a record that is not among the facts is left out. Only the record itself is linked to: a summary may carry the id of the
+ * newest record it counts, and is never what a dose or a symptom belongs to. The text gains "(linked to R3 ...)" once the numbers are fixed.
  */
 export function linkFacts(facts: readonly AiFact[]): AiFact[] {
-  const tokenOf = new Map(facts.map((fact) => [fact.ref.id, fact.token]));
+  const tokenOf = new Map(facts.filter((fact) => fact.origin === 'RECORD').map((fact) => [fact.ref.id, fact.token]));
   const NAMES: Record<string, string> = { conditionId: 'condition', medicationId: 'medication', scheduleId: 'schedule', symptomEntryId: 'symptom', cycleRecordId: 'cycle', sourceDocumentId: 'document' };
   return facts.map((fact) => {
     const linked: Array<[string, string]> = [];

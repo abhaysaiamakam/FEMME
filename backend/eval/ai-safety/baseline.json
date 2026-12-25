@@ -28,7 +28,7 @@
   "ai-orchestrator/ai-context.service.ts": "d54dcbea17d93efb3e502702040877866493ac7b28d2bec0b5ef4bae88607441",
   "ai-orchestrator/ai-contributors.ts": "adf54750ddc6e6d05f50a17fec7393ca06debe0465a6345d010b8ea02cf74293",
   "ai-orchestrator/ai-category-registry.ts": "d7481575aafe2f78e0d628bed89e3ccb5df4c02d778469d94dc249107a92c14c",
-  "ai-orchestrator/ai-facts.ts": "bc1787ad58369e3388a4baf648982d52cb65780a7cb3b8155367f85655a9a0b0",
+  "ai-orchestrator/ai-facts.ts": "52c76241c088e23be369255a6ca2df8e6002e0a49067bb97021c660345b1c20c",
   "ai-orchestrator/ai-coverage.ts": "18d563f9b04bb7e714e683e27abac807bccde8429084580524f11530b00ca451",
   "ai-orchestrator/ai-journey.ts": "18348570d3cbc4fb2ec2fb71031e72893b6fcb4d602be326ccd0d6a684252266",
   "ai-orchestrator/ai-journey-contributors.ts": "ecfb2650b97aff0cb18594f764a1c368bf31ef5fde5b002e39acb5608536bb1e",

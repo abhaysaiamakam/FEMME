@@ -39,7 +39,7 @@ jobs:
         run: git diff --exit-code -- docs/
 
   backend:
-    name: Backend (typecheck, lint, build, unit, e2e)
+    name: Backend (typecheck, lint, build, unit)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:
@@ -66,6 +66,34 @@ jobs:
         run: pnpm build
       - name: Unit tests
         run: pnpm test
+
+  # The whole end-to-end suite in four parts, each with its own database: in one piece it outgrew the 30 minutes.
+  backend-e2e:
+    name: Backend end-to-end (part ${{ matrix.part }} of 4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4]
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+          cache-dependency-path: backend/pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec prisma generate --config prisma7.config.ts
+      - name: Build
+        run: pnpm build
 
       - name: Generate throwaway CI secrets and env files
         working-directory: .
@@ -99,7 +127,7 @@ jobs:
         run: node --env-file=.env.e2e ./node_modules/prisma/build/index.js migrate deploy --config prisma7.config.ts
 
       - name: E2E tests
-        run: pnpm test:e2e
+        run: pnpm test:e2e --shard=${{ matrix.part }}/4
 
       - name: Service logs on failure
         if: failure()
@@ -239,4 +267,6 @@ jobs:
         working-directory: intelligence
         run: |
           pip install pip-audit==2.10.0
-          pip-audit --requirement constraints.txt --no-deps --disable-pip --progress-spinner off
+          # GHSA-rr9w-vmjp-9cg9: Pillow's ImageMath, which FEMME does not use. No fixed version on 2026-12-26 (allowed by the owner).
+          # Remove this exception and update Pillow when one is released.
+          pip-audit --requirement constraints.txt --no-deps --disable-pip --progress-spinner off --ignore-vuln GHSA-rr9w-vmjp-9cg9

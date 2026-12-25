@@ -34,3 +34,27 @@ condition = "AND"
 paths = ['''backend/src/observability/__tests__/redaction\.spec\.ts$''']
 regexTarget = "secret"
 regexes = ['''^eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiJ1c2VyLTEyMyIsInNpZCI6InNlc3MifQ\.''']
+
+[[allowlists]]
+description = "SHA-256 checksum of a source file in the AI logging evaluation baseline, not a credential (allowed by the owner 2026-12-26)"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''backend/eval/ai-logging/baseline\.json$''']
+regexTarget = "secret"
+regexes = ['''^1b82c4eace87af3d6ebe9491143d4d5aeeaa7347969f2b5ec890bd6241371e50$''']
+
+[[allowlists]]
+description = "Name of a pregnancy education article in a test, not a credential (allowed by the owner 2026-12-26)"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''backend/src/cli/__tests__/pregnancy-education\.spec\.ts$''']
+regexTarget = "secret"
+regexes = ['''^pregnancy-week-28$''']
+
+[[allowlists]]
+description = "Names of three pregnancy education articles, not credentials (allowed by the owner 2026-12-26)"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''backend/src/cli/demo-data/pregnancy-education\.ts$''']
+regexTarget = "secret"
+regexes = ['''^pregnancy-trimester-1$''', '''^pregnancy-trimester-2$''', '''^pregnancy-trimester-3$''']

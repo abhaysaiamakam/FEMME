@@ -51,6 +51,8 @@ const PUBLIC_ROUTES = [
   'GET /', 'GET /health', 'GET /health/live', 'GET /health/ready',
   'POST /auth/register', 'POST /auth/verify-email', 'POST /auth/resend-verification',
   'POST /auth/login', 'POST /auth/login/mfa', 'POST /auth/password-reset/request', 'POST /auth/password-reset/confirm',
+  // Google sign-in (ADR-124): before she is signed in, by its nature. Added on the owner's approval, 2026-12-26.
+  'POST /auth/google', 'GET /auth/google/client',
   'POST /auth/reactivation/request', 'POST /auth/reactivation/confirm',
   'POST /staff/auth/login', 'POST /staff/auth/invitations/accept', 'POST /staff/auth/invitations/confirm',
 ].sort();

@@ -120,6 +120,17 @@ describe('facts linked to one another, and the one she named first (strengthenin
     expect(byId.med1.linkedTo).toBeUndefined();
     expect(byId.med1.text).toBe("Medication: 'med1'");
   });
+  it('links a dose to its medicine, never to a summary that carries the same id', () => {
+    const { facts } = arrange([
+      fact('med1', { when: null, text: "Medication: 'med1'" }),
+      { ...fact('med1', { when: null, text: 'Medications 2' }), origin: 'DERIVED' as const, domain: 'journey-timeline' },
+      fact('dose1', { when: '2026-12-01', links: { medicationId: 'med1' } }),
+    ]);
+    for (const order of [facts, [...facts].reverse()]) {
+      const linked = linkFacts(order), medicine = linked.find((item) => item.ref.id === 'med1' && item.origin === 'RECORD')!;
+      expect(linked.find((item) => item.ref.id === 'dose1')!.linkedTo).toEqual([medicine.token]);
+    }
+  });
 });
 
 describe('what was there and what was not (coverage)', () => {
