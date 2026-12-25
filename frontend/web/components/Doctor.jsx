@@ -12,7 +12,7 @@ import '../app/documents.css';
 import '../app/you.css';
 import { api } from '../lib/api';
 import { many, say } from '../lib/calendar.js';
-import { LANGS, PARTS, SPANS, STARTS, chartName, countWords, covers, dayOf, dayYear, forName, fromOf, pages, partsFor, purposesFor, readPart, spanOf, switched, why } from '../lib/doctor.js';
+import { LANGS, PARTS, SPANS, STARTS, VISIT_WITH_FINDINGS, chartName, countWords, covers, dayOf, dayYear, forName, fromOf, pages, partsFor, purposesFor, readPart, spanOf, switched, why } from '../lib/doctor.js';
 import { HelpNow, Icon } from './parts.jsx';
 import SeeFile from './SeeFile.jsx';
 import { RIGHT, Space, useSpace } from './space.jsx';
@@ -29,7 +29,7 @@ export default function Doctor({ today, stage, start, night, covered, stamp, onL
     try {
       const got = await api('GET', '/reports'); if (!sp.live.current || me !== turnNo.current) return;
       const f = first.current; first.current = null;
-      if (f) { const made = await sp.once('/reports', { purpose: f.purpose ?? 'APPOINTMENT', from: fromOf('6', today), ...(f.reason ? { reason: f.reason } : {}), ...(f.questions?.length ? { questions: f.questions.slice(0, 10).map((q) => q.slice(0, 300)) } : {}), ...(f.day ? { appointmentDate: f.day } : {}) }); if (!sp.live.current) return; setDraft(made); }
+      if (f) { const made = await sp.once('/reports', { purpose: f.purpose ?? 'APPOINTMENT', from: fromOf('6', today), ...(f.findings ? { sections: VISIT_WITH_FINDINGS } : {}), ...(f.reason ? { reason: f.reason } : {}), ...(f.questions?.length ? { questions: f.questions.slice(0, 10).map((q) => q.slice(0, 300)) } : {}), ...(f.day ? { appointmentDate: f.day } : {}) }); if (!sp.live.current) return; setDraft(made); }
       setList(got);
     } catch (error) {
       if (sp.lost(error) || me !== turnNo.current) return;

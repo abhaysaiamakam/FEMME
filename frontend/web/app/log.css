@@ -93,7 +93,7 @@ h1.t{font-size:24px;flex:1;min-width:0;padding-left:2px}
 &.night .times input,&.night .fld input{color-scheme:dark}
 .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px}.days button{height:46px;border-radius:23px;background:var(--field);font-weight:500;font-size:15px}.days button[aria-pressed=true]{background:var(--wine);color:var(--onwine);font-weight:600}
 .err{margin-top:14px!important;font-weight:600}
-.toast{bottom:112px}
+.toast{bottom:calc(112px + env(safe-area-inset-bottom,0px))}
 @container (min-width:960px){.rail{display:flex}.jump{justify-content:space-between}.toast{bottom:28px}.sheet{max-height:88%}}
 @container (min-width:960px) and (max-width:1279px){.body{grid-template-columns:minmax(0,1fr)}.wide{grid-column:auto}.lhead{margin-right:300px}.body{margin-right:300px}.aside{width:300px;padding:32px 20px}}
 }

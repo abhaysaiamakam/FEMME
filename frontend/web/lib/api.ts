@@ -1,5 +1,6 @@
 /** Calls to FEMME's backend. The access token lives in memory only; nothing health-related is kept in the browser. */
 import { Capacitor, CapacitorHttp, registerPlugin } from '@capacitor/core';
+import { server } from './server.js';
 
 type Reply = { status: number; demonstration: boolean; data: any };
 const UNREACHABLE = 'FEMME can’t be reached right now. Try again in a moment.';
@@ -26,7 +27,11 @@ export const whoIsIn = () => inToken('sub');
  * In a browser, calls go to this app's own /api doorway. In the phone app there
  * is no such server: Android makes the request itself and keeps the cookie.
  */
-const SERVER = process.env.NEXT_PUBLIC_FEMME_SERVER || 'http://127.0.0.1:4000';
+
+/** Whether FEMME answers at an address, asked before the phone starts to use it. Nothing of hers is sent. */
+export async function isFemme(at: string): Promise<boolean> {
+  try { const got = await CapacitorHttp.request({ method: 'GET', url: `${at}/api/auth/google/client`, connectTimeout: 10000, readTimeout: 10000 }); return got.status === 200 && Object.keys(got.headers).some((name) => name.toLowerCase() === 'x-femme-demonstration'); } catch { return false; }
+}
 
 /** A file as plain text, which is how the phone app carries one. */
 export const base64Of = (file: Blob): Promise<string> => new Promise((done, fail) => { const reader = new FileReader(); reader.onload = () => done(String(reader.result).split(',')[1] ?? ''); reader.onerror = () => fail(reader.error); reader.readAsDataURL(file); });
@@ -42,7 +47,7 @@ async function send(method: string, path: string, body?: unknown, key?: string):
   if (Capacitor.isNativePlatform()) {
     try {
       if (form) headers['content-type'] = `multipart/form-data; boundary=femme${crypto.randomUUID().replaceAll('-', '')}`;
-      const response = await CapacitorHttp.request({ method, url: `${SERVER}${path}`, headers, data: form ? await formParts(form) : body, ...(form ? { dataType: 'formData' as const } : {}), connectTimeout: 10000, readTimeout: form || path.startsWith('/ai/') ? 90000 : 20000 });
+      const response = await CapacitorHttp.request({ method, url: `${server()}${path}`, headers, data: form ? await formParts(form) : body, ...(form ? { dataType: 'formData' as const } : {}), connectTimeout: 10000, readTimeout: form || path.startsWith('/ai/') ? 90000 : 20000 });
       const found = Object.keys(response.headers).some((name) => name.toLowerCase() === 'x-femme-demonstration');
       const data = typeof response.data === 'string' ? (response.data ? parse(response.data) : null) : response.data;
       return { status: response.status, demonstration: found, data };
@@ -103,7 +108,7 @@ async function fetchFile(path: string): Promise<{ status: number; file: Blob | n
   const headers: Record<string, string> = accessToken ? { authorization: `Bearer ${accessToken}` } : {};
   try {
     if (!Capacitor.isNativePlatform()) { const got = await fetch(`/api${path}`, { headers }); return { status: got.status, file: got.ok ? await got.blob() : null }; }
-    const got = await CapacitorHttp.request({ method: 'GET', url: `${SERVER}${path}`, headers, responseType: 'blob', connectTimeout: 10000, readTimeout: 60000 });
+    const got = await CapacitorHttp.request({ method: 'GET', url: `${server()}${path}`, headers, responseType: 'blob', connectTimeout: 10000, readTimeout: 60000 });
     if (got.status >= 300) return { status: got.status, file: null };
     const type = Object.entries(got.headers).find(([name]) => name.toLowerCase() === 'content-type')?.[1] ?? '';
     return { status: got.status, file: new Blob([Uint8Array.from(atob(String(got.data).replace(/\s/g, '')), (c) => c.charCodeAt(0))], { type: type.split(';')[0] }) };

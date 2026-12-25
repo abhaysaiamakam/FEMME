@@ -145,7 +145,7 @@ export default function Insights({ onDoctor, today, stage, due, night, covered, 
       tell(done ? done.size ? 'Thank you. This is what FEMME found.' : 'Thank you. FEMME will look as you log more.' : 'Thank you. FEMME could not look just now. Try “Count again” in a while.');
     } catch (error) { if (!lost(error)) { setErr(reach(error, 'That didn’t save.')); load(true); } } finally { if (live.current) setBusy(false); }
   };
-  const visit = () => { if (sheet) shut(); onDoctor(); };
+  const visit = () => { if (sheet) shut(); onDoctor(found?.repeats ? { findings: true, reason: 'My headaches seem to come around my period.' } : null); };
   const tab = (i, label) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) { if (view === 'ev') show('in'); else scroll.current?.scrollTo({ top: 0, behavior: 'smooth' }); } else go('ai'); };
 
   // ---- the parts

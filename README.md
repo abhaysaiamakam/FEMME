@@ -58,6 +58,10 @@ These people are made up, and the accounts exist only on your own computer. The 
 
 **[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step. The welcome is always dark. Inside, FEMME starts light, and the button at the top right changes the look.
 
+### The phone app
+
+FEMME is also an Android app. `./start.sh` starts everything with one command and prints an address to type into the app. **[The FEMME phone app](docs/PHONE-APP.md)** explains installing it, a permanent address and building it.
+
 ### FEMME AI
 
 Open the **FEMME AI** tab and ask, or tell it what to write down. As Asha, try "When do my headaches come?" and "I have had a headache since morning".

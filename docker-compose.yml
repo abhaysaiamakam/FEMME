@@ -135,6 +135,10 @@ services:
       RATE_LIMIT_IP_REGISTER_LIMIT: "200"
       RATE_LIMIT_IP_VERIFY_EMAIL_LIMIT: "200"
       RATE_LIMIT_IP_LOGIN_LIMIT: "200"
+      # Everybody who tries this demonstration shares the same sample accounts and, through the website, one address.
+      RATE_LIMIT_ACCOUNT_LOGIN_LIMIT: "100"
+      RATE_LIMIT_IP_REFRESH_LIMIT: "600"
+      RATE_LIMIT_GLOBAL_LIMIT: "3000"
     attach: false
     command:
       - /bin/sh

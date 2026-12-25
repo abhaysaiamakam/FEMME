@@ -25,6 +25,8 @@ export const PARTS = {
   MEDICATIONS: ['Medicines', 'medicine'], LABS: ['Lab results', 'result'], ALLERGIES: ['Allergies', 'allergy', 'allergies'], MEASUREMENTS: ['Readings', 'reading'], FAMILY_HISTORY: ['Your family', 'illness', 'illnesses'],
   DOCUMENTS: ['Documents you hold', 'document'], FINDINGS: ['What your records show', 'finding'], PREGNANCY: ['Pregnancy', 'line'], FERTILITY: ['Trying to conceive', 'line'], TIMELINE: ['Your whole timeline', 'event'],
 };
+/** She came from what FEMME found, to show it: the parts for a visit, and what her records show. */
+export const VISIT_WITH_FINDINGS = ['FIRST_PAGE', 'HER_WORDS', 'FINDINGS', 'CYCLES', 'CONDITIONS', 'SYMPTOMS', 'MEDICATIONS', 'LABS', 'ALLERGIES', 'MEASUREMENTS', 'FAMILY_HISTORY', 'DOCUMENTS'];
 /** Every part there is, in the order it is printed; the ones left out stay in the list, switched off. */
 export const partsFor = (sections, stage) => Object.keys(PARTS).filter((k) => k !== 'HER_WORDS').filter((k) => sections.includes(k) || k !== 'PREGNANCY' || ['PREGNANT', 'POSTPARTUM', 'MOTHERHOOD'].includes(stage));
 export const switched = (sections, key) => (sections.includes(key) ? sections.filter((k) => k !== key) : Object.keys(PARTS).filter((k) => k === key || sections.includes(k)));

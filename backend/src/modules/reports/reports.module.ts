@@ -16,6 +16,7 @@ import { MedicalConditionsModule } from '../medical-conditions/medical-condition
 import { MedicalDocumentsModule } from '../medical-documents/medical-documents.module.js';
 import { MedicationsModule } from '../medications/medications.module.js';
 import { OutboxModule } from '../outbox/outbox.module.js';
+import { PregnancyDatingModule } from '../pregnancy-dating/pregnancy-dating.module.js';
 import { PrivateStorageModule } from '../private-storage/private-storage.module.js';
 import { SymptomEntriesModule } from '../symptom-entries/symptom-entries.module.js';
 import { ReportAssemblyService } from './report-assembly.service.js';
@@ -27,7 +28,7 @@ import { REPORT_QUEUE, ReportsService } from './reports.service.js';
 @Module({
   imports: [
     BullModule.registerQueue({ name: REPORT_QUEUE }), AuditModule, AuthenticationModule, ConditionModulesModule, CycleRecordsModule, ExperienceModule, FertilityModule, FindingsModule,
-    HealthEventsModule, HealthProfileModule, LaboratoryResultsModule, MeasurementsModule, MedicalConditionsModule, MedicalDocumentsModule, MedicationsModule, OutboxModule, PrivateStorageModule, SymptomEntriesModule,
+    HealthEventsModule, HealthProfileModule, LaboratoryResultsModule, MeasurementsModule, MedicalConditionsModule, MedicalDocumentsModule, MedicationsModule, OutboxModule, PregnancyDatingModule, PrivateStorageModule, SymptomEntriesModule,
   ],
   controllers: [ReportsController],
   providers: [ReportAssemblyService, ReportsService, ReportsProcessor],

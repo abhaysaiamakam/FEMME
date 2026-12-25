@@ -13,11 +13,14 @@ import { MeasurementsService } from '../measurements/measurements.service.js';
 import { MedicalConditionsService } from '../medical-conditions/medical-conditions.service.js';
 import { MedicalDocumentsService } from '../medical-documents/medical-documents.service.js';
 import { MedicationsService } from '../medications/medications.service.js';
+import { PregnancyDatingService } from '../pregnancy-dating/pregnancy-dating.service.js';
+import { todayIn } from '../pregnancy-dating/pregnancy-dating-summary.js';
 import { SymptomEntriesService } from '../symptom-entries/symptom-entries.service.js';
 import {
   LIMITS, MODEL_VERSION, SECTION_KEYS, SECTION_CATALOGUE, plainWords, provenanceLabel,
   type Block, type ChartSpec, type Line, type Point, type ProvenanceLabel, type Purpose, type ReportLanguage, type ReportModel, type ReportSection, type Row, type SectionKey, type Source,
 } from './report-model.js';
+import { UNTESTED } from './report-layout.js';
 
 export interface Selection {
   purpose: Purpose;
@@ -58,6 +61,23 @@ export const familyText = (f: Rec): string => {
   return `${who}: ${text(f.conditionText)}${typeof f.onsetAgeYears === 'number' ? `, from age ${f.onsetAgeYears}` : ''}`;
 };
 
+const AROUND: Record<string, string> = { 'cycle-headache': 'headaches around her period', 'cycle-migraine-episodes': 'migraine attacks around her period', 'cycle-pelvic-pain': 'pelvic pain around her period', 'low-mood-late-luteal': 'low mood before her period', 'headache-period-with-sleep-and-water': 'headaches around her period, next to sleep and water' };
+/** What was compared, in words, and what was counted when it was. A comparison that was only laid side by side says so. */
+export function findingText(f: { subjectKey: string; analysisKey: string; computedAt: string; result: unknown }): string {
+  const subject = AROUND[f.subjectKey] ?? text(f.subjectKey || f.analysisKey, 70).replace(/[-_]+/g, ' ').replace(/\b(pcos|pmdd|tsh)\b/g, (w) => w.toUpperCase());
+  const name = subject ? subject[0]!.toUpperCase() + subject.slice(1) : '';
+  const analyses = ((f.result as { analyses?: unknown } | null)?.analyses ?? []) as Array<{ analysis?: { type?: string; window?: { daysBefore?: number; daysAfter?: number } }; status?: string; result?: { withEvent?: number; cycles?: number; verdict?: string } | null }>;
+  const again = Array.isArray(analyses) ? analyses.find((a) => a.analysis?.type === 'recurrence' && a.status === 'DONE') : undefined;
+  const on = `Counted on ${f.computedAt.slice(0, 10)}.`;
+  if (again?.result && typeof again.result.withEvent === 'number' && typeof again.result.cycles === 'number') {
+    const w = again.analysis?.window;
+    const span = w && typeof w.daysBefore === 'number' && typeof w.daysAfter === 'number' ? `, from ${w.daysBefore} days before to ${w.daysAfter} days after the first day of the period` : '';
+    const more = analyses.some((a) => a.analysis?.type === 'exposure' && a.result?.verdict === 'MORE_THAN_EXPECTED');
+    return `${name}: seen in ${again.result.withEvent} of ${again.result.cycles} cycles${span}.${more ? ' That is more often than chance alone would give.' : ''} ${on}`;
+  }
+  return `${name}: ${UNTESTED} ${on}`;
+}
+
 const MONTH = (isoDay: string) => isoDay.slice(0, 7);
 const PRINTED = /^\s*([\d.]+)\s*[-–to]+\s*([\d.]+)/i;
 
@@ -83,6 +103,7 @@ export class ReportAssemblyService {
     private readonly findings: FindingsReadService,
     private readonly events: HealthEventsService,
     private readonly fertility: FertilityRecordsService,
+    private readonly dating: PregnancyDatingService,
   ) {}
 
   async assemble(userId: string, selection: Selection, now = new Date()): Promise<ReportModel> {
@@ -268,17 +289,21 @@ export class ReportAssemblyService {
           break;
         }
         case 'FINDINGS': {
-          const list = await this.findings.list(userId, { status: 'CURRENT', take: 20 }).catch(() => []);
+          const list = await this.findings.list(userId, { status: 'CURRENT', take: 60 }).catch(() => []);
           const lines: Line[] = [];
           let withheld = false;
           for (const f of list) {
             if (f.outcome !== 'RESULT' || !f.current) continue;
+            // her cycle lengths and estimates are not a link between two things; they stand under her cycle history
+            if (f.analysisKey !== 'cross-condition-relationship') continue;
             if (f.permissionWithdrawn) { withheld = true; continue; }
             const source: Source = { table: 'Finding', id: f.id, revision: null };
             if (!claim(key, source)) continue;
-            const records = new Set(f.inputs.filter((i) => !i.wholeTable && i.recordId).map((i) => `${i.recordTable}:${i.recordId}`)).size;
-            lines.push({ key: `Finding:${f.id}`, text: `${text(f.subjectKey || f.analysisKey, 70)} · ${f.analysisKey} v${f.analysisVersion} · ${f.computedAt.slice(0, 10)} · ${records} records${f.limitations.length ? ` · limits: ${f.limitations.slice(0, 2).map((l) => text(l, 60)).join('; ')}` : ''}${f.missingInformation.length ? ` · missing: ${f.missingInformation.slice(0, 2).map((m) => text(m, 40)).join('; ')}` : ''}`, date: f.computedAt.slice(0, 10), provenance: 'SYSTEM_GENERATED', source });
+            lines.push({ key: `Finding:${f.id}`, text: findingText(f), date: null, provenance: 'SYSTEM_GENERATED', source });
           }
+          // what was counted comes first, and what was tested before that
+          const weight = (l: Line) => (l.text.includes('chance alone') ? 0 : l.text.includes(UNTESTED) ? 2 : 1);
+          lines.sort((a, b) => weight(a) - weight(b));
           blocks.push(lines.length ? { type: 'lines', lines } : { type: 'note', code: withheld ? 'WITHHELD_CONSENT' : 'NOTHING_RECORDED' });
           if (lines.length) blocks.push({ type: 'note', code: 'ASSOCIATION_NOT_CAUSE' });
           break;
@@ -286,13 +311,20 @@ export class ReportAssemblyService {
         case 'PREGNANCY': {
           const items = ((await this.sections.list(userId, userId, 'pregnancies').catch(() => ({ items: [] }))) as { items: Rec[] }).items ?? [];
           const rows: Row[] = [];
+          const lines: Line[] = [];
           for (const p of items) {
             const loss = p.status === 'ENDED' && p.outcome !== 'LIVE_BIRTH' && p.outcome !== undefined && p.outcome !== null;
             if (loss && !selection.includeLoss) continue;
             const source: Source = { table: 'Pregnancy', id: String(p.id), revision: typeof p.revision === 'number' ? p.revision : null };
             if (!claim(key, source)) continue;
             rows.push({ key: `${source.table}:${source.id}`, cells: [text(p.status).toLowerCase(), day(p.startedOn) ?? '', day(p.endedOn) ?? '', loss || p.outcome ? text(p.outcome).toLowerCase().replace(/_/g, ' ') : ''], date: day(p.startedOn), provenance: prov(p), source });
+            if (p.status !== 'ONGOING') continue;
+            // how far along and the due date, exactly as the pregnancy page works them out from the date she gave
+            const at = (await this.dating.summary(userId, String(p.id)).catch(() => null)) as { gestationalAge?: { weeks: number; days: number } | null; estimatedDueDate?: string | null } | null;
+            if (at?.gestationalAge && at.gestationalAge.weeks >= 0) lines.push({ key: `Pregnancy:${source.id}:age`, text: `${at.gestationalAge.weeks} weeks and ${at.gestationalAge.days} ${at.gestationalAge.days === 1 ? 'day' : 'days'} pregnant on ${todayIn(now, exp.timeZone)}`, date: null, provenance: 'SYSTEM_GENERATED', source });
+            if (at?.estimatedDueDate) lines.push({ key: `Pregnancy:${source.id}:due`, text: `Estimated due date: ${at.estimatedDueDate}`, date: null, provenance: 'SYSTEM_GENERATED', source });
           }
+          if (lines.length) blocks.push({ type: 'lines', lines });
           blocks.push(rows.length ? { type: 'table', columns: ['colStatus', 'colStarted', 'colEnded', 'colType'], rows } : { type: 'note', code: 'NOTHING_RECORDED' }, { type: 'note', code: 'NOT_RECORDED_YET' });
           break;
         }
@@ -326,9 +358,11 @@ export class ReportAssemblyService {
     }
 
     // sections in the order a clinician reads them
-    const readingOrder: SectionKey[] = ['FIRST_PAGE', 'HER_WORDS', 'CYCLES', 'CONDITIONS', 'SYMPTOMS', 'MEDICATIONS', 'LABS', 'ALLERGIES', 'MEASUREMENTS', 'FAMILY_HISTORY', 'DOCUMENTS', 'FINDINGS', 'PREGNANCY', 'FERTILITY', 'TIMELINE'];
+    const readingOrder: SectionKey[] = ['FIRST_PAGE', 'HER_WORDS', 'FINDINGS', 'CYCLES', 'CONDITIONS', 'SYMPTOMS', 'MEDICATIONS', 'LABS', 'ALLERGIES', 'MEASUREMENTS', 'FAMILY_HISTORY', 'DOCUMENTS', 'PREGNANCY', 'FERTILITY', 'TIMELINE'];
     const reason = selection.reason ? plainWords(selection.reason, LIMITS.herWords) : null;
     const questions = selection.questions.map((q) => plainWords(q, LIMITS.questionChars)).filter(Boolean).slice(0, LIMITS.questions);
+    // a summary about her pregnancy opens with it
+    if (selection.purpose === 'PREGNANCY') { readingOrder.splice(readingOrder.indexOf('PREGNANCY'), 1); readingOrder.splice(1, 0, 'PREGNANCY'); }
     const out: ReportSection[] = [];
     for (const key of readingOrder) {
       if (!wanted.has(key)) continue;
@@ -383,7 +417,7 @@ export class ReportAssemblyService {
       identity = { name: p && typeof p.displayName === 'string' ? plainWords(p.displayName, 80) : null, dateOfBirth: p ? day(p.dateOfBirth) : null };
     }
     return {
-      version: MODEL_VERSION, purpose: selection.purpose, language: selection.language, generatedOn: now.toISOString().slice(0, 10), timeZone: exp.timeZone, range: selection.range,
+      version: MODEL_VERSION, purpose: selection.purpose, language: selection.language, generatedOn: todayIn(now, exp.timeZone), timeZone: exp.timeZone, range: selection.range,
       identity, herWords: { reason, questions }, appointment: selection.appointmentDate ? { date: selection.appointmentDate } : null, sections: kept, aiSummary: null,
     };
   }

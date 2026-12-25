@@ -13,8 +13,8 @@ android {
     defaultConfig {
         applicationId "app.femme.demo"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "1.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -23,7 +23,14 @@ android {
         }
     }
     buildTypes {
+        debug {
+            // the cable to a developer's own computer is not encrypted
+            manifestPlaceholders = [cleartext: 'true']
+        }
         release {
+            manifestPlaceholders = [cleartext: 'false']
+            // The demonstration app is signed with this computer's own key, the one Google sign-in knows. A store release needs its own.
+            signingConfig signingConfigs.debug
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

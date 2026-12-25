@@ -27,3 +27,18 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--o-acc);outline-
 .stage::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:var(--o-btn);box-shadow:0 0 22px rgba(255,154,92,.7)}
 @media(prefers-reduced-motion:reduce){.rise,.ring,.wake{animation:none}}
 .thswitch{width:44px;height:44px;border:0;padding:0;border-radius:50%;display:grid;place-items:center;flex:none;background:transparent;color:inherit;cursor:pointer}
+
+/* Android's web view leaves the strip around a soft shadow undrawn (old pieces of the last page show through), so touch screens get a crisp edge instead. */
+@media (pointer: coarse) {
+  .dps, .dpp { box-shadow: 0 0 0 1px rgba(61, 12, 28, .12), 0 3px 0 rgba(61, 12, 28, .12) !important; }
+  .mon { box-shadow: inset 0 0 0 1.5px #c9b7a8 !important; }
+  .mdt, .mgp { box-shadow: inset 0 0 0 1.5px var(--line) !important; }
+  .pg { box-shadow: 0 0 0 1px var(--line) !important; }
+  .psp { box-shadow: 0 0 0 1.5px var(--line) !important; }
+  .lcd { box-shadow: inset 0 0 0 1.5px rgba(34, 48, 31, .28) !important; }
+  .mdc:not([aria-pressed=true]), .bb { box-shadow: inset 0 0 0 1.2px var(--line) !important; }
+}
+
+/* the phone app only: a scrolled page stays out from behind the clock */
+[data-scrolled]::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: env(safe-area-inset-top); background: #f3b39a; z-index: 3; }
+[data-scrolled].night::before { background: #1a0810; }

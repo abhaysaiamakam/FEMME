@@ -24,7 +24,7 @@ const ALLOW = ['AI_HEALTH_ASSISTANCE', 'AI_CATEGORY_ACCESS'];
 /** FEMME AI: she asks about her own records, or tells it something to write down. Nothing is saved until she says so, and every answer says where it came from. */
 export default function Talk({ today, stage, night, covered, stamp, chat, onChat, onOpen, onLog, onChanged, onClose, onSignedOut }) {
   const [ready, setReady] = useState('wait'), [failed, setFailed] = useState(''), [model, setModel] = useState(false), [permits, setPermits] = useState([]), [starters, setStarters] = useState([]);
-  const [said, setSaid] = useState([]), [cards, setCards] = useState({}), [waiting, setWaiting] = useState([]), [asking, setAsking] = useState(false), [text, setText] = useState(''), [over, setOver] = useState(''), [all, setAll] = useState({}), [form, setForm] = useState({}), [aloud, setAloud] = useState('');
+  const [said, setSaid] = useState([]), [cards, setCards] = useState({}), [right, setRight] = useState({}), [waiting, setWaiting] = useState([]), [asking, setAsking] = useState(false), [text, setText] = useState(''), [over, setOver] = useState(''), [all, setAll] = useState({}), [form, setForm] = useState({}), [aloud, setAloud] = useState('');
   const id = useRef(chat), end = useRef(null), field = useRef(null), busyAsk = useRef(false), fresh = useRef(0);
   const load = async (quietly) => {
     if (!quietly) { setFailed(''); setReady('wait'); }
@@ -93,6 +93,8 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
     } catch (error) { await gone(d, error); }
   });
   const drop = (d) => run(`drop${d.id}`, async () => { try { put(await api('DELETE', `/ai/drafts/${d.id}`)); } catch (error) { await gone(d, error); } });
+  /** She says it is right before it can be saved. A changed draft has to be read again; one with a second step stays agreed. */
+  const agreed = (d) => d.reviewed || right[d.id] === d.revision;
   const change = (d) => { setForm({}); open('edit', d); };
   const store = () => run('edit', async () => {
     const fields = Object.fromEntries(Object.entries(form).map(([k, v]) => { const f = one.fields.find((x) => x.name === k), kind = editorOf(f).type; return [k, kind === 'number' ? Number(v) : v]; }).filter(([, v]) => v !== '' && !Number.isNaN(v)));
@@ -116,7 +118,8 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
         {d.notices.map((n) => <p className="s" key={n}>{n}</p>)}
         {done || off ? null : <>
           {d.missing.length && !(asks && d.question) ? <p className="s">Something is still needed. Tell FEMME AI, or change it here.</p> : null}
-          <div className="tkb"><button className="go" disabled={!d.canConfirm || wait || asking} onClick={() => save(d)}>{now ? 'Saving…' : d.action ? 'Make this change' : d.clinical ? (d.reviewed ? 'Yes, save it' : 'I have read this') : 'Save'}</button>{d.fields.some(editorOf) ? <button className="go2" disabled={wait || asking} onClick={() => change(d)}>Change</button> : null}<button className="txt" disabled={wait || asking} onClick={() => drop(d)}>Don’t save</button></div>
+          {d.canConfirm && !d.reviewed ? <button type="button" className="sws tkok" role="switch" aria-checked={agreed(d)} disabled={wait || asking} onClick={() => setRight((r) => ({ ...r, [d.id]: agreed(d) ? null : d.revision }))}><span><b>{d.action ? 'Yes, I want this' : 'Yes, this is right'}</b><span className="s">Nothing is saved before you say so</span></span><span className="sk" aria-hidden="true" /></button> : null}
+          <div className="tkb"><button className="go" disabled={!d.canConfirm || !agreed(d) || wait || asking} onClick={() => save(d)}>{now ? 'Saving…' : d.action ? 'Make this change' : d.clinical ? (d.reviewed ? 'Yes, save it' : 'I have read this') : 'Save'}</button>{d.fields.some(editorOf) ? <button className="go2" disabled={wait || asking} onClick={() => change(d)}>Change</button> : null}<button className="txt" disabled={wait || asking} onClick={() => drop(d)}>Don’t save</button></div>
         </>}
       </section>
     );
@@ -166,7 +169,7 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
   const edit = () => <>{one.fields.map((f) => { const e = editorOf(f), v = form[f.name] ?? f.value; if (!e) return null; const set = (x) => setForm({ ...form, [f.name]: x }); return e.type === 'pick' ? <div className="fld" key={f.name}><h3 id={`tk-${f.name}`}>{f.label}</h3><div className="chips" role="group" aria-labelledby={`tk-${f.name}`}>{e.of.map(([k, n]) => <button className="chip" key={String(k)} aria-pressed={v === k} onClick={() => set(k)}>{n}</button>)}</div></div> : <label className="cdf" key={f.name}>{f.label}<input className="inp" type={e.type} inputMode={e.type === 'number' ? 'decimal' : undefined} max={e.type === 'date' && !/^(startsOn)$/.test(f.name) ? today : undefined} maxLength={e.type === 'text' ? 160 : undefined} value={v} onChange={(ev) => set(ev.target.value)} /></label>; })}
     {err ? <p className="err" role="alert">{err}</p> : null}<div className="two"><button className="go" disabled={wait} onClick={store}>{wait ? 'Saving…' : 'Use this'}</button></div><p className="foot">It is still a draft. Save it from the chat.</p></>;
   const titles = { help: 'When to get help', warn: sp.warn?.title ?? 'Please get advice about this', about: 'Where this came from', edit: one?.label, why: 'What was wrong?' };
-  const typed = (ev) => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.nativeEvent.isComposing) { ev.preventDefault(); send(text); } };
+  const typed = (ev) => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.nativeEvent.isComposing) { ev.preventDefault(); ev.currentTarget.form?.requestSubmit(); } };
   const back = (next) => { setOver(''); if (next && next !== 'ai') setTimeout(() => sp.go(next), 0); };
 
   return (
@@ -186,7 +189,7 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
             <div ref={end} />
           </div>
         </main>
-        {ready === 'open' ? <form className="tkp" {...inert} onSubmit={(ev) => { ev.preventDefault(); send(text); }}>
+        {ready === 'open' ? <form className="tkp" {...inert} onSubmit={(ev) => { ev.preventDefault(); if (matchMedia('(pointer: coarse)').matches) field.current?.blur(); send(text); }}>
           <label className="vh" htmlFor="tk-ask">Ask, or tell FEMME AI something</label>
           <div><textarea id="tk-ask" ref={field} rows={1} maxLength={2000} placeholder="Ask, or tell it something" value={text} onKeyDown={typed} onChange={(ev) => setText(ev.target.value)} />
             {text.trim() ? <button className="tkr" type="submit" aria-label="Send" disabled={asking}><Icon d={SEND} width={2.2} /></button> : <button className="tkr" type="button" aria-label="Speak instead" disabled={asking} onClick={() => { hush(); setAloud(''); setOver('voice'); }}><Icon d={MIC} width={2} /></button>}</div>

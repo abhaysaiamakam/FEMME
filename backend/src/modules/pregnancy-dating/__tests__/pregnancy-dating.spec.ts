@@ -163,6 +163,7 @@ describe('who may write a dating entry (M12.2, AC1)', () => {
     // M13.2: the AI context's pregnancy contributor reads the week and due date to tell FEMME AI; it decides nothing about what she may do
     // M13.10: a confirmed conversational dating (two confirms) is written through this service; it reads nothing and decides nothing
     // the Today view shows her week and due date; it decides nothing about what she may do
-    expect(readers).toEqual(['/modules/ai-logging/ai-drafts.service.ts', '/modules/ai-orchestrator/ai-contributors.ts', '/modules/health-records/health-record-registry.ts', '/modules/idempotency/idempotency.service.ts', '/modules/today/today.service.ts']);
+    // the summary she takes to a doctor prints her week and due date; it decides nothing about what she may do
+    expect(readers).toEqual(['/modules/ai-logging/ai-drafts.service.ts', '/modules/ai-orchestrator/ai-contributors.ts', '/modules/health-records/health-record-registry.ts', '/modules/idempotency/idempotency.service.ts', '/modules/reports/report-assembly.service.ts', '/modules/today/today.service.ts']);
   });
 });

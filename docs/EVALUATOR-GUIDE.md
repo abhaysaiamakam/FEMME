@@ -67,6 +67,30 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **It works without an AI service.** The findings are calculations on her own records.
 - **Light or dark:** the welcome is always dark. Inside, FEMME starts light at every hour; the button at the top right changes it.
 
+## Sentences FEMME AI understands
+**To write something down.** FEMME AI shows a card with what it understood. Nothing is saved until she turns on "Yes, this is right" and presses Save. As Asha:
+
+| Say | It becomes |
+|---|---|
+| I had a severe migraine yesterday at 9:30 am, pain 7/10 behind my head | a symptom |
+| I have had a headache since morning | a symptom; it first asks how strong |
+| I have cramps today, pain 6 out of 10 | a symptom |
+| My period started on 19 December, heavy flow | a period |
+| I slept 6 hours last night | sleep |
+| I drank 500 ml of water today | water |
+| I feel happy today / I am very stressed today | a mood, a stress level |
+| I took Paracetamol at 8:30 am today | a dose; the medicine must be on her list |
+| I weigh 68 kg today / My blood pressure is 118 over 76 today | a measurement |
+| I had rice and dal for lunch today | food |
+| I walked for 30 minutes today | activity |
+| My mother has diabetes | family history |
+| Remind me every day at 8 pm to log my mood | a reminder |
+| Set quiet hours from 10 pm to 7 am | a setting |
+
+**To ask.** When do my headaches come? Summarise my PCOS history. What changes have I recorded over the last three months? When is my next period? What medicines do I take? Explain my last blood test. How have I been sleeping? What should I discuss with my gynaecologist? As Priya: How many weeks pregnant am I? What is left in my hospital bag?
+
+Without an LLM key it answers with her own records and their dates. General questions ("What is PCOS?") and other languages need the key.
+
 ## Not there yet
 - 55 of 65 planned screens are built. Not built yet, among others: sharing with a doctor by code, finding doctors, communities, and the baby’s own record.
 - This copy sends no email, so changing a password and locking an account are left out here. Everything else on Security works.
