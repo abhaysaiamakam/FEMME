@@ -86,3 +86,4 @@ background:linear-gradient(180deg,#14060d 0%,#2a0c19 30%,#481526 62%,#33101d 100
 .sheet{bottom:auto;top:50%;transform:translateY(-50%);border-radius:30px;padding-bottom:24px;animation:none}
 .toast{bottom:28px}.demo{right:auto;width:224px;padding:0 16px;bottom:16px}.nav{bottom:0}}
 @media(prefers-reduced-motion:reduce){.sheet,.toast,.reply,.burst i,.mood.on .head,.wait .bud{animation:none}.disc,.fm .mood{transition:none}}
+.fm .youl{margin-top:12px;border-bottom:1px solid var(--line)}.youl button{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:56px;border-top:1px solid var(--line);text-align:left;font-weight:600;font-size:18px}.youl svg{color:var(--soft)}

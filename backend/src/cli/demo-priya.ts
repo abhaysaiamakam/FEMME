@@ -96,6 +96,10 @@ export async function completePriya({ baseUrl, token, lastDay, picturesDir = 'sr
     did.push('pictures');
   }
 
+  // the reminders she asked for: her iron tablet, and how she feels in the morning
+  if (iron && !(await get(`/health/medications/${iron.id}/reminders`)).enabled) { await send('PUT', `/health/medications/${iron.id}/reminders`, { enabled: true, leadMinutes: 0 }); did.push('iron reminders'); }
+  if (!(await get('/check-in-schedules')).schedules.length) { await send('POST', '/check-in-schedules', { kind: 'WELLBEING', frequency: 'DAILY', daysOfWeek: [], timeOfDay: '10:00', timezone: 'Asia/Kolkata' }); did.push('check-ins'); }
+
   // her questions for the next visit, and what was said at the last one
   const checks: Row[] = [...visits].sort((a, b) => (a.day < b.day ? -1 : 1));
   did.push(...(await visitNotes(send, checks.find((v) => v.day > lastDay), [['QUESTION', 'My back hurts when I stand for long. What can I do?'], ['QUESTION', 'Is it all right to travel by train next month?'], ['QUESTION', 'When should I call you once labour starts?']])));

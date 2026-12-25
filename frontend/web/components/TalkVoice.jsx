@@ -11,6 +11,7 @@ export const aloudWanted = () => { try { return localStorage.getItem(KEY) === 'o
 // only voices that live on this device: her words are never sent away to be read
 const voiceFor = (lang) => { const mine = window.speechSynthesis?.getVoices().filter((v) => v.localService) ?? []; return mine.find((v) => v.lang.replace('_', '-') === `${lang}-IN`) ?? mine.find((v) => v.lang.startsWith(lang)); };
 export const canSpeak = () => typeof window !== 'undefined' && 'speechSynthesis' in window && window.speechSynthesis.getVoices().some((v) => v.localService);
+export const keepAloud = (on) => { try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch { /* it lasts for this visit only */ } };
 export const hush = () => { if (typeof window !== 'undefined') window.speechSynthesis?.cancel(); };
 export function speak(text, done) {
   if (!('speechSynthesis' in window)) return false;
@@ -74,7 +75,7 @@ export default function TalkVoice({ night, covered, onSaid, onClose, onLog, onSi
     } catch (error) { if (sp.lost(error)) return; if (error.status === 503) return setState('none'); setNote(error.status && error.status !== 502 ? error.message : 'FEMME can’t be reached right now.'); setState('again'); }
   };
   const allow = () => run('allow', async () => { await api('POST', '/consent/grant', { policyId: permit.actions?.grantPolicyId ?? permit.policy.id, accepted: true }); if (sp.live.current) listen(); });
-  const flip = () => { const next = !aloud; setAloud(next); try { localStorage.setItem(KEY, next ? 'on' : 'off'); } catch { /* it lasts for this visit only */ } };
+  const flip = () => { const next = !aloud; setAloud(next); keepAloud(next); };
   const type = () => sp.go('ai'), marks = heard ? markHeard(heard.transcript, heard.review) : [], look = marks.some((m) => m.look);
 
   const flower = <div className={`tvb ${state}`} ref={bloom} aria-hidden="true">{Array.from({ length: PETALS }, (_, i) => <i key={i} style={{ '--a': `${(i * 360) / PETALS}deg` }} />)}</div>;

@@ -12,6 +12,7 @@ import { shift } from '../lib/day.js';
 import { hhmm, instant } from '../lib/everyday.js';
 import { ICON as I } from '../lib/icons.js';
 import { KINDS, ORDER, SPANS, chartOf, chartWords, convert, dayWord, farOff, metaFor, nearest, nudge, numberOf, problem, readingsOf, retype, shown, spark, startSpan, tagCode, tagOf, tagsOf, typed, unitWord, whenWords, wordOf, wordsOf } from '../lib/measures.js';
+import { unitFor } from '../lib/units.js';
 import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7';
@@ -104,7 +105,7 @@ export default function Measures({ today, night, covered, stamp, start = '', onl
   const set = (part) => { setErr(''); setSure(false); setForm((f) => ({ ...f, asked: false, ...part })); };
   /** Opens the sheet for a new reading, or for one she logged. Her last number is only a hint, so an old one is never saved again by accident. */
   const open = (k, r = null, more = {}) => {
-    const units = KINDS[k].units, near = lists[k].find((x) => units.some(([c]) => c === x.unit)), unit = r ? (units.some(([c]) => c === r.unit) ? r.unit : units[0][0]) : near?.unit ?? units[0][0];
+    const units = KINDS[k].units, near = lists[k].find((x) => units.some(([c]) => c === x.unit)), unit = r ? (units.some(([c]) => c === r.unit) ? r.unit : units[0][0]) : unitFor(k) ?? near?.unit ?? units[0][0];
     const v = r && k !== 'bp' ? (r.unit === unit ? wordsOf(r) : shown(k, convert(r.v, r.unit, unit), unit)) : '', bp = r && k === 'bp', day = r ? r.day ?? '' : today, time = r ? (r.at ? hhmm(r.at) : '') : hhmm(Date.now());
     setForm({ kind: k, rec: r, key: crypto.randomUUID(), pulseKey: crypto.randomUUID(), unit, v, sys: bp ? String(r.v) : '', dia: bp ? String(r.w) : '', pul: '', tag: r ? tagCode(r) : null, day, time, own: false, asked: false, first: { v, unit, day, time, sys: bp ? String(r.v) : '', dia: bp ? String(r.w) : '' }, ...more });
     show('edit');

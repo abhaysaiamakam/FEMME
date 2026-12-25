@@ -7,6 +7,7 @@ import { api, isDemonstration } from '../lib/api';
 import { gap, range, say } from '../lib/calendar.js';
 import { shift } from '../lib/day.js';
 import { CERVIX, MUCUS, NOTICED, TESTS, WAYS, dayNumber, daysOf, degrees, factsOf, fertileDays, habitOf, headOf, planMore, plotOf, readTemp, unitName, viewsOf, wordsOf } from '../lib/signs.js';
+import { degreesFor } from '../lib/units.js';
 import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', INFO = 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5.500M12 7.500v.2', TICK = 'M5 12.500l4.500 4.500L19 7.500';
@@ -70,7 +71,7 @@ export default function Signs({ today, stage, cycle, due, at: startDay, night, c
   const placed = useRef(false);
   useEffect(() => { if (views.length && !placed.current) { placed.current = true; const i = views.findIndex((v) => sel >= v.from && sel <= v.last); if (i > 0) setN(i); else if (i < 0) setSel(views[0].last); } }, [views]);
 
-  const days = useMemo(() => daysOf(Object.values(got.all)), [got]), habit = habitOf(days), shown = unit ?? habit.unit, day = view && sel >= view.from && sel <= view.last ? sel : view?.last, on = days.get(day), words = wordsOf(on, shown);
+  const days = useMemo(() => daysOf(Object.values(got.all)), [got]), habit = habitOf(days), shown = unit ?? degreesFor() ?? habit.unit, day = view && sel >= view.from && sel <= view.last ? sel : view?.last, on = days.get(day), words = wordsOf(on, shown);
   const plot = view ? plotOf(view, days, shown, view === views[0] ? fertile : []) : null, pct = (v) => `${v.toFixed(2)}%`;
   const top = views[0] && got.read[views[0].from] ? headOf({ view: views[0], days, today, pregnant, any: days.size > 0, stopped: stage === 'MENOPAUSE' }) : null, number = view ? dayNumber(view, day) : null, isToday = day === today, bare = pregnant && !view?.start && !days.size; // nothing to show and nothing to track
 

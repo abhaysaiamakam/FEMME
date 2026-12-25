@@ -104,7 +104,6 @@ export default function FollowUps({ onVisit, onDoctor, onDocs, onMeds, today, st
   const tell = (words, undo) => { if (!live.current) return; clearTimeout(timer.current); setToast({ words, undo }); timer.current = setTimeout(() => live.current && setToast(null), 5000); };
   const open = (k) => { if (!sheet) from.current = document.activeElement; setErr(''); setSure(false); setToast(null); setSheet(k); if (k === 'help' || k === 'care') helpResources().then((r) => live.current && setHelp(r), lost); };
   const shut = () => { setSheet(''); setTimeout(() => (from.current?.isConnected ? from.current : head.current)?.focus?.({ preventScroll: true }), 0); };
-  const soon = (what) => { if (sheet) shut(); tell(`${what} is not built yet. It is coming soon.`); };
   /** FEMME's approved safety rules looked at what she saved: their own words come before anything else. */
   const cared = async (saved) => { const words = await guidance(saved); if (!words || !live.current) return false; setCare(words); open('care'); return true; };
 
@@ -168,7 +167,6 @@ export default function FollowUps({ onVisit, onDoctor, onDocs, onMeds, today, st
     }, 'That didn’t save.');
   };
   const step = (to) => {
-    if (to.soon) return soon(to.soon);
     if (to.end) return stopped();
     if (to.week) return nextWeek();
     quiet(act('act')).catch(() => null);
@@ -176,6 +174,7 @@ export default function FollowUps({ onVisit, onDoctor, onDocs, onMeds, today, st
     if (to.doctor) { if (sheet) shut(); return onDoctor(); }
     if (to.docs) { if (sheet) shut(); return onDocs(); }
     if (to.ai) return go('ai');
+    if (to.learn) return go('learn');
     if (to.meds) { if (sheet) shut(); return onMeds(); }
     if (to.log !== undefined) return log(to.log);
     return go(to.periods ? 'periods' : 'calendar');

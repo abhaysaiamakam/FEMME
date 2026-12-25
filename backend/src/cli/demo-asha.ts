@@ -131,6 +131,17 @@ export async function completeAsha({ baseUrl, token, lastDay, reportsDir = 'src/
   // a visit to get ready for
   if (!(await get('/health/appointments')).data.length) { await send('POST', '/health/appointments', { kind: 'OTHER', title: 'Gynaecologist, about PCOS', day: back(-11), startTime: '11:00', place: 'Sample Women’s Clinic', clinicianName: 'Dr. Sample (made up)' }); did.push('a coming visit'); }
 
+  // the reminders she asked for: her tablets, how she feels in the evening, and her sleep on two mornings
+  if (metformin) {
+    const { enabled } = await get(`/health/medications/${metformin.id}/reminders`);
+    if (!enabled) { await send('PUT', `/health/medications/${metformin.id}/reminders`, { enabled: true, leadMinutes: 10 }); did.push('Metformin reminders'); }
+  }
+  if (!(await get('/check-in-schedules')).schedules.length) {
+    await send('POST', '/check-in-schedules', { kind: 'WELLBEING', frequency: 'DAILY', daysOfWeek: [], timeOfDay: '19:30', timezone: 'Asia/Kolkata' });
+    await send('POST', '/check-in-schedules', { kind: 'TRACKING', trackingKind: 'SLEEP', frequency: 'WEEKLY', daysOfWeek: [1, 6], timeOfDay: '10:00', timezone: 'Asia/Kolkata' });
+    did.push('check-ins');
+  }
+
   // the last days, so nothing stops short of yesterday
   if (!(await get('/health/journal')).data.length) for (const [ago, content] of [[16, 'Skin is calmer this month. I have been sleeping a little better too.'], [6, 'Headache again after a short night, just as my period started. Drank very little water today.'], [1, 'Slow, easy day. Walked in the evening and felt lighter after it.']] as const) await send('POST', '/health/journal', { content, occurredOn: on(back(ago)) });
   if (!(await get('/health/food')).data.length) for (const [ago, mealType, description] of [[2, 'BREAKFAST', 'Two idlis with sambar'], [2, 'LUNCH', 'Rice, dal and spinach'], [2, 'DINNER', 'Chapati with paneer'], [1, 'BREAKFAST', 'Oats with nuts and banana'], [1, 'LUNCH', 'Curd rice and beans'], [1, 'DINNER', 'Vegetable khichdi'], [0, 'BREAKFAST', 'Dosa with chutney'], [0, 'LUNCH', 'Chapati, chana and salad']] as const) await send('POST', '/health/food', { mealType, description, occurredOn: on(back(ago)) });

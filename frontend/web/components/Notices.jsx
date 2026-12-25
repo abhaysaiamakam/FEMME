@@ -106,7 +106,6 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
     setSheet('');
     return setTimeout(() => (from.current?.isConnected ? from.current : head.current)?.focus?.({ preventScroll: true }), 0);
   };
-  const soon = (what) => { if (sheet) shut(); tell(`${what} is not built yet. It is coming soon.`); };
 
   // ---- one notification
   const { fresh, old } = got ? sorted(got.list, now) : { fresh: [], old: [] };
@@ -200,6 +199,7 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
                         <li><button className="cr" onClick={() => tell('Sign-in warnings can’t be turned off. They protect your account.')}><span className="grow"><b>Account safety</b><span className="s">Always on, day and night</span></span><Icon d={LOCK} size={22} width={1.7} /></button></li>
                       </ul>
                       {otherClock(got.prefs.timeZone, now) ? <p className="foot">Quiet hours use the time in {got.prefs.timeZone.split('/').at(-1).replace(/_/g, ' ')}, not this device’s clock.</p> : null}
+                      <button className="txt" onClick={() => go('reminders')}>See all your reminders</button>
                       <p className="foot">For now, notifications arrive here in FEMME, and by email if you choose that. An email’s title never says what it is about.</p>
                     </>
                   ) : <p role="status" className="foot">Your choices could not load. <button className="txt" onClick={() => load(true)}>Try again</button></p>}

@@ -109,7 +109,7 @@ const AI = ['Look at it with FEMME', { ai: true }], SUMMARY = ['Prepare a summar
 const STEPS = {
   NOTICE_CHANGE: [AI], REVIEW_PATTERN: [AI, SUMMARY], ANALYSIS_READY: [AI], PATTERN_HEADS_UP: [['See my calendar', { calendar: true }], AI],
   FOLLOW_UP_EPISODE: [['It has stopped', { end: true }], ['Still there', { week: true }]], INCOMPLETE_RECORD: [['Add the end day', { periods: true }]],
-  MILESTONE_EDUCATION: [['See the articles', { soon: 'Help and learn' }]], PERIODIC_SUMMARY: [SUMMARY], UPCOMING_EXPECTED: [['See my calendar', { calendar: true }]],
+  MILESTONE_EDUCATION: [['See the articles', { learn: true }]], PERIODIC_SUMMARY: [SUMMARY], UPCOMING_EXPECTED: [['See my calendar', { calendar: true }]],
   DOCUMENT_REVIEW_PENDING: [['Check it', { docs: true }]], MEDICATION_LIST_CHECK: [['Look at my list', { meds: true }]], GOAL_PROGRESS: [AI],
   APPOINTMENT_PREP: [['Prepare for it', { visit: true }], ['See my calendar', { calendar: true }]], MORE_NEEDED: [['Log something', { log: '' }]], ROUTINE_CHANGE: [['Log my sleep', { log: 'sleep' }]],
 };

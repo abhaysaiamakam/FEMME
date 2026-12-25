@@ -19,7 +19,7 @@ const Luck = ({ n, of, title, words, plain }) => <div className={`luk${plain ? '
 const Drop = ({ on }) => <svg viewBox="0 0 40 50" aria-hidden="true"><path d="M20 4C27 15 35 23 35 32a15 15 0 0 1-30 0C5 23 13 15 20 4Z" fill={on ? 'var(--pd)' : 'none'} stroke={on ? 'var(--pd)' : 'var(--soft)'} strokeWidth="2" strokeDasharray={on ? undefined : '3 4'} /></svg>;
 
 /** Insights: what keeps coming back across her records, what was only put side by side, and the days behind it. */
-export default function Insights({ today, stage, due, night, covered, stamp, leaving, onFind, onRhythms, onLog, onDay, onPeriods, onBody, onClose, onSignedOut }) {
+export default function Insights({ onDoctor, today, stage, due, night, covered, stamp, leaving, onFind, onRhythms, onLog, onDay, onPeriods, onBody, onClose, onSignedOut }) {
   const [got, setGot] = useState(null), [failed, setFailed] = useState(''), [counting, setCounting] = useState(false), [view, setView] = useState('in'), [topic, setTopic] = useState(''), [thread, setThread] = useState(null), [period, setPeriod] = useState(null);
   const [lists, setLists] = useState({}), [noList, setNoList] = useState(''), [proof, setProof] = useState(null), [noProof, setNoProof] = useState('');
   const [sheet, setSheet] = useState(''), [busy, setBusy] = useState(false), [err, setErr] = useState(''), [toast, setToast] = useState(''), [help, setHelp] = useState([]);
@@ -145,7 +145,7 @@ export default function Insights({ today, stage, due, night, covered, stamp, lea
       tell(done ? done.size ? 'Thank you. This is what FEMME found.' : 'Thank you. FEMME will look as you log more.' : 'Thank you. FEMME could not look just now. Try “Count again” in a while.');
     } catch (error) { if (!lost(error)) { setErr(reach(error, 'That didn’t save.')); load(true); } } finally { if (live.current) setBusy(false); }
   };
-  const visit = () => tell('Preparing for a visit is not built yet. It is coming soon.');
+  const visit = () => { if (sheet) shut(); onDoctor(); };
   const tab = (i, label) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) { if (view === 'ev') show('in'); else scroll.current?.scrollTo({ top: 0, behavior: 'smooth' }); } else go('ai'); };
 
   // ---- the parts
