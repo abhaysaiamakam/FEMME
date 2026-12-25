@@ -1,0 +1,16 @@
+/* Health history: rows by part, and her family as a tree. It wears the conditions sheet's lists and fields. */
+.fm.hh1{
+.hhs{margin-bottom:34px}.hhs>h2{font-size:24px;line-height:1.15}.hhs>ul{margin-top:12px}.hhs h3{font-size:18px;font-weight:600;margin-top:22px}
+.hha{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}.hha .ln{padding:0 18px}.hha .txt{padding:0}
+.hhz{display:block;width:100%;text-align:left;border-radius:24px;background:var(--wine);color:var(--onwine);padding:16px 18px;margin-top:12px;line-height:1.35}.hhz b{display:block;font-size:24px;font-weight:600;line-height:1.15;overflow-wrap:anywhere}.hhz span{display:block;margin-top:4px;overflow-wrap:anywhere}.hhz .hhw{font-weight:600}
+.cdl .hhy{display:grid;grid-template-columns:54px minmax(0,1fr) auto}.hhy .yr{font-variant-numeric:tabular-nums;color:var(--soft)}
+--node:#f1e0d5;&.night{--node:#4a2a35}
+.hht{position:relative;height:476px;margin-top:16px;max-width:680px}.hht svg{position:absolute;inset:0;width:100%;height:100%}.hht path{fill:none;stroke:var(--soft);opacity:.55;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.hhn{position:absolute;width:25%;min-height:88px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:5px;font-size:15px;line-height:1.15;text-align:center;color:var(--ink);padding:0;border-radius:16px;overflow-wrap:anywhere}
+.hhn i{width:48px;height:48px;flex:none;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:18px;font-weight:600;background:var(--node);box-shadow:inset 0 0 0 1.5px var(--line);color:var(--soft)}.hhn.has i{background:var(--wine);color:var(--onwine);box-shadow:none}
+.hhn.dim{color:var(--soft)}.hhn.dim i{background:var(--node);color:var(--soft);box-shadow:inset 0 0 0 1.5px var(--line)}.hhn.lit i{box-shadow:0 0 0 3px var(--node),0 0 0 6px var(--ink)}
+.hhu{position:absolute;left:50%;top:256px;transform:translateX(-50%);width:64px;height:64px;border-radius:50%;background:var(--node);box-shadow:inset 0 0 0 2.5px var(--ink);display:grid;place-items:center;font-weight:600;font-size:17px}
+.hho{display:flex;flex-wrap:wrap;gap:10px 4px;border-top:1px solid var(--line);padding-top:14px}.hho .hhn{position:static;transform:none;width:84px}
+.cdl button[aria-pressed=true] b{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2.5px}
+@container (min-width:960px){.hhn i{width:60px;height:60px}.hht .hhn,.hhu{margin-top:-6px}.hhu{width:76px;height:76px}.hhn{font-size:16px}.in{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
+}

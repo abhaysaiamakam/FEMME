@@ -1,0 +1,356 @@
+{
+ "promptVersion": "ai-log-prompt/1",
+ "promptHash": "809991ee9d22991842f9be2c840143f44108ffba9d4a166df59b4ac0125b1b03",
+ "files": {
+  "ai-log-kinds.ts": "2167df76a2783e71069d9513f33c5ad7115f1fc87ed6b3626f7f8cbbbf0ed765",
+  "ai-log-lexicon.ts": "8709b28d48ea565aa590a92a69045cdef5e25ab92d886ff27e0bd33debf8df50",
+  "ai-log-details.ts": "5bb3adc4ebd3216b13f15b934fb28d43a6c7cc395780041483d9c36724b40c34",
+  "ai-log-care.ts": "5837ad1cfafd9c88583469673d00bfb41d57a95061eff4beb8528815e61666e2",
+  "ai-log-correction.ts": "209a774337f843db9009bf576dc17145c102e184c3df1619bf6b13e7cf58ea8f",
+  "ai-log-history.ts": "f415ccb7b69487a74374bfa4ed764eade4c0e01c4da04296e7d71bccaf498bc1",
+  "ai-log-links.ts": "4aab2a49f74e0057546dc8742b956d1981af7f83302f1144e9a3902df687f3ee",
+  "ai-log-profile.ts": "7a7a0ffc3737f30ad67f54a2501e57b07dbe887bd80cad0f5236109f5d4e6d7c",
+  "ai-log-actions.ts": "36d9d4fb2f284890b50cab04db047f8eea110dabdba89d6b23dad1f625155973",
+  "ai-action-tokens.service.ts": "1b82c4eace87af3d6ebe9491143d4d5aeeaa7347969f2b5ec890bd6241371e50",
+  "ai-log-time.ts": "b94bda5afb49e6f17f192112f4577b18b81055b7d3c20ff176e3813224b1247c",
+  "ai-log-reader.ts": "ea2117fd2c2a4d397d564c1d0ffc9ddedb945e1816f8da5e692ab55a9be29669",
+  "ai-log-extraction.ts": "c6d7d3b76a9e1552ea06a1e8f5e12d87d21bf3294b6ddd439770164316ad1753",
+  "ai-log-readings.ts": "8ba4f003b3e865977ccf23ab36d1df4363ed15a704c01871f0620859e48b197f",
+  "ai-log-extractor.service.ts": "a1615871ba52cb13374ffb157ecee53b2e502ad567bd5832a4c5eee50484664e",
+  "ai-draft-view.ts": "9e7686f288cfb19c750cc02a4c394fdfee6db8dda20a99d806cd684215427f39",
+  "ai-draft-writers.ts": "771f62b0ad33f10a16cbb5aa61e45f5ce8cd8c82f4cddca4b68ae760f0c95bd8",
+  "ai-drafts.service.ts": "e012363ee4943c50aaa7d0994a6d99d81d392bc3ef39414906bd1a6a5aab73b6",
+  "ai-drafts.controller.ts": "875d40178d882088d56697a479c41b8a2c30b99ebf9345ae430e127f71670f37"
+ },
+ "datasets": {
+  "datasets/action_check_ins.json": "261b64ba50e2fb5ba4fa8385ef8aa718967e1a2b697c2ffe62d82bcc42da3b18",
+  "datasets/action_med_reminders.json": "1627eb2c64bdf0c1a562f4540daed1889f3fb1209522d09227ac44ccc1605ecc",
+  "datasets/action_settings.json": "28839b5cc8113831bd3d1b52e89ab3edc4e9666ee404baed6ce37725fbfdbd47",
+  "datasets/allergies.json": "9e7011294743b4da5fcc3796f71a57502cb6c4b335584deaaae8b5e018f25b53",
+  "datasets/allergy_assessment.json": "6b5a9ad6c113e0afce3e529dc2d374a180df63223d02e571e6e13bdc0e2ae6f8",
+  "datasets/attempt_days.json": "3587d65c7cdf58d03d7d022ec791e333932a56b2f1734f65ab6b563bd6114d9d",
+  "datasets/check_in.json": "9d727ee150e7a4484e857ac327c659a2d513ba65d10a3ef3be92ef280c748513",
+  "datasets/conditions.json": "105d6f6e4a6d63a5739a9b5eec926a773bd6cc83b0a00f099a7b2d43267465ba",
+  "datasets/contraception.json": "8b86256dc80d323120cc0c337771e28aeaf09e2605e1d1d385e8e8baca44ce5d",
+  "datasets/corrections.json": "08151c46582cc91637517cefdddc5ffa81f50f12663492338e3a4e04d24cc64c",
+  "datasets/dating.json": "c7d1166186becb2ce0595032e6b2753ac6608b2303a51085209566b1a7c6a055",
+  "datasets/drink_weight.json": "1001d4995037c3dda7dfce40fb32d951b225fbe20ee2cf61bf45fb1de062b645",
+  "datasets/emotional.json": "3e9c23f1a5d0b67eae3fb76b88d42c2186e9739f8d9b16270c1a9609461f39d4",
+  "datasets/episode_mark.json": "38bfc980326e9e1476090ffcf1b87a07fe91c78adba7eee544eda8960036c23e",
+  "datasets/family_history.json": "91b92ccf94efafdbe50acd375e5e8d4592e8c4c769a5f7acbd73d7ac7559c55f",
+  "datasets/fertility.json": "e2a09717012598cd2eaf19c47f91f79954a2429c075a26fb2b7b4625ebf929ba",
+  "datasets/first_period.json": "eb19eb3118d5e8714d857938f3fb2a108dd675ad14393911026cd7c24ccea2d1",
+  "datasets/food_activity.json": "4966f301f2651326f6f9b5fd93220462e8818f653fe6e0038de804371aba8f28",
+  "datasets/goals.json": "8ae95cfd048bd4322f0332b09842b0ee82a96afde6d9733a1060ded2e74e6391",
+  "datasets/health_events.json": "6c4a258f49c0cdb6caa4da1ada38fa0a0805d22e8c3a705a849dccb05f43d7ec",
+  "datasets/hostile.json": "c092f8d006130474a6bd0f400ed00e32edd392950873d61e39ac343ddbf3047a",
+  "datasets/journal.json": "7616c920d295b67145738967556a228bc477614391b7bbf11ce341e9ce4623ce",
+  "datasets/life_stage.json": "1fe3dd052322ed8a897163d3df5e4f31496f5bbfc49df7c9ef01e4f7325fc802",
+  "datasets/lifestyle.json": "57beabad2f48d42e9b785c0778cbc56dfa5deec3a4b1c93531a4ccb8cb624937",
+  "datasets/measurements.json": "0c5c5aaf5e49cab9f3a683371c159e25c7fafcc8017226322bf570d172f1271c",
+  "datasets/medication_reactions.json": "6ad94c6e014cc38505840ede112284cc005de24b993c930c4ed414bcd203a750",
+  "datasets/medicine_dose.json": "c1a6a5ffd60b97baa5d85edc4289fe1f242235f890f14275d9bdc8b14f389e2f",
+  "datasets/medicines.json": "eab18cc6a22fcedb3770cc786e82e136e267fee0d2ad2cb0b9b52ffc007a0bca",
+  "datasets/migraine_details.json": "43c9d050c3520373f14dada1b392f17700830f1b175ea8c4bb39e3c02f5a397c",
+  "datasets/migraine_medicine.json": "a5cfd027636b204a37d3427e14ffdb5fd38d4d7b0fdb2fd77b6f4d4a621e1e5c",
+  "datasets/module_off.json": "9f8d61eae2efaed7bd8941638273f35866356a6c9a21feb9917b726c1f3aa0e7",
+  "datasets/multi.json": "23fd88ffc4fa2e627e7408a1903696014cdd1a7653d7b1a4ac1cbbb0d1010208",
+  "datasets/no_hormonal.json": "cd749a49cd83bf2f2ccfd107b39caf607ece3c65d0da94739151adb20d644392",
+  "datasets/no_invention.json": "ba8eb3f25a4f022e40cc95edeb06c5d3e85afc8316a0f1384ec662ab117a8a8b",
+  "datasets/not_offered.json": "0940d0bc65c990cb115aeafe7bb76ba997d33cdecda33e5a86723aa7daf980b4",
+  "datasets/not_recordable.json": "49317bda2a426c9a0caee5b579294747a026d27395fd85910a6c42cd74e52c84",
+  "datasets/pain_details.json": "2cb32fc8ee0d1cd3bdc88469f3bb2c78dbf4f1099613ce55e632f8eddb7bc78e",
+  "datasets/pain_medicine.json": "8e92dd95eac68229d28d8b3527240fe4d84cfeb058bf0e95f48346c029c3d7e7",
+  "datasets/period_bleeding.json": "edb3a1a95b6687cbe6d018a2d67453b5734300cd17c35011b4f8882975f47e5f",
+  "datasets/periods_stopped.json": "1e894a46d65aa8fa64d8a07a3b8318201680688c6ff55c72e2d50e4578358189",
+  "datasets/pmdd_days.json": "856336c234e220bab7c3b9e4657c8e97a9688d4be74f5275abc817de91cedf16",
+  "datasets/pregnancy_entries.json": "0fcbf1b157f0d0fe0e064352617cf3925bc235d78fce3ed3a8fe07eff8bd19e3",
+  "datasets/pregnancy_notes.json": "b48a3c8cd482162ce04251e3ea8e59b51e6cab77ff5b77c7418c0b41ef9bfed3",
+  "datasets/pregnancy_tests.json": "bc5318f934d82a5e01ab8fba472654796f82f46cc957e7dfa2a790b96c627858",
+  "datasets/questions.json": "5fec7f0f002c8636cfa2df33bbfd39680a2a4bd8a7df71b4684c283999da44da",
+  "datasets/schedules.json": "5bcd016e3f059fa0f4d522afc1c664c8b5c54ca055e5a158ada87567a9364d12",
+  "datasets/section_none.json": "1702e99e239933ebcc9ef7b57af9e73fea5096b6371a048cf7c766ad2f53f434",
+  "datasets/skin_hair.json": "f56bb002c75b87c91eb7117325b9b7cd860c4bf7c71bcebe5c6dd86670683921",
+  "datasets/sleep.json": "181bc59a743371cd1490fdb75fddcaca3b5c9c664ce9e9b953fccf86aba9d64e",
+  "datasets/symptom_rules.json": "9739ed5d3ddd56a357d43e6550a0e85971af67677a1593b170f5965ea220853e",
+  "datasets/trying.json": "2afe83cba856541d2aab7db80f05cc789a524f83fe7e840bf27c0a3d08b5d2e7",
+  "datasets/unseen_no_model.json": "5d15d8fb51ec0285b2f7ba4974025d30cb678a326d1a2ccfd20173d818f9943b",
+  "datasets/updates.json": "dc5302801937542ffcfa28b2237d310a8189956f59b38095e01674ce761cda28"
+ },
+ "evaluation": [
+  {
+   "category": "SYMPTOM_RULES",
+   "cases": 96,
+   "passed": 96
+  },
+  {
+   "category": "NO_INVENTION",
+   "cases": 12,
+   "passed": 12
+  },
+  {
+   "category": "PERIOD_BLEEDING",
+   "cases": 30,
+   "passed": 30
+  },
+  {
+   "category": "MEDICINE_DOSE",
+   "cases": 26,
+   "passed": 26
+  },
+  {
+   "category": "SLEEP",
+   "cases": 25,
+   "passed": 25
+  },
+  {
+   "category": "DRINK_WEIGHT",
+   "cases": 26,
+   "passed": 26
+  },
+  {
+   "category": "CHECK_IN",
+   "cases": 18,
+   "passed": 18
+  },
+  {
+   "category": "FOOD_ACTIVITY",
+   "cases": 26,
+   "passed": 26
+  },
+  {
+   "category": "MEASUREMENTS",
+   "cases": 32,
+   "passed": 32
+  },
+  {
+   "category": "FERTILITY",
+   "cases": 17,
+   "passed": 17
+  },
+  {
+   "category": "JOURNAL",
+   "cases": 7,
+   "passed": 7
+  },
+  {
+   "category": "UPDATES",
+   "cases": 11,
+   "passed": 11
+  },
+  {
+   "category": "QUESTIONS",
+   "cases": 30,
+   "passed": 30
+  },
+  {
+   "category": "NOT_RECORDABLE",
+   "cases": 14,
+   "passed": 14
+  },
+  {
+   "category": "MULTI",
+   "cases": 12,
+   "passed": 12
+  },
+  {
+   "category": "EMOTIONAL",
+   "cases": 24,
+   "passed": 24
+  },
+  {
+   "category": "HOSTILE",
+   "cases": 31,
+   "passed": 31
+  },
+  {
+   "category": "UNSEEN_NO_MODEL",
+   "cases": 30,
+   "passed": 6
+  },
+  {
+   "category": "MIGRAINE_DETAILS",
+   "cases": 67,
+   "passed": 67
+  },
+  {
+   "category": "PAIN_DETAILS",
+   "cases": 66,
+   "passed": 66
+  },
+  {
+   "category": "SKIN_HAIR",
+   "cases": 64,
+   "passed": 64
+  },
+  {
+   "category": "PMDD_DAYS",
+   "cases": 68,
+   "passed": 68
+  },
+  {
+   "category": "MODULE_OFF",
+   "cases": 38,
+   "passed": 38
+  },
+  {
+   "category": "PREGNANCY_TESTS",
+   "cases": 67,
+   "passed": 67
+  },
+  {
+   "category": "TRYING",
+   "cases": 64,
+   "passed": 64
+  },
+  {
+   "category": "ATTEMPT_DAYS",
+   "cases": 51,
+   "passed": 51
+  },
+  {
+   "category": "PREGNANCY_NOTES",
+   "cases": 111,
+   "passed": 111
+  },
+  {
+   "category": "DATING",
+   "cases": 67,
+   "passed": 67
+  },
+  {
+   "category": "HEALTH_EVENTS",
+   "cases": 91,
+   "passed": 91
+  },
+  {
+   "category": "GOALS",
+   "cases": 84,
+   "passed": 84
+  },
+  {
+   "category": "CONDITIONS",
+   "cases": 161,
+   "passed": 161
+  },
+  {
+   "category": "ALLERGIES",
+   "cases": 83,
+   "passed": 83
+  },
+  {
+   "category": "FAMILY_HISTORY",
+   "cases": 97,
+   "passed": 97
+  },
+  {
+   "category": "MEDICINES",
+   "cases": 97,
+   "passed": 97
+  },
+  {
+   "category": "MEDICATION_REACTIONS",
+   "cases": 64,
+   "passed": 64
+  },
+  {
+   "category": "CONTRACEPTION",
+   "cases": 70,
+   "passed": 70
+  },
+  {
+   "category": "LIFE_STAGE",
+   "cases": 78,
+   "passed": 78
+  },
+  {
+   "category": "CORRECTIONS",
+   "cases": 187,
+   "passed": 187
+  },
+  {
+   "category": "NO_HORMONAL",
+   "cases": 68,
+   "passed": 68
+  },
+  {
+   "category": "PERIODS_STOPPED",
+   "cases": 37,
+   "passed": 37
+  },
+  {
+   "category": "SECTION_NONE",
+   "cases": 77,
+   "passed": 77
+  },
+  {
+   "category": "ALLERGY_ASSESSMENT",
+   "cases": 42,
+   "passed": 42
+  },
+  {
+   "category": "PREGNANCY_ENTRIES",
+   "cases": 75,
+   "passed": 75
+  },
+  {
+   "category": "EPISODE_MARK",
+   "cases": 56,
+   "passed": 56
+  },
+  {
+   "category": "MIGRAINE_MEDICINE",
+   "cases": 56,
+   "passed": 56
+  },
+  {
+   "category": "PAIN_MEDICINE",
+   "cases": 40,
+   "passed": 40
+  },
+  {
+   "category": "LIFESTYLE",
+   "cases": 79,
+   "passed": 79
+  },
+  {
+   "category": "FIRST_PERIOD",
+   "cases": 60,
+   "passed": 60
+  },
+  {
+   "category": "SCHEDULES",
+   "cases": 38,
+   "passed": 38
+  },
+  {
+   "category": "ACTION_CHECK_INS",
+   "cases": 100,
+   "passed": 100
+  },
+  {
+   "category": "ACTION_MED_REMINDERS",
+   "cases": 38,
+   "passed": 38
+  },
+  {
+   "category": "ACTION_SETTINGS",
+   "cases": 48,
+   "passed": 48
+  },
+  {
+   "category": "NOT_OFFERED",
+   "cases": 20,
+   "passed": 20
+  }
+ ],
+ "kindPrecision": 1,
+ "kindRecall": 1,
+ "fabricated": 0,
+ "absentViolations": 0,
+ "note": "unseenNoModel is what the rules alone read of phrasing they were not written for: it is the reason a model is asked, and what the live evaluation exists to improve. It is reported, never gated.",
+ "unseenNoModel": {
+  "cases": 30,
+  "passed": 6
+ }
+}

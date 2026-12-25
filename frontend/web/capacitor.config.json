@@ -1,0 +1,7 @@
+{
+  "appId": "app.femme.demo",
+  "appName": "FEMME",
+  "webDir": "out",
+  "backgroundColor": "#1c0810",
+  "loggingBehavior": "none"
+}

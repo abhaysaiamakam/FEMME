@@ -1,0 +1,500 @@
+{
+  "analysis_date": "2029-09-07",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [
+    {
+      "bleeding_intensity": null,
+      "id": "c000",
+      "period_end": "2025-01-05",
+      "period_start": "2025-01-01",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c001",
+      "period_end": "2025-01-31",
+      "period_start": "2025-01-27",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c002",
+      "period_end": "2025-02-27",
+      "period_start": "2025-02-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c003",
+      "period_end": "2025-03-27",
+      "period_start": "2025-03-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c004",
+      "period_end": "2025-04-25",
+      "period_start": "2025-04-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c005",
+      "period_end": "2025-05-25",
+      "period_start": "2025-05-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c006",
+      "period_end": "2025-06-20",
+      "period_start": "2025-06-16",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c007",
+      "period_end": "2025-07-17",
+      "period_start": "2025-07-13",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c008",
+      "period_end": "2025-08-14",
+      "period_start": "2025-08-10",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c009",
+      "period_end": "2025-09-12",
+      "period_start": "2025-09-08",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c010",
+      "period_end": "2025-10-12",
+      "period_start": "2025-10-08",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c011",
+      "period_end": "2025-11-07",
+      "period_start": "2025-11-03",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c012",
+      "period_end": "2025-12-04",
+      "period_start": "2025-11-30",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c013",
+      "period_end": "2026-01-01",
+      "period_start": "2025-12-28",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c014",
+      "period_end": "2026-01-30",
+      "period_start": "2026-01-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c015",
+      "period_end": "2026-03-01",
+      "period_start": "2026-02-25",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c016",
+      "period_end": "2026-03-27",
+      "period_start": "2026-03-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c017",
+      "period_end": "2026-04-23",
+      "period_start": "2026-04-19",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c018",
+      "period_end": "2026-05-21",
+      "period_start": "2026-05-17",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c019",
+      "period_end": "2026-06-19",
+      "period_start": "2026-06-15",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c020",
+      "period_end": "2026-07-19",
+      "period_start": "2026-07-15",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c021",
+      "period_end": "2026-08-14",
+      "period_start": "2026-08-10",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c022",
+      "period_end": "2026-09-10",
+      "period_start": "2026-09-06",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c023",
+      "period_end": "2026-10-08",
+      "period_start": "2026-10-04",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c024",
+      "period_end": "2026-11-06",
+      "period_start": "2026-11-02",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c025",
+      "period_end": "2026-12-06",
+      "period_start": "2026-12-02",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c026",
+      "period_end": "2027-01-01",
+      "period_start": "2026-12-28",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c027",
+      "period_end": "2027-01-28",
+      "period_start": "2027-01-24",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c028",
+      "period_end": "2027-02-25",
+      "period_start": "2027-02-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c029",
+      "period_end": "2027-03-26",
+      "period_start": "2027-03-22",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c030",
+      "period_end": "2027-04-25",
+      "period_start": "2027-04-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c031",
+      "period_end": "2027-05-21",
+      "period_start": "2027-05-17",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c032",
+      "period_end": "2027-06-17",
+      "period_start": "2027-06-13",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c033",
+      "period_end": "2027-07-15",
+      "period_start": "2027-07-11",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c034",
+      "period_end": "2027-08-13",
+      "period_start": "2027-08-09",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c035",
+      "period_end": "2027-09-12",
+      "period_start": "2027-09-08",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c036",
+      "period_end": "2027-10-08",
+      "period_start": "2027-10-04",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c037",
+      "period_end": "2027-11-04",
+      "period_start": "2027-10-31",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c038",
+      "period_end": "2027-12-02",
+      "period_start": "2027-11-28",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c039",
+      "period_end": "2027-12-31",
+      "period_start": "2027-12-27",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c040",
+      "period_end": "2028-01-30",
+      "period_start": "2028-01-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c041",
+      "period_end": "2028-02-25",
+      "period_start": "2028-02-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c042",
+      "period_end": "2028-03-23",
+      "period_start": "2028-03-19",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c043",
+      "period_end": "2028-04-20",
+      "period_start": "2028-04-16",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c044",
+      "period_end": "2028-05-19",
+      "period_start": "2028-05-15",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c045",
+      "period_end": "2028-06-18",
+      "period_start": "2028-06-14",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c046",
+      "period_end": "2028-07-14",
+      "period_start": "2028-07-10",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c047",
+      "period_end": "2028-08-10",
+      "period_start": "2028-08-06",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c048",
+      "period_end": "2028-09-07",
+      "period_start": "2028-09-03",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c049",
+      "period_end": "2028-10-06",
+      "period_start": "2028-10-02",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c050",
+      "period_end": "2028-11-05",
+      "period_start": "2028-11-01",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c051",
+      "period_end": "2028-12-01",
+      "period_start": "2028-11-27",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c052",
+      "period_end": "2028-12-28",
+      "period_start": "2028-12-24",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c053",
+      "period_end": "2029-01-25",
+      "period_start": "2029-01-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c054",
+      "period_end": "2029-02-23",
+      "period_start": "2029-02-19",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c055",
+      "period_end": "2029-03-25",
+      "period_start": "2029-03-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c056",
+      "period_end": "2029-04-20",
+      "period_start": "2029-04-16",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c057",
+      "period_end": "2029-05-17",
+      "period_start": "2029-05-13",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c058",
+      "period_end": "2029-06-14",
+      "period_start": "2029-06-10",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c059",
+      "period_end": "2029-07-13",
+      "period_start": "2029-07-09",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c060",
+      "period_end": "2029-08-12",
+      "period_start": "2029-08-08",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "observations": [],
+  "schema_version": "1.0",
+  "variability_rule": null
+}

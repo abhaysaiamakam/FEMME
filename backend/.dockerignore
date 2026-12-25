@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+src/generated/
+generated/
+.femme-private-storage/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
+.agents/
+.claude/
+test/
+benchmarks/

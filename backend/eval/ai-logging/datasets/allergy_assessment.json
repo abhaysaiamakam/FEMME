@@ -1,0 +1,1185 @@
+{
+ "category": "ALLERGY_ASSESSMENT",
+ "cases": [
+  {
+   "id": "allergy-assessment-001",
+   "text": "I'm not allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-002",
+   "text": "I am no longer allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-003",
+   "text": "turns out I'm not allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-004",
+   "text": "I'm not allergic to penicillin after all",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-005",
+   "text": "the penicillin thing is ruled out, I'm not allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-006",
+   "text": "I was tested and I am not allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-007",
+   "text": "my doctor confirmed my penicillin allergy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-008",
+   "text": "the test confirmed I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-009",
+   "text": "my allergist confirmed I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-010",
+   "text": "it was confirmed that I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-011",
+   "text": "the penicillin allergy was confirmed by my doctor",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "penicillin",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-012",
+   "text": "I'm not allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-013",
+   "text": "I am no longer allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-014",
+   "text": "turns out I'm not allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-015",
+   "text": "I'm not allergic to peanuts after all",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-016",
+   "text": "the peanuts thing is ruled out, I'm not allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-017",
+   "text": "I was tested and I am not allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-018",
+   "text": "my doctor confirmed my peanuts allergy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-019",
+   "text": "the test confirmed I'm allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-020",
+   "text": "my allergist confirmed I'm allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-021",
+   "text": "it was confirmed that I'm allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-022",
+   "text": "the peanuts allergy was confirmed by my doctor",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-023",
+   "text": "I'm not allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-024",
+   "text": "I am no longer allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-025",
+   "text": "turns out I'm not allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-026",
+   "text": "I'm not allergic to latex after all",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-027",
+   "text": "the latex thing is ruled out, I'm not allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-028",
+   "text": "I was tested and I am not allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "REFUTED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-029",
+   "text": "my doctor confirmed my latex allergy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-030",
+   "text": "the test confirmed I'm allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-031",
+   "text": "my allergist confirmed I'm allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-032",
+   "text": "it was confirmed that I'm allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-033",
+   "text": "the latex allergy was confirmed by my doctor",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "latex",
+       "assessment": "CONFIRMED"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-034",
+   "text": "my doctor confirmed my peanuts allergy yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED",
+       "assessedOn": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-035",
+   "text": "my doctor confirmed my peanuts allergy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED",
+       "assessedOn": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-036",
+   "text": "my doctor confirmed my peanuts allergy 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY_ASSESSMENT",
+      "fields": {
+       "substance": "peanuts",
+       "assessment": "CONFIRMED",
+       "assessedOn": "2026-12-16"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-037",
+   "text": "I'm not allergic to shellfish",
+   "expect": {
+    "drafts": []
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-038",
+   "text": "my doctor confirmed my shellfish allergy",
+   "expect": {
+    "drafts": []
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-039",
+   "text": "do I have a penicillin allergy?",
+   "expect": {
+    "drafts": []
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-040",
+   "text": "I think I'm not allergic to penicillin",
+   "expect": {
+    "drafts": []
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-041",
+   "text": "my sister is not allergic to peanuts",
+   "expect": {
+    "drafts": []
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  },
+  {
+   "id": "allergy-assessment-042",
+   "text": "I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin"
+      }
+     }
+    ]
+   },
+   "allergies": [
+    {
+     "id": "a1",
+     "name": "penicillin"
+    },
+    {
+     "id": "a2",
+     "name": "peanuts"
+    },
+    {
+     "id": "a3",
+     "name": "latex"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,929 @@
+{
+ "category": "NO_HORMONAL",
+ "cases": [
+  {
+   "id": "no-hormonal-001",
+   "text": "I'm not on any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-002",
+   "text": "I am not on any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-003",
+   "text": "I don't take any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-004",
+   "text": "I do not take any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-005",
+   "text": "I don't use any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-006",
+   "text": "I'm not taking any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-007",
+   "text": "I am not using any hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-008",
+   "text": "I never took hormonal medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-009",
+   "text": "I'm not on any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-010",
+   "text": "I am not on any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-011",
+   "text": "I don't take any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-012",
+   "text": "I do not take any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-013",
+   "text": "I don't use any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-014",
+   "text": "I'm not taking any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-015",
+   "text": "I am not using any hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-016",
+   "text": "I never took hormonal medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-017",
+   "text": "I'm not on any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-018",
+   "text": "I am not on any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-019",
+   "text": "I don't take any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-020",
+   "text": "I do not take any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-021",
+   "text": "I don't use any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-022",
+   "text": "I'm not taking any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-023",
+   "text": "I am not using any hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-024",
+   "text": "I never took hormonal medicines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-025",
+   "text": "I'm not on any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-026",
+   "text": "I am not on any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-027",
+   "text": "I don't take any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-028",
+   "text": "I do not take any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-029",
+   "text": "I don't use any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-030",
+   "text": "I'm not taking any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-031",
+   "text": "I am not using any hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-032",
+   "text": "I never took hormonal contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-033",
+   "text": "I'm not on any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-034",
+   "text": "I am not on any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-035",
+   "text": "I don't take any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-036",
+   "text": "I do not take any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-037",
+   "text": "I don't use any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-038",
+   "text": "I'm not taking any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-039",
+   "text": "I am not using any hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-040",
+   "text": "I never took hormonal birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-041",
+   "text": "I'm not on any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-042",
+   "text": "I am not on any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-043",
+   "text": "I don't take any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-044",
+   "text": "I do not take any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-045",
+   "text": "I don't use any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-046",
+   "text": "I'm not taking any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-047",
+   "text": "I am not using any hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-048",
+   "text": "I never took hormonal treatment",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-049",
+   "text": "I'm not on any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-050",
+   "text": "I am not on any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-051",
+   "text": "I don't take any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-052",
+   "text": "I do not take any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-053",
+   "text": "I don't use any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-054",
+   "text": "I'm not taking any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-055",
+   "text": "I am not using any hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-056",
+   "text": "I never took hormonal pills",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-057",
+   "text": "I'm not on any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-058",
+   "text": "I am not on any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-059",
+   "text": "I don't take any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-060",
+   "text": "I do not take any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-061",
+   "text": "I don't use any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-062",
+   "text": "I'm not taking any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-063",
+   "text": "I am not using any hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-064",
+   "text": "I never took hormones",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "NO_HORMONAL_MEDICINES",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-hormonal-065",
+   "text": "do I need hormonal medicine?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "no-hormonal-066",
+   "text": "I might not be on hormones anymore",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "no-hormonal-067",
+   "text": "my sister doesn't take any hormonal medicine",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "no-hormonal-068",
+   "text": "should I stop hormonal medication?",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

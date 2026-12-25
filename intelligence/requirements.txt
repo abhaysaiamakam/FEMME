@@ -1,0 +1,12 @@
+# Runtime dependencies of the FEMME intelligence service (direct, pinned).
+# Install reproducibly with the full lock:
+#   pip install -r requirements.txt -c constraints.txt
+# Update procedure: change a pin here, reinstall in a clean venv,
+# regenerate constraints.txt with `pip freeze`, run the test suite.
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+PyMuPDF==2.1
+Pillow==13.0.0
+pytesseract==0.3.13

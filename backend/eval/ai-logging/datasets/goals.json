@@ -1,0 +1,1153 @@
+{
+ "category": "GOALS",
+ "cases": [
+  {
+   "id": "goals-001",
+   "text": "my goal is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-002",
+   "text": "My goal is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-003",
+   "text": "my main goal is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-004",
+   "text": "my goal for this month is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-005",
+   "text": "my new goal is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-006",
+   "text": "I have set a goal to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-007",
+   "text": "I've set a goal of drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-008",
+   "text": "my health goal is to drink more water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "drink more water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-009",
+   "text": "my goal is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-010",
+   "text": "My goal is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-011",
+   "text": "my main goal is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-012",
+   "text": "my goal for this month is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-013",
+   "text": "my new goal is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-014",
+   "text": "I have set a goal to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-015",
+   "text": "I've set a goal of sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-016",
+   "text": "my health goal is to sleep eight hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "sleep eight hours"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-017",
+   "text": "my goal is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-018",
+   "text": "My goal is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-019",
+   "text": "my main goal is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-020",
+   "text": "my goal for this month is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-021",
+   "text": "my new goal is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-022",
+   "text": "I have set a goal to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-023",
+   "text": "I've set a goal of walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-024",
+   "text": "my health goal is to walk 8000 steps a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "walk 8000 steps a day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-025",
+   "text": "my goal is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-026",
+   "text": "My goal is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-027",
+   "text": "my main goal is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-028",
+   "text": "my goal for this month is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-029",
+   "text": "my new goal is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-030",
+   "text": "I have set a goal to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-031",
+   "text": "I've set a goal of track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-032",
+   "text": "my health goal is to track my cycle every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "track my cycle every day"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-033",
+   "text": "my goal is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-034",
+   "text": "My goal is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-035",
+   "text": "my main goal is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-036",
+   "text": "my goal for this month is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-037",
+   "text": "my new goal is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-038",
+   "text": "I have set a goal to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-039",
+   "text": "I've set a goal of manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-040",
+   "text": "my health goal is to manage my stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "manage my stress"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-041",
+   "text": "my goal is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-042",
+   "text": "My goal is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-043",
+   "text": "my main goal is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-044",
+   "text": "my goal for this month is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-045",
+   "text": "my new goal is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-046",
+   "text": "I have set a goal to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-047",
+   "text": "I've set a goal of lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-048",
+   "text": "my health goal is to lose five kilos",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "lose five kilos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-049",
+   "text": "my goal is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-050",
+   "text": "My goal is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-051",
+   "text": "my main goal is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-052",
+   "text": "my goal for this month is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-053",
+   "text": "my new goal is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-054",
+   "text": "I have set a goal to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-055",
+   "text": "I've set a goal of get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-056",
+   "text": "my health goal is to get regular check-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "get regular check-ups"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-057",
+   "text": "my goal is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-058",
+   "text": "My goal is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-059",
+   "text": "my main goal is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-060",
+   "text": "my goal for this month is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-061",
+   "text": "my new goal is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-062",
+   "text": "I have set a goal to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-063",
+   "text": "I've set a goal of eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-064",
+   "text": "my health goal is to eat more vegetables",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "eat more vegetables"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-065",
+   "text": "my goal is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-066",
+   "text": "My goal is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-067",
+   "text": "my main goal is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-068",
+   "text": "my goal for this month is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-069",
+   "text": "my new goal is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-070",
+   "text": "I have set a goal to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-071",
+   "text": "I've set a goal of do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-072",
+   "text": "my health goal is to do yoga twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "do yoga twice a week"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-073",
+   "text": "my goal is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-074",
+   "text": "My goal is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-075",
+   "text": "my main goal is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-076",
+   "text": "my goal for this month is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-077",
+   "text": "my new goal is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-078",
+   "text": "I have set a goal to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-079",
+   "text": "I've set a goal of take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-080",
+   "text": "my health goal is to take my medicine on time",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_GOAL",
+      "fields": {
+       "customText": "take my medicine on time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "goals-081",
+   "text": "what is a good goal?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "goals-082",
+   "text": "I wonder what my goal should be",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "goals-083",
+   "text": "goals are hard for me",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "goals-084",
+   "text": "I should set a goal someday",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

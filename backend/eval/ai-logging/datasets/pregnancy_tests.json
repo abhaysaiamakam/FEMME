@@ -1,0 +1,1085 @@
+{
+ "category": "PREGNANCY_TESTS",
+ "cases": [
+  {
+   "id": "pregnancy-tests-001",
+   "text": "my home pregnancy test came out negative this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-002",
+   "text": "my pregnancy test was positive last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-003",
+   "text": "my home pregnancy test came out negative today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-004",
+   "text": "I did a pregnancy test 3 days ago, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-005",
+   "text": "I did a pregnancy test today, unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-006",
+   "text": "I did a pregnancy test 2 days ago, positive",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-007",
+   "text": "my home pregnancy test came out unclear 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-008",
+   "text": "I did a pregnancy test last night, invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-009",
+   "text": "my home pregnancy test came out invalid this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-010",
+   "text": "my home pregnancy test came out unclear last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-011",
+   "text": "my home pregnancy test came out unclear this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-012",
+   "text": "I did a pregnancy test last night, positive",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-013",
+   "text": "I did a pregnancy test yesterday, unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-014",
+   "text": "I did a pregnancy test today, positive",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-015",
+   "text": "I took a pregnancy test last night and it was negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-016",
+   "text": "my pregnancy test was negative 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-017",
+   "text": "I did a pregnancy test 2 days ago, unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-018",
+   "text": "my home pregnancy test came out negative 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-019",
+   "text": "I took a pregnancy test today and it was unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-020",
+   "text": "I did a pregnancy test 2 days ago, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-021",
+   "text": "my pregnancy test was negative this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-022",
+   "text": "my home pregnancy test came out positive this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-023",
+   "text": "my pregnancy test was invalid today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-024",
+   "text": "my pregnancy test was unclear this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-025",
+   "text": "my home pregnancy test came out invalid 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-026",
+   "text": "my home pregnancy test came out unclear 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-027",
+   "text": "I took a pregnancy test 3 days ago and it was invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-028",
+   "text": "my pregnancy test was invalid yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-029",
+   "text": "my home pregnancy test came out positive 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-030",
+   "text": "I took a pregnancy test today and it was invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-031",
+   "text": "my pregnancy test was negative last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-032",
+   "text": "my home pregnancy test came out positive today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-033",
+   "text": "I did a pregnancy test 2 days ago, invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-034",
+   "text": "I took a pregnancy test today and it was positive",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-035",
+   "text": "I did a pregnancy test this morning, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-036",
+   "text": "I did a pregnancy test 3 days ago, invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-037",
+   "text": "I did a pregnancy test today, invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-038",
+   "text": "my pregnancy test was positive yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-039",
+   "text": "my home pregnancy test came out negative last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-040",
+   "text": "I took a pregnancy test this morning and it was invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-041",
+   "text": "I did a pregnancy test 3 days ago, unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-042",
+   "text": "I took a pregnancy test 2 days ago and it was unclear",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-043",
+   "text": "I took a pregnancy test 2 days ago and it was invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-044",
+   "text": "I did a pregnancy test yesterday, invalid",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-045",
+   "text": "I did a pregnancy test last night, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-046",
+   "text": "I took a pregnancy test today and it was negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-047",
+   "text": "my home pregnancy test came out negative 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-048",
+   "text": "my pregnancy test was negative yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-049",
+   "text": "my home pregnancy test came out positive last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-050",
+   "text": "my home pregnancy test came out invalid today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-051",
+   "text": "my pregnancy test was negative 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-052",
+   "text": "I did a pregnancy test yesterday, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-053",
+   "text": "my pregnancy test was unclear last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "UNCLEAR",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-054",
+   "text": "I did a pregnancy test 3 days ago, positive",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-055",
+   "text": "I took a pregnancy test 3 days ago and it was negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-056",
+   "text": "I took a pregnancy test 2 days ago and it was negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-057",
+   "text": "my pregnancy test was invalid this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-058",
+   "text": "I did a pregnancy test today, negative",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-059",
+   "text": "my home pregnancy test came out positive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-060",
+   "text": "my pregnancy test was positive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-061",
+   "text": "my home pregnancy test came out negative yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "NEGATIVE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-062",
+   "text": "my pregnancy test was invalid 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "INVALID",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-063",
+   "text": "I took a pregnancy test today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "day": "2026-12-19"
+      },
+      "absent": [
+       "result"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-064",
+   "text": "I took a pregnancy test yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "day": "2026-12-18"
+      },
+      "absent": [
+       "result"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-065",
+   "text": "I took a pregnancy test this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "day": "2026-12-19"
+      },
+      "absent": [
+       "result"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-066",
+   "text": "my ovulation test was positive today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "OVULATION_TEST",
+       "result": "POSITIVE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-tests-067",
+   "text": "my pregnancy test was positive on 2026-12-25",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_TEST",
+      "fields": {
+       "result": "POSITIVE"
+      },
+      "absent": [
+       "day"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

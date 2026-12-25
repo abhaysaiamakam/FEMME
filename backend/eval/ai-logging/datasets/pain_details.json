@@ -1,0 +1,1460 @@
+{
+ "category": "PAIN_DETAILS",
+ "cases": [
+  {
+   "id": "pain-details-001",
+   "text": "I have cramps 3 days ago, it burns when peeing, it didn't affect my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-16",
+       "passingUrine": true,
+       "dailyImpact": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-002",
+   "text": "I have cramps today, it is stabbing, it burns when peeing, it stopped me from working",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "STABBING"
+       ],
+       "passingUrine": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-003",
+   "text": "I have cramps 2 days ago, it burns when peeing, painful when opening my bowels, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17",
+       "passingUrine": true,
+       "openingBowels": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-004",
+   "text": "I have cramps yesterday, it hurts during sex, it slowed me down, burning",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "duringSex": true,
+       "dailyImpact": "SOME",
+       "painFeels": [
+        "BURNING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-005",
+   "text": "I have cramps this morning, burning, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "BURNING"
+       ],
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-006",
+   "text": "I have cramps this morning, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-007",
+   "text": "I have cramps yesterday, it hurts during sex, it slowed me down, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "duringSex": true,
+       "dailyImpact": "SOME",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-008",
+   "text": "I have cramps last night, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-009",
+   "text": "I have pelvic pain yesterday, painful when opening my bowels, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "openingBowels": true,
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-010",
+   "text": "I have cramps yesterday, it burns when peeing, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "passingUrine": true,
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-011",
+   "text": "I have pelvic pain this morning, it slowed me down",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "SOME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-012",
+   "text": "I have cramps 2 days ago, it really affected my day, it burns when peeing, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17",
+       "dailyImpact": "A_LOT",
+       "passingUrine": true,
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-013",
+   "text": "I have cramps yesterday, it didn't affect my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-014",
+   "text": "I have pelvic pain 2 days ago, burning, it hurts during sex, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-17",
+       "painFeels": [
+        "BURNING"
+       ],
+       "duringSex": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-015",
+   "text": "I have pelvic pain yesterday, it hurts during sex, it is stabbing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "duringSex": true,
+       "painFeels": [
+        "STABBING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-016",
+   "text": "I have pelvic pain 2 days ago, painful when opening my bowels, a heavy pressure",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-17",
+       "openingBowels": true,
+       "painFeels": [
+        "PRESSURE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-017",
+   "text": "I have pelvic pain 2 days ago, it really affected my day, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-17",
+       "dailyImpact": "A_LOT",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-018",
+   "text": "I have pelvic pain 3 days ago, painful when opening my bowels, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-16",
+       "openingBowels": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-019",
+   "text": "I have cramps last night, it slowed me down, it hurts during sex, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "SOME",
+       "duringSex": true,
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-020",
+   "text": "I have pelvic pain this morning, it stopped me from working, painful when opening my bowels, dull ache",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "openingBowels": true,
+       "painFeels": [
+        "DULL"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-021",
+   "text": "I have cramps 2 days ago, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17",
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-022",
+   "text": "I have pelvic pain 3 days ago, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-16",
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-023",
+   "text": "I have cramps today, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-024",
+   "text": "I have cramps 3 days ago, burning, it slowed me down, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-16",
+       "painFeels": [
+        "BURNING"
+       ],
+       "dailyImpact": "SOME",
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-025",
+   "text": "I have pelvic pain yesterday, it stopped me from working, it is stabbing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "STOPPED_ME",
+       "painFeels": [
+        "STABBING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-026",
+   "text": "I have pelvic pain yesterday, it didn't affect my day, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "NONE",
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-027",
+   "text": "I have cramps yesterday, it burns when peeing, it is stabbing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "passingUrine": true,
+       "painFeels": [
+        "STABBING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-028",
+   "text": "I have pelvic pain last night, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-029",
+   "text": "I have cramps today, it stopped me from working, burning",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "painFeels": [
+        "BURNING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-030",
+   "text": "I have cramps 3 days ago, a heavy pressure, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-16",
+       "painFeels": [
+        "PRESSURE"
+       ],
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-031",
+   "text": "I have pelvic pain today, painful when opening my bowels, it hurts during sex, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "openingBowels": true,
+       "duringSex": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-032",
+   "text": "I have pelvic pain 2 days ago, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-17",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-033",
+   "text": "I have pelvic pain this morning, a heavy pressure",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "PRESSURE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-034",
+   "text": "I have pelvic pain last night, a heavy pressure, it slowed me down",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "PRESSURE"
+       ],
+       "dailyImpact": "SOME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-035",
+   "text": "I have pelvic pain since yesterday, it stopped me from working, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "STOPPED_ME",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-036",
+   "text": "I have cramps yesterday, burning, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "BURNING"
+       ],
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-037",
+   "text": "I have cramps yesterday, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-038",
+   "text": "I have pelvic pain 3 days ago, it stopped me from working, it hurts during sex, dull ache",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-16",
+       "dailyImpact": "STOPPED_ME",
+       "duringSex": true,
+       "painFeels": [
+        "DULL"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-039",
+   "text": "I have pelvic pain last night, painful when opening my bowels, it burns when peeing, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "openingBowels": true,
+       "passingUrine": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-040",
+   "text": "I have cramps since yesterday, dull ache, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "DULL"
+       ],
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-041",
+   "text": "I have cramps today, it didn't affect my day, burning",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "NONE",
+       "painFeels": [
+        "BURNING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-042",
+   "text": "I have pelvic pain 3 days ago, burning, it didn't affect my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-16",
+       "painFeels": [
+        "BURNING"
+       ],
+       "dailyImpact": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-043",
+   "text": "I have cramps this morning, a heavy pressure, I couldn't get out of bed",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "PRESSURE"
+       ],
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-044",
+   "text": "I have pelvic pain since morning, I couldn't get out of bed, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-045",
+   "text": "I have pelvic pain today, it hurts during sex, dull ache, it slowed me down",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "duringSex": true,
+       "painFeels": [
+        "DULL"
+       ],
+       "dailyImpact": "SOME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-046",
+   "text": "I have cramps today, I couldn't get out of bed, painful when opening my bowels, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "openingBowels": true,
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-047",
+   "text": "I have cramps 2 days ago, it burns when peeing, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17",
+       "passingUrine": true,
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-048",
+   "text": "I have pelvic pain 3 days ago, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-16",
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-049",
+   "text": "I have pelvic pain yesterday, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-050",
+   "text": "I have cramps 2 days ago, painful when opening my bowels, it stopped me from working",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17",
+       "openingBowels": true,
+       "dailyImpact": "STOPPED_ME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-051",
+   "text": "I have pelvic pain this morning, it is stabbing, it didn't affect my day, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "STABBING"
+       ],
+       "dailyImpact": "NONE",
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-052",
+   "text": "I have pelvic pain yesterday, a heavy pressure",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "PRESSURE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-053",
+   "text": "I have cramps this morning, a heavy pressure",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "PRESSURE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-054",
+   "text": "I have cramps since morning, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-055",
+   "text": "I have pelvic pain today, it really affected my day",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-056",
+   "text": "I have cramps since yesterday, dull ache, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "DULL"
+       ],
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-057",
+   "text": "I have pelvic pain last night, it really affected my day, it burns when peeing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-18",
+       "dailyImpact": "A_LOT",
+       "passingUrine": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-058",
+   "text": "I have pelvic pain this morning, a heavy pressure, it slowed me down",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "PRESSURE"
+       ],
+       "dailyImpact": "SOME"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-059",
+   "text": "I have cramps since morning, it stopped me from working, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-060",
+   "text": "I have cramps 3 days ago, it didn't affect my day, it is stabbing",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-16",
+       "dailyImpact": "NONE",
+       "painFeels": [
+        "STABBING"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-061",
+   "text": "I have cramps last night, dull ache, it hurts during sex",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "DULL"
+       ],
+       "duringSex": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-062",
+   "text": "I have pelvic pain today, it is stabbing, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "painFeels": [
+        "STABBING"
+       ],
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-063",
+   "text": "I have pelvic pain since morning, I couldn't get out of bed, burning, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain",
+       "startedDay": "2026-12-19",
+       "dailyImpact": "STOPPED_ME",
+       "painFeels": [
+        "BURNING"
+       ],
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-064",
+   "text": "I have cramps last night, dull ache, painful when opening my bowels",
+   "modules": [
+    "endometriosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18",
+       "painFeels": [
+        "DULL"
+       ],
+       "openingBowels": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-065",
+   "text": "I have cramps today",
+   "modules": [
+    "adenomyosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact",
+       "duringSex",
+       "openingBowels",
+       "passingUrine"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pain-details-066",
+   "text": "I have pelvic pain today and I had a long walk",
+   "modules": [
+    "adenomyosis"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact",
+       "duringSex",
+       "openingBowels",
+       "passingUrine"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  }
+ ]
+}

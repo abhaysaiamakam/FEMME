@@ -1,0 +1,14 @@
+/* PMDD: five questions a day, and one question at a time through her cycles. It wears the PCOS sheet. */
+.fm.pm1{
+--pl:#7b4a9e;&.night{--pl:#cda6ee}
+.pmh{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px}.pmh h2{text-align:center;outline:none}.pmh .icon:disabled{opacity:.25}.pmc{text-align:center}
+.pmq{margin-top:18px}.pmq p{font-weight:600;line-height:1.25}.pmq>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:8px}.pmq button{min-height:50px;padding:4px;border-radius:10px;background:var(--field);box-shadow:inset 0 0 0 1.3px var(--line);color:var(--ink);font-size:16px;line-height:1.1;font-weight:500}.pmq button:first-child{border-radius:25px 10px 10px 25px}.pmq button:last-child{border-radius:10px 25px 25px 10px}.pmq button[aria-pressed=true]{background:var(--pl);color:#fff;box-shadow:none;font-weight:600}&.night .pmq button[aria-pressed=true]{color:#2a0a16}
+.pmq+.foot{margin-top:14px}.pmn{margin-top:18px;padding:16px 18px;border-radius:22px;background:var(--field);box-shadow:inset 0 0 0 1.3px var(--line);line-height:1.35}.pmn b{font-weight:600}.pmn button{min-height:48px;margin-top:10px;padding:0 22px;border-radius:24px;box-shadow:inset 0 0 0 1.6px var(--ink);color:var(--ink);font-weight:600}
+.pmt4{display:grid;place-items:center;height:56px;border-radius:28px;margin-top:14px;box-shadow:inset 0 0 0 1.8px var(--ink);color:var(--ink);font-weight:600;font-size:18px;text-decoration:none}
+.pcl{margin-top:10px}.pmt{position:relative;display:block;height:58px;margin-top:8px}.pmt .bg{position:absolute;top:0;bottom:0;border-radius:8px;background:var(--pcc)}.pmt .pz{position:absolute;bottom:0;height:6px;border-radius:3px;background:var(--pcr)}
+.pmt u{position:absolute;bottom:8px;text-decoration:none;display:block}.pmt u::before{content:'';position:absolute;inset:0 1px;border-radius:3px 3px 0 0;background:var(--pl)}.pmt .h0{height:3px}.pmt .h0::before{border-radius:2px;opacity:.6}.pmt .h1{height:16px}.pmt .h2{height:31px}.pmt .h3{height:46px}
+.pmb{display:block;min-height:34px;padding-top:6px}.pmx{position:relative;height:22px;margin-top:2px}.pmx span{position:absolute;top:0;font-size:14px;color:var(--soft);white-space:nowrap}
+.pck{align-items:flex-end}.pck span{align-items:flex-end}.pck i[class^=k]{width:8px;border-radius:3px 3px 0 0;background:var(--pl);margin-bottom:3px}.pck .k0{height:3px;opacity:.6}.pck .k1{height:9px}.pck .k2{height:15px}.pck .k3{height:21px}.pck i.kp{width:14px;height:6px;border-radius:3px;background:var(--pcr)}
+@container (max-width:359px){.pmq button{font-size:15px}}
+@container (min-width:960px){.pmt{height:70px}.pmt .h1{height:20px}.pmt .h2{height:38px}.pmt .h3{height:56px}}
+}

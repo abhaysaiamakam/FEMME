@@ -1,0 +1,12 @@
+allowBuilds:
+  '@prisma/engines': false
+  '@scarf/scarf': false
+  argon2: true
+  esbuild: false
+  msgpackr-extract: false
+  prisma: false
+# M6.1 F-03 (R-20): patched releases of two transitive dependencies of Prisma's tooling and argon2's build helper.
+# cross-spawn <7.1.1 (Windows command injection) and effect <=3.22.0 (ReDoS). Remove when the parents move past them.
+overrides:
+  cross-spawn@>=7.0.0 <7.1.1: 7.1.2
+  effect@<=3.22.0: 3.22.6

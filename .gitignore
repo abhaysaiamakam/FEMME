@@ -1,0 +1,30 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+# TypeScript incremental build artifacts
+*.tsbuildinfo
+
+# Test and tooling artifacts
+.nyc_output/
+playwright-report/
+test-results/
+
+# Local AI coding-agent tooling
+**/.agents/
+**/.claude/
+**/.windsurf/
+
+# Private health-document storage (never commit medical files)
+.femme-private-storage/
+.femme-private-storage-demo/

@@ -1,0 +1,68 @@
+{
+  "confidence": null,
+  "extractedData": {
+    "conditionMentions": [],
+    "conditionRulesVersion": null,
+    "confidenceRulesVersion": "row-confidence/1",
+    "dates": [],
+    "documentTypeHint": "LAB_REPORT",
+    "laboratoryResults": [
+      {
+        "confidence": "HIGH",
+        "confidenceReasons": [
+          "Read from a line of text",
+          "Text layer of the document, not a scan",
+          "Unit is written like a unit",
+          "Reference range is a plain interval"
+        ],
+        "evidence": "Hemoglobin 12.5 g/dL 12.0 - 15.0",
+        "layout": "line",
+        "ocrConfidence": null,
+        "originalValue": "12.5",
+        "readingNotes": null,
+        "referenceRange": "12.0 - 15.0",
+        "reportedFlag": null,
+        "sourcePage": 1,
+        "testName": "Hemoglobin",
+        "unit": "g/dL"
+      },
+      {
+        "confidence": "HIGH",
+        "confidenceReasons": [
+          "Read from a line of text",
+          "Text layer of the document, not a scan",
+          "Unit is written like a unit",
+          "Reference range is a plain interval"
+        ],
+        "evidence": "WBC 6500 cells/uL 4000 - 11000",
+        "layout": "line",
+        "ocrConfidence": null,
+        "originalValue": "6500",
+        "readingNotes": null,
+        "referenceRange": "4000 - 11000",
+        "reportedFlag": null,
+        "sourcePage": 1,
+        "testName": "WBC",
+        "unit": "cells/uL"
+      }
+    ],
+    "pageCount": 1,
+    "pages": [
+      {
+        "characterCount": 84,
+        "extractionMethod": "embedded_text",
+        "ocrConfidence": null,
+        "pageNumber": 1
+      }
+    ],
+    "typeSuggestion": {
+      "level": "STRONG",
+      "rulesVersion": "document-type-rules/1",
+      "type": "LAB_REPORT"
+    },
+    "warnings": []
+  },
+  "extractionId": "contract-extraction-1",
+  "processingVersion": "femme-local-doc-intelligence/0.4.0",
+  "sha256": "ab0b15a415ed14ff2bdb77ec9daba7cc7afb2f6b90e3694aa2299c62bfc138fb"
+}

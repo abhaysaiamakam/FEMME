@@ -1,0 +1,11 @@
+{
+  "analysis_date": "2026-12-31",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [],
+  "observations": [],
+  "schema_version": "1.0",
+  "variability_rule": null
+}

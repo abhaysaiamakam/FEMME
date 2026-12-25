@@ -1,0 +1,1001 @@
+{
+ "category": "SCHEDULES",
+ "cases": [
+  {
+   "id": "schedules-001",
+   "text": "I take my metformin every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-002",
+   "text": "I take my metformin daily at 9pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "21:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-003",
+   "text": "I take my metformin every day at 8am and 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00, 20:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-004",
+   "text": "I take my metformin twice a day at 7:30am and 7:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "07:30, 19:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-005",
+   "text": "I take my metformin every morning at 08:00",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-006",
+   "text": "I take my metformin once a day at 6pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "18:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-007",
+   "text": "I take my metformin every night at 10pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "22:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-008",
+   "text": "I take my metformin every day at 8am, starting today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00",
+       "startsOn": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-009",
+   "text": "I take my metformin daily at 9am starting tomorrow",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "09:00",
+       "startsOn": "2026-12-20"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-010",
+   "text": "I take my metformin every day at 8am and 2pm and 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00, 14:00, 20:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-011",
+   "text": "I take my levothyroxine every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-012",
+   "text": "I take my levothyroxine daily at 9pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "21:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-013",
+   "text": "I take my levothyroxine every day at 8am and 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00, 20:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-014",
+   "text": "I take my levothyroxine twice a day at 7:30am and 7:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "07:30, 19:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-015",
+   "text": "I take my levothyroxine every morning at 08:00",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-016",
+   "text": "I take my levothyroxine once a day at 6pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "18:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-017",
+   "text": "I take my levothyroxine every night at 10pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "22:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-018",
+   "text": "I take my levothyroxine every day at 8am, starting today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00",
+       "startsOn": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-019",
+   "text": "I take my levothyroxine daily at 9am starting tomorrow",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "09:00",
+       "startsOn": "2026-12-20"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-020",
+   "text": "I take my levothyroxine every day at 8am and 2pm and 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "frequencyType": "DAILY",
+       "doseTimes": "08:00, 14:00, 20:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-021",
+   "text": "I take my metformin every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-022",
+   "text": "I take my metformin twice a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-023",
+   "text": "I take my metformin daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-024",
+   "text": "I take my metformin every morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-025",
+   "text": "I take my metformin once a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-026",
+   "text": "I take my levothyroxine every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-027",
+   "text": "I take my levothyroxine twice a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-028",
+   "text": "I take my levothyroxine daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-029",
+   "text": "I take my levothyroxine every morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-030",
+   "text": "I take my levothyroxine once a day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m2",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes",
+       "startsOn"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-031",
+   "text": "I take my aspirin every day at 8am",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-032",
+   "text": "I take my metformin and levothyroxine every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-033",
+   "text": "I take my metformin at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-034",
+   "text": "do I take my metformin every day at 8am?",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-035",
+   "text": "I think I take my metformin every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-036",
+   "text": "my sister takes metformin every day at 8am",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-037",
+   "text": "I want to take my metformin every day at 8am",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "schedules-038",
+   "text": "I take my metformin every day at 25:00",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_SCHEDULE",
+      "fields": {
+       "medicationId": "m1",
+       "frequencyType": "DAILY"
+      },
+      "absent": [
+       "doseTimes"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+  "algorithm_version": "reproductive-analytics-engine-1.0.0",
+  "analyzed_on": "2025-02-28",
+  "data_quality": {
+    "accepted_cycle_count": 2,
+    "excluded_record_count": 0,
+    "interval_count": 1,
+    "merged_record_count": 0,
+    "period_length_recorded_count": 2,
+    "set_aside_interval_count": 0,
+    "span_days": 28,
+    "unverified_share": 0.0,
+    "used_interval_count": 1
+  },
+  "history": [
+    {
+      "exclusion_reason": null,
+      "interval_set_aside": false,
+      "interval_to_next_days": 28,
+      "linked_observation_count": 0,
+      "period_end": "2025-01-05",
+      "period_length_days": 5,
+      "period_start": "2025-01-01",
+      "record_id": "c000",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "INCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": null,
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2025-02-02",
+      "period_length_days": 5,
+      "period_start": "2025-01-29",
+      "record_id": "c001",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "INCLUDED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "limitations": [
+    "TOO_FEW_INTERVALS_FOR_VARIABILITY",
+    "TOO_FEW_INTERVALS_FOR_TREND",
+    "TOO_FEW_PERIOD_LENGTHS_FOR_TREND"
+  ],
+  "request_sha256": "a5b3ee54c50b345288fbb01dc852ca1e5ba02e88c6d2414ad845d163793bf1cb",
+  "schema_version": "1.0",
+  "status": "GENERATED",
+  "trends": [
+    {
+      "alpha": 0.05,
+      "change_over_window_days": null,
+      "direction": null,
+      "earlier_median_days": null,
+      "later_median_days": null,
+      "method": "THEIL_SEN_MANN_KENDALL_EXACT",
+      "p_value": null,
+      "sample_size": 1,
+      "series": "CYCLE_LENGTH",
+      "slope_days_per_cycle": null,
+      "status": "INSUFFICIENT_DATA"
+    },
+    {
+      "alpha": 0.05,
+      "change_over_window_days": null,
+      "direction": null,
+      "earlier_median_days": null,
+      "later_median_days": null,
+      "method": "THEIL_SEN_MANN_KENDALL_EXACT",
+      "p_value": null,
+      "sample_size": 2,
+      "series": "PERIOD_LENGTH",
+      "slope_days_per_cycle": null,
+      "status": "INSUFFICIENT_DATA"
+    }
+  ],
+  "variability": [
+    {
+      "coefficient_of_variation": null,
+      "interval_count": 1,
+      "label": "LAST_6",
+      "mad_days": null,
+      "maximum_days": null,
+      "mean_days": null,
+      "median_days": null,
+      "minimum_days": null,
+      "range_days": null,
+      "standard_deviation_days": null
+    },
+    {
+      "coefficient_of_variation": null,
+      "interval_count": 1,
+      "label": "LAST_12",
+      "mad_days": null,
+      "maximum_days": null,
+      "mean_days": null,
+      "median_days": null,
+      "minimum_days": null,
+      "range_days": null,
+      "standard_deviation_days": null
+    },
+    {
+      "coefficient_of_variation": null,
+      "interval_count": 1,
+      "label": "LAST_24",
+      "mad_days": null,
+      "maximum_days": null,
+      "mean_days": null,
+      "median_days": null,
+      "minimum_days": null,
+      "range_days": null,
+      "standard_deviation_days": null
+    },
+    {
+      "coefficient_of_variation": null,
+      "interval_count": 1,
+      "label": "ALL",
+      "mad_days": null,
+      "maximum_days": null,
+      "mean_days": null,
+      "median_days": null,
+      "minimum_days": null,
+      "range_days": null,
+      "standard_deviation_days": null
+    }
+  ],
+  "variability_flag": {
+    "exceeds_threshold": null,
+    "max_range_days": null,
+    "observed_range_days": null,
+    "status": "FLAG_INACTIVE",
+    "window_cycles": null
+  }
+}

@@ -1,0 +1,1180 @@
+{
+ "category": "DATING",
+ "cases": [
+  {
+   "id": "dating-001",
+   "text": "my due date is 2027-05-28",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-05-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-002",
+   "text": "I am due on 2027-05-28",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-05-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-003",
+   "text": "my expected date is 2027-05-28",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-05-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-004",
+   "text": "EDD 2027-05-28, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-05-28"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-005",
+   "text": "my due date is 2027-06-09",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-006",
+   "text": "I am due on 2027-06-09",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-007",
+   "text": "my expected date is 2027-06-09",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-008",
+   "text": "EDD 2027-06-09, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-09"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-009",
+   "text": "my due date is 2027-06-21",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-010",
+   "text": "I am due on 2027-06-21",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-011",
+   "text": "my expected date is 2027-06-21",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-012",
+   "text": "EDD 2027-06-21, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-06-21"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-013",
+   "text": "my due date is 2027-07-03",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-014",
+   "text": "I am due on 2027-07-03",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-015",
+   "text": "my expected date is 2027-07-03",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-016",
+   "text": "EDD 2027-07-03, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-017",
+   "text": "my due date is 2027-07-15",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-018",
+   "text": "I am due on 2027-07-15",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-019",
+   "text": "my expected date is 2027-07-15",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-020",
+   "text": "EDD 2027-07-15, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-021",
+   "text": "my due date is 2027-07-27",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-022",
+   "text": "I am due on 2027-07-27",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-023",
+   "text": "my expected date is 2027-07-27",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-024",
+   "text": "EDD 2027-07-27, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-07-27"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-025",
+   "text": "my due date is 2027-08-08",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-08"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-026",
+   "text": "I am due on 2027-08-08",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-08"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-027",
+   "text": "my expected date is 2027-08-08",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-08"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-028",
+   "text": "EDD 2027-08-08, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-08"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-029",
+   "text": "my due date is 2027-08-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-030",
+   "text": "I am due on 2027-08-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-031",
+   "text": "my expected date is 2027-08-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-032",
+   "text": "EDD 2027-08-20, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-08-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-033",
+   "text": "my due date is 2027-09-01",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-09-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-034",
+   "text": "I am due on 2027-09-01",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-09-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-035",
+   "text": "my expected date is 2027-09-01",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-09-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-036",
+   "text": "EDD 2027-09-01, my due date",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "CLINICIAN_DUE_DATE",
+       "basisDate": "2027-09-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-037",
+   "text": "my last period started on 2026-10-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-038",
+   "text": "my last period was on 2026-10-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-039",
+   "text": "my LMP was 2026-10-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-040",
+   "text": "my last period started on 2026-10-05",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-05"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-041",
+   "text": "my last period was on 2026-10-05",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-05"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-042",
+   "text": "my LMP was 2026-10-05",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-10-05"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-043",
+   "text": "my last period started on 2026-09-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-044",
+   "text": "my last period was on 2026-09-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-045",
+   "text": "my LMP was 2026-09-20",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-20"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-046",
+   "text": "my last period started on 2026-09-10",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-047",
+   "text": "my last period was on 2026-09-10",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-048",
+   "text": "my LMP was 2026-09-10",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "LAST_PERIOD",
+       "basisDate": "2026-09-10"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-049",
+   "text": "my scan today said 8 weeks and 0 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 56,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-050",
+   "text": "my scan yesterday said 8 weeks and 0 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 56,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-051",
+   "text": "my scan today said 9 weeks and 2 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 65,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-052",
+   "text": "my scan yesterday said 9 weeks and 2 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 65,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-053",
+   "text": "my scan today said 10 weeks and 4 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 74,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-054",
+   "text": "my scan yesterday said 10 weeks and 4 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 74,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-055",
+   "text": "my scan today said 12 weeks and 1 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 85,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-056",
+   "text": "my scan yesterday said 12 weeks and 1 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 85,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-057",
+   "text": "my scan today said 7 weeks and 5 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 54,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-058",
+   "text": "my scan yesterday said 7 weeks and 5 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 54,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-059",
+   "text": "my scan today said 11 weeks and 3 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 80,
+       "basisDate": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-060",
+   "text": "my scan yesterday said 11 weeks and 3 days",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "ULTRASOUND",
+       "ageDays": 80,
+       "basisDate": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-061",
+   "text": "my 3 day embryo transfer was on 2026-11-19",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "IVF_TRANSFER",
+       "ageDays": 3,
+       "basisDate": "2026-11-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-062",
+   "text": "my 5 day embryo transfer was on 2026-11-19",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_DATING",
+      "fields": {
+       "basis": "IVF_TRANSFER",
+       "ageDays": 5,
+       "basisDate": "2026-11-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "dating-063",
+   "text": "my due date is in the summer",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "dating-064",
+   "text": "my last period was a while ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "dating-065",
+   "text": "I wonder when my due date is",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "dating-066",
+   "text": "my due date is 2027-07-10",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "dating-067",
+   "text": "my last period started on 2026-10-03",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {}
+     }
+    ]
+   }
+  }
+ ]
+}

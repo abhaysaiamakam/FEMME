@@ -1,0 +1,5466 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ============================================================
+// ENUMS
+// ============================================================
+
+enum ConsentPolicyStatus {
+  DRAFT
+  ACTIVE
+  RETIRED
+}
+
+/// Whether a policy's text has been legally reviewed and approved (M1.3,
+/// ADR-033). Placeholder text is NOT_LEGALLY_REVIEWED and can be activated
+/// only in development and test environments.
+enum ConsentPolicyReviewStatus {
+  NOT_LEGALLY_REVIEWED
+  LEGALLY_REVIEWED
+}
+
+enum AccountStatus {
+  ACTIVE
+  PENDING_VERIFICATION
+  SUSPENDED
+  DELETED
+  /// Paused by her (M2.7, D15); distinct from a staff suspension.
+  DEACTIVATED
+}
+
+enum RecordSource {
+  USER_ENTERED
+  AI_EXTRACTED
+  CLINICIAN_ENTERED
+  DEVICE_IMPORTED
+  SYSTEM_GENERATED
+}
+
+/// How a record entered FEMME (ADR-041). Set only by server workflows.
+/// UNRECORDED marks rows created before M2.1 whose channel cannot be proven.
+enum InputChannel {
+  FORM
+  QUICK_LOG
+  VOICE
+  TEXT
+  DOCUMENT
+  IMAGE
+  CONNECTED_DATA
+  SYSTEM
+  UNRECORDED
+}
+
+enum VerificationStatus {
+  UNVERIFIED
+  USER_CONFIRMED
+  CLINICIAN_CONFIRMED
+  REJECTED
+}
+
+enum ConsentType {
+  HEALTH_DATA_PROCESSING
+  AI_PROCESSING
+  DOCUMENT_PROCESSING
+  ANALYTICS
+  RESEARCH
+  THIRD_PARTY_SHARING
+  NOTIFICATIONS
+  // Wearable, device-usage and behavioural signals (CON-006; planned purposes).
+  DEVICE_DATA_PROCESSING
+}
+
+enum ConsentStatus {
+  GRANTED
+  WITHDRAWN
+  EXPIRED
+}
+
+enum ConditionStatus {
+  ACTIVE
+  MANAGED
+  INACTIVE
+  RESOLVED
+  UNDER_INVESTIGATION
+}
+
+enum ReproductiveObservationType {
+  BASAL_BODY_TEMPERATURE
+  CERVICAL_MUCUS
+  CERVICAL_OBSERVATION
+  OVULATION_TEST
+  SPOTTING
+  INTERMENSTRUAL_BLEEDING
+  FERTILITY_INDICATOR
+  OTHER
+}
+
+enum ReproductiveObservationValueCode {
+  // Cervical mucus
+  DRY
+  STICKY
+  CREAMY
+  WATERY
+  EGG_WHITE
+
+  // Cervical observations
+  LOW
+  MEDIUM
+  HIGH
+  SOFT
+  FIRM
+  OPEN
+  CLOSED
+
+  // Ovulation tests
+  POSITIVE
+  NEGATIVE
+  INVALID
+  INCONCLUSIVE
+
+  // Bleeding
+  LIGHT
+  MODERATE
+  HEAVY
+
+  // General indicators
+  PRESENT
+  ABSENT
+  UNKNOWN
+}
+
+enum ReproductiveTemperatureUnit {
+  CELSIUS
+  FAHRENHEIT
+}
+
+enum ReproductiveMeasurementMethod {
+  ORAL
+  VAGINAL
+  RECTAL
+  WEARABLE
+  OTHER
+}
+
+enum HealthEventType {
+  SYMPTOM
+  DIAGNOSIS
+  TREATMENT
+  MEDICATION
+  LAB_RESULT
+  APPOINTMENT
+  PROCEDURE
+  LIFESTYLE
+  OTHER
+  /// M1.5 (plan §3.1): a hospital stay; may carry an end date.
+  HOSPITAL_ADMISSION
+}
+
+/// Capture context of an exact instant (plan §4.1, §4.2a).
+enum TimeZoneSource {
+  REQUEST
+  PREFERENCE
+  NOT_CAPTURED
+}
+
+/// Optional event category (OD-1). A categorised event is read only with
+/// HEALTH_TIMELINE AND REPRODUCTIVE_HEALTH (plan §5.1, D4).
+enum HealthEventCategory {
+  GYNAECOLOGICAL
+  OBSTETRIC
+}
+
+enum SymptomSeverity {
+  MILD
+  MODERATE
+  SEVERE
+  VERY_SEVERE
+}
+
+enum BleedingIntensity {
+  SPOTTING
+  LIGHT
+  MEDIUM
+  HEAVY
+}
+
+enum MedicationStatus {
+  ACTIVE
+  PAUSED
+  COMPLETED
+  DISCONTINUED
+}
+
+enum MedicationFrequencyType {
+  ONCE
+  DAILY
+  WEEKLY
+  SELECTED_DAYS
+  EVERY_N_DAYS
+  AS_NEEDED
+}
+
+enum MedicationDoseStatus {
+  TAKEN
+  SKIPPED
+  MISSED
+}
+
+enum MeasurementType {
+  WEIGHT
+  HEIGHT
+  BLOOD_PRESSURE_SYSTOLIC
+  BLOOD_PRESSURE_DIASTOLIC
+  BODY_TEMPERATURE
+  BLOOD_GLUCOSE
+  HEART_RATE
+  OTHER
+}
+
+enum DocumentType {
+  LAB_REPORT
+  PRESCRIPTION
+  SCAN_REPORT
+  DISCHARGE_SUMMARY
+  MEDICAL_HISTORY
+  OTHER
+  // M5.2 (DOC-009); added last because the database appends enum values.
+  MEDICAL_CERTIFICATE
+}
+
+enum DocumentStatus {
+  UPLOADED
+  PROCESSING
+  AWAITING_REVIEW
+  CONFIRMED
+  FAILED
+  ARCHIVED
+}
+
+enum ExtractionStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  NEEDS_REVIEW
+  FAILED
+}
+
+enum DocumentObservationStatus {
+  PENDING_REVIEW
+  USER_CONFIRMED
+  USER_CORRECTED
+  CLINICIAN_CONFIRMED
+  CLINICIAN_CORRECTED
+  REJECTED
+}
+
+enum DocumentObservationReviewAction {
+  CONFIRMED
+  CORRECTED
+  REJECTED
+}
+
+enum DocumentObservationReviewerRole {
+  PATIENT
+  CLINICIAN
+}
+
+enum DocumentOutboxStatus {
+  PENDING
+  PROCESSING
+  PUBLISHED
+  FAILED
+}
+
+enum SharePermissionStatus {
+  PENDING
+  ACTIVE
+  REVOKED
+  EXPIRED
+  // Paused without deletion (IDN-072 lockdown; CON-012). Denies access.
+  SUSPENDED
+}
+
+enum AuditAction {
+  CREATE
+  READ
+  UPDATE
+  DELETE
+  EXPORT
+  SHARE
+  REVOKE_ACCESS
+  LOGIN
+  LOGOUT
+  CONSENT_CHANGE
+  ACCESS_GRANTED
+  ACCESS_DENIED
+}
+
+enum CyclePredictionType {
+  NEXT_PERIOD
+  OVULATION
+  FERTILE_WINDOW_START
+  FERTILE_WINDOW_END
+}
+
+// ============================================================
+// IDENTITY
+// ============================================================
+
+model User {
+  id                           String                      @id @default(cuid())
+  email                        String                      @unique
+  passwordHash                 String
+  status                       AccountStatus               @default(PENDING_VERIFICATION)
+  emailVerifiedAt              DateTime?
+  lastLoginAt                  DateTime?
+  // Account security (M1.2): lockdown forces a password reset; the recovery
+  // hold blocks shared-record access after an email-only recovery (IDN-077).
+  lockedDownAt                 DateTime?
+  recoveryHoldUntil            DateTime?
+  passwordChangedAt            DateTime?
+  authSessions                 AuthSession[]
+  idempotencyRecords           IdempotencyRecord[]
+  onboardingState              OnboardingState?
+  journeySelections            JourneySelection[]
+  moduleSelections             ModuleSelection[]
+  preferenceEntries            PreferenceEntry[]
+  preferenceChanges            PreferenceChange[]
+  engagementDays               EngagementDay[]
+  adaptationFeedback           AdaptationFeedback[]
+  adaptationOutcomes           AdaptationOutcome[]
+  proactiveObservations        ProactiveObservation[]
+  reportDrafts                 ReportDraft[]
+  reportArtefacts              ReportArtefact[]
+  proactiveKindStats           ProactiveKindStat[]
+  proactiveDecisions           ProactiveDecision[]
+  personalisationControl       PersonalisationControl?
+  onboardingStepControls       OnboardingStepControl[]
+  emailVerificationTokens      EmailVerificationToken[]
+  passwordResetTokens          PasswordResetToken[]
+  mfaTotpFactor                MfaTotpFactor?
+  mfaRecoveryCodes             MfaRecoveryCode[]
+  mfaLoginChallenges           MfaLoginChallenge[]
+  recordRevisions              RecordRevision[]
+  findings                     Finding[]
+  findingInputs                FindingInput[]
+  staffAccessGrants            StaffAccessGrant[]          @relation("StaffAccessGrantSubject")
+  profile                      HealthProfile?
+  preferences                  UserPreferences?
+  notificationPreferences      NotificationPreference[]
+  profileLegacyData            ProfileLegacyData[]
+  reproductiveHistory          ReproductiveHistory?
+  pregnancies                  Pregnancy[]
+  contraceptionPeriods         ContraceptionPeriod[]
+  allergies                    Allergy[]
+  safetyNotices                SafetyNotice[]
+  familyHistoryEntries         FamilyHistoryEntry[]
+  lifestyleProfile             LifestyleProfile?
+  healthGoals                  HealthGoal[]
+  profileSectionAssertions     ProfileSectionAssertion[]
+  consents                     HealthConsent[]
+  conditions                   MedicalCondition[]
+  healthEvents                 HealthEvent[]
+  symptoms                     SymptomEntry[]
+  sleepEntries                 SleepEntry[]
+  activityEntries              ActivityEntry[]
+  foodEntries                  FoodEntry[]
+  hydrationEntries             HydrationEntry[]
+  wellbeingCheckIns            WellbeingCheckIn[]
+  journalEntries               JournalEntry[]
+  bleedingDays                 BleedingDay[]
+  duplicateDecisions           DuplicateDecision[]
+  cycles                       CycleRecord[]
+  medications                  Medication[]
+  reviewedDocumentObservations DocumentObservation[]       @relation("ObservationLatestReviewer")
+  documentObservationReviews   DocumentObservationReview[] @relation("ObservationReviewActor")
+  medicationSchedules          MedicationSchedule[]
+  medicationDoseLogs           MedicationDoseLog[]
+  medicationReactions          MedicationReaction[]
+  reproductiveObservations     ReproductiveObservation[]
+  measurements                 Measurement[]
+  labResults                   LaboratoryResult[]
+  documents                    MedicalDocument[]
+  predictions                  CyclePrediction[]
+
+  permissionsGiven    SharePermission[] @relation("PermissionOwner")
+  permissionsReceived SharePermission[] @relation("PermissionRecipient")
+
+  auditEvents AuditEvent[]
+
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deletedAt DateTime?
+
+  exportRequests               ExportRequest[]
+  deletionRequests             DeletionRequest[]
+  legalHolds                   LegalHold[]
+  reactivationTokens           AccountReactivationToken[]
+  notifications                Notification[]
+  notificationDeliveries       NotificationDelivery[]
+  notificationSettings         NotificationSettings?
+  notificationControls         NotificationCategoryControl[]
+  knownDevices                 KnownDevice[]
+  documentTags                 DocumentTag[]
+  reminderSettings             MedicationReminderSetting[]
+  reminders                    MedicationReminder[]
+  reminderPreference           MedicationReminderPreference?
+  checkInSchedules             CheckInSchedule[]
+  checkInOccurrences           CheckInOccurrence[]
+  checkInPreference            CheckInPreference?
+  labFollowUps                 LabFollowUpReminder[]
+  documentEvents               DocumentEvent[]
+  migraineEpisodes             MigraineEpisode[]
+  migraineMedicines            MigraineEpisodeMedicine[]
+  skinHairDetails              SkinHairDetail[]
+  painDetails                  PainDetail[]
+  painMedicines                PainDetailMedicine[]
+  pmddDays                     PmddDay[]
+  conditionMentions            DocumentConditionMention[]
+  conditionPromptRefusals      ConditionPromptRefusal[]
+  tryingPeriods                TryingPeriod[]
+  pregnancyTests               PregnancyTest[]
+  attemptDays                  AttemptDay[]
+  fertilityLogSetting          FertilityLogSetting?
+  aiSetting                    AiSetting?
+  aiConversations              AiConversation[]
+  aiMessages                   AiMessage[]
+  aiMemoryItems                AiMemoryItem[]
+  aiVendorRequests             AiVendorRequest[]
+  aiTraces                     AiTrace[]
+  aiFeedback                   AiMessageFeedback[]
+  aiRecordDrafts               AiRecordDraft[]
+  aiActionTokens               AiActionToken[]
+  fertilityDocuments           FertilityDocument[]
+  findingEvidenceSets          FindingEvidenceSet[]
+  findingEvidence              FindingEvidence[]
+  findingDeletionGenerations   FindingDeletionGeneration[]
+  loggingReminders             LoggingReminder[]
+  periodsStoppedStatement      PeriodsStoppedStatement?
+  lifeStageEntries             LifeStageEntry[]
+  pregnancyDatings             PregnancyDating[]
+  pregnancyMilestones          PregnancyMilestone[]
+  appointments                 Appointment[]
+  appointmentNotes             AppointmentNote[]
+  movementSessions             MovementSession[]
+  feedingEntries               FeedingEntry[]
+  contractions                 Contraction[]
+  planItems                    PlanItem[]
+  pregnancyBodyChanges         PregnancyBodyChange[]
+  pregnancyPhotos              PregnancyPhoto[]
+  noHormonalMedicinesStatement NoHormonalMedicinesStatement?
+  patternSearchSetting         PatternSearchSetting?
+
+  @@index([status])
+  behaviourSetting BehaviourSetting?
+  behaviourDays    BehaviourDay[]
+}
+
+model HealthProfile {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  displayName             String?
+  // Civil birth date (M1.5): a past calendar date, DAY precision only.
+  birthDate               DateTime? @db.Date
+  // Set by the M1.5 migration when a legacy `dateOfBirth` was not an exact
+  // calendar date; cleared when she sets `birthDate`. Never set by the API.
+  birthDateReviewRequired Boolean   @default(false)
+  countryCode             String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  // Frozen legacy columns (M1.5, ADR-048/049, OD-8): read-only, NULL for
+  // profiles created from M1.5 on, dropped only after M2.7 export exists.
+  dateOfBirth         DateTime?
+  timezone            String?
+  preferredLanguage   String?
+  reproductiveHistory Json?
+  familyHistory       Json?
+  profileMetadata     Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// Her settings (M1.5, ADR-049). Not a health record; owner-only; audited.
+model UserPreferences {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  /// IANA zone, validated and letter-case normalised, aliases kept as given (plan amendment 1).
+  /// Capture context for new exact timestamps and a display default only.
+  timeZone String
+  /// Language from the language registry (OD-3).
+  language String
+
+  // Unit preferences per quantity group; NULL = default. Stored only:
+  // conversion is M2.3 (IDN-088), display is P4 (IDN-089).
+  weightUnit      WeightUnit?
+  heightUnit      HeightUnit?
+  temperatureUnit TemperatureUnit?
+  glucoseUnit     GlucoseUnit?
+
+  interactionMode   InteractionMode?
+  explanationDetail ExplanationDetail?
+
+  /// Lost-update protection (expected version on update).
+  version Int @default(1)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// Per category and channel; delivery is not built yet (storage only).
+model NotificationPreference {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  category NotificationCategory
+  channel  NotificationChannel
+  enabled  Boolean
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, category, channel])
+}
+
+/// Unreviewed legacy profile JSON (M1.5, ADR-048). Owner-only; never a health
+/// record; never shared, AI-visible or in the timeline. Content is immutable.
+model ProfileLegacyData {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  sourceColumn  ProfileLegacySource
+  originalJson  Json
+  /// jsonb_typeof(originalJson); maintained by the database.
+  valueKind     String
+  contentSha256 String
+  hashScheme    String
+  reviewState   LegacyReviewState   @default(UNREVIEWED)
+  reviewedAt    DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, sourceColumn])
+}
+
+/// How a stored unit text was read against the unit registry (M2.3): the UCUM code itself, a known spelling, or not known.
+enum UnitMapping {
+  EXACT
+  NORMALISED
+  UNMAPPED
+}
+
+/// How the dose of a medication is held (M2.3): STRUCTURED (amount and unit), or UNMAPPED (legacy text that could not be read exactly; the text is kept).
+enum DoseMapping {
+  STRUCTURED
+  UNMAPPED
+}
+
+/// How an entry's text was read against a FEMME vocabulary (M2.3).
+/// M5.5 (ADR-080): how a laboratory result's printed name relates to the laboratory vocabulary. CHOSEN and DECLINED are hers.
+enum LabTestMapping {
+  EXACT
+  CHOSEN
+  DECLINED
+  UNMAPPED
+  LEGACY_UNCHECKED
+}
+
+enum TermMapping {
+  MAPPED
+  UNMAPPED
+  LEGACY_UNCHECKED
+}
+
+enum WeightUnit {
+  KG
+  LB
+}
+
+enum HeightUnit {
+  CM
+  FT_IN
+}
+
+enum TemperatureUnit {
+  CELSIUS
+  FAHRENHEIT
+}
+
+enum GlucoseUnit {
+  MG_DL
+  MMOL_L
+}
+
+enum InteractionMode {
+  TEXT
+  VOICE
+}
+
+enum ExplanationDetail {
+  BRIEF
+  DETAILED
+}
+
+enum NotificationDeliveryStatus {
+  SCHEDULED
+  SENT
+  FAILED
+  SUPPRESSED
+}
+
+/// M8.1 (D6): a sign-in signature seen lately, as a hash only.
+model KnownDevice {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  signatureHash String   @db.Char(64)
+  firstSeenAt   DateTime @default(now())
+  lastSeenAt    DateTime @default(now())
+
+  @@unique([userId, signatureHash])
+  @@index([lastSeenAt])
+}
+
+/// M8.1: one notification. A type code and ids only, never text or health content.
+model Notification {
+  id              String                 @id @default(cuid())
+  userId          String
+  user            User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category        NotificationCategory
+  type            String                 @db.VarChar(48)
+  subjectRef      String                 @db.VarChar(64)
+  dedupeKey       String                 @db.VarChar(160)
+  templateVersion Int
+  dueAt           DateTime
+  dismissedAt     DateTime?
+  createdAt       DateTime               @default(now())
+  deliveries      NotificationDelivery[]
+
+  @@unique([userId, dedupeKey])
+  @@unique([id, userId])
+  @@index([userId, createdAt])
+  @@index([userId, dueAt])
+}
+
+/// M8.1: one channel of one notification and where it stands.
+model NotificationDelivery {
+  id             String                     @id @default(cuid())
+  notificationId String
+  notification   Notification               @relation(fields: [notificationId, userId], references: [id, userId], onDelete: Cascade)
+  userId         String
+  user           User                       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  channel        NotificationChannel
+  status         NotificationDeliveryStatus @default(SCHEDULED)
+  attempts       Int                        @default(0)
+  nextAttemptAt  DateTime?
+  sentAt         DateTime?
+  failureCode    String?                    @db.VarChar(64)
+
+  @@unique([notificationId, channel])
+  @@index([status, nextAttemptAt])
+}
+
+/// M8.1 (D4, D5): quiet hours and the daily limit. No row means the defaults.
+model NotificationSettings {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  quietEnabled Boolean  @default(true)
+  quietStart   String   @default("21:00") @db.VarChar(5)
+  quietEnd     String   @default("08:00") @db.VarChar(5)
+  dailyLimit   Int      @default(5)
+  version      Int      @default(1)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+/// M8.1 (NOT-010): pause or snooze of one category. Never security (PRO-020).
+model NotificationCategoryControl {
+  id           String               @id @default(cuid())
+  userId       String
+  user         User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category     NotificationCategory
+  paused       Boolean              @default(false)
+  snoozedUntil DateTime?
+  updatedAt    DateTime             @updatedAt
+
+  @@unique([userId, category])
+}
+
+enum NotificationCategory {
+  SECURITY
+  REMINDERS
+  HEALTH_INSIGHTS
+  PRODUCT_UPDATES
+}
+
+enum NotificationChannel {
+  EMAIL
+  PUSH
+  IN_APP
+}
+
+enum ProfileLegacySource {
+  REPRODUCTIVE_HISTORY
+  FAMILY_HISTORY
+  PROFILE_METADATA
+}
+
+enum LegacyReviewState {
+  UNREVIEWED
+  REVIEWED
+  DISMISSED
+}
+
+// ============================================================
+// CONSENT AND ACCESS CONTROL
+// ============================================================
+
+model ConsentPolicy {
+  id String @id @default(cuid())
+
+  type       ConsentType
+  purposeKey String
+  version    String
+
+  title      String
+  summary    String
+  policyText String @db.Text
+
+  status      ConsentPolicyStatus @default(DRAFT)
+  effectiveAt DateTime?
+  retiredAt   DateTime?
+
+  // Legal review attestation (ADR-033). Approval fields are required by a
+  // CHECK constraint when reviewStatus is LEGALLY_REVIEWED.
+  reviewStatus     ConsentPolicyReviewStatus @default(NOT_LEGALLY_REVIEWED)
+  reviewApprovedBy String?
+  reviewApprovedAt DateTime?
+  reviewReference  String?
+
+  // Relationship-preserving record for pre-M1.3 decisions that have no
+  // recorded policy (ADR-035). Always RETIRED (CHECK constraint); never
+  // evidence of consent to any text.
+  isLegacy Boolean @default(false)
+
+  // SHA-256 of type, purposeKey, version, title, summary and policyText,
+  // maintained by a database trigger. Content is immutable once the policy
+  // leaves DRAFT (trigger).
+  contentSha256 String?
+
+  decisions HealthConsent[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([type, purposeKey, version])
+  @@index([type, purposeKey, status])
+  @@index([status, effectiveAt])
+}
+
+model HealthConsent {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  policyId String
+  policy   ConsentPolicy @relation(fields: [policyId], references: [id], onDelete: Restrict)
+
+  type          ConsentType
+  status        ConsentStatus
+  purposeKey    String
+  policyVersion String
+  purpose       String?
+
+  /// Who made the decision (ADR-070); null before M2.7.
+  decidedById String?
+
+  // contentSha256 of the exact policy presented when this decision was
+  // recorded (null for legacy rows, where no text was recorded).
+  policyContentSha256 String?
+
+  // Set only by the TD-12 backfill (ADR-035): original values and provenance.
+  legacyBackfill Json?
+
+  grantedAt   DateTime?
+  withdrawnAt DateTime?
+  expiresAt   DateTime?
+
+  // One row represents one decision.
+  // Application logic must never overwrite a prior decision.
+  createdAt DateTime @default(now())
+
+  @@index([userId, type, createdAt])
+  @@index([userId, type, purposeKey, createdAt])
+  @@index([userId, policyId, createdAt])
+  @@index([status])
+}
+
+model SharePermission {
+  id String @id @default(cuid())
+
+  // User who owns the health information.
+  ownerId String
+  owner   User   @relation("PermissionOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+
+  // User receiving explicitly authorized access.
+  recipientId String
+  recipient   User   @relation("PermissionRecipient", fields: [recipientId], references: [id], onDelete: Cascade)
+
+  // Validated against the central permission scope registry.
+  scopes String[]
+
+  // Why this access is being requested. Legacy rows without a recorded
+  // purpose carry LEGACY_UNSPECIFIED_PURPOSE, which never matches (ADR-035).
+  purposeKey         String
+  purposeDescription String?
+
+  // Set only by the TD-12 backfill (ADR-035): original values and provenance.
+  legacyBackfill Json?
+
+  status SharePermissionStatus @default(PENDING)
+
+  // Permission lifecycle timestamps.
+  expiresAt  DateTime?
+  grantedAt  DateTime?
+  acceptedAt DateTime?
+  revokedAt  DateTime?
+
+  suspendedAt      DateTime?
+  suspensionReason String?
+
+  /// Suspended because she deactivated her account; only these are restored (M2.7, D15).
+  suspendedByDeactivation Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([ownerId, status])
+  @@index([recipientId, status])
+  @@index([ownerId, purposeKey, status])
+  @@index([recipientId, purposeKey, status])
+  @@index([expiresAt, status])
+}
+
+// ============================================================
+// CONDITIONS AND UNIFIED HEALTH RECORDS
+// ============================================================
+
+model MedicalCondition {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  name           String
+  // The vocabulary reading of the text above (M2.3, ADR-064): the text is never overwritten. LEGACY_UNCHECKED is a row that
+  // existed before coding and did not match a term exactly; UNMAPPED is free text that was checked and matched nothing.
+  termVocabulary String?         @db.VarChar(64)
+  termCode       String?         @db.VarChar(64)
+  termDisplay    String?         @db.VarChar(200)
+  termVersion    Int?
+  termMapping    TermMapping     @default(LEGACY_UNCHECKED)
+  code           String?
+  description    String?
+  status         ConditionStatus @default(UNDER_INVESTIGATION)
+
+  // Partial dates (plan §3.1, §4, ADR-046). diagnosedAt/resolvedAt hold the
+  // instant only for DATETIME; calendar precisions use the *On columns.
+  diagnosedAt             DateTime?
+  diagnosedOn             DateTime?       @db.Date
+  diagnosedPrecision      DatePrecision?
+  diagnosedTimeZone       String?
+  diagnosedTimeZoneSource TimeZoneSource?
+  resolvedAt              DateTime?
+  resolvedOn              DateTime?       @db.Date
+  resolvedPrecision       DatePrecision?
+  resolvedTimeZone        String?
+  resolvedTimeZoneSource  TimeZoneSource?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  healthEvents HealthEvent[]
+  symptoms     SymptomEntry[]
+  medications  Medication[]
+  labResults   LaboratoryResult[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  documentTags     DocumentTag[]
+  checkIns         CheckInSchedule[]
+  // M5.7: the document she added it from, set only when it is created.
+  sourceDocumentId String?
+  sourceDocument   MedicalDocument?           @relation(fields: [sourceDocumentId, userId], references: [id, userId], onDelete: SetNull)
+  documentMentions DocumentConditionMention[]
+
+  @@unique([id, userId])
+  @@index([userId, status])
+  @@index([code])
+  @@index([userId, diagnosedAt])
+  @@index([userId, resolvedAt])
+  @@index([sourceDocumentId])
+}
+
+model HealthEvent {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  conditionId String?
+  condition   MedicalCondition? @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+
+  type          HealthEventType
+  category      HealthEventCategory?
+  title         String
+  description   String?
+  // Healthcare interaction (M2.5, IDN-012): her own words; only for an appointment, procedure or hospital admission.
+  clinicianName String?
+  facilityName  String?
+  documents     MedicalDocument[]
+
+  // Partial dates (plan §4, ADR-046). occurredAt holds the instant only for
+  // DATETIME; calendar precisions use occurredOn. occurredPrecision is
+  // required (database CHECK); a writer that sets only occurredAt gets
+  // DATETIME with NOT_CAPTURED (trigger, as for legacy rows).
+  occurredAt             DateTime?
+  occurredOn             DateTime?       @db.Date
+  occurredPrecision      DatePrecision?
+  occurredTimeZone       String?
+  occurredTimeZoneSource TimeZoneSource?
+  // Optional end, only for HOSPITAL_ADMISSION and TREATMENT (plan §3.1).
+  endedAt                DateTime?
+  endedOn                DateTime?       @db.Date
+  endedPrecision         DatePrecision?
+  endedTimeZone          String?
+  endedTimeZoneSource    TimeZoneSource?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  metadata Json?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([id, userId])
+  @@index([userId, occurredAt])
+  @@index([conditionId, occurredAt])
+  @@index([type, occurredAt])
+}
+
+model SymptomEntry {
+  id                  String               @id @default(cuid())
+  medicationReactions MedicationReaction[]
+  userId              String
+  user                User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  conditionId String?
+  condition   MedicalCondition? @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+
+  name                 String
+  // The vocabulary reading of the text above (M2.3, ADR-064): the text is never overwritten. LEGACY_UNCHECKED is a row that
+  // existed before coding and did not match a term exactly; UNMAPPED is free text that was checked and matched nothing.
+  termVocabulary       String?          @db.VarChar(64)
+  termCode             String?          @db.VarChar(64)
+  termDisplay          String?          @db.VarChar(200)
+  termVersion          Int?
+  termMapping          TermMapping      @default(LEGACY_UNCHECKED)
+  description          String?
+  severity             SymptomSeverity?
+  bodyLocation         String?
+  // Pain (M10.1, CND-GEN-003): her own 0 to 10 (never interpreted) and where, from the `pain-location` vocabulary.
+  painScore            Int?
+  painLocations        String[]
+  painLocationsVersion Int?
+
+  startedAt             DateTime?
+  endedAt               DateTime?
+  // Partial dates (M2.8 stage C, ADR-046): the instants above hold DATETIME values only; a start is always stated (possibly as UNKNOWN).
+  startedOn             DateTime?       @db.Date
+  startedPrecision      DatePrecision?
+  startedTimeZone       String?
+  startedTimeZoneSource TimeZoneSource?
+  endedOn               DateTime?       @db.Date
+  endedPrecision        DatePrecision?
+  endedTimeZone         String?
+  endedTimeZoneSource   TimeZoneSource?
+
+  associatedFactors Json?
+  impact            String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  // Set aside as a duplicate (M2.4): the record that counts instead. Null for a counted record. The partial index
+  // "SymptomEntry_set_aside_idx" is created by the migration.
+  duplicateOfId String?
+  duplicateOf   SymptomEntry?  @relation("SymptomEntryDuplicate", fields: [duplicateOfId], references: [id], onDelete: SetNull)
+  duplicates    SymptomEntry[] @relation("SymptomEntryDuplicate")
+
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  migraineEpisode MigraineEpisode?
+  skinHairDetail  SkinHairDetail?
+  painDetail      PainDetail?
+
+  @@unique([id, userId])
+  @@index([userId, startedAt])
+  @@index([userId, name])
+  @@index([conditionId, startedAt])
+  @@index([userId, endedAt])
+}
+
+// ============================================================
+// MENSTRUAL CYCLE TRACKING
+// ============================================================
+
+model CycleRecord {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  periodStart DateTime  @db.Date
+  periodEnd   DateTime? @db.Date
+
+  bleedingIntensity BleedingIntensity?
+  cycleNotes        String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  predictions              CyclePrediction[]
+  reproductiveObservations ReproductiveObservation[]
+
+  // Set aside as a duplicate (M2.4): the record that counts instead. Null for a counted record. The partial index
+  // "CycleRecord_set_aside_idx" is created by the migration.
+  duplicateOfId String?
+  duplicateOf   CycleRecord?  @relation("CycleRecordDuplicate", fields: [duplicateOfId], references: [id], onDelete: SetNull)
+  duplicates    CycleRecord[] @relation("CycleRecordDuplicate")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([id, userId])
+  @@index([userId, periodStart])
+  @@index([userId, periodEnd])
+}
+
+model CyclePrediction {
+  id String @id @default(cuid())
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  cycleRecordId String?
+  cycleRecord   CycleRecord? @relation(fields: [cycleRecordId], references: [id], onDelete: SetNull)
+
+  type          CyclePredictionType
+  predictedDate DateTime            @db.Date
+
+  confidence       Decimal? @db.Decimal(5, 4)
+  algorithmVersion String?
+  metadata         Json?
+
+  generatedAt DateTime @default(now())
+
+  /// M7.2: the finding this prediction is a projection of (null for rows written before the findings store).
+  findingId String?
+  finding   Finding? @relation(fields: [findingId], references: [id], onDelete: Cascade)
+
+  @@index([userId, type, generatedAt])
+  @@index([cycleRecordId])
+  @@index([findingId])
+  @@index([userId, predictedDate])
+}
+
+// ============================================================
+// MEDICATIONS AND MEASUREMENTS
+// ============================================================
+
+model Medication {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  conditionId String?
+  condition   MedicalCondition? @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+
+  name             String
+  brandName        String?
+  activeIngredient String?
+  formulation      String?
+  strength         String?
+
+  // Legacy text, derived and read-only since M2.3 (D7): `dosage`, `dosageUnit` and `route` are written by the server from
+  // the structured fields below; `frequency` is legacy text only (frequency is the schedule's). Rows from before M2.3 keep
+  // their text; those whose text could not be read exactly are doseMapping UNMAPPED.
+  dosage       String?
+  dosageUnit   String?
+  frequency    String?
+  route        String?
+  instructions String?
+
+  // The one authoritative structured dose (M2.3): an exact decimal and a registry unit (UCUM code).
+  doseAmount   Decimal?     @db.Decimal(14, 6)
+  doseUnitCode String?      @db.VarChar(32)
+  doseMapping  DoseMapping?
+  // Controlled lists (vocabularies route and dosage-form), with the vocabulary version each was recorded under.
+  routeCode    String?      @db.VarChar(64)
+  routeVersion Int?
+  formCode     String?      @db.VarChar(64)
+  formVersion  Int?
+  // Reason for use (MED-006), beside the owner-verified conditionId.
+  reasonText   String?      @db.VarChar(500)
+
+  prescribedBy String?
+  prescribedAt DateTime?
+
+  prescriptionDocumentId String?
+  prescriptionDocument   MedicalDocument? @relation("MedicationPrescriptionDocument", fields: [prescriptionDocumentId], references: [id], onDelete: SetNull)
+
+  startedAt                DateTime?
+  endedAt                  DateTime?
+  // Partial dates (M2.8 stage B, ADR-046): the instant column above holds DATETIME values only.
+  prescribedOn             DateTime?        @db.Date
+  prescribedPrecision      DatePrecision?
+  prescribedTimeZone       String?
+  prescribedTimeZoneSource TimeZoneSource?
+  startedOn                DateTime?        @db.Date
+  startedPrecision         DatePrecision?
+  startedTimeZone          String?
+  startedTimeZoneSource    TimeZoneSource?
+  endedOn                  DateTime?        @db.Date
+  endedPrecision           DatePrecision?
+  endedTimeZone            String?
+  endedTimeZoneSource      TimeZoneSource?
+  status                   MedicationStatus @default(ACTIVE)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  schedules MedicationSchedule[]
+  doseLogs  MedicationDoseLog[]
+  reactions MedicationReaction[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // M1.5 links (composite owner FK; ON DELETE SET NULL ("medicationId") in SQL, TD-50)
+  contraceptionPeriods ContraceptionPeriod[]
+  allergies            Allergy[]
+  reminderSetting      MedicationReminderSetting?
+  reminders            MedicationReminder[]
+
+  @@unique([id, userId])
+  @@index([userId, status])
+  @@index([conditionId])
+  @@index([prescriptionDocumentId])
+  @@index([userId, prescribedAt])
+  @@index([userId, startedAt])
+  @@index([userId, endedAt])
+}
+
+model MedicationSchedule {
+  id String @id @default(cuid())
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  medicationId String
+  medication   Medication @relation(fields: [medicationId], references: [id], onDelete: Cascade)
+
+  frequencyType MedicationFrequencyType
+
+  // Local wall-clock times formatted as HH:mm.
+  timesOfDay String[] @default([])
+
+  // ISO weekdays: Monday = 1, Sunday = 7.
+  daysOfWeek Int[] @default([])
+
+  // Required only for EVERY_N_DAYS.
+  intervalDays Int?
+
+  startsAt DateTime
+  endsAt   DateTime?
+
+  timezone     String  @default("Asia/Kolkata")
+  instructions String?
+  isActive     Boolean @default(true)
+
+  doseLogs MedicationDoseLog[]
+
+  createdAt DateTime             @default(now())
+  updatedAt DateTime             @updatedAt
+  reminders MedicationReminder[]
+
+  @@index([userId, isActive, startsAt])
+  @@index([medicationId, isActive])
+  @@index([userId, startsAt])
+  @@index([userId, endsAt])
+}
+
+model MedicationDoseLog {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  medicationId String
+  medication   Medication @relation(fields: [medicationId], references: [id], onDelete: Cascade)
+
+  scheduleId String?
+  schedule   MedicationSchedule? @relation(fields: [scheduleId], references: [id], onDelete: SetNull)
+
+  status MedicationDoseStatus
+
+  scheduledFor DateTime?
+  takenAt      DateTime?
+
+  notes String?
+
+  // The dose she reports having taken (MED-020): an exact decimal and a registry unit; only for a TAKEN dose.
+  reportedDoseAmount   Decimal? @db.Decimal(14, 6)
+  reportedDoseUnitCode String?  @db.VarChar(32)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  recordedAt       DateTime                 @default(now())
+  migraineMedicine MigraineEpisodeMedicine?
+  painMedicine     PainDetailMedicine?
+
+  @@unique([scheduleId, scheduledFor])
+  @@unique([id, userId])
+  @@index([userId, recordedAt])
+  @@index([medicationId, scheduledFor])
+  @@index([status, recordedAt])
+  @@index([userId, takenAt])
+  @@index([userId, scheduledFor])
+}
+
+model MedicationReaction {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  medicationId String
+  medication   Medication @relation(fields: [medicationId], references: [id], onDelete: Cascade)
+
+  symptomEntryId String?
+  symptomEntry   SymptomEntry? @relation(fields: [symptomEntryId], references: [id], onDelete: SetNull)
+
+  name        String
+  description String?
+  severity    SymptomSeverity?
+
+  startedAt             DateTime?
+  endedAt               DateTime?
+  // Partial dates (M2.8 stage C, ADR-046): the instants above hold DATETIME values only; a start is always stated (possibly as UNKNOWN).
+  startedOn             DateTime?       @db.Date
+  startedPrecision      DatePrecision?
+  startedTimeZone       String?
+  startedTimeZoneSource TimeZoneSource?
+  endedOn               DateTime?       @db.Date
+  endedPrecision        DatePrecision?
+  endedTimeZone         String?
+  endedTimeZoneSource   TimeZoneSource?
+  reportedAt            DateTime        @default(now())
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, startedAt])
+  @@index([medicationId, startedAt])
+  @@index([symptomEntryId])
+  @@index([userId, endedAt])
+}
+
+model Measurement {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  type                   MeasurementType
+  value                  Decimal         @db.Decimal(12, 4)
+  unit                   String
+  // The registry reading of `unit` (M2.3, ADR-064): the UCUM code and how it was reached. The unit text above is
+  // never overwritten; an unknown unit keeps its text with unitCode NULL and mapping UNMAPPED.
+  unitCode               String?         @db.VarChar(32)
+  unitMapping            UnitMapping?
+  measuredAt             DateTime?
+  // Partial dates (M2.8 stage D, ADR-046): the instant above holds DATETIME values only; a time is always stated (possibly as
+  // UNKNOWN). List order uses an expression index on COALESCE(measuredAt, measuredOn, createdAt), created by the migration.
+  measuredOn             DateTime?       @db.Date
+  measuredPrecision      DatePrecision?
+  measuredTimeZone       String?
+  measuredTimeZoneSource TimeZoneSource?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  metadata Json?
+
+  // Blood-pressure pairing (ADR-044): one systolic + one diastolic row share a pairingId.
+  pairingId             String?
+  // Legacy systolic/diastolic row that could not be paired unambiguously.
+  pairingReviewRequired Boolean @default(false)
+
+  // Set aside as a duplicate (M2.4): the record that counts instead. Null for a counted record. The partial index
+  // "Measurement_set_aside_idx" is created by the migration.
+  duplicateOfId String?
+  duplicateOf   Measurement?  @relation("MeasurementDuplicate", fields: [duplicateOfId], references: [id], onDelete: SetNull)
+  duplicates    Measurement[] @relation("MeasurementDuplicate")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([pairingId, type])
+  @@index([userId, type, measuredAt])
+  @@index([userId, measuredAt])
+}
+
+// ============================================================
+// MEDICAL DOCUMENTS AND LABORATORY RESULTS
+// ============================================================
+
+model MedicalDocument {
+  id String @id @default(cuid())
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source                RecordSource
+  verification          VerificationStatus
+  inputChannel          InputChannel
+  prescribedMedications Medication[]       @relation("MedicationPrescriptionDocument")
+  userId                String
+  user                  User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  type   DocumentType
+  status DocumentStatus @default(UPLOADED)
+
+  originalFilename String
+  mimeType         String
+  fileSize         BigInt
+
+  // Private object-storage reference, never a public URL.
+  storageKey String  @unique
+  checksum   String?
+
+  documentDate           DateTime?
+  // Partial dates (M2.8 stage B, ADR-046): the instant column above holds DATETIME values only.
+  documentOn             DateTime?       @db.Date
+  documentPrecision      DatePrecision?
+  documentTimeZone       String?
+  documentTimeZoneSource TimeZoneSource?
+  uploadedAt             DateTime        @default(now())
+
+  // The one interaction of hers this document belongs to (M2.5); same-owner by the composite key.
+  healthEventId String?
+  healthEvent   HealthEvent? @relation(fields: [healthEventId, userId], references: [id, userId], onDelete: SetNull)
+
+  extractions       DocumentExtraction[]
+  laboratoryResults LaboratoryResult[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // A suggested kind from processing she asked for (M5.2, DOC-005): all three set or none. It changes nothing
+  // until she accepts it.
+  suggestedType  DocumentType?
+  suggestedLevel String?
+  suggestedRules String?
+
+  tagLinks DocumentTagLink[]
+
+  // Her tags point at her own document (M5.2).
+  events            DocumentEvent[]
+  labFollowUp       LabFollowUpReminder?
+  conditionMentions DocumentConditionMention[]
+  sourcedConditions MedicalCondition[]
+  fertilityLinks    FertilityDocument[]
+
+  @@unique([id, userId])
+  @@index([userId, uploadedAt])
+  @@index([userId, type])
+  @@index([status])
+  @@index([userId, documentDate])
+  @@index([healthEventId])
+  // Her own identical uploads (M5.2, DD-025).
+  @@index([userId, checksum])
+}
+
+model DocumentExtraction {
+  id           String                    @id @default(cuid())
+  outboxEvent  DocumentProcessingOutbox?
+  documentId   String
+  document     MedicalDocument           @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  observations DocumentObservation[]
+  status       ExtractionStatus          @default(PENDING)
+
+  extractedTextReference String?
+  extractedData          Json?
+  confidence             Decimal? @db.Decimal(5, 4)
+
+  processingVersion String?
+  failureReason     String?
+
+  reviewedAt DateTime?
+  reviewedBy String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([documentId, status])
+}
+
+model DocumentObservation {
+  id String @id @default(cuid())
+
+  extractionId String
+  extraction   DocumentExtraction @relation(fields: [extractionId], references: [id], onDelete: Cascade)
+  // Stable position in the original extraction response.
+  position     Int
+
+  // Immutable original extraction evidence.
+  originalTestName       String  @db.VarChar(255)
+  originalValue          String  @db.VarChar(255)
+  originalUnit           String? @db.VarChar(100)
+  originalReferenceRange String? @db.VarChar(255)
+  originalReportedFlag   String? @db.VarChar(32)
+  originalEvidence       String  @db.Text
+  sourcePage             Int
+
+  // Review state.
+  reviewStatus DocumentObservationStatus @default(PENDING_REVIEW)
+
+  // Accepted values after confirmation or correction.
+  // Original evidence above is never overwritten.
+  reviewedTestName       String? @db.VarChar(255)
+  reviewedValue          String? @db.VarChar(255)
+  reviewedUnit           String? @db.VarChar(100)
+  reviewedReferenceRange String? @db.VarChar(255)
+  reviewedReportedFlag   String? @db.VarChar(32)
+
+  reviewedById String?
+  reviewedBy   User?     @relation("ObservationLatestReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  reviewedAt   DateTime?
+
+  reviews          DocumentObservationReview[]
+  laboratoryResult LaboratoryResult?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([extractionId, position])
+  @@index([extractionId, reviewStatus])
+  @@index([reviewedById, reviewedAt])
+}
+
+model DocumentObservationReview {
+  id String @id @default(cuid())
+
+  observationId String
+  observation   DocumentObservation @relation(fields: [observationId], references: [id], onDelete: Cascade)
+
+  actorId String?
+  actor   User?   @relation("ObservationReviewActor", fields: [actorId], references: [id], onDelete: SetNull)
+
+  reviewerRole DocumentObservationReviewerRole
+  action       DocumentObservationReviewAction
+
+  // Snapshot of the accepted values for this review action.
+  reviewedTestName       String? @db.VarChar(255)
+  reviewedValue          String? @db.VarChar(255)
+  reviewedUnit           String? @db.VarChar(100)
+  reviewedReferenceRange String? @db.VarChar(255)
+  reviewedReportedFlag   String? @db.VarChar(32)
+
+  reviewNote String? @db.Text
+
+  createdAt DateTime @default(now())
+
+  @@index([observationId, createdAt])
+  @@index([actorId, createdAt])
+}
+
+model DocumentProcessingOutbox {
+  id String @id @default(cuid())
+
+  extractionId String             @unique
+  extraction   DocumentExtraction @relation(fields: [extractionId], references: [id], onDelete: Cascade)
+
+  status DocumentOutboxStatus @default(PENDING)
+
+  // Request ID of the HTTP request that created the event, propagated to
+  // the BullMQ job and the intelligence call for log correlation.
+  // Identifier only; never health data.
+  correlationId String? @db.VarChar(128)
+
+  attempts    Int      @default(0)
+  availableAt DateTime @default(now())
+
+  lockedAt  DateTime?
+  lockToken String?
+
+  publishedAt DateTime?
+  lastError   String?   @db.VarChar(1000)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status, availableAt, createdAt])
+  @@index([status, lockedAt])
+}
+
+model LaboratoryResult {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  conditionId String?
+  condition   MedicalCondition? @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+
+  sourceDocumentId    String?
+  sourceDocument      MedicalDocument? @relation(fields: [sourceDocumentId], references: [id], onDelete: SetNull)
+  sourceObservationId String?          @unique
+
+  sourceObservation DocumentObservation? @relation(fields: [sourceObservationId], references: [id], onDelete: SetNull)
+  testName          String
+  /// The laboratory vocabulary's reading of `testName` (M5.5, ADR-080); the printed name is never changed.
+  testCode          String?
+  testVocabulary    String?              @db.VarChar(64)
+  testDisplay       String?              @db.VarChar(200)
+  testVersion       Int?
+  testLoinc         String?              @db.VarChar(16)
+  testMapping       LabTestMapping       @default(LEGACY_UNCHECKED)
+  testMappingReason String?              @db.VarChar(40)
+  value             Decimal?             @db.Decimal(14, 5)
+  textValue         String?
+  unit              String?
+  // The registry reading of `unit` (M2.3, ADR-064); both NULL when no unit was reported.
+  unitCode          String?              @db.VarChar(32)
+  unitMapping       UnitMapping?
+  referenceRange    String?
+
+  collectedAt             DateTime?
+  reportedAt              DateTime?
+  // Partial dates (M2.8 stage B, ADR-046): the instant column above holds DATETIME values only.
+  collectedOn             DateTime?       @db.Date
+  collectedPrecision      DatePrecision?
+  collectedTimeZone       String?
+  collectedTimeZoneSource TimeZoneSource?
+  reportedOn              DateTime?       @db.Date
+  reportedPrecision       DatePrecision?
+  reportedTimeZone        String?
+  reportedTimeZoneSource  TimeZoneSource?
+
+  laboratoryName String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  metadata Json?
+
+  // Set aside as a duplicate (M2.4): the record that counts instead. Null for a counted record. The partial index
+  // "LaboratoryResult_set_aside_idx" is created by the migration.
+  duplicateOfId String?
+  duplicateOf   LaboratoryResult?  @relation("LaboratoryResultDuplicate", fields: [duplicateOfId], references: [id], onDelete: SetNull)
+  duplicates    LaboratoryResult[] @relation("LaboratoryResultDuplicate")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, testName, collectedAt])
+  @@index([userId, testCode])
+  @@index([conditionId])
+  @@index([sourceDocumentId])
+  @@index([userId, collectedAt])
+  @@index([userId, reportedAt])
+}
+
+// ============================================================
+// SECURITY AND AUDIT
+// ============================================================
+
+model AuditEvent {
+  id String @id @default(cuid())
+
+  actorId String?
+  actor   User?   @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  // Staff member who acted (M1.4, ADR-039). Staff accounts are disabled,
+  // never deleted, so the link is RESTRICT.
+  staffActorId String?
+  staffActor   StaffAccount? @relation("AuditStaffActor", fields: [staffActorId], references: [id], onDelete: Restrict)
+
+  /// Whose data was touched (ADR-070). No foreign key; null for platform events and rows older than M2.7.
+  subjectId String?
+
+  action       AuditAction
+  resourceType String
+  resourceId   String?
+
+  // Never store passwords, tokens or raw health data here.
+  metadata Json?
+
+  ipAddress String?
+  userAgent String?
+
+  occurredAt DateTime @default(now())
+
+  @@index([actorId, occurredAt])
+  @@index([staffActorId, occurredAt])
+  @@index([resourceType, resourceId])
+  @@index([occurredAt])
+  @@index([subjectId, occurredAt])
+}
+
+/// M3.1 (GOV-021, plan §3): a governed evidence source. Holds no patient data.
+/// Assessment fields are required together by CHECK once any rating is set.
+model EvidenceSource {
+  id                String                   @id @default(cuid())
+  type              EvidenceSourceType
+  title             String                   @db.VarChar(300)
+  publisher         String                   @db.VarChar(200)
+  edition           String?                  @db.VarChar(100)
+  /// URL, DOI or other citable identifier.
+  reference         String?                  @db.VarChar(500)
+  publicationYear   Int
+  publishedOn       DateTime?                @db.Date
+  // Assessment (GOV-021): reliability, relevance, date and applicability.
+  reliability       EvidenceRating           @default(NOT_ASSESSED)
+  relevance         EvidenceRating           @default(NOT_ASSESSED)
+  applicability     String?                  @db.VarChar(2000)
+  assessedById      String?
+  assessedBy        StaffAccount?            @relation("EvidenceSourceAssessor", fields: [assessedById], references: [id], onDelete: Restrict)
+  assessedAt        DateTime?
+  nextAssessmentDue DateTime?                @db.Date
+  status            EvidenceSourceStatus     @default(ACTIVE)
+  retiredAt         DateTime?
+  retiredReason     String?                  @db.VarChar(500)
+  retiredById       String?
+  retiredBy         StaffAccount?            @relation("EvidenceSourceRetirer", fields: [retiredById], references: [id], onDelete: Restrict)
+  createdById       String
+  createdBy         StaffAccount             @relation("EvidenceSourceCreator", fields: [createdById], references: [id], onDelete: Restrict)
+  createdAt         DateTime                 @default(now())
+  updatedAt         DateTime                 @updatedAt
+  citedBy           ContentVersionEvidence[]
+  ruleCitations     RuleVersionEvidence[]
+  revisions         EvidenceSourceRevision[]
+
+  @@index([status, type])
+}
+
+/// M3.1 (GOV-020, GOV-022): the stable identity of a piece of governed content.
+model ContentItem {
+  id           String           @id @default(cuid())
+  key          String           @unique @db.VarChar(96)
+  contentClass ContentClass
+  language     String           @default("en") @db.VarChar(8)
+  /// Governed key (code registry), format-checked in the database.
+  healthDomain String           @db.VarChar(48)
+  specialty    String           @db.VarChar(96)
+  createdById  String
+  createdBy    StaffAccount     @relation("ContentItemCreator", fields: [createdById], references: [id], onDelete: Restrict)
+  createdAt    DateTime         @default(now())
+  versions     ContentVersion[]
+}
+
+/// M3.1 (GOV-022): one immutable, hashed version and its review metadata.
+/// The review applies to exactly this text (`bodySha256`).
+model ContentVersion {
+  id              String                   @id @default(cuid())
+  contentItemId   String
+  contentItem     ContentItem              @relation(fields: [contentItemId], references: [id], onDelete: Restrict)
+  number          Int
+  title           String                   @db.VarChar(200)
+  body            String
+  bodySha256      String                   @db.Char(64)
+  status          ContentVersionStatus     @default(DRAFT)
+  authorId        String
+  author          StaffAccount             @relation("ContentVersionAuthor", fields: [authorId], references: [id], onDelete: Restrict)
+  reviewerId      String?
+  reviewer        StaffAccount?            @relation("ContentVersionReviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
+  approvedAt      DateTime?
+  publishedAt     DateTime?
+  lastReviewedOn  DateTime?                @db.Date
+  nextReviewDueOn DateTime?                @db.Date
+  retiredAt       DateTime?
+  createdAt       DateTime                 @default(now())
+  updatedAt       DateTime                 @updatedAt
+  evidence        ContentVersionEvidence[]
+  /// Counted by the database each time the version is sent for review (M3.2).
+  reviewRound     Int                      @default(0)
+  reviews         ContentReview[]
+  rules           ContentVersionRule[]
+  publishedById   String?
+  publishedBy     StaffAccount?            @relation("ContentPublisher", fields: [publishedById], references: [id], onDelete: Restrict)
+  retiredById     String?
+  retiredBy       StaffAccount?            @relation("ContentRetirer", fields: [retiredById], references: [id], onDelete: Restrict)
+  retiredReason   String?                  @db.VarChar(500)
+
+  @@unique([contentItemId, number])
+  @@index([status])
+}
+
+/// M3.1: the registry entries a version cites (GOV-021 "content cites registry entries").
+model ContentVersionEvidence {
+  contentVersionId String
+  contentVersion   ContentVersion @relation(fields: [contentVersionId], references: [id], onDelete: Cascade)
+  evidenceSourceId String
+  evidenceSource   EvidenceSource @relation(fields: [evidenceSourceId], references: [id], onDelete: Restrict)
+  createdAt        DateTime       @default(now())
+
+  @@id([contentVersionId, evidenceSourceId])
+}
+
+/// M3.2 (GOV-011, D3): one append-only record of a review decision or comment. The database writes the round, the hash,
+/// the time and the snapshot of the cited sources.
+model ContentReview {
+  id               String                @id @default(cuid())
+  contentVersionId String
+  contentVersion   ContentVersion        @relation(fields: [contentVersionId], references: [id], onDelete: Cascade)
+  reviewRound      Int                   @default(0)
+  reviewerId       String
+  reviewer         StaffAccount          @relation("ContentReviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
+  decision         ContentReviewDecision
+  bodySha256       String                @default("") @db.Char(64)
+  comment          String?               @db.VarChar(2000)
+  checklistVersion String                @db.VarChar(32)
+  sources          Json                  @default("[]")
+  createdAt        DateTime              @default(now())
+
+  @@index([contentVersionId, createdAt])
+}
+
+/// M3.2 (GOV-035): the approved rule versions a content version relies on.
+model ContentVersionRule {
+  contentVersionId String
+  contentVersion   ContentVersion @relation(fields: [contentVersionId], references: [id], onDelete: Cascade)
+  ruleVersionId    String
+  ruleVersion      RuleVersion    @relation(fields: [ruleVersionId], references: [id], onDelete: Restrict)
+  createdAt        DateTime       @default(now())
+
+  @@id([contentVersionId, ruleVersionId])
+}
+
+/// M3.2 (R-35, D9): what a source said before each change, written by a database trigger.
+model EvidenceSourceRevision {
+  id               String         @id @default(dbgenerated("(gen_random_uuid())::text"))
+  evidenceSourceId String
+  evidenceSource   EvidenceSource @relation(fields: [evidenceSourceId], references: [id], onDelete: Cascade)
+  previous         Json
+  changedAt        DateTime       @default(now())
+
+  @@index([evidenceSourceId, changedAt])
+}
+
+enum ContentReviewDecision {
+  APPROVED
+  CHANGES_REQUESTED
+  COMMENT
+}
+
+/// M3.2 (GOV-042, D13): one recorded periodic review of clinical knowledge. Append-only.
+model GovernanceReview {
+  id           String       @id @default(cuid())
+  reviewedOn   DateTime     @db.Date
+  nextDueOn    DateTime     @db.Date
+  summary      String       @db.VarChar(4000)
+  recordedById String
+  recordedBy   StaffAccount @relation("GovernanceReviewRecorder", fields: [recordedById], references: [id], onDelete: Restrict)
+  createdAt    DateTime     @default(now())
+
+  @@index([reviewedOn])
+}
+
+/// M3.2 (GOV-041, D12): that the weekly reminder of an ISO week was taken up. Counts only.
+model GovernanceDigest {
+  week       String   @id @db.VarChar(8)
+  recipients Int      @default(0)
+  counts     Json
+  createdAt  DateTime @default(now())
+}
+
+enum ContentClass {
+  GENERAL_EDUCATION
+  VALIDATED_CALCULATION
+  ANALYTICAL_OBSERVATION
+  CLINICAL_CONCLUSION
+}
+
+enum EvidenceSourceType {
+  CLINICAL_GUIDELINE
+  GOVERNMENT_AUTHORITY
+  MEDICAL_ORGANISATION
+  PEER_REVIEWED_LITERATURE
+  OFFICIAL_MEDICINE_SAFETY
+  PROFESSIONAL_CONTRIBUTION
+}
+
+enum EvidenceSourceStatus {
+  ACTIVE
+  RETIRED
+}
+
+/// Placeholder scale for the clinical reviewers to refine (M3.1 plan D3, DD-047).
+enum EvidenceRating {
+  HIGH
+  MODERATE
+  LOW
+  NOT_ASSESSED
+}
+
+enum ContentVersionStatus {
+  DRAFT
+  IN_REVIEW
+  APPROVED
+  PUBLISHED
+  RETIRED
+}
+
+/// M3.3 (GOV-030, CXI-040): the stable identity of a governed rule or relationship.
+/// Holds no patient data and no clinical content of its own.
+model RuleDefinition {
+  id          String        @id @default(cuid())
+  key         String        @unique @db.VarChar(96)
+  kind        RuleKind
+  createdById String
+  createdBy   StaffAccount  @relation("RuleDefinitionCreator", fields: [createdById], references: [id], onDelete: Restrict)
+  createdAt   DateTime      @default(now())
+  versions    RuleVersion[]
+}
+
+/// M3.3 (GOV-030, CXI-041, CXI-045): one hashed version of a rule or relationship.
+/// Every relationship field is a required column. The hash is computed by the
+/// database from the whole definition and never supplied by a client.
+model RuleVersion {
+  id                String                @id @default(cuid())
+  ruleDefinitionId  String
+  ruleDefinition    RuleDefinition        @relation(fields: [ruleDefinitionId], references: [id], onDelete: Restrict)
+  number            Int
+  status            RuleVersionStatus     @default(DRAFT)
+  healthDomains     String[]
+  analyticalPurpose String                @db.VarChar(1000)
+  requiredInputs    String[]
+  method            String                @db.Text
+  rationale         String                @db.Text
+  limitations       String                @db.Text
+  /// Kind-specific values. Opaque and size-limited until M3.4 defines per-kind schemas (plan D3).
+  parameters        Json                  @default("{}") @db.JsonB
+  definitionSha256  String                @default(dbgenerated("repeat('0'::text, 64)")) @db.Char(64)
+  authorId          String
+  author            StaffAccount          @relation("RuleVersionAuthor", fields: [authorId], references: [id], onDelete: Restrict)
+  reviewerId        String?
+  reviewer          StaffAccount?         @relation("RuleVersionReviewer", fields: [reviewerId], references: [id], onDelete: Restrict)
+  approvedAt        DateTime?
+  effectiveFrom     DateTime?
+  lastReviewedOn    DateTime?             @db.Date
+  nextReviewDueOn   DateTime?             @db.Date
+  retiredAt         DateTime?
+  retiredReason     String?               @db.VarChar(500)
+  createdAt         DateTime              @default(now())
+  updatedAt         DateTime              @updatedAt
+  evidence          RuleVersionEvidence[]
+  usages            RuleUsage[]
+  citedByContent    ContentVersionRule[]
+  findingPins       FindingRulePin[]
+
+  @@unique([ruleDefinitionId, number])
+  @@index([status])
+}
+
+/// M3.3: the evidence sources (M3.1 registry) a rule version cites.
+model RuleVersionEvidence {
+  ruleVersionId    String
+  ruleVersion      RuleVersion    @relation(fields: [ruleVersionId], references: [id], onDelete: Cascade)
+  evidenceSourceId String
+  evidenceSource   EvidenceSource @relation(fields: [evidenceSourceId], references: [id], onDelete: Restrict)
+  createdAt        DateTime       @default(now())
+
+  @@id([ruleVersionId, evidenceSourceId])
+}
+
+/// M3.3 (GOV-031, GOV-034): append-only index of which consumer is pinned to which rule version.
+model RuleUsage {
+  id            String                @id @default(cuid())
+  ruleVersionId String
+  ruleVersion   RuleVersion           @relation(fields: [ruleVersionId], references: [id], onDelete: Restrict)
+  consumerType  RuleUsageConsumerType
+  consumerRef   String                @db.VarChar(200)
+  createdAt     DateTime              @default(now())
+
+  @@unique([ruleVersionId, consumerType, consumerRef])
+}
+
+enum RuleKind {
+  THRESHOLD
+  CALCULATION_METHOD
+  RELATIONSHIP
+  SAFETY_RULE
+}
+
+enum RuleVersionStatus {
+  DRAFT
+  IN_REVIEW
+  APPROVED
+  RETIRED
+}
+
+enum RuleUsageConsumerType {
+  MODULE_DECLARATION
+  CONTENT_VERSION
+  FINDING
+}
+
+/// M1.6 (plan §5): her onboarding progress. Holds her choices only, never a
+/// health fact. Owner-only personal context (record registry OWNER_CONTEXT).
+model OnboardingState {
+  id               String           @id @default(cuid())
+  userId           String           @unique
+  user             User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  status           OnboardingStatus @default(NOT_STARTED)
+  catalogueVersion String           @db.VarChar(16)
+  promptsStopped   Boolean          @default(false)
+  startedAt        DateTime?
+  completedAt      DateTime?
+  /// Lost-update protection for journey changes (expected version).
+  version          Int              @default(1)
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+}
+
+/// M1.6 (D1): a journey she chose, INTERESTED or ENABLED. One active row per
+/// journey (partial unique index in the migration); withdrawal keeps history.
+model JourneySelection {
+  id               String                @id @default(cuid())
+  userId           String
+  user             User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  journeyKey       String                @db.VarChar(48)
+  state            JourneySelectionState
+  catalogueVersion String                @db.VarChar(16)
+  selectedAt       DateTime              @default(now())
+  withdrawnAt      DateTime?
+
+  @@index([userId, withdrawnAt])
+}
+
+/// M1.6 (D5): her own explicit module choice. Only her choices are stored: a
+/// module without a row is ENABLED if an ENABLED journey enables it, else it
+/// follows the cold-start default (derived, never copied). Experience-only:
+/// never deletes or hides records, changes consent or sharing.
+model ModuleSelection {
+  id        String               @id @default(cuid())
+  userId    String
+  user      User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  moduleKey String               @db.VarChar(48)
+  state     ModuleSelectionState
+  changedAt DateTime             @default(now())
+
+  @@unique([userId, moduleKey])
+}
+
+/// M1.6 (D9): a skipped intake step or her control over its prompt.
+model OnboardingStepControl {
+  id        String                    @id @default(cuid())
+  userId    String
+  user      User                      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  stepKey   String                    @db.VarChar(96)
+  control   OnboardingStepControlKind
+  /// Postponed prompts are hidden until this time.
+  until     DateTime?
+  createdAt DateTime                  @default(now())
+  updatedAt DateTime                  @updatedAt
+
+  @@unique([userId, stepKey, control])
+}
+
+enum OnboardingStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  SKIPPED
+}
+
+enum JourneySelectionState {
+  INTERESTED
+  ENABLED
+}
+
+enum ModuleSelectionState {
+  ENABLED
+  DISABLED
+}
+
+enum OnboardingStepControlKind {
+  SKIPPED
+  PROMPT_DISMISSED
+  PROMPT_POSTPONED
+}
+
+/// M2.6 (OPS-002, ADR-054): a claimed Idempotency-Key for one patient create.
+/// Holds hashes and the created resource's ID only, never a health payload.
+/// Written in the create's own transaction; expires after 24 hours.
+model IdempotencyRecord {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  routeTemplate  String   @db.VarChar(160)
+  keyHash        String   @db.Char(64)
+  requestHash    String   @db.Char(64)
+  resourceType   String   @db.VarChar(64)
+  resourceId     String   @db.VarChar(64)
+  createdAt      DateTime @default(now())
+  expiresAt      DateTime
+  /// M2.9: an offline replay, remembered for the offline window; the operation and the revision it produced.
+  offline        Boolean  @default(false)
+  operation      String   @default("CREATE") @db.VarChar(8)
+  resultRevision Int?
+
+  @@unique([userId, routeTemplate, keyHash])
+  @@index([expiresAt])
+}
+
+model AuthSession {
+  id         String    @id @default(cuid())
+  familyId   String
+  userAgent  String?
+  ipAddress  String?
+  lastUsedAt DateTime?
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  refreshTokenHash    String    @unique
+  expiresAt           DateTime
+  revokedAt           DateTime?
+  rotatedAt           DateTime?
+  replacedBySessionId String?
+  // Last successful second-factor verification in this session family
+  // (MFA sign-in or step-up). Carried across refresh rotation.
+  mfaVerifiedAt       DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, expiresAt])
+  @@index([familyId])
+  @@index([expiresAt])
+  @@index([familyId, rotatedAt])
+}
+
+model EmailVerificationToken {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, expiresAt])
+}
+
+model PasswordResetToken {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  // Failed second-factor attempts against this token (MFA-enrolled accounts).
+  attempts  Int       @default(0)
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, expiresAt])
+}
+
+/// TOTP factor (RFC 6238). The shared secret is AES-256-GCM encrypted at
+/// rest; enabledAt is null until enrolment is confirmed with a valid code.
+model MfaTotpFactor {
+  id String @id @default(cuid())
+
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  secretCiphertext String
+  enabledAt        DateTime?
+  // Highest accepted time step: codes at or below it are replays.
+  lastUsedStep     Int?
+  // Consecutive wrong codes (TOTP or recovery) across every entry point;
+  // reaching the limit locks second-factor verification until lockedUntil.
+  failedAttempts   Int       @default(0)
+  lockedUntil      DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// Single-use recovery codes, stored as keyed HMAC-SHA-256 hashes.
+model MfaRecoveryCode {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  codeHash String    @unique
+  usedAt   DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, usedAt])
+}
+
+/// Pending second step of a password sign-in for an MFA-enrolled account.
+model MfaLoginChallenge {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  tokenHash  String    @unique
+  expiresAt  DateTime
+  attempts   Int       @default(0)
+  consumedAt DateTime?
+  userAgent  String?
+  ipAddress  String?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, consumedAt])
+  @@index([expiresAt])
+}
+
+model ReproductiveObservation {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  cycleRecordId String?
+  cycleRecord   CycleRecord? @relation(fields: [cycleRecordId, userId], references: [id, userId], onDelete: Restrict)
+
+  type ReproductiveObservationType
+
+  observedOn DateTime  @db.Date
+  observedAt DateTime?
+
+  valueCode         ReproductiveObservationValueCode?
+  numericValue      Decimal?                          @db.Decimal(8, 4)
+  temperatureUnit   ReproductiveTemperatureUnit?
+  // Which other fertility indicator a FERTILITY_INDICATOR observation records (vocabulary fertility-indicator, M2.3); NULL for every other type and for earlier rows.
+  indicatorCode     String?                           @db.VarChar(64)
+  indicatorVersion  Int?
+  measurementMethod ReproductiveMeasurementMethod?
+
+  details Json?
+  notes   String? @db.VarChar(2000)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, observedOn])
+  @@index([userId, type, observedOn])
+  @@index([cycleRecordId])
+}
+
+// ============================================================
+// STAFF IDENTITY, ROLES, BREAK-GLASS AND ACCESS REVIEW (M1.4)
+// ============================================================
+
+/// Roles from GOV-001. Permissions are mapped in code (staff-permissions.ts).
+enum StaffRole {
+  ADMIN
+  SECURITY
+  SUPPORT
+  CLINICAL_REVIEWER
+  MODERATOR
+  VERIFIER
+}
+
+enum StaffAccountStatus {
+  INVITED
+  ACTIVE
+  DISABLED
+}
+
+enum StaffAccessGrantKind {
+  ORDINARY
+  EMERGENCY
+}
+
+/// Expiry is derived from expiresAt; ACTIVE never authorises after it.
+enum StaffAccessGrantStatus {
+  PENDING_APPROVAL
+  ACTIVE
+  REJECTED
+  REVOKED
+}
+
+enum StaffAccessReviewOutcome {
+  APPROPRIATE
+  INAPPROPRIATE
+  NEEDS_FOLLOW_UP
+}
+
+/// A staff identity, separate from patient accounts (ADR-036).
+model StaffAccount {
+  id           String             @id @default(cuid())
+  email        String             @unique
+  displayName  String
+  // Set when the invitation is accepted; there is never a default credential.
+  passwordHash String?
+  status       StaffAccountStatus @default(INVITED)
+
+  // TOTP (RFC 6238), encrypted with MfaCryptoService under the "staff:" domain.
+  mfaSecretCiphertext String?
+  mfaEnabledAt        DateTime?
+  mfaLastUsedStep     Int?
+  mfaFailedAttempts   Int       @default(0)
+  mfaLockedUntil      DateTime?
+
+  lastLoginAt  DateTime?
+  invitedById  String?
+  invitedBy    StaffAccount?  @relation("StaffInvitedBy", fields: [invitedById], references: [id], onDelete: Restrict)
+  invited      StaffAccount[] @relation("StaffInvitedBy")
+  disabledAt   DateTime?
+  disabledById String?
+
+  roles                   StaffRoleAssignment[] @relation("StaffRoleHolder")
+  rolesGranted            StaffRoleAssignment[] @relation("StaffRoleGrantedBy")
+  rolesRevoked            StaffRoleAssignment[] @relation("StaffRoleRevokedBy")
+  invitations             StaffInvitation[]
+  sessions                StaffSession[]
+  grantsRequested         StaffAccessGrant[]    @relation("StaffAccessGrantRequester")
+  grantsApproved          StaffAccessGrant[]    @relation("StaffAccessGrantApprover")
+  grantsRevoked           StaffAccessGrant[]    @relation("StaffAccessGrantRevoker")
+  evidenceSourcesCreated  EvidenceSource[]      @relation("EvidenceSourceCreator")
+  evidenceSourcesAssessed EvidenceSource[]      @relation("EvidenceSourceAssessor")
+  evidenceSourcesRetired  EvidenceSource[]      @relation("EvidenceSourceRetirer")
+  contentItemsCreated     ContentItem[]         @relation("ContentItemCreator")
+  contentVersionsAuthored ContentVersion[]      @relation("ContentVersionAuthor")
+  contentVersionsReviewed ContentVersion[]      @relation("ContentVersionReviewer")
+  contentReviews          ContentReview[]       @relation("ContentReviewer")
+  ruleDefinitionsCreated  RuleDefinition[]      @relation("RuleDefinitionCreator")
+  ruleVersionsAuthored    RuleVersion[]         @relation("RuleVersionAuthor")
+  ruleVersionsReviewed    RuleVersion[]         @relation("RuleVersionReviewer")
+  grantsReviewed          StaffAccessGrant[]    @relation("StaffAccessGrantReviewer")
+  accessReviews           StaffAccessReview[]
+  auditEvents             AuditEvent[]          @relation("AuditStaffActor")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  legalHoldsPlaced         LegalHold[]        @relation("LegalHoldPlacedBy")
+  legalHoldsReleased       LegalHold[]        @relation("LegalHoldReleasedBy")
+  contentVersionsPublished ContentVersion[]   @relation("ContentPublisher")
+  contentVersionsRetired   ContentVersion[]   @relation("ContentRetirer")
+  governanceReviews        GovernanceReview[] @relation("GovernanceReviewRecorder")
+
+  @@index([status])
+}
+
+/// Single-use, hashed, 72-hour invitation; accepting it starts TOTP enrolment.
+model StaffInvitation {
+  id      String       @id @default(cuid())
+  staffId String
+  staff   StaffAccount @relation(fields: [staffId], references: [id], onDelete: Cascade)
+
+  tokenHash            String    @unique
+  expiresAt            DateTime
+  usedAt               DateTime?
+  // Second step: the TOTP enrolment token issued when the invitation is accepted.
+  enrolmentTokenHash   String?   @unique
+  enrolmentExpiresAt   DateTime?
+  enrolmentCompletedAt DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([staffId])
+}
+
+/// Staff session; access tokens are bound to it and it never outlives 30 minutes.
+model StaffSession {
+  id      String       @id @default(cuid())
+  staffId String
+  staff   StaffAccount @relation(fields: [staffId], references: [id], onDelete: Cascade)
+
+  expiresAt DateTime
+  revokedAt DateTime?
+  ipAddress String?
+  userAgent String?
+
+  createdAt DateTime @default(now())
+
+  @@index([staffId, expiresAt])
+}
+
+/// Role grants are never edited: revocation sets the revoke fields once (trigger).
+model StaffRoleAssignment {
+  id      String       @id @default(cuid())
+  staffId String
+  staff   StaffAccount @relation("StaffRoleHolder", fields: [staffId], references: [id], onDelete: Restrict)
+  role    StaffRole
+
+  grantedById String?
+  grantedBy   StaffAccount? @relation("StaffRoleGrantedBy", fields: [grantedById], references: [id], onDelete: Restrict)
+  grantedAt   DateTime      @default(now())
+  reason      String
+
+  revokedAt    DateTime?
+  revokedById  String?
+  revokedBy    StaffAccount? @relation("StaffRoleRevokedBy", fields: [revokedById], references: [id], onDelete: Restrict)
+  revokeReason String?
+
+  @@index([staffId, revokedAt])
+  @@index([role, revokedAt])
+}
+
+/// The only way staff can be authorised to read a patient's records (ADR-038).
+model StaffAccessGrant {
+  id     String                 @id @default(cuid())
+  kind   StaffAccessGrantKind
+  status StaffAccessGrantStatus
+
+  requestedById String
+  requestedBy   StaffAccount @relation("StaffAccessGrantRequester", fields: [requestedById], references: [id], onDelete: Restrict)
+  // SetNull (M2.7, D10): the evidence stays when the account is removed, without naming it.
+  subjectUserId String?
+  subjectUser   User?        @relation("StaffAccessGrantSubject", fields: [subjectUserId], references: [id], onDelete: SetNull)
+
+  scopes          String[]
+  justification   String
+  durationMinutes Int
+  requestedAt     DateTime @default(now())
+
+  approvedById String?
+  approvedBy   StaffAccount? @relation("StaffAccessGrantApprover", fields: [approvedById], references: [id], onDelete: Restrict)
+  approvedAt   DateTime?
+  rejectedAt   DateTime?
+  rejectReason String?
+
+  activatedAt DateTime?
+  expiresAt   DateTime?
+
+  revokedById  String?
+  revokedBy    StaffAccount? @relation("StaffAccessGrantRevoker", fields: [revokedById], references: [id], onDelete: Restrict)
+  revokedAt    DateTime?
+  revokeReason String?
+
+  // Successful accesses (denied attempts are counted from audit events,
+  // which are written on an independent connection).
+  accessCount    Int       @default(0)
+  lastAccessAt   DateTime?
+  suspicionFlags String[]  @default([])
+
+  reviewedById  String?
+  reviewedBy    StaffAccount?             @relation("StaffAccessGrantReviewer", fields: [reviewedById], references: [id], onDelete: Restrict)
+  reviewedAt    DateTime?
+  reviewOutcome StaffAccessReviewOutcome?
+  reviewNotes   String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([subjectUserId, status])
+  @@index([requestedById, requestedAt])
+  @@index([status, expiresAt])
+  @@index([reviewedAt])
+}
+
+/// Evidence of a periodic staff access review (SEC-042 mechanism; the
+/// reviews themselves are performed in operation, M6.3).
+model StaffAccessReview {
+  id         String       @id @default(cuid())
+  reviewerId String
+  reviewer   StaffAccount @relation(fields: [reviewerId], references: [id], onDelete: Restrict)
+
+  periodStart    DateTime
+  periodEnd      DateTime
+  snapshot       Json
+  snapshotSha256 String
+  findings       Json
+  notes          String?
+  completedAt    DateTime @default(now())
+
+  @@index([completedAt])
+}
+
+// ============================================================
+// RECORD REVISIONS (M2.2, ADR-043)
+// ============================================================
+
+enum RevisionActorKind {
+  PATIENT
+  CLINICIAN
+  STAFF
+  SYSTEM
+  IMPORT
+  AI
+}
+
+/// Controlled reason for a change. STATUS_CHANGE is chosen by the server
+/// when only status fields change; USER_EDIT is the truthful default.
+enum RevisionReason {
+  USER_EDIT
+  USER_CORRECTION
+  STATUS_CHANGE
+  /// A linked record was deleted and the database cleared the link (FK ON DELETE SET NULL).
+  LINKED_RECORD_REMOVED
+  /// An allergy assessment was recorded (M1.5, ADR-045); chosen by the server.
+  ASSESSMENT_RECORDED
+}
+
+enum RevisionSnapshotKind {
+  /// The record exactly as it was before the change.
+  PRIOR_STATE
+  /// The first snapshot of a record created before M2.2: its state at
+  /// migration time; earlier history is unknown.
+  MIGRATION_BASELINE
+}
+
+/// Snapshot of a health record before a change, written only by the
+/// database trigger in the same statement as the update. Append-only.
+model RecordRevision {
+  id String @id @default(cuid())
+
+  recordTable String
+  recordId    String
+  userId      String
+  user        User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  /// Revision number of the snapshot (the record moved to revision + 1).
+  revision      Int
+  snapshotKind  RevisionSnapshotKind
+  snapshot      Json
+  changedFields String[]
+
+  actorKind  RevisionActorKind
+  actorId    String
+  workflow   String
+  reasonCode RevisionReason
+  note       String?
+
+  createdAt DateTime @default(now())
+
+  @@unique([recordTable, recordId, revision])
+  @@index([userId, createdAt])
+}
+
+// ---------------------------------------------------------------------------
+// M1.5 stage B: typed profile sections (ADR-045, plan §3.3–3.8). Partial dates
+// are a civil date (`…On`, aligned to its precision) plus `…Precision`
+// (DAY, MONTH, YEAR, UNKNOWN); NULL precision = not provided (ADR-046).
+// ---------------------------------------------------------------------------
+
+model ReproductiveHistory {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  menarcheAgeYears  Int?
+  menarcheOn        DateTime?      @db.Date
+  menarchePrecision DatePrecision?
+
+  /// Her own statement, used only for a labelled first estimate.
+  usualCycleLengthDays Int?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Pregnancy {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  status              PregnancyStatus
+  startedOn           DateTime?         @db.Date
+  startedPrecision    DatePrecision?
+  endedOn             DateTime?         @db.Date
+  endedPrecision      DatePrecision?
+  plurality           Int?
+  outcome             PregnancyOutcome?
+  outcomeBasis        OutcomeBasis?
+  outcomeDetail       String?
+  gestationWeeksAtEnd Int?
+  deliveryMode        DeliveryMode?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  dating      PregnancyDating[]
+  milestones  PregnancyMilestone[]
+  appointments     Appointment[]
+  movementSessions MovementSession[]
+  feedingEntries   FeedingEntry[]
+  contractions     Contraction[]
+  planItems        PlanItem[]
+  bodyChanges PregnancyBodyChange[]
+  photos      PregnancyPhoto[]
+
+  @@unique([id, userId])
+  @@index([userId, status])
+}
+
+model ContraceptionPeriod {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  method           ContraceptionMethod
+  methodDetail     String?
+  startedOn        DateTime?           @db.Date
+  startedPrecision DatePrecision
+  isCurrent        Boolean
+  endedOn          DateTime?           @db.Date
+  endedPrecision   DatePrecision?
+  medicationId     String?
+  medication       Medication?         @relation(fields: [medicationId, userId], references: [id, userId], onDelete: SetNull)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, isCurrent])
+}
+
+model Allergy {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  substance            String
+  /// lower(trim(collapsed spaces)); maintained by the database.
+  substanceNormalized  String                 @default("")
+  code                 String?
+  category             AllergyCategory
+  reaction             String?
+  severity             AllergySeverity?
+  assertion            AllergyAssertion
+  assessment           AllergyAssessment?
+  assessedOn           DateTime?              @db.Date
+  assessedPrecision    DatePrecision?
+  assessmentReportedBy AssessmentReporter?
+  assessmentNote       String?
+  clinicalStatus       AllergyClinicalStatus?
+  onsetOn              DateTime?              @db.Date
+  onsetPrecision       DatePrecision?
+  medicationId         String?
+  medication           Medication?            @relation(fields: [medicationId, userId], references: [id, userId], onDelete: SetNull)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, clinicalStatus])
+}
+
+model FamilyHistoryEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  relative       Relative
+  relativeDetail String?
+  conditionText  String
+  conditionCode  String?
+  onsetAgeYears  Int?
+  notes          String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+model LifestyleProfile {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  activityLevel     ActivityLevel?
+  dietPattern       DietPattern?
+  dietDetail        String?
+  /// Typical sleep duration within one 24-hour day: 0–24 hours in half-hour steps.
+  typicalSleepHours Decimal?       @db.Decimal(3, 1)
+  sleepQuality      SleepQuality?
+  smokingStatus     SmokingStatus?
+  alcoholUse        AlcoholUse?
+  occupationStress  StressLevel?
+  occupationNote    String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model HealthGoal {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  goalKey              String
+  customText           String?
+  /// lower(trim(collapsed spaces)) of customText; maintained by the database.
+  customTextNormalized String?
+  status               GoalStatus
+  achievedAt           DateTime?
+  archivedAt           DateTime?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, status])
+}
+
+/// Append-only "none known" / "prefer not to say" per section (plan §3.8). Not revision-tracked:
+/// a row is never edited, only superseded once.
+model ProfileSectionAssertion {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  section          ProfileSection
+  kind             AssertionKind
+  assertedAt       DateTime                   @default(now())
+  supersededAt     DateTime?
+  supersededReason AssertionSupersededReason?
+
+  // Provenance (ADR-041)
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  @@index([userId, section])
+}
+
+enum DatePrecision {
+  DATETIME
+  DAY
+  MONTH
+  YEAR
+  UNKNOWN
+}
+
+enum PregnancyStatus {
+  ONGOING
+  ENDED
+}
+
+enum PregnancyOutcome {
+  LIVE_BIRTH
+  STILLBIRTH
+  MISCARRIAGE
+  ECTOPIC
+  MOLAR
+  TERMINATION
+  UNDISCLOSED
+  MIXED
+  OTHER
+}
+
+enum OutcomeBasis {
+  STATED
+  DERIVED
+}
+
+enum DeliveryMode {
+  VAGINAL
+  ASSISTED_VAGINAL
+  CAESAREAN
+}
+
+enum ContraceptionMethod {
+  COMBINED_PILL
+  PROGESTOGEN_ONLY_PILL
+  HORMONAL_IUD
+  COPPER_IUD
+  IMPLANT
+  INJECTION
+  PATCH
+  VAGINAL_RING
+  CONDOM
+  DIAPHRAGM
+  FERTILITY_AWARENESS
+  STERILISATION
+  EMERGENCY
+  OTHER
+}
+
+enum AllergyCategory {
+  DRUG
+  FOOD
+  ENVIRONMENTAL
+  INSECT
+  LATEX
+  OTHER
+}
+
+enum AllergySeverity {
+  MILD
+  MODERATE
+  SEVERE
+  LIFE_THREATENING
+}
+
+enum AllergyAssertion {
+  SUSPECTED
+  REACTION_REPORTED
+}
+
+enum AllergyAssessment {
+  CONFIRMED
+  REFUTED
+}
+
+enum AllergyClinicalStatus {
+  ACTIVE
+  INACTIVE
+  RESOLVED
+}
+
+enum AssessmentReporter {
+  PATIENT
+  CLINICIAN
+}
+
+enum Relative {
+  MOTHER
+  FATHER
+  SISTER
+  BROTHER
+  DAUGHTER
+  SON
+  MATERNAL_GRANDMOTHER
+  MATERNAL_GRANDFATHER
+  PATERNAL_GRANDMOTHER
+  PATERNAL_GRANDFATHER
+  AUNT
+  UNCLE
+  COUSIN
+  OTHER
+}
+
+enum ActivityLevel {
+  SEDENTARY
+  LIGHT
+  MODERATE
+  ACTIVE
+  VERY_ACTIVE
+}
+
+enum DietPattern {
+  OMNIVORE
+  VEGETARIAN
+  VEGAN
+  PESCATARIAN
+  OTHER
+}
+
+enum SleepQuality {
+  POOR
+  FAIR
+  GOOD
+}
+
+enum SmokingStatus {
+  NEVER
+  FORMER
+  CURRENT
+}
+
+enum AlcoholUse {
+  NONE
+  OCCASIONAL
+  WEEKLY
+  DAILY
+}
+
+enum StressLevel {
+  LOW
+  MODERATE
+  HIGH
+}
+
+enum GoalStatus {
+  ACTIVE
+  ACHIEVED
+  ARCHIVED
+}
+
+enum ProfileSection {
+  ALLERGIES
+  MEDICAL_HISTORY
+  PREGNANCIES
+  CONTRACEPTION
+  FAMILY_HISTORY
+  REPRODUCTIVE_HISTORY
+  LIFESTYLE
+}
+
+enum AssertionKind {
+  NONE_KNOWN
+  PREFER_NOT_TO_SAY
+}
+
+enum AssertionSupersededReason {
+  REPLACED
+  ENTRY_ADDED
+  WITHDRAWN
+}
+
+// ───────────────────────────────────────────────────────────────────────────
+// M7.1 Findings and evidence store (INT-020, OPS-030, CXI-046, GOV-029, FND-033)
+// Findings are derived, system-generated results. Their content is immutable;
+// only the status moves forward (CURRENT, STALE, SUPERSEDED). Every rule is
+// enforced by the database (migration 20261206140000_findings_store).
+// ───────────────────────────────────────────────────────────────────────────
+
+/// Analytical output is never a clinical conclusion (GOV-029): only two classes exist.
+enum FindingContentClass {
+  VALIDATED_CALCULATION
+  ANALYTICAL_OBSERVATION
+}
+
+/// FND-033: insufficient data is an explicit, stored outcome.
+enum FindingOutcome {
+  RESULT
+  INSUFFICIENT_DATA
+}
+
+enum FindingStatus {
+  CURRENT
+  STALE
+  SUPERSEDED
+}
+
+enum OutboxEventStatus {
+  PENDING
+  PROCESSING
+  DELIVERED
+  DEAD
+}
+
+model Finding {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  analysisKey     String              @db.VarChar(96)
+  analysisVersion Int
+  findingType     String              @db.VarChar(96)
+  /// Distinguishes several live findings of one type (for example one per relationship). Empty when there is one.
+  subjectKey      String              @default("") @db.VarChar(200)
+  contentClass    FindingContentClass
+  outcome         FindingOutcome
+
+  insufficientReasons String[]
+  result              Json?
+  dataQuality         Json
+  missingInformation  String[]
+  limitations         String[]
+  uncertainty         Json
+
+  /// Provenance (ADR-041): always SYSTEM_GENERATED, UNVERIFIED, SYSTEM.
+  source       RecordSource       @default(SYSTEM_GENERATED)
+  verification VerificationStatus @default(UNVERIFIED)
+  inputChannel InputChannel       @default(SYSTEM)
+
+  /// SHA-256 of the canonical inputs, analysis version and rule pins (INT-007).
+  inputHash      String @db.Char(64)
+  declaredInputs Int
+  declaredPins   Int
+  consentPurpose String @db.VarChar(64)
+
+  computedAt DateTime @default(now())
+
+  status         FindingStatus @default(CURRENT)
+  staleSince     DateTime?
+  supersededAt   DateTime?
+  supersededById String?
+  supersededBy   Finding?      @relation("FindingSupersession", fields: [supersededById], references: [id], onDelete: Cascade)
+  supersedes     Finding[]     @relation("FindingSupersession")
+
+  inputs      FindingInput[]
+  pins        FindingRulePin[]
+  predictions CyclePrediction[]
+  evidenceSet FindingEvidenceSet?
+  evidence    FindingEvidence[]
+
+  @@index([userId, status, computedAt])
+  @@index([userId, analysisKey, findingType, subjectKey])
+  @@index([supersededById])
+}
+
+model FindingInput {
+  id        String  @id @default(cuid())
+  findingId String
+  finding   Finding @relation(fields: [findingId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  recordTable         String  @db.VarChar(64)
+  /// Null for an aggregate dependency ("all my records of this table").
+  recordId            String?
+  wholeTable          Boolean
+  /// The revision the analysis read (record dependency); null for an aggregate.
+  recordRevision      Int?
+  /// Fingerprint of the table rows the analysis read (aggregate dependency); null for a record.
+  observedFingerprint String? @db.Char(32)
+
+  @@unique([findingId, recordTable, recordId])
+  @@index([userId, recordTable, recordId])
+}
+
+model FindingRulePin {
+  id            String      @id @default(cuid())
+  findingId     String
+  finding       Finding     @relation(fields: [findingId], references: [id], onDelete: Cascade)
+  ruleVersionId String
+  ruleVersion   RuleVersion @relation(fields: [ruleVersionId], references: [id], onDelete: Restrict)
+
+  @@unique([findingId, ruleVersionId])
+  @@index([ruleVersionId])
+}
+
+/// Generic transactional outbox (TD-22). Payloads hold identifiers only, never health data.
+model OutboxEvent {
+  id            String            @id @default(cuid())
+  type          String            @db.VarChar(64)
+  dedupeKey     String            @db.VarChar(200)
+  payload       Json
+  status        OutboxEventStatus @default(PENDING)
+  correlationId String?           @db.VarChar(128)
+  attempts      Int               @default(0)
+  availableAt   DateTime          @default(now())
+  lockedAt      DateTime?
+  lockToken     String?
+  deliveredAt   DateTime?
+  lastError     String?           @db.VarChar(1000)
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+
+  @@unique([type, dedupeKey])
+  @@index([status, availableAt, createdAt])
+  @@index([status, lockedAt])
+}
+
+// ============================================================
+// LIFESTYLE LOGS (M10.1): sleep and activity
+// ============================================================
+
+/// Her own report of how hard an activity felt (M10.1, G1). Stored and shown, never interpreted.
+enum ActivityEffort {
+  LIGHT
+  MODERATE
+  VIGOROUS
+}
+
+model SleepEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // Partial dates (ADR-046): a start is always stated (possibly UNKNOWN); an unset end is "not stated".
+  startedAt             DateTime?
+  startedOn             DateTime?       @db.Date
+  startedPrecision      DatePrecision?
+  startedTimeZone       String?
+  startedTimeZoneSource TimeZoneSource?
+  endedAt               DateTime?
+  endedOn               DateTime?       @db.Date
+  endedPrecision        DatePrecision?
+  endedTimeZone         String?
+  endedTimeZoneSource   TimeZoneSource?
+
+  durationMinutes Int?
+  quality         SleepQuality?
+  note            String?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ActivityEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // What she did, in her words, with the vocabulary reading beside it (M2.3).
+  name           String
+  termVocabulary String?     @db.VarChar(64)
+  termCode       String?     @db.VarChar(64)
+  termDisplay    String?     @db.VarChar(200)
+  termVersion    Int?
+  termMapping    TermMapping
+
+  // Partial date (ADR-046): always stated, possibly UNKNOWN.
+  startedAt             DateTime?
+  startedOn             DateTime?       @db.Date
+  startedPrecision      DatePrecision?
+  startedTimeZone       String?
+  startedTimeZoneSource TimeZoneSource?
+
+  durationMinutes Int?
+  /// Steps: counted by her phone, or typed by her. Never compared with a target.
+  steps           Int?
+  effort          ActivityEffort?
+  note            String?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// Which meal she says it was (M10.1, G1).
+enum MealType {
+  BREAKFAST
+  LUNCH
+  DINNER
+  SNACK
+  OTHER
+}
+
+// Simple food log (M10.1, D7): her words and optional food groups. No calories, nutrients, targets or judgements.
+model FoodEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  mealType          MealType
+  description       String
+  // Codes of the `food-category` vocabulary she chose (never inferred from the description), and its version.
+  categories        String[]
+  categoriesVersion Int?
+
+  // Partial date (ADR-046): always stated, possibly UNKNOWN.
+  occurredAt             DateTime?
+  occurredOn             DateTime?       @db.Date
+  occurredPrecision      DatePrecision?
+  occurredTimeZone       String?
+  occurredTimeZoneSource TimeZoneSource?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// A drink (M10.1): an amount in a volume unit, optionally what it was. No daily goal or total.
+model HydrationEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  amount      Decimal     @db.Decimal(10, 4)
+  unit        String      @db.VarChar(32)
+  unitCode    String      @db.VarChar(32)
+  unitMapping UnitMapping
+
+  // What she drank, in her words, with the vocabulary reading beside it (M2.3); all empty when she did not say.
+  drink          String?
+  termVocabulary String?      @db.VarChar(64)
+  termCode       String?      @db.VarChar(64)
+  termDisplay    String?      @db.VarChar(200)
+  termVersion    Int?
+  termMapping    TermMapping?
+
+  // Partial date (ADR-046): always stated, possibly UNKNOWN.
+  occurredAt             DateTime?
+  occurredOn             DateTime?       @db.Date
+  occurredPrecision      DatePrecision?
+  occurredTimeZone       String?
+  occurredTimeZoneSource TimeZoneSource?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// What a check-in is about (M10.1).
+enum WellbeingKind {
+  MOOD
+  ENERGY
+  FATIGUE
+  STRESS
+}
+
+// Her own rating (M10.1, G3): 1 to 5, or for stress the three levels. Stored and shown, never scored or interpreted.
+model WellbeingCheckIn {
+  id                String             @id @default(cuid())
+  /// The check-in occurrence her answer came from, if any (M8.3).
+  checkInOccurrence CheckInOccurrence?
+  userId            String
+  user              User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  kind        WellbeingKind
+  rating      Int?
+  stressLevel StressLevel?
+  note        String?
+
+  // Partial date (ADR-046): always stated; a day or an exact time.
+  occurredAt             DateTime?
+  occurredOn             DateTime?       @db.Date
+  occurredPrecision      DatePrecision?
+  occurredTimeZone       String?
+  occurredTimeZoneSource TimeZoneSource?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Her private journal (M10.1, D6): hers alone. No share scope, never a finding input, excluded from AI.
+model JournalEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  content String
+
+  // Partial date (ADR-046): always stated; a day or an exact time.
+  occurredAt             DateTime?
+  occurredOn             DateTime?       @db.Date
+  occurredPrecision      DatePrecision?
+  occurredTimeZone       String?
+  occurredTimeZoneSource TimeZoneSource?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Her bleeding on one day (M7.4, DD-013 product decision): the four intensity levels, no product counts or volume.
+// Never creates or changes a period, and no analysis reads it.
+model BleedingDay {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day       DateTime          @db.Date
+  intensity BleedingIntensity
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, day])
+}
+
+/// M2.4 (HDF-053): record kinds a possible duplicate can be of.
+enum DuplicateRecordType {
+  PERIOD
+  SYMPTOM
+  MEASUREMENT
+  LABORATORY_RESULT
+  SLEEP
+  ACTIVITY
+  CYCLE_OBSERVATION
+  MEDICATION
+  CONDITION
+  ALLERGY
+  HEALTH_EVENT
+}
+
+enum DuplicateChoice {
+  KEEP_BOTH
+  SAME_THING
+  DISCARD_IMPORT
+}
+
+/// M2.4: her decision about one possible duplicate. A log (database-enforced): only undone once, never rewritten.
+/// userId is the subject whose records they are; actorId is who decided (ADR-070). Ids only, no health content.
+model DuplicateDecision {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  actorId       String
+  recordType    DuplicateRecordType
+  firstId       String
+  secondId      String
+  /// The record that counts, for "same thing" and "discard the import".
+  keptId        String?
+  choice        DuplicateChoice
+  firstVersion  Int
+  secondVersion Int
+  decidedAt     DateTime            @default(now())
+  undoneAt      DateTime?
+  undoneById    String?
+
+  @@index([userId, recordType, decidedAt])
+}
+
+// ---- Data rights (M2.7) ----
+
+enum ExportScope {
+  ALL
+  TIMELINE
+  MEDICATIONS
+}
+
+enum ExportStatus {
+  REQUESTED
+  RUNNING
+  READY
+  EXPIRED
+  FAILED
+  CANCELLED
+}
+
+enum DeletionKind {
+  DELETION
+  CLOSURE
+}
+
+enum DeletionStatus {
+  REQUESTED
+  SCHEDULED
+  BLOCKED
+  EXECUTING
+  COMPLETED
+  CANCELLED
+  FAILED
+}
+
+/// An export she asked for. Partial unique index (one active per account) is in the migration.
+model ExportRequest {
+  id             String       @id @default(cuid())
+  userId         String
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  requestedById  String
+  scope          ExportScope
+  status         ExportStatus @default(REQUESTED)
+  filters        Json?
+  artefactKey    String?
+  artefactSha256 String?      @db.Char(64)
+  sizeBytes      BigInt?
+  expiresAt      DateTime?
+  attempts       Int          @default(0)
+  failureCode    String?      @db.VarChar(64)
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+
+  @@index([userId, createdAt])
+}
+
+/// The erasure ledger. Survives the account; once completed it holds only a hash of the id.
+model DeletionRequest {
+  id              String         @id @default(cuid())
+  userId          String?
+  user            User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  subjectHash     String         @db.Char(64)
+  requestedById   String?
+  kind            DeletionKind
+  status          DeletionStatus @default(REQUESTED)
+  effectiveAt     DateTime
+  progress        Json           @default("{}")
+  storageKeys     String[]       @default([])
+  /// Held only until the erasure completes (database rule): where the final notice goes, and what to verify.
+  noticeEmail     String?
+  erasedSubjectId String?
+  cancelledAt     DateTime?
+  completedAt     DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+
+  @@index([status, effectiveAt])
+}
+
+/// Staff-placed; an unreleased hold keeps the account from being removed (database rule).
+model LegalHold {
+  id            String        @id @default(cuid())
+  userId        String?
+  user          User?         @relation(fields: [userId], references: [id], onDelete: SetNull)
+  subjectHash   String        @db.Char(64)
+  placedById    String
+  placedBy      StaffAccount  @relation("LegalHoldPlacedBy", fields: [placedById], references: [id], onDelete: Restrict)
+  reason        String
+  placedAt      DateTime      @default(now())
+  releasedById  String?
+  releasedBy    StaffAccount? @relation("LegalHoldReleasedBy", fields: [releasedById], references: [id], onDelete: Restrict)
+  releasedAt    DateTime?
+  releaseReason String?
+
+  @@index([userId, releasedAt])
+}
+
+model RetentionRun {
+  id          String   @id @default(cuid())
+  category    String   @db.VarChar(64)
+  ranAt       DateTime @default(now())
+  purgedCount Int
+  succeeded   Boolean
+  failureCode String?  @db.VarChar(64)
+
+  @@index([category, ranAt])
+}
+
+/// Consent evidence that survives an erased account (DD-056). No account link, name, email or health content.
+model ConsentEvidence {
+  id                  String        @id @default(cuid())
+  subjectHash         String        @db.Char(64)
+  type                ConsentType
+  purposeKey          String
+  policyVersion       String
+  policyContentSha256 String?
+  decision            ConsentStatus
+  decidedAt           DateTime
+  recordedAt          DateTime      @default(now())
+  retainUntil         DateTime?
+
+  @@index([subjectHash])
+}
+
+/// The single-use link that reactivates an account she deactivated (M2.7, D15).
+model AccountReactivationToken {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  attempts  Int       @default(0)
+  createdAt DateTime  @default(now())
+
+  @@index([userId, expiresAt])
+}
+
+/// M5.2 (ADR-076): her filing labels for documents. Hers alone: never shared, never a health fact, drives nothing.
+enum DocumentTagKind {
+  CONDITION
+  LIFE_STAGE
+  PROVIDER
+  CUSTOM
+}
+
+/// One of her tags. It exists only while it is on a document (database trigger).
+model DocumentTag {
+  id     String          @id @default(cuid())
+  userId String
+  user   User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind   DocumentTagKind
+
+  conditionId String?
+  condition   MedicalCondition? @relation(fields: [conditionId, userId], references: [id, userId], onDelete: Cascade)
+  lifeStage   String?
+  label       String?
+
+  /// What makes two tags of one kind the same: the condition, the life stage, or the label ignoring case.
+  valueKey  String
+  createdAt DateTime @default(now())
+
+  links DocumentTagLink[]
+
+  @@unique([userId, kind, valueKey])
+  @@unique([id, userId])
+  @@index([conditionId])
+}
+
+model DocumentTagLink {
+  /// Like every table: export and paging read by it.
+  id         String          @id @default(cuid())
+  documentId String
+  tagId      String
+  userId     String
+  document   MedicalDocument @relation(fields: [documentId, userId], references: [id, userId], onDelete: Cascade)
+  tag        DocumentTag     @relation(fields: [tagId, userId], references: [id, userId], onDelete: Cascade)
+  createdAt  DateTime        @default(now())
+
+  @@unique([documentId, tagId])
+  @@index([tagId])
+  @@index([userId])
+}
+
+/// M8.2 (ADR-078): her choice to be reminded about one medication. Off until she turns it on.
+model MedicationReminderSetting {
+  id                String     @id @default(cuid())
+  userId            String
+  user              User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  medicationId      String     @unique
+  medication        Medication @relation(fields: [medicationId, userId], references: [id, userId], onDelete: Cascade)
+  enabled           Boolean    @default(false)
+  leadMinutes       Int        @default(0)
+  /// Planned but not sent while true; the medication is untouched (MED-032).
+  paused            Boolean    @default(false)
+  /// Her choice to have an unanswered reminder recorded as missed (MED-033, D7). Off unless she says.
+  recordMissed      Boolean    @default(false)
+  missedAfterHours  Int        @default(4)
+  /// Only reminders from this moment on can be recorded: turning it on never reaches back.
+  recordMissedSince DateTime?
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
+
+  @@unique([medicationId, userId])
+  @@index([enabled, id])
+}
+
+enum MedicationReminderStatus {
+  PLANNED
+  CANCELLED
+  SENT
+  EXPIRED
+  SUPPRESSED
+}
+
+/// One reminder for one scheduled time. It holds no name and no text, and nothing here changes a schedule.
+model MedicationReminder {
+  id           String                   @id @default(cuid())
+  userId       String
+  user         User                     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  medicationId String
+  medication   Medication               @relation(fields: [medicationId, userId], references: [id, userId], onDelete: Cascade)
+  scheduleId   String
+  schedule     MedicationSchedule       @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+  scheduledFor DateTime
+  remindAt     DateTime
+  status       MedicationReminderStatus @default(PLANNED)
+  createdAt    DateTime                 @default(now())
+  updatedAt    DateTime                 @updatedAt
+
+  // M8.2 stage B: her snooze, and why one was not sent.
+  snoozedUntil DateTime?
+  snoozeCount  Int       @default(0)
+  reason       String?   @db.VarChar(32)
+
+  @@unique([scheduleId, scheduledFor])
+  @@index([status, remindAt])
+  @@index([userId, scheduledFor])
+  @@index([medicationId])
+}
+
+/// M8.3 (ADR-079): what a check-in schedule is about.
+enum CheckInKind {
+  CYCLE
+  WELLBEING
+  CONDITION
+  TRACKING
+}
+
+/// M8.3 (D3): what a tracking reminder is for.
+enum TrackingKind {
+  BASAL_TEMPERATURE
+  OVULATION_TEST
+  SYMPTOMS
+  MOOD
+  SLEEP
+  HYDRATION
+}
+
+enum CheckInFrequency {
+  DAILY
+  WEEKLY
+}
+
+enum CheckInOccurrenceStatus {
+  PLANNED
+  CANCELLED
+  SENT
+  EXPIRED
+  SUPPRESSED
+  ANSWERED
+  SKIPPED
+  DEFERRED
+}
+
+/// M8.3 (PRO-030): a check-in or tracking reminder she chose. Written only by her own request through the check-ins
+/// service (D5); nothing else creates, changes or deletes one.
+model CheckInSchedule {
+  id           String              @id @default(cuid())
+  userId       String
+  user         User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind         CheckInKind
+  trackingKind TrackingKind?
+  /// One of her own conditions (kind CONDITION). Set to null by the database if the condition is deleted: the schedule then holds nothing.
+  conditionId  String?
+  condition    MedicalCondition?   @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+  frequency    CheckInFrequency
+  /// ISO weekdays, 1 Monday to 7 Sunday; empty for daily.
+  daysOfWeek   Int[]
+  timeOfDay    String              @db.VarChar(5)
+  timezone     String              @db.VarChar(64)
+  startsOn     DateTime            @db.Date
+  endsOn       DateTime?           @db.Date
+  enabled      Boolean             @default(true)
+  version      Int                 @default(1)
+  createdAt    DateTime            @default(now())
+  updatedAt    DateTime            @updatedAt
+  occurrences  CheckInOccurrence[]
+
+  @@unique([id, userId])
+  @@index([userId, enabled])
+  @@index([enabled, id])
+}
+
+/// M8.3: one scheduled time of one schedule. Times and ids only; no text and no answer.
+model CheckInOccurrence {
+  id                 String                  @id @default(cuid())
+  userId             String
+  user               User                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  scheduleId         String
+  schedule           CheckInSchedule         @relation(fields: [scheduleId, userId], references: [id, userId], onDelete: Cascade)
+  scheduledFor       DateTime
+  status             CheckInOccurrenceStatus @default(PLANNED)
+  /// Why one was not sent (M8.3 stage B): TOO_LATE, PAUSED, NO_CHANNEL, NO_LONGER_WANTED, ACCOUNT_INACTIVE.
+  reason             String?                 @db.VarChar(32)
+  /// Her response (M8.3 stage C): when she answered, how long she put it off, and the record her answer made.
+  answeredAt         DateTime?
+  deferUntil         DateTime?
+  deferCount         Int                     @default(0)
+  wellbeingCheckInId String?                 @unique
+  wellbeingCheckIn   WellbeingCheckIn?       @relation(fields: [wellbeingCheckInId], references: [id], onDelete: SetNull)
+  createdAt          DateTime                @default(now())
+  updatedAt          DateTime                @updatedAt
+
+  @@unique([scheduleId, scheduledFor])
+  @@index([status, scheduledFor])
+  @@index([userId, scheduledFor])
+}
+
+/// M5.5 stage C (DOC-008, D11): what happened to one of her documents.
+enum DocumentEventKind {
+  UPLOADED
+  PROCESSING_REQUESTED
+  READ
+  READ_FAILED
+  VALUE_CONFIRMED
+  VALUE_CORRECTED
+  VALUE_REJECTED
+  REVIEW_FINISHED
+  TYPE_CHANGED
+  TYPE_SUGGESTION_ACCEPTED
+  TYPE_SUGGESTION_DISMISSED
+  DATE_ACCEPTED
+  TAG_ADDED
+  TAG_REMOVED
+  INTERACTION_LINKED
+  INTERACTION_UNLINKED
+  ARCHIVED
+  FOLLOW_UP_SENT
+}
+
+/// M5.5 stage C (DOC-008, D11): one event in a document's history. Append-only: never changed, and removed only with
+/// its document. Names, times and ids only: never a value, a name she wrote or any text from the document.
+model DocumentEvent {
+  id            String            @id @default(cuid())
+  userId        String
+  user          User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  documentId    String
+  document      MedicalDocument   @relation(fields: [documentId, userId], references: [id, userId], onDelete: Cascade)
+  kind          DocumentEventKind
+  occurredAt    DateTime
+  /// Added by the M5.5 migration from rows that existed before events were kept, not written at the time.
+  reconstructed Boolean           @default(false)
+  /// When reconstructed, whether the time is only approximate (the row kept no exact time for it).
+  approximate   Boolean           @default(false)
+  /// Ids and codes only (an observation id, a type, a tag kind, a date kind).
+  detail        Json?
+  createdAt     DateTime          @default(now())
+
+  @@index([documentId, occurredAt])
+  @@index([userId])
+}
+
+/// M5.5 stage C (DOC-062, D12): how often values read from documents were confirmed, corrected or rejected, per day and
+/// pipeline version. No person, document or value: counts only, for measuring extraction quality.
+model ExtractionCorrectionCount {
+  id                String   @id @default(cuid())
+  day               DateTime @db.Date
+  processingVersion String   @db.VarChar(80)
+  confirmed         Int      @default(0)
+  corrected         Int      @default(0)
+  rejected          Int      @default(0)
+  updatedAt         DateTime @updatedAt
+
+  @@unique([day, processingVersion])
+}
+
+enum LabFollowUpStatus {
+  PLANNED
+  SENT
+  CANCELLED
+  EXPIRED
+  SUPPRESSED
+}
+
+/// M8.3 stage D (PRO-004, D10): one reminder about a document she finished reviewing, only if she asked for these.
+/// Ids and times only: nothing about the document's content.
+model LabFollowUpReminder {
+  id         String            @id @default(cuid())
+  userId     String
+  user       User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  documentId String            @unique
+  document   MedicalDocument   @relation(fields: [documentId, userId], references: [id, userId], onDelete: Cascade)
+  dueAt      DateTime
+  status     LabFollowUpStatus @default(PLANNED)
+  reason     String?           @db.VarChar(32)
+  createdAt  DateTime          @default(now())
+  updatedAt  DateTime          @updatedAt
+
+  @@unique([documentId, userId])
+  @@index([status, dueAt])
+  @@index([userId])
+}
+
+/// M8.3 (D9, D10): her choices for check-in follow-ups. No row means the defaults.
+model CheckInPreference {
+  id                     String    @id @default(cuid())
+  userId                 String    @unique
+  user                   User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// The gentle message after a long time without records (PRO-005); only for someone with an active schedule.
+  inactivityPrompts      Boolean   @default(true)
+  /// A reminder after she finishes reviewing a document (PRO-004); off until she says.
+  labFollowUpEnabled     Boolean   @default(false)
+  labFollowUpDays        Int       @default(3)
+  /// When she turned the lab follow-up on (stage D): only reviews she finishes after this are followed up, never earlier ones.
+  labFollowUpSince       DateTime?
+  /// When the last inactivity message was made (stage D). The only thing kept about her use: no count, no score.
+  lastInactivityPromptAt DateTime?
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+}
+
+/// M8.2: her choices that hold for all medication reminders. All off until she says.
+model MedicationReminderPreference {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pausedAll         Boolean  @default(false)
+  detailedEmail     Boolean  @default(false)
+  emailInQuietHours Boolean  @default(false)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+/// M3.4 (plan D6): which approved safety rule matched which of her records. Codes and ids only.
+model SafetyNotice {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recordKind  String   @db.VarChar(16)
+  recordId    String   @db.VarChar(64)
+  ruleKey     String   @db.VarChar(96)
+  ruleVersion Int
+  level       String   @db.VarChar(24)
+  createdAt   DateTime @default(now())
+
+  @@unique([recordKind, recordId, ruleKey, ruleVersion])
+  @@index([userId, createdAt])
+}
+
+enum MigraineMedicineResponse {
+  HELPED
+  HELPED_A_LITTLE
+  DID_NOT_HELP
+  NOT_SURE
+}
+
+/// M10.3: what came with a headache she marked as a migraine episode. Its date and severity are the headache's.
+model MigraineEpisode {
+  id             String       @id @default(cuid())
+  userId         String
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  symptomEntryId String       @unique
+  symptomEntry   SymptomEntry @relation(fields: [symptomEntryId, userId], references: [id, userId], onDelete: Cascade)
+
+  /// Yes, no, or not said (null).
+  nausea           Boolean?
+  lightSensitivity Boolean?
+  soundSensitivity Boolean?
+
+  headAreas    String[] @default([])
+  triggers     String[] @default([])
+  triggerNote  String?
+  weather      String[] @default([])
+  weatherNote  String?
+  listsVersion Int
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  medicines MigraineEpisodeMedicine[]
+
+  @@unique([symptomEntryId, userId])
+  @@unique([id, userId])
+  @@index([userId])
+}
+
+/// M10.3: a dose she recorded and took for an episode, and what she said about it. Never proof that it works (MED-053).
+model MigraineEpisodeMedicine {
+  id        String                    @id @default(cuid())
+  userId    String
+  user      User                      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  episodeId String
+  episode   MigraineEpisode           @relation(fields: [episodeId, userId], references: [id, userId], onDelete: Cascade)
+  doseLogId String                    @unique
+  doseLog   MedicationDoseLog         @relation(fields: [doseLogId, userId], references: [id, userId], onDelete: Cascade)
+  response  MigraineMedicineResponse?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([doseLogId, userId])
+  @@index([episodeId])
+  @@index([userId])
+}
+
+/// M10.4: where on her body a skin or hair symptom of hers is. No score is kept or computed.
+model SkinHairDetail {
+  id             String       @id @default(cuid())
+  userId         String
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  symptomEntryId String       @unique
+  symptomEntry   SymptomEntry @relation(fields: [symptomEntryId, userId], references: [id, userId], onDelete: Cascade)
+  areas          String[]
+  listsVersion   Int
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([symptomEntryId, userId])
+  @@index([userId])
+}
+
+enum DailyImpact {
+  NONE
+  SOME
+  A_LOT
+  STOPPED_ME
+}
+
+enum PainMedicineResponse {
+  HELPED
+  HELPED_A_LITTLE
+  DID_NOT_HELP
+  NOT_SURE
+}
+
+/// M10.6/M10.7: what a pelvic pain or cramps record was like. Owner only.
+model PainDetail {
+  id             String       @id @default(cuid())
+  userId         String
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  symptomEntryId String       @unique
+  symptomEntry   SymptomEntry @relation(fields: [symptomEntryId, userId], references: [id, userId], onDelete: Cascade)
+
+  feels         String[]     @default([])
+  dailyImpact   DailyImpact?
+  duringSex     Boolean?
+  openingBowels Boolean?
+  passingUrine  Boolean?
+  listsVersion  Int
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  medicines PainDetailMedicine[]
+
+  @@unique([symptomEntryId, userId])
+  @@unique([id, userId])
+  @@index([userId])
+}
+
+/// M10.6/M10.7: a dose she recorded and took for a pain, and what she said. Never proof that it works (MED-053).
+model PainDetailMedicine {
+  id           String                @id @default(cuid())
+  userId       String
+  user         User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  painDetailId String
+  painDetail   PainDetail            @relation(fields: [painDetailId, userId], references: [id, userId], onDelete: Cascade)
+  doseLogId    String                @unique
+  doseLog      MedicationDoseLog     @relation(fields: [doseLogId, userId], references: [id, userId], onDelete: Cascade)
+  response     PainMedicineResponse?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([doseLogId, userId])
+  @@index([painDetailId])
+  @@index([userId])
+}
+
+enum DailyLevel {
+  NONE
+  A_LITTLE
+  QUITE_A_LOT
+  SEVERE
+}
+
+/// M10.8: her daily PMDD entry. Plain words, never a score. Owner only.
+model PmddDay {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day          DateTime    @db.Date
+  irritability DailyLevel?
+  anxiety      DailyLevel?
+  lowMood      DailyLevel?
+  dayAffected  DailyLevel?
+  lifeAffected DailyLevel?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, day])
+}
+
+enum ConditionMentionAnswer {
+  ADDED
+  REFUSED
+}
+
+/// M5.7: a condition a document of hers states in words, waiting for or holding her answer. Gone with its document.
+model DocumentConditionMention {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  documentId    String
+  document      MedicalDocument @relation(fields: [documentId, userId], references: [id, userId], onDelete: Cascade)
+  extractionId  String
+  conditionCode String          @db.VarChar(64)
+  sentence      String          @db.VarChar(240)
+  sourcePage    Int
+  rulesVersion  String          @db.VarChar(64)
+
+  answer      ConditionMentionAnswer?
+  answeredAt  DateTime?
+  conditionId String?
+  condition   MedicalCondition?       @relation(fields: [conditionId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+
+  @@unique([documentId, conditionCode])
+  @@index([userId, answer])
+}
+
+/// M5.7 D7: she said no to being asked about this condition. It outlives the document.
+model ConditionPromptRefusal {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conditionCode String   @db.VarChar(64)
+  createdAt     DateTime @default(now())
+
+  @@unique([userId, conditionCode])
+}
+
+enum TryingEnding {
+  PAUSED
+  PREGNANT
+  STOPPED
+  OTHER
+}
+
+enum PregnancyTestResult {
+  POSITIVE
+  NEGATIVE
+  INVALID
+  UNCLEAR
+}
+
+/// M7.5: when she was trying to conceive. Owner only.
+model TryingPeriod {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  startedOn DateTime      @db.Date
+  endedOn   DateTime?     @db.Date
+  ending    TryingEnding?
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, startedOn])
+}
+
+/// M7.5: a pregnancy test she recorded. Owner only; it changes nothing else.
+model PregnancyTest {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day    DateTime            @db.Date
+  result PregnancyTestResult
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, day])
+}
+
+/// M7.5 D6: the optional attempts log. A date and nothing else; no calculation reads it.
+model AttemptDay {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day DateTime @db.Date
+
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, day])
+}
+
+/// M7.5 D6: she turned the attempts log on; no row means off.
+model FertilityLogSetting {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  enabledAt DateTime @default(now())
+}
+
+/// M7.5 D4: a document of hers linked to the fertility journey. One about her partner is never read into her records.
+model FertilityDocument {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  documentId   String          @unique
+  document     MedicalDocument @relation(fields: [documentId, userId], references: [id, userId], onDelete: Cascade)
+  aboutPartner Boolean
+  createdAt    DateTime        @default(now())
+
+  @@index([userId])
+}
+
+/// M11.4: that a finding's evidence was recorded, as of which day, and how many rows it has.
+model FindingEvidenceSet {
+  id             String   @id @default(cuid())
+  findingId      String   @unique
+  finding        Finding  @relation(fields: [findingId], references: [id], onDelete: Cascade)
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  evaluationDate DateTime @db.Date
+  declaredRows   Int
+  createdAt      DateTime @default(now())
+
+  @@index([userId])
+}
+
+/// M11.4: one record a finding counted or left out. Identifiers and codes only.
+model FindingEvidence {
+  id             String  @id @default(cuid())
+  findingId      String
+  finding        Finding @relation(fields: [findingId], references: [id], onDelete: Cascade)
+  userId         String
+  user           User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recordTable    String  @db.VarChar(64)
+  recordId       String  @db.VarChar(128)
+  recordRevision Int?
+  role           String  @db.VarChar(8)
+  reason         String? @db.VarChar(64)
+  countKey       String? @db.VarChar(96)
+  unit           Int?
+
+  @@index([findingId])
+  @@index([userId, recordTable, recordId], map: "FindingEvidence_userId_record_idx")
+}
+
+/// M11.4 Amendment 2: how many times she has deleted findings of one analysis.
+model FindingDeletionGeneration {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  analysisKey String   @db.VarChar(96)
+  generation  Int
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([userId, analysisKey])
+}
+
+/// M11.6 amendment 3 (F4): her own statement that she does not use hormonal medicines (contraception, hormone therapy).
+/// Nothing reads her medicines; this is how a woman with periods can be searched. Only she makes it; only the search reads it.
+model NoHormonalMedicinesStatement {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Provenance (ADR-041)
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+}
+
+/// M11.6 D7: she has turned the search of her own records on. No row means off.
+model PatternSearchSetting {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+}
+
+/// M11.6 amendment 1: her own statement that her periods have stopped for good, and when the last one was. Only she
+/// makes it; only the pattern search reads it.
+model PeriodsStoppedStatement {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lastPeriodOn DateTime @db.Date
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  // Provenance (ADR-041)
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+}
+
+/// M11.5 stage B2: a reminder she turned on to log on the days a finding still needs. One per relationship.
+model LoggingReminder {
+  id              String   @id @default(cuid())
+  userId          String
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  relationshipKey String   @db.VarChar(96)
+  timeOfDay       String   @db.VarChar(5)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@unique([userId, relationshipKey])
+}
+
+/// M12.1 (frozen plan, 2026-12-15): the stage she confirmed. A woman with no row is UNSET, which is not a stored stage.
+/// Only her confirmed request writes a row; nothing infers one. A change is a new row (the next position); a row is
+/// corrected only in its day or supporting record, through the ordinary revision history, and its stage, position and
+/// confirmation time never change. Owner only; it hides or changes nothing else.
+model LifeStageEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  stage       LifeStage
+  /// Her order of confirmation, 1, 2, 3 ... assigned under a lock; the current stage is the highest.
+  position    Int
+  /// The day the stage began, if she gave one. A row without a day has no effective start or end date.
+  effectiveOn DateTime?             @db.Date
+  /// An optional pointer to a record she names; only its kind and ownership are checked, never what it says.
+  supportKind LifeStageSupportKind?
+  supportId   String?
+  /// When she confirmed it. Set once by the server; never changes.
+  confirmedAt DateTime              @default(now())
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, position])
+}
+
+enum LifeStage {
+  TRACKING
+  CONCEIVING
+  PREGNANT
+  PREGNANCY_ENDED
+  POSTPARTUM
+  MOTHERHOOD
+  PERIMENOPAUSE
+  MENOPAUSE
+}
+
+enum LifeStageSupportKind {
+  TRYING_PERIOD
+  PREGNANCY
+  PERIODS_STOPPED_STATEMENT
+}
+
+/// M12.2 (frozen plan, 2026-12-18): a basis for dating one of her pregnancies, entered by her. Nothing infers one. A pregnancy
+/// may have several; which governs is read, never stored (a clinician's due date, else her latest entry). Owner only.
+model PregnancyDating {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  basis     PregnancyDatingBasis
+  /// The date it rests on: the first day of her last period, the scan day, the transfer day, or the due date her clinician gave.
+  basisDate DateTime             @db.Date
+  /// Ultrasound: the age the scan gave, in days. IVF transfer: the age of the embryo in days. Otherwise null.
+  ageDays   Int?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, createdAt])
+}
+
+enum PregnancyDatingBasis {
+  LAST_PERIOD
+  ULTRASOUND
+  IVF_TRANSFER
+  CLINICIAN_DUE_DATE
+}
+
+/// M12.2 stage B (frozen plan, 2026-12-18): a milestone she noted in one of her pregnancies. A short title and a day, owner only. The
+/// standard week markers are not stored: they are worked out from the week.
+model PregnancyMilestone {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  title String   @db.VarChar(120)
+  day   DateTime @db.Date
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, day])
+}
+
+/// M12.2 stage C (frozen plan, 2026-12-18): how her body is changing, noted by her in one of her pregnancies. A day, a category from a
+/// small draft list and a short note. Owner only; no photo yet. Not on the timeline.
+model PregnancyBodyChange {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  day      DateTime                    @db.Date
+  category PregnancyBodyChangeCategory
+  note     String                      @db.VarChar(500)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, day])
+}
+
+enum PregnancyBodyChangeCategory {
+  SKIN
+  HAIR
+  BREASTS
+  BELLY
+  SWELLING
+  BACK_AND_HIPS
+  ENERGY
+  OTHER
+}
+
+/// M12.2 stage D (frozen plan, 2026-12-18): a photograph she keeps in one of her pregnancies. The file is in private encrypted storage, never
+/// at a public address; its location data is removed before it is stored. Owner only; on no timeline and no share.
+model PregnancyPhoto {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  day     DateTime @db.Date
+  caption String?  @db.VarChar(200)
+
+  /// Where the encrypted file is, its type, size and SHA-256: set when it is stored and never changed.
+  storageKey String @unique
+  mimeType   String @db.VarChar(32)
+  fileSize   Int
+  checksum   String @db.Char(64)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, day])
+}
+
+// ============================================================
+// FEMME AI platform (M13.1)
+// ============================================================
+
+/// How long her AI conversations are kept (M13.1 D3). Her choice; no row means the default (30 days). Owner only.
+enum AiRetention {
+  SESSION_ONLY
+  DAYS_30
+  DAYS_90
+  UNTIL_DELETED
+}
+
+enum AiMessageRole {
+  USER
+  ASSISTANT
+}
+
+/// Her AI choices. Stage B holds the retention choice; stage C adds memory and categories. Owner only, never shared.
+model AiSetting {
+  id               String       @id @default(cuid())
+  userId           String       @unique
+  user             User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  retention        AiRetention  @default(DAYS_30)
+  /// Whether FEMME AI may remember what she asks it to (M13.1 D4). Off until she turns it on, and only with her memory consent.
+  memoryEnabled    Boolean      @default(false)
+  /// The kinds of her records FEMME AI may use, once she has chosen (categoriesChosen). Before that the default set applies.
+  categories       AiCategory[] @default([])
+  categoriesChosen Boolean      @default(false)
+  createdAt        DateTime     @default(now())
+  updatedAt        DateTime     @updatedAt
+}
+
+/// The kinds of her records FEMME AI may ever be given (M13.1 D8). Pregnancy photographs and voice samples are not here: they are never available to a model in this release.
+enum AiCategory {
+  REPRODUCTIVE
+  CONDITIONS
+  MEDICATIONS
+  LABS_AND_DOCUMENTS
+  LIFESTYLE
+  PREGNANCY
+  JOURNAL
+  BEHAVIOUR
+  MEASUREMENTS
+  PROFILE
+  DOCUMENT_EXTRACTS
+  // added last because the database appends enum values
+  PREGNANCY_TRACKING
+}
+
+enum AiMemoryKind {
+  PREFERENCE
+  CONTEXT
+}
+
+/// One thing she has asked FEMME AI to remember: how she likes answers, a name she uses. Never a symptom, a dose or a result (those belong in her records).
+model AiMemoryItem {
+  id        String       @id @default(cuid())
+  userId    String
+  user      User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind      AiMemoryKind
+  text      String       @db.VarChar(300)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+
+  @@index([userId, createdAt])
+}
+
+/// A conversation with FEMME AI. Health content: owner only, never shared, never in audit or logs. Removed by her, by her retention choice, or with her account.
+model AiConversation {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title         String?  @db.VarChar(120)
+  createdAt     DateTime @default(now())
+  lastMessageAt DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  messages       AiMessage[]
+  vendorRequests AiVendorRequest[]
+  traces         AiTrace[]
+  drafts         AiRecordDraft[]
+
+  @@unique([id, userId])
+  @@index([userId, lastMessageAt])
+}
+
+/// One message in a conversation. Append only: a message is never edited, only removed with its conversation.
+model AiMessage {
+  id             String         @id @default(cuid())
+  userId         String
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversationId String
+  conversation   AiConversation @relation(fields: [conversationId, userId], references: [id, userId], onDelete: Cascade)
+  role           AiMessageRole
+  content        String
+  createdAt      DateTime       @default(now())
+
+  // M13.4: what the assistant adds. Ids and codes only; unique per conversation / per question (partial indexes in the migration).
+  clientMessageId String?            @db.VarChar(64)
+  replyToId       String?
+  traceId         String?
+  answerSource    String?            @db.VarChar(12)
+  draftId         String?            @db.VarChar(40)
+  feedback        AiMessageFeedback?
+  drafts          AiRecordDraft[]
+
+  @@index([conversationId, createdAt])
+}
+
+/// A request that went to an AI provider which keeps what it receives, so that its deletion can be asked for when her conversation or account goes (M13.1 D9, DAT-026). Written only for such a provider; holds no content. Never exported: it is a pointer, not her information.
+model AiVendorRequest {
+  id             String          @id @default(cuid())
+  userId         String
+  user           User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversationId String?
+  conversation   AiConversation? @relation(fields: [conversationId], references: [id], onDelete: SetNull)
+  requestId      String          @unique
+  provider       String          @db.VarChar(32)
+  createdAt      DateTime        @default(now())
+
+  @@index([userId])
+  @@index([conversationId])
+}
+
+/// What the FEMME AI orchestrator did for one request (M13.2 D12): the steps, the kinds used and left out, the records it rests on by reference, the rules, the timings. **No question and no text of any record.** Owner only; kept by her retention choice; removed with her conversation and her account.
+enum AiFeedbackRating {
+  HELPFUL
+  NOT_HELPFUL
+  UNSAFE
+  WRONG_RECORD
+  OTHER
+}
+
+/// What she says about one of FEMME AI's answers (M13.4 D14): a code, never free text. One per answer; owner only.
+model AiMessageFeedback {
+  id        String           @id @default(cuid())
+  userId    String
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messageId String           @unique
+  message   AiMessage        @relation(fields: [messageId], references: [id], onDelete: Cascade)
+  rating    AiFeedbackRating
+  createdAt DateTime         @default(now())
+  updatedAt DateTime         @updatedAt
+
+  @@index([userId])
+  @@index([rating, createdAt])
+}
+
+/// What FEMME AI prepared from her own words for her to confirm (M13.5). **Not a health record**: it is on no timeline, share, analysis or AI context; nothing becomes a record until she confirms it. Her own words are in `quotes`; every value in `fields` is either one of them or a code FEMME mapped from them. Expires after 24 hours.
+model AiRecordDraft {
+  id              String         @id @default(cuid())
+  userId          String
+  user            User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversationId  String
+  conversation    AiConversation @relation(fields: [conversationId, userId], references: [id, userId], onDelete: Cascade)
+  sourceMessageId String
+  sourceMessage   AiMessage      @relation(fields: [sourceMessageId], references: [id], onDelete: Cascade)
+  kind            AiDraftKind
+  fields          Json
+  quotes          Json
+  missing         String[]       @default([])
+  /// For an update of a record she already has: which one and the revision she saw.
+  targetTable     String?        @db.VarChar(40)
+  targetId        String?
+  targetRevision  Int?
+  revision        Int            @default(1)
+  status          AiDraftStatus  @default(PENDING)
+  expiresAt       DateTime
+  confirmedTable  String?        @db.VarChar(40)
+  confirmedId     String?
+  confirmedAt     DateTime?
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+
+  tokens AiActionToken[]
+
+  @@unique([sourceMessageId, kind])
+  @@index([sourceMessageId])
+  @@index([userId, status, createdAt])
+  @@index([expiresAt])
+}
+
+/// The confirmation token that lets FEMME AI's action run (M13.6, AI-070). Issued only to her own signed-in request, **stored hashed**, bound to her, to one draft at one revision and to its exact content, single use, short-lived. It is never shown in an answer, a trace, a log or an audit event.
+model AiActionToken {
+  id            String        @id @default(cuid())
+  userId        String
+  user          User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  draftId       String
+  draft         AiRecordDraft @relation(fields: [draftId], references: [id], onDelete: Cascade)
+  draftRevision Int
+  actionKind    AiDraftKind
+  /// ROUTINE or SENSITIVE (sensitive tools are defined, not built).
+  actionClass   String        @db.VarChar(12)
+  /// SHA-256 of the exact content the token is for.
+  contentHash   String        @db.VarChar(64)
+  /// SHA-256 of the token; the token itself is never stored.
+  tokenHash     String        @unique @db.VarChar(64)
+  expiresAt     DateTime
+  usedAt        DateTime?
+  createdAt     DateTime      @default(now())
+
+  @@index([userId, createdAt])
+  @@index([draftId])
+  @@index([expiresAt])
+}
+
+enum AiDraftKind {
+  SYMPTOM
+  PERIOD
+  BLEEDING_DAY
+  MEDICINE_DOSE
+  SLEEP
+  CHECK_IN
+  DRINK
+  WEIGHT
+  SYMPTOM_UPDATE
+  PERIOD_END
+  FOOD
+  ACTIVITY
+  BLOOD_PRESSURE
+  BODY_MEASUREMENT
+  FERTILITY_OBSERVATION
+  JOURNAL
+  PMDD_DAY
+  ATTEMPT_DAY
+  PREGNANCY_TEST
+  TRYING_START
+  TRYING_END
+  PREGNANCY_MILESTONE
+  PREGNANCY_BODY_CHANGE
+  PREGNANCY_DATING
+  HEALTH_EVENT
+  HEALTH_GOAL
+  CONDITION
+  ALLERGY
+  FAMILY_HISTORY
+  MEDICINE
+  MEDICATION_REACTION
+  CONTRACEPTION
+  LIFE_STAGE
+  CORRECTION
+  NO_HORMONAL_MEDICINES
+  PERIODS_STOPPED
+  SECTION_NONE
+  ALLERGY_ASSESSMENT
+  PREGNANCY_ENTRY
+  EPISODE_MARK
+  MIGRAINE_MEDICINE
+  PAIN_MEDICINE
+  LIFESTYLE_PROFILE
+  REPRODUCTIVE_HISTORY
+  MEDICATION_SCHEDULE
+  CHECK_IN_CREATE
+  CHECK_INS_PAUSE_ALL
+  MEDICATION_REMINDER
+  QUIET_HOURS
+  UNIT_PREFERENCE
+  PERSONALISATION_PREFERENCE
+}
+
+enum AiDraftStatus {
+  PENDING
+  CONFIRMED
+  DISCARDED
+  EXPIRED
+}
+
+model AiTrace {
+  id              String          @id @default(cuid())
+  userId          String
+  user            User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversationId  String?
+  conversation    AiConversation? @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  requestId       String          @unique
+  intent          String          @db.VarChar(32)
+  createdAt       DateTime        @default(now())
+  totalMs         Int
+  needs           AiCategory[]    @default([])
+  used            AiCategory[]    @default([])
+  leftOut         Json
+  steps           Json
+  factRefs        Json
+  findingsDropped Json
+  layersDropped   Json
+  coverage        Json
+  rules           String[]        @default([])
+
+  // M13.3: what the safety pipeline did for this request. Counts and codes only; never the question, the answer or any record text.
+  screenState     String?  @db.VarChar(16)
+  screenLevel     String?  @db.VarChar(24)
+  screenReasons   String[] @default([])
+  matchedRules    String[] @default([])
+  guidanceShown   Int?
+  guidanceMissing Int?
+  answerSource    String?  @db.VarChar(12)
+  fallbackReason  String?  @db.VarChar(32)
+  guardReasons    String[] @default([])
+  citedCount      Int?
+  promptVersion   String?  @db.VarChar(32)
+  modelMs         Int?
+  /// Tokens of the records the answer cited (R1, R2 ...): never text.
+  cited           String[] @default([])
+  /// Keys of the reviewed content an answer showed: never text.
+  education       String[] @default([])
+
+  @@index([userId, createdAt])
+  @@index([conversationId])
+}
+
+// ---------------------------------------------------------------------------
+// M14.1 Preference store and transparency (frozen plan 2026-12-20, D1 to D8).
+// None of these is a health record: they shape her experience only. Nothing here is read by health,
+// findings, cross-condition or AI-context code (PAH-007, PAH-012; an architecture test proves it).
+// ---------------------------------------------------------------------------
+
+/// Where a stored preference came from. A preference with no row is "default", never stored.
+enum PreferenceOrigin {
+  EXPLICIT
+  INFERRED
+}
+
+/// ACTIVE: in force. SUGGESTED: an inference waiting for her answer (never applied by M14.1). REJECTED: she said no (not offered again for 30 days).
+enum PreferenceStatus {
+  ACTIVE
+  SUGGESTED
+  REJECTED
+}
+
+enum PreferenceChangeKind {
+  SET
+  CLEARED
+  SUGGESTED
+  ACCEPTED
+  REJECTED
+  RESET
+  REVERTED
+  /// M14.2: applied by the engine because she chose automatic adaptation; always explained and undoable.
+  AUTO_APPLIED
+}
+
+/// What kind of use is counted (D3): a controlled list, never content.
+enum EngagementKind {
+  FEATURE_OPENED
+  QUICK_ACTION_USED
+  INPUT_METHOD_USED
+  REMINDER_ACTED
+  DASHBOARD_REARRANGED
+}
+
+/// One row per preference key she (or an accepted suggestion) owns: the current state. The key, its allowed values and its default are
+/// in the preference registry in code (versioned); the value is validated against it before it is written.
+model PreferenceEntry {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  key             String           @db.VarChar(64)
+  value           Json
+  origin          PreferenceOrigin
+  status          PreferenceStatus @default(ACTIVE)
+  /// What produced it: SET_BY_HER, ACCEPTED_SUGGESTION, or the rule that suggested it.
+  source          String           @db.VarChar(48)
+  /// For a suggestion: how many distinct days and what share of use it rests on.
+  evidenceDays    Int?
+  evidenceShare   Float?
+  registryVersion String           @db.VarChar(16)
+  /// Lost-update protection (expected version on change).
+  version         Int              @default(1)
+  rejectedAt      DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, key])
+}
+
+/// The last changes to a key, so that she can revert the last one (D5): the value before and after, as stored. Keeps 20 per key.
+model PreferenceChange {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  key              String               @db.VarChar(64)
+  kind             PreferenceChangeKind
+  /// M14.2: HER or ENGINE, and for the engine a reason code (never a value).
+  actor            String               @default("HER") @db.VarChar(8)
+  reason           String?              @db.VarChar(48)
+  before           Json?
+  after            Json?
+  /// Set on a revert: the change it undid.
+  revertedChangeId String?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, key, createdAt])
+}
+
+/// How many times a kind of use happened on a day (D3): counts only, per key, per day. No content, no health value, no finer time.
+/// Collected only with her PERSONALISATION consent and while collection is not paused. Kept 90 days.
+model EngagementDay {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day   DateTime       @db.Date
+  kind  EngagementKind
+  key   String         @db.VarChar(48)
+  count Int
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, day, kind, key])
+  @@index([userId, day])
+}
+
+/// Her pause switch for collection (D2, D5). Separate from consent: consent stays, collection stops at once.
+model PersonalisationControl {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  collectionPaused Boolean   @default(false)
+  pausedAt         DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+enum AdaptationVerdict {
+  HELPFUL
+  NOT_HELPFUL
+}
+
+/// M14.3 D1: her own answer to "was this change helpful?" about one change to her experience. Never a health record (INT-051):
+/// no free text, no value. `changeId` names a PreferenceChange (not a foreign key, because that history rolls over); one answer per change.
+model AdaptationFeedback {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  changeId String            @db.VarChar(40)
+  key      String            @db.VarChar(64)
+  verdict  AdaptationVerdict
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, changeId])
+  @@index([userId])
+}
+
+/// M14.3 D2: what became of one change to her experience, kept 180 days after the 20-change history has rolled over. Content-free: the key,
+/// how the change came about, the day, and counts and whole percentages. **No preference value is stored.** Counted only with her
+/// PERSONALISATION consent and while collection is not paused (removed when she forgets or resets).
+model AdaptationOutcome {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  changeId String @unique @db.VarChar(40)
+  key      String @db.VarChar(64)
+  /// SET_BY_HER, AUTO_APPLIED, ACCEPTED, REJECTED, CLEARED, RESET, REVERTED
+  how      String @db.VarChar(16)
+  appliedOn DateTime @db.Date
+
+  /// Uses of the related kind in the 14 days before and after, filled when the outcome settles.
+  useBefore Int?
+  useAfter  Int?
+  /// Whole percentage of related uses that fell on what was placed first, before the change and 14 days after it.
+  shareBeforePct Int?
+  shareAfterPct  Int?
+  settledOn      DateTime? @db.Date
+  /// The day a later undo reversed it, if one did.
+  revertedOn     DateTime? @db.Date
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, appliedOn])
+  @@index([appliedOn])
+}
+
+/// M14.3 D5: one aggregate number per day, per key and metric. **No woman is named**; `women` is how many contributed and `value` is null
+/// when fewer than the floor (5) did, so a small group is never shown. Kept 400 days.
+model PersonalisationMetricDay {
+  id    String   @id @default(cuid())
+  day   DateTime @db.Date
+  scope String   @db.VarChar(64)
+  metric String  @db.VarChar(32)
+  women Int
+  value Int?
+
+  createdAt DateTime @default(now())
+
+  @@unique([day, scope, metric])
+  @@index([day])
+}
+
+enum ProactiveStatus {
+  NEW
+  SEEN
+  OPENED
+  DISMISSED
+  SNOOZED
+  WITHDRAWN
+  EXPIRED
+}
+
+/// M14.4 (D1): something FEMME noticed and offers to look at with her. **Holds no health value**: fixed wording is filled from
+/// counts and dates, and the numbers are read again from the finding when she opens it. Not a health record: on no timeline, share,
+/// finding or AI fact of its own. `support` is the typed references it rests on (ids and revisions only); the database refuses an
+/// observation without at least one (PRO-043, PRO-046). The wording is not stored, only the template key and its closed parameters.
+model ProactiveObservation {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  kind       String @db.VarChar(32)
+  /// What it is about, and the thread of items about the same subject (D22).
+  subjectKey String @db.VarChar(120)
+  threadKey  String @db.VarChar(120)
+  /// FINDING_RESULT, OPEN_RECORD, CONFIRMED_RECORD, PREDICTION_ESTIMATE or USER_REQUEST (D19).
+  supportClass String @db.VarChar(24)
+  /// [{ type, id, revision? }]: references only.
+  support      Json
+  /// Why it is shown, as a code, and the ranking reasons as codes (D20, D29).
+  whyCode      String   @db.VarChar(48)
+  reasonCodes  String[]
+  templateKey  String   @db.VarChar(48)
+  templateVersion Int   @default(1)
+  /// Closed parameters of the template: whole numbers and dates only (checked in code).
+  params       Json
+  language     String   @db.VarChar(8)
+  policyVersion String  @db.VarChar(24)
+  dedupeKey    String   @db.VarChar(160)
+  /// IN_APP, NOTIFY or DIGEST, and whether a sensitive kind (in-app by default, D30).
+  delivery     String   @default("IN_APP") @db.VarChar(12)
+  sensitive    Boolean  @default(false)
+  /// The sensitivities the item carries (FERTILITY, PREGNANCY, POSTPARTUM, BABY, MOOD...): what the context guard asks again when it re-checks.
+  sensitivity  String[]   @default([])
+  notificationId String?
+
+  status        ProactiveStatus @default(NEW)
+  validFrom     DateTime        @default(now())
+  validUntil    DateTime
+  shownAt       DateTime?
+  openedAt      DateTime?
+  dismissedAt   DateTime?
+  snoozedUntil  DateTime?
+  withdrawnAt   DateTime?
+  withdrawnReason String?       @db.VarChar(32)
+  dismissReason   String?       @db.VarChar(24)
+  /// Lost-update protection for dismiss, open and snooze arriving together (D39).
+  version       Int             @default(1)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, dedupeKey])
+  @@index([userId, status, validUntil])
+  @@index([userId, threadKey, createdAt])
+  @@index([validUntil])
+}
+
+/// M14.4 (D28): what she did with each kind, as counts, so cadence and timing can be lowered by the stability rule. Never read as health.
+model ProactiveKindStat {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  kind          String   @db.VarChar(32)
+  shown         Int      @default(0)
+  opened        Int      @default(0)
+  acted         Int      @default(0)
+  dismissed     Int      @default(0)
+  snoozed       Int      @default(0)
+  withdrawn     Int      @default(0)
+  /// Dismissals in a row without an open between (three pause the kind for 30 days, D6).
+  dismissStreak Int      @default(0)
+  pausedUntil   DateTime?
+  lastShownAt   DateTime?
+  /// How many items she opened in each local hour (24 whole numbers): moves her window toward when she reads (D28).
+  openHours     Int[]    @default([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, kind])
+}
+
+/// M14.4 (D36): every decision of the engine as reason codes, no value: sent, held, suppressed or withdrawn. Kept 90 days.
+model ProactiveDecision {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  day           DateTime @db.Date
+  kind          String   @db.VarChar(32)
+  /// CREATED, HELD, SUPPRESSED or WITHDRAWN.
+  outcome       String   @db.VarChar(12)
+  reasons       String[]
+  policyVersion String   @db.VarChar(24)
+  observationId String?
+  runId         String?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, day])
+  @@index([day])
+}
+
+/// M14.4 (D25): one pass of the scheduler, counts only; names no woman. Kept 400 days.
+model ProactiveRun {
+  id            String   @id @default(cuid())
+  startedAt     DateTime @default(now())
+  finishedAt    DateTime?
+  policyVersion String   @db.VarChar(24)
+  women         Int      @default(0)
+  created       Int      @default(0)
+  held          Int      @default(0)
+  suppressed    Int      @default(0)
+  withdrawn     Int      @default(0)
+  failed        Int      @default(0)
+  skipped       Int      @default(0)
+  /// OK, PARTIAL (a provider or the intelligence service was unavailable) or ABORTED.
+  status        String   @default("OK") @db.VarChar(10)
+
+  @@index([startedAt])
+}
+
+/// M9.3 (D4, CLN-040, CLN-041): a doctor-ready report she is preparing. `selection` is what she chose (sections, range, language, her own
+/// words for the reason and the questions); `model` is the assembled snapshot she previews, **deleted once the report is rendered or the draft
+/// expires** (7 days after the last edit); `modelHash` names exactly that content, and approval binds to it. Health data: hers alone.
+model ReportDraft {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  /// APPOINTMENT, MY_SUMMARY, CONDITION, FERTILITY or PREGNANCY.
+  purpose   String   @db.VarChar(16)
+  /// DRAFT, APPROVED, RENDERING, READY, FAILED, EXPIRED or SUPERSEDED.
+  status    String   @default("DRAFT") @db.VarChar(10)
+  selection Json
+  model     Json?
+  modelHash String?  @db.Char(64)
+  /// The hash she approved: the render uses only a model with exactly this hash.
+  approvedHash String? @db.Char(64)
+  approvedAt   DateTime?
+  expiresAt    DateTime
+  /// Lost-update protection for edits and approval (D39).
+  version      Int      @default(1)
+  failureCode  String?  @db.VarChar(48)
+
+  artefact ReportArtefact?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, status, updatedAt])
+  @@index([expiresAt])
+}
+
+/// M9.3 (CLN-041): the report exactly as approved, kept encrypted and unchanged. A correction to a record makes a new draft; this row never changes.
+model ReportArtefact {
+  id      String      @id @default(cuid())
+  userId  String
+  user    User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  draftId String      @unique
+  draft   ReportDraft @relation(fields: [draftId], references: [id], onDelete: Cascade)
+
+  modelHash  String @db.Char(64)
+  pdfSha256  String @db.Char(64)
+  sizeBytes  Int
+  pageCount  Int
+  language   String @db.VarChar(8)
+  storageKey String @db.VarChar(120)
+  /// Who this report is for, as she chose (APPOINTMENT and so on), for her own list.
+  purpose    String @db.VarChar(16)
+  generatedAt DateTime @default(now())
+
+  @@index([userId, generatedAt])
+}
+
+enum AppointmentKind {
+  ANTENATAL
+  POSTPARTUM
+  OTHER
+}
+
+enum AppointmentStatus {
+  PLANNED
+  ATTENDED
+  CANCELLED
+}
+
+enum PlanItemKind {
+  CHECKLIST
+  BIRTH_PLAN
+}
+
+/// H3 stage A (frozen plan 2026-12-20, D1): one appointment record for antenatal, postpartum and other visits. Owner only. The pregnancy link
+/// is optional (a postpartum visit has none). Her own words; nothing is inferred from it.
+model Appointment {
+  id          String     @id @default(cuid())
+  userId      String
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String?
+  pregnancy   Pregnancy? @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  kind          AppointmentKind
+  status        AppointmentStatus @default(PLANNED)
+  title         String            @db.VarChar(120)
+  day           DateTime          @db.Date
+  startTime     String?           @db.VarChar(5)
+  place         String?           @db.VarChar(160)
+  clinicianName String?           @db.VarChar(120)
+  note          String?           @db.VarChar(500)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  notes AppointmentNote[]
+
+  @@unique([id, userId])
+  @@index([userId, day])
+  @@index([pregnancyId, day])
+}
+
+/// H3 stage A: one session of counting her baby's movements. She presses once per movement; `worried` is hers and always leads to urgent
+/// guidance. Nothing here says a count is normal or low.
+model MovementSession {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  startedAt DateTime
+  endedAt   DateTime?
+  movements Int       @default(0)
+  worried   Boolean   @default(false)
+  note      String?   @db.VarChar(300)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, startedAt])
+}
+
+/// H3 stage A: one contraction she timed (start and end). Intervals and the pattern are worked out when read; nothing is stored about them.
+model Contraction {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  startedAt DateTime
+  endedAt   DateTime?
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, startedAt])
+}
+
+/// H3 stage A: a line of her hospital bag checklist or her birth plan (one table, two kinds). Her own words; a default checklist is offered,
+/// never imposed.
+model PlanItem {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String
+  pregnancy   Pregnancy @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  kind     PlanItemKind
+  section  String       @db.VarChar(60)
+  text     String       @db.VarChar(300)
+  done     Boolean      @default(false)
+  position Int          @default(0)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([pregnancyId, kind, position])
+}
+
+enum FeedingKind {
+  BREAST
+  EXPRESSED_MILK
+  FORMULA
+}
+
+enum FeedingSide {
+  LEFT
+  RIGHT
+  BOTH
+}
+
+enum FeedingUnit {
+  ML
+  FL_OZ
+}
+
+/// H3 stage C: one feed she gave her baby. Her own log: nothing here says a feed was enough, too much or too little. Amounts keep the unit she
+/// used and are never converted. Breast feeds carry a side and minutes; expressed milk and formula carry an amount and its unit. `concern`
+/// is hers (a hard or painful breast, a fever, a baby who will not feed) and always leads to guidance.
+model FeedingEntry {
+  id          String     @id @default(cuid())
+  userId      String
+  user        User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  pregnancyId String?
+  pregnancy   Pregnancy? @relation(fields: [pregnancyId, userId], references: [id, userId], onDelete: Cascade)
+
+  kind            FeedingKind
+  day             DateTime     @db.Date
+  startTime       String?      @db.VarChar(5)
+  side            FeedingSide?
+  durationMinutes Int?
+  amount          Decimal?     @db.Decimal(6, 1)
+  amountUnit      FeedingUnit?
+  concern         Boolean      @default(false)
+  note            String?      @db.VarChar(300)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId, day])
+  @@index([pregnancyId, day])
+}
+
+enum AppointmentNoteKind {
+  QUESTION
+  VISIT_SUMMARY
+  FOLLOW_UP
+  MEDICINE_CHANGE
+}
+
+/// H4 stage A (M9.6): her own lines about a visit. A question to ask, what was said, what to do next, a medicine change she was told about.
+/// Her words only: nothing here is checked, summarised or changes any other record (a medicine change she notes does not change her medicines).
+model AppointmentNote {
+  id            String      @id @default(cuid())
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  appointmentId String
+  appointment   Appointment @relation(fields: [appointmentId, userId], references: [id, userId], onDelete: Cascade)
+
+  kind     AppointmentNoteKind
+  text     String              @db.VarChar(500)
+  done     Boolean             @default(false)
+  position Int                 @default(0)
+
+  // Provenance (ADR-041): set by server workflows only; no defaults.
+  source       RecordSource
+  verification VerificationStatus
+  inputChannel InputChannel
+
+  // Revisions (ADR-043): maintained by the database trigger; never set by the API.
+  revision               Int       @default(1)
+  lastCorrectedAt        DateTime?
+  revisionBaselineLegacy Boolean   @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([appointmentId, kind, position])
+  @@index([userId])
+}
+
+/// Which phone signals she switched on (M17.1). Off until she says; never a health record (BEH-048).
+model BehaviourSetting {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  platform  String   @db.VarChar(16)
+  signals   String[] @default([])
+  /// She chose "always add" for her steps.
+  addStepsAutomatically Boolean @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// One day's total of one phone signal (M17.1): a number, never an app name, a time of day or any content.
+model BehaviourDay {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  day        DateTime @db.Date
+  signal     String   @db.VarChar(32)
+  category   String   @default("") @db.VarChar(24)
+  value      Int
+  /// The activity entry this day of steps became. Kept after she deletes the entry, so it is not added again.
+  activityEntryId String?
+  platform   String   @db.VarChar(16)
+  recordedAt DateTime @default(now())
+
+  @@unique([userId, day, signal, category])
+}

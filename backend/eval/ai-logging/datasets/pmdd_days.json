@@ -1,0 +1,1351 @@
+{
+ "category": "PMDD_DAYS",
+ "cases": [
+  {
+   "id": "pmdd-days-001",
+   "text": "PMDD day this morning: anxious quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-002",
+   "text": "PMDD day since yesterday: anxious not at all and low mood not at all and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "NONE",
+       "lowMood": "NONE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-003",
+   "text": "PMDD day today: anxious severe and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "SEVERE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-004",
+   "text": "PMDD day last night: irritable not at all and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "NONE",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-005",
+   "text": "PMDD day 3 days ago: low mood quite a lot and irritable a little and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "lowMood": "QUITE_A_LOT",
+       "irritability": "A_LITTLE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-006",
+   "text": "PMDD day this morning: low mood quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-007",
+   "text": "PMDD day this morning: anxious quite a lot and irritable a little and low mood a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "QUITE_A_LOT",
+       "irritability": "A_LITTLE",
+       "lowMood": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-008",
+   "text": "PMDD day since morning: irritable not at all and anxious a little and low mood quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "NONE",
+       "anxiety": "A_LITTLE",
+       "lowMood": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-009",
+   "text": "PMDD day 2 days ago: low mood a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "lowMood": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-010",
+   "text": "PMDD day this morning: low mood quite a lot and irritable not at all and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "QUITE_A_LOT",
+       "irritability": "NONE",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-011",
+   "text": "PMDD day since yesterday: low mood quite a lot and irritable a little and anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "QUITE_A_LOT",
+       "irritability": "A_LITTLE",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-012",
+   "text": "PMDD day since yesterday: irritable a little and anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "A_LITTLE",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-013",
+   "text": "PMDD day 3 days ago: anxious a little and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "anxiety": "A_LITTLE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-014",
+   "text": "PMDD day 2 days ago: low mood quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "lowMood": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-015",
+   "text": "PMDD day today: irritable severe and low mood severe and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "SEVERE",
+       "lowMood": "SEVERE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-016",
+   "text": "PMDD day 2 days ago: anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-017",
+   "text": "PMDD day today: low mood a little and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "A_LITTLE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-018",
+   "text": "PMDD day since morning: low mood not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-019",
+   "text": "PMDD day 3 days ago: low mood not at all and anxious not at all and irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "lowMood": "NONE",
+       "anxiety": "NONE",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-020",
+   "text": "PMDD day 3 days ago: anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-021",
+   "text": "PMDD day yesterday: anxious quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-022",
+   "text": "PMDD day since yesterday: low mood a little and anxious severe and irritable not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "A_LITTLE",
+       "anxiety": "SEVERE",
+       "irritability": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-023",
+   "text": "PMDD day 2 days ago: low mood a little and irritable quite a lot and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "lowMood": "A_LITTLE",
+       "irritability": "QUITE_A_LOT",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-024",
+   "text": "PMDD day since yesterday: low mood severe and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "SEVERE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-025",
+   "text": "PMDD day yesterday: anxious a little and irritable a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "A_LITTLE",
+       "irritability": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-026",
+   "text": "PMDD day since yesterday: irritable a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-027",
+   "text": "PMDD day last night: low mood not at all and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "NONE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-028",
+   "text": "PMDD day today: anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-029",
+   "text": "PMDD day since morning: anxious quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-030",
+   "text": "PMDD day since morning: irritable a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-031",
+   "text": "PMDD day since morning: irritable a little and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "A_LITTLE",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-032",
+   "text": "PMDD day 3 days ago: irritable severe and low mood not at all and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "irritability": "SEVERE",
+       "lowMood": "NONE",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-033",
+   "text": "PMDD day since morning: low mood not at all and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "NONE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-034",
+   "text": "PMDD day yesterday: low mood a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-035",
+   "text": "PMDD day last night: low mood not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-036",
+   "text": "PMDD day last night: low mood severe and irritable not at all and anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "SEVERE",
+       "irritability": "NONE",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-037",
+   "text": "PMDD day since yesterday: anxious severe and irritable not at all and low mood severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "SEVERE",
+       "irritability": "NONE",
+       "lowMood": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-038",
+   "text": "PMDD day 3 days ago: low mood severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "lowMood": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-039",
+   "text": "PMDD day since morning: irritable not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-040",
+   "text": "PMDD day 3 days ago: anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-041",
+   "text": "PMDD day yesterday: anxious a little and low mood a little and irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "A_LITTLE",
+       "lowMood": "A_LITTLE",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-042",
+   "text": "PMDD day last night: low mood severe and anxious severe and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "SEVERE",
+       "anxiety": "SEVERE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-043",
+   "text": "PMDD day this morning: irritable a little and anxious a little and low mood severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "A_LITTLE",
+       "anxiety": "A_LITTLE",
+       "lowMood": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-044",
+   "text": "PMDD day yesterday: anxious quite a lot and irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "QUITE_A_LOT",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-045",
+   "text": "PMDD day last night: low mood a little and anxious quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "A_LITTLE",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-046",
+   "text": "PMDD day 3 days ago: anxious not at all and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "anxiety": "NONE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-047",
+   "text": "PMDD day 2 days ago: low mood severe and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "lowMood": "SEVERE",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-048",
+   "text": "PMDD day 2 days ago: low mood quite a lot and irritable a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "lowMood": "QUITE_A_LOT",
+       "irritability": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-049",
+   "text": "PMDD day since morning: irritable not at all and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "NONE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-050",
+   "text": "PMDD day 3 days ago: low mood a little and anxious not at all and irritable severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-16",
+       "lowMood": "A_LITTLE",
+       "anxiety": "NONE",
+       "irritability": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-051",
+   "text": "PMDD day today: low mood not at all and irritable a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "NONE",
+       "irritability": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-052",
+   "text": "PMDD day today: irritable quite a lot and anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "QUITE_A_LOT",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-053",
+   "text": "PMDD day last night: low mood a little and irritable a little and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "A_LITTLE",
+       "irritability": "A_LITTLE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-054",
+   "text": "PMDD day this morning: irritable not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-055",
+   "text": "PMDD day yesterday: low mood severe and anxious a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "SEVERE",
+       "anxiety": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-056",
+   "text": "PMDD day yesterday: irritable quite a lot and anxious not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "QUITE_A_LOT",
+       "anxiety": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-057",
+   "text": "PMDD day this morning: low mood not at all",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "lowMood": "NONE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-058",
+   "text": "PMDD day since morning: irritable quite a lot and low mood severe and anxious severe",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "QUITE_A_LOT",
+       "lowMood": "SEVERE",
+       "anxiety": "SEVERE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-059",
+   "text": "PMDD day since yesterday: irritable not at all and anxious quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "NONE",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-060",
+   "text": "PMDD day today: anxious severe and low mood quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "SEVERE",
+       "lowMood": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-061",
+   "text": "PMDD day since yesterday: anxious not at all and irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "anxiety": "NONE",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-062",
+   "text": "PMDD day yesterday: low mood severe and irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "lowMood": "SEVERE",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-063",
+   "text": "PMDD day today: anxious severe and low mood a little",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "anxiety": "SEVERE",
+       "lowMood": "A_LITTLE"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-064",
+   "text": "PMDD day last night: irritable quite a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "irritability": "QUITE_A_LOT"
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "pmdd-days-065",
+   "text": "PMDD today, irritable",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pmdd-days-066",
+   "text": "PMDD today, not very anxious and irritable a lot",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "QUITE_A_LOT"
+      },
+      "absent": [
+       "anxiety"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmdd-days-067",
+   "text": "I feel anxious today",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pmdd-days-068",
+   "text": "I was irritable and anxious quite a lot today",
+   "modules": [
+    "pmdd"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PMDD_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "irritability": "QUITE_A_LOT",
+       "anxiety": "QUITE_A_LOT"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

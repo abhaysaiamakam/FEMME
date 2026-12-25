@@ -1,0 +1,4870 @@
+{
+  "components": {
+    "schemas": {
+      "AbstentionReason": {
+        "description": "Why the engine withheld an estimate. Mapped by the backend to the findings vocabulary.",
+        "enum": [
+          "NO_USABLE_HISTORY",
+          "INSUFFICIENT_INTERVALS",
+          "STALE_HISTORY",
+          "SPREAD_TOO_WIDE",
+          "OVERDUE_BEYOND_HISTORY",
+          "PREGNANCY_ONGOING",
+          "NO_OVULATION_EVIDENCE",
+          "HORMONAL_CONTRACEPTION"
+        ],
+        "title": "AbstentionReason",
+        "type": "string"
+      },
+      "AnalysesOutput": {
+        "additionalProperties": false,
+        "properties": {
+          "contract": {
+            "const": "cxi-analyses/1",
+            "title": "Contract",
+            "type": "string"
+          },
+          "request_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Sha256"
+          },
+          "results": {
+            "items": {
+              "discriminator": {
+                "mapping": {
+                  "baseline": "#/components/schemas/BaselineResult",
+                  "exposure": "#/components/schemas/ExposureResult",
+                  "frequency": "#/components/schemas/FrequencyResult",
+                  "pair": "#/components/schemas/app__cross_condition__contracts__PairResult",
+                  "series": "#/components/schemas/SeriesResult"
+                },
+                "propertyName": "kind"
+              },
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ExposureResult"
+                },
+                {
+                  "$ref": "#/components/schemas/FrequencyResult"
+                },
+                {
+                  "$ref": "#/components/schemas/SeriesResult"
+                },
+                {
+                  "$ref": "#/components/schemas/app__cross_condition__contracts__PairResult"
+                },
+                {
+                  "$ref": "#/components/schemas/BaselineResult"
+                }
+              ]
+            },
+            "title": "Results",
+            "type": "array"
+          }
+        },
+        "required": [
+          "contract",
+          "results"
+        ],
+        "title": "AnalysesOutput",
+        "type": "object"
+      },
+      "AnalysisStatus": {
+        "enum": [
+          "GENERATED",
+          "INSUFFICIENT_DATA",
+          "NOT_APPLICABLE"
+        ],
+        "title": "AnalysisStatus",
+        "type": "string"
+      },
+      "AnalyticsDataQuality": {
+        "additionalProperties": false,
+        "properties": {
+          "accepted_cycle_count": {
+            "title": "Accepted Cycle Count",
+            "type": "integer"
+          },
+          "excluded_record_count": {
+            "title": "Excluded Record Count",
+            "type": "integer"
+          },
+          "interval_count": {
+            "title": "Interval Count",
+            "type": "integer"
+          },
+          "merged_record_count": {
+            "title": "Merged Record Count",
+            "type": "integer"
+          },
+          "period_length_recorded_count": {
+            "title": "Period Length Recorded Count",
+            "type": "integer"
+          },
+          "set_aside_interval_count": {
+            "title": "Set Aside Interval Count",
+            "type": "integer"
+          },
+          "span_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Span Days"
+          },
+          "unverified_share": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unverified Share"
+          },
+          "used_interval_count": {
+            "title": "Used Interval Count",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "accepted_cycle_count",
+          "interval_count",
+          "used_interval_count",
+          "set_aside_interval_count",
+          "excluded_record_count",
+          "merged_record_count",
+          "unverified_share",
+          "span_days",
+          "period_length_recorded_count"
+        ],
+        "title": "AnalyticsDataQuality",
+        "type": "object"
+      },
+      "AnalyticsStatus": {
+        "enum": [
+          "GENERATED",
+          "INSUFFICIENT_DATA"
+        ],
+        "title": "AnalyticsStatus",
+        "type": "string"
+      },
+      "BacktestSummary": {
+        "additionalProperties": false,
+        "description": "How the engine's own method would have predicted her earlier cycles (rolling origin).",
+        "properties": {
+          "interval_hits": {
+            "default": 0,
+            "title": "Interval Hits",
+            "type": "integer"
+          },
+          "interval_trials": {
+            "default": 0,
+            "title": "Interval Trials",
+            "type": "integer"
+          },
+          "mean_absolute_error_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean Absolute Error Days"
+          },
+          "naive_last_interval_error_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Naive Last Interval Error Days"
+          },
+          "points": {
+            "default": 0,
+            "title": "Points",
+            "type": "integer"
+          },
+          "skill_vs_naive": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Skill Vs Naive"
+          }
+        },
+        "title": "BacktestSummary",
+        "type": "object"
+      },
+      "BaselineResult": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^t[0-9]{1,3}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "const": "baseline",
+            "title": "Kind",
+            "type": "string"
+          },
+          "positions": {
+            "items": {
+              "enum": [
+                "ABOVE_HER_USUAL",
+                "BELOW_HER_USUAL",
+                "WITHIN_HER_USUAL"
+              ],
+              "type": "string"
+            },
+            "title": "Positions",
+            "type": "array"
+          },
+          "recent_median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recent Median"
+          },
+          "spread": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Spread"
+          },
+          "status": {
+            "enum": [
+              "COMPUTED",
+              "NOT_ENOUGH_DATA"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "threshold": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Threshold"
+          },
+          "usual": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Usual"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "usual",
+          "spread",
+          "threshold",
+          "recent_median",
+          "positions"
+        ],
+        "title": "BaselineResult",
+        "type": "object"
+      },
+      "CalibrationBasis": {
+        "enum": [
+          "ROLLING_ORIGIN",
+          "LEAVE_ONE_OUT",
+          "WIDENED_SMALL_SAMPLE",
+          "RULE_SPREAD"
+        ],
+        "title": "CalibrationBasis",
+        "type": "string"
+      },
+      "Code": {
+        "enum": [
+          "STATED",
+          "TOO_FEW_EVENTS",
+          "NOT_BEYOND_CHANCE",
+          "EXPLAINED_BY_CYCLE",
+          "EXPLAINED_BY_TIME",
+          "NOT_IN_BOTH_HALVES",
+          "NOT_SEEN_RECENTLY"
+        ],
+        "title": "Code",
+        "type": "string"
+      },
+      "ConditionMention": {
+        "properties": {
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "sentence": {
+            "title": "Sentence",
+            "type": "string"
+          },
+          "sourcePage": {
+            "title": "Sourcepage",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "code",
+          "sentence",
+          "sourcePage"
+        ],
+        "title": "ConditionMention",
+        "type": "object"
+      },
+      "ContextFlag": {
+        "description": "Codes only (DD-016 interim). Reviewed wording is a later milestone.",
+        "enum": [
+          "HORMONAL_CONTRACEPTION_ACTIVE",
+          "UNVERIFIED_RECORDS_USED",
+          "PROBABLE_MISSED_LOGS",
+          "DRIFT_DETECTED",
+          "PERIOD_OVERDUE",
+          "SMALL_SAMPLE_WIDENED",
+          "OVERLAPPING_RECORDS_CONSOLIDATED",
+          "BBT_SHIFT_USED",
+          "LH_SURGE_USED",
+          "CALENDAR_ONLY",
+          "CONFLICTING_EVIDENCE"
+        ],
+        "title": "ContextFlag",
+        "type": "string"
+      },
+      "CycleAnalysis": {
+        "additionalProperties": false,
+        "properties": {
+          "accepted_cycle_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Accepted Cycle Record Ids",
+            "type": "array"
+          },
+          "accepted_observation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Accepted Observation Ids",
+            "type": "array"
+          },
+          "excluded_records": {
+            "items": {
+              "$ref": "#/components/schemas/ExcludedRecord"
+            },
+            "title": "Excluded Records",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Limitations",
+            "type": "array"
+          },
+          "maximum_observed_interval_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Observed Interval Days"
+          },
+          "median_observed_interval_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Median Observed Interval Days"
+          },
+          "minimum_observed_interval_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Observed Interval Days"
+          },
+          "observation_association_findings": {
+            "items": {
+              "$ref": "#/components/schemas/ObservationAssociationFinding"
+            },
+            "title": "Observation Association Findings",
+            "type": "array"
+          },
+          "observation_excluded_records": {
+            "items": {
+              "$ref": "#/components/schemas/ExcludedRecord"
+            },
+            "title": "Observation Excluded Records",
+            "type": "array"
+          },
+          "observed_interval_count": {
+            "default": 0,
+            "title": "Observed Interval Count",
+            "type": "integer"
+          },
+          "observed_start_intervals_days": {
+            "items": {
+              "type": "integer"
+            },
+            "title": "Observed Start Intervals Days",
+            "type": "array"
+          },
+          "unverified_cycle_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Unverified Cycle Record Ids",
+            "type": "array"
+          },
+          "unverified_observation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Unverified Observation Ids",
+            "type": "array"
+          }
+        },
+        "title": "CycleAnalysis",
+        "type": "object"
+      },
+      "CycleAnalyticsOutput": {
+        "additionalProperties": false,
+        "properties": {
+          "algorithm_version": {
+            "title": "Algorithm Version",
+            "type": "string"
+          },
+          "analyzed_on": {
+            "format": "date",
+            "title": "Analyzed On",
+            "type": "string"
+          },
+          "data_quality": {
+            "$ref": "#/components/schemas/AnalyticsDataQuality"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/HistoryRow"
+            },
+            "title": "History",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "$ref": "#/components/schemas/LimitationCode"
+            },
+            "title": "Limitations",
+            "type": "array"
+          },
+          "request_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Sha256"
+          },
+          "schema_version": {
+            "default": "1.0",
+            "title": "Schema Version",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AnalyticsStatus"
+          },
+          "trends": {
+            "items": {
+              "$ref": "#/components/schemas/Trend"
+            },
+            "title": "Trends",
+            "type": "array"
+          },
+          "variability": {
+            "items": {
+              "$ref": "#/components/schemas/VariabilityWindow"
+            },
+            "title": "Variability",
+            "type": "array"
+          },
+          "variability_flag": {
+            "$ref": "#/components/schemas/VariabilityFlag"
+          }
+        },
+        "required": [
+          "status",
+          "analyzed_on",
+          "algorithm_version",
+          "history",
+          "variability",
+          "variability_flag",
+          "trends",
+          "data_quality",
+          "limitations"
+        ],
+        "title": "CycleAnalyticsOutput",
+        "type": "object"
+      },
+      "CycleState": {
+        "enum": [
+          "INCLUDED",
+          "EXCLUDED",
+          "MERGED_AS_SAME_PERIOD"
+        ],
+        "title": "CycleState",
+        "type": "string"
+      },
+      "DataQuality": {
+        "additionalProperties": false,
+        "properties": {
+          "accepted_interval_count": {
+            "default": 0,
+            "title": "Accepted Interval Count",
+            "type": "integer"
+          },
+          "bbt_reading_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bbt Reading Count"
+          },
+          "days_since_last_period_start": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Days Since Last Period Start"
+          },
+          "interval_mad_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval Mad Days"
+          },
+          "interval_median_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval Median Days"
+          },
+          "interval_range_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval Range Days"
+          },
+          "lh_positive_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lh Positive Count"
+          },
+          "merged_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Merged Record Ids",
+            "type": "array"
+          },
+          "recovered_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Recovered Record Ids",
+            "type": "array"
+          },
+          "set_aside_interval_count": {
+            "default": 0,
+            "title": "Set Aside Interval Count",
+            "type": "integer"
+          },
+          "unverified_share": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unverified Share"
+          },
+          "used_interval_count": {
+            "default": 0,
+            "title": "Used Interval Count",
+            "type": "integer"
+          }
+        },
+        "title": "DataQuality",
+        "type": "object"
+      },
+      "DisclaimerCode": {
+        "description": "Mandatory on every prediction (REP-037, REP-038).",
+        "enum": [
+          "ESTIMATE_NOT_GUARANTEE",
+          "NOT_CONTRACEPTION"
+        ],
+        "title": "DisclaimerCode",
+        "type": "string"
+      },
+      "DiscoveryOutput": {
+        "additionalProperties": false,
+        "properties": {
+          "contract": {
+            "const": "cxi-discovery/1",
+            "title": "Contract",
+            "type": "string"
+          },
+          "end_day": {
+            "title": "End Day",
+            "type": "integer"
+          },
+          "first_day": {
+            "title": "First Day",
+            "type": "integer"
+          },
+          "look": {
+            "title": "Look",
+            "type": "integer"
+          },
+          "pairs_searched": {
+            "title": "Pairs Searched",
+            "type": "integer"
+          },
+          "profiles": {
+            "items": {
+              "$ref": "#/components/schemas/Profile"
+            },
+            "title": "Profiles",
+            "type": "array"
+          },
+          "request_sha256": {
+            "default": "",
+            "title": "Request Sha256",
+            "type": "string"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/app__discovery__contracts__PairResult"
+            },
+            "title": "Results",
+            "type": "array"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Status"
+          }
+        },
+        "required": [
+          "contract",
+          "status",
+          "look",
+          "pairs_searched",
+          "first_day",
+          "end_day",
+          "results",
+          "profiles"
+        ],
+        "title": "DiscoveryOutput",
+        "type": "object"
+      },
+      "DocumentDate": {
+        "description": "A date the document prints with a label, as printed (M5.3 Stage C). A suggestion, never applied by itself.",
+        "properties": {
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date"
+          },
+          "evidence": {
+            "title": "Evidence",
+            "type": "string"
+          },
+          "kind": {
+            "title": "Kind",
+            "type": "string"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "printed": {
+            "title": "Printed",
+            "type": "string"
+          },
+          "readings": {
+            "default": [],
+            "items": {
+              "type": "string"
+            },
+            "title": "Readings",
+            "type": "array"
+          },
+          "sourcePage": {
+            "title": "Sourcepage",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "kind",
+          "printed",
+          "sourcePage",
+          "evidence"
+        ],
+        "title": "DocumentDate",
+        "type": "object"
+      },
+      "ExcludedRecord": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "$ref": "#/components/schemas/ExclusionReason"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "record_id",
+          "reason"
+        ],
+        "title": "ExcludedRecord",
+        "type": "object"
+      },
+      "ExclusionReason": {
+        "enum": [
+          "REJECTED_RECORD",
+          "INVALID_PERIOD_ORDER",
+          "OVERLAPPING_PERIOD",
+          "FUTURE_DATED_RECORD",
+          "DUPLICATE_RECORD"
+        ],
+        "title": "ExclusionReason",
+        "type": "string"
+      },
+      "ExposureResult": {
+        "additionalProperties": false,
+        "properties": {
+          "expected": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected"
+          },
+          "id": {
+            "pattern": "^t[0-9]{1,3}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "interval_high": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval High"
+          },
+          "interval_low": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval Low"
+          },
+          "kind": {
+            "const": "exposure",
+            "title": "Kind",
+            "type": "string"
+          },
+          "observed": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed"
+          },
+          "p_value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "P Value"
+          },
+          "verdict": {
+            "enum": [
+              "MORE_THAN_EXPECTED",
+              "LESS_THAN_EXPECTED",
+              "NO_CLEAR_DIFFERENCE",
+              "NOT_ENOUGH_DATA",
+              "TOO_LARGE"
+            ],
+            "title": "Verdict",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "verdict",
+          "observed",
+          "expected",
+          "p_value",
+          "interval_low",
+          "interval_high"
+        ],
+        "title": "ExposureResult",
+        "type": "object"
+      },
+      "ExtractionPayload": {
+        "properties": {
+          "conditionMentions": {
+            "default": [],
+            "items": {
+              "$ref": "#/components/schemas/ConditionMention"
+            },
+            "title": "Conditionmentions",
+            "type": "array"
+          },
+          "conditionRulesVersion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Conditionrulesversion"
+          },
+          "confidenceRulesVersion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidencerulesversion"
+          },
+          "dates": {
+            "default": [],
+            "items": {
+              "$ref": "#/components/schemas/DocumentDate"
+            },
+            "title": "Dates",
+            "type": "array"
+          },
+          "documentTypeHint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Documenttypehint"
+          },
+          "laboratoryResults": {
+            "items": {
+              "$ref": "#/components/schemas/LaboratoryObservation"
+            },
+            "title": "Laboratoryresults",
+            "type": "array"
+          },
+          "pageCount": {
+            "title": "Pagecount",
+            "type": "integer"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/components/schemas/PageMetadata"
+            },
+            "title": "Pages",
+            "type": "array"
+          },
+          "typeSuggestion": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TypeSuggestion"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Warnings",
+            "type": "array"
+          }
+        },
+        "required": [
+          "pageCount",
+          "pages",
+          "laboratoryResults",
+          "warnings"
+        ],
+        "title": "ExtractionPayload",
+        "type": "object"
+      },
+      "FlagStatus": {
+        "enum": [
+          "FLAG_INACTIVE",
+          "EVALUATED",
+          "INSUFFICIENT_DATA"
+        ],
+        "title": "FlagStatus",
+        "type": "string"
+      },
+      "FrequencyResult": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^t[0-9]{1,3}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "const": "frequency",
+            "title": "Kind",
+            "type": "string"
+          },
+          "maximum": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum"
+          },
+          "mean": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean"
+          },
+          "median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Median"
+          },
+          "minimum": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum"
+          },
+          "periods": {
+            "title": "Periods",
+            "type": "integer"
+          },
+          "periods_with_any": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Periods With Any"
+          },
+          "status": {
+            "enum": [
+              "COMPUTED",
+              "NOT_ENOUGH_DATA"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "total": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "periods",
+          "total",
+          "periods_with_any",
+          "mean",
+          "median",
+          "minimum",
+          "maximum"
+        ],
+        "title": "FrequencyResult",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "HistoryRow": {
+        "additionalProperties": false,
+        "properties": {
+          "exclusion_reason": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ExclusionReason"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "interval_set_aside": {
+            "title": "Interval Set Aside",
+            "type": "boolean"
+          },
+          "interval_to_next_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Interval To Next Days"
+          },
+          "linked_observation_count": {
+            "title": "Linked Observation Count",
+            "type": "integer"
+          },
+          "period_end": {
+            "anyOf": [
+              {
+                "format": "date",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Period End"
+          },
+          "period_length_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Period Length Days"
+          },
+          "period_start": {
+            "format": "date",
+            "title": "Period Start",
+            "type": "string"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "recovered_from_overlap": {
+            "title": "Recovered From Overlap",
+            "type": "boolean"
+          },
+          "source": {
+            "$ref": "#/components/schemas/RecordSource"
+          },
+          "state": {
+            "$ref": "#/components/schemas/CycleState"
+          },
+          "verification": {
+            "$ref": "#/components/schemas/VerificationStatus"
+          }
+        },
+        "required": [
+          "record_id",
+          "period_start",
+          "period_end",
+          "period_length_days",
+          "state",
+          "exclusion_reason",
+          "interval_to_next_days",
+          "interval_set_aside",
+          "recovered_from_overlap",
+          "linked_observation_count",
+          "source",
+          "verification"
+        ],
+        "title": "HistoryRow",
+        "type": "object"
+      },
+      "IntelligenceResponse": {
+        "properties": {
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          },
+          "extractedData": {
+            "$ref": "#/components/schemas/ExtractionPayload"
+          },
+          "extractionId": {
+            "title": "Extractionid",
+            "type": "string"
+          },
+          "processingVersion": {
+            "title": "Processingversion",
+            "type": "string"
+          },
+          "sha256": {
+            "title": "Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "extractionId",
+          "processingVersion",
+          "sha256",
+          "confidence",
+          "extractedData"
+        ],
+        "title": "IntelligenceResponse",
+        "type": "object"
+      },
+      "IntervalBand": {
+        "additionalProperties": false,
+        "description": "A prediction interval at a stated nominal level (distribution-free, calibrated on her own residuals).",
+        "properties": {
+          "level": {
+            "anyOf": [
+              {
+                "exclusiveMaximum": 1.0,
+                "exclusiveMinimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Level"
+          },
+          "lower": {
+            "format": "date",
+            "title": "Lower",
+            "type": "string"
+          },
+          "upper": {
+            "format": "date",
+            "title": "Upper",
+            "type": "string"
+          }
+        },
+        "required": [
+          "lower",
+          "upper"
+        ],
+        "title": "IntervalBand",
+        "type": "object"
+      },
+      "LaboratoryObservation": {
+        "properties": {
+          "confidence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          },
+          "confidenceReasons": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidencereasons"
+          },
+          "evidence": {
+            "title": "Evidence",
+            "type": "string"
+          },
+          "layout": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Layout"
+          },
+          "ocrConfidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ocrconfidence"
+          },
+          "originalValue": {
+            "title": "Originalvalue",
+            "type": "string"
+          },
+          "readingNotes": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Readingnotes"
+          },
+          "referenceRange": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Referencerange"
+          },
+          "reportedFlag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reportedflag"
+          },
+          "sourcePage": {
+            "title": "Sourcepage",
+            "type": "integer"
+          },
+          "testName": {
+            "title": "Testname",
+            "type": "string"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          }
+        },
+        "required": [
+          "testName",
+          "originalValue",
+          "sourcePage",
+          "evidence"
+        ],
+        "title": "LaboratoryObservation",
+        "type": "object"
+      },
+      "LimitationCode": {
+        "enum": [
+          "NO_USABLE_HISTORY",
+          "TOO_FEW_INTERVALS_FOR_VARIABILITY",
+          "TOO_FEW_INTERVALS_FOR_TREND",
+          "TOO_FEW_PERIOD_LENGTHS_FOR_TREND",
+          "PERIOD_END_MISSING",
+          "PROBABLE_UNLOGGED_PERIOD_SET_ASIDE",
+          "OVERLAPPING_RECORDS_CONSOLIDATED",
+          "UNVERIFIED_RECORDS_INCLUDED"
+        ],
+        "title": "LimitationCode",
+        "type": "string"
+      },
+      "ModelContribution": {
+        "additionalProperties": false,
+        "properties": {
+          "backtest_mean_absolute_error_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Backtest Mean Absolute Error Days"
+          },
+          "backtest_points": {
+            "default": 0,
+            "title": "Backtest Points",
+            "type": "integer"
+          },
+          "forecast_interval_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Forecast Interval Days"
+          },
+          "model_id": {
+            "title": "Model Id",
+            "type": "string"
+          },
+          "model_version": {
+            "title": "Model Version",
+            "type": "string"
+          },
+          "weight": {
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Weight",
+            "type": "number"
+          }
+        },
+        "required": [
+          "model_id",
+          "model_version",
+          "weight"
+        ],
+        "title": "ModelContribution",
+        "type": "object"
+      },
+      "ObservationAssociationFinding": {
+        "additionalProperties": false,
+        "properties": {
+          "cycle_record_id": {
+            "title": "Cycle Record Id",
+            "type": "string"
+          },
+          "observation_id": {
+            "title": "Observation Id",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ObservationAssociationStatus"
+          }
+        },
+        "required": [
+          "observation_id",
+          "cycle_record_id",
+          "status"
+        ],
+        "title": "ObservationAssociationFinding",
+        "type": "object"
+      },
+      "ObservationAssociationStatus": {
+        "enum": [
+          "CYCLE_NOT_INCLUDED",
+          "CYCLE_EXCLUDED"
+        ],
+        "title": "ObservationAssociationStatus",
+        "type": "string"
+      },
+      "PageMetadata": {
+        "properties": {
+          "characterCount": {
+            "title": "Charactercount",
+            "type": "integer"
+          },
+          "extractionMethod": {
+            "title": "Extractionmethod",
+            "type": "string"
+          },
+          "ocrConfidence": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ocrconfidence"
+          },
+          "pageNumber": {
+            "title": "Pagenumber",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "pageNumber",
+          "extractionMethod",
+          "characterCount"
+        ],
+        "title": "PageMetadata",
+        "type": "object"
+      },
+      "PatternExclusion": {
+        "additionalProperties": false,
+        "properties": {
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "record_id",
+          "reason"
+        ],
+        "title": "PatternExclusion",
+        "type": "object"
+      },
+      "PatternKind": {
+        "enum": [
+          "RECURRING_SHORT_CYCLES",
+          "RECURRING_LONG_CYCLES",
+          "RECURRING_SPOTTING_TIMING"
+        ],
+        "title": "PatternKind",
+        "type": "string"
+      },
+      "PatternParameters": {
+        "additionalProperties": false,
+        "description": "The engineering choices behind pattern detection, stated in every output (never clinical thresholds).",
+        "properties": {
+          "band_floor_days": {
+            "title": "Band Floor Days",
+            "type": "integer"
+          },
+          "band_mad_multiple": {
+            "title": "Band Mad Multiple",
+            "type": "number"
+          },
+          "min_intervals": {
+            "title": "Min Intervals",
+            "type": "integer"
+          },
+          "min_occurrences": {
+            "title": "Min Occurrences",
+            "type": "integer"
+          },
+          "spotting_min_cycles": {
+            "title": "Spotting Min Cycles",
+            "type": "integer"
+          },
+          "spotting_window_days": {
+            "title": "Spotting Window Days",
+            "type": "integer"
+          },
+          "window_cycles": {
+            "title": "Window Cycles",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "window_cycles",
+          "min_occurrences",
+          "band_mad_multiple",
+          "band_floor_days",
+          "min_intervals",
+          "spotting_window_days",
+          "spotting_min_cycles"
+        ],
+        "title": "PatternParameters",
+        "type": "object"
+      },
+      "PatternResult": {
+        "additionalProperties": false,
+        "properties": {
+          "cycle_day_from": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cycle Day From"
+          },
+          "cycle_day_to": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cycle Day To"
+          },
+          "cycles_considered": {
+            "title": "Cycles Considered",
+            "type": "integer"
+          },
+          "evidence_observation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Evidence Observation Ids",
+            "type": "array"
+          },
+          "evidence_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Evidence Record Ids",
+            "type": "array"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/PatternKind"
+          },
+          "occurrences": {
+            "title": "Occurrences",
+            "type": "integer"
+          },
+          "status": {
+            "$ref": "#/components/schemas/PatternStatus"
+          },
+          "usual_range_high_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Usual Range High Days"
+          },
+          "usual_range_low_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Usual Range Low Days"
+          }
+        },
+        "required": [
+          "kind",
+          "status",
+          "occurrences",
+          "cycles_considered"
+        ],
+        "title": "PatternResult",
+        "type": "object"
+      },
+      "PatternStatus": {
+        "enum": [
+          "PRESENT",
+          "NOT_PRESENT",
+          "INSUFFICIENT_DATA"
+        ],
+        "title": "PatternStatus",
+        "type": "string"
+      },
+      "PatternTrace": {
+        "additionalProperties": false,
+        "description": "One record and the number it adds to (M11.4). Records with the same kind, count and unit add one between them.",
+        "properties": {
+          "count": {
+            "title": "Count",
+            "type": "string"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/PatternKind"
+          },
+          "record_id": {
+            "title": "Record Id",
+            "type": "string"
+          },
+          "record_type": {
+            "title": "Record Type",
+            "type": "string"
+          },
+          "unit": {
+            "title": "Unit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "kind",
+          "record_type",
+          "record_id",
+          "count",
+          "unit"
+        ],
+        "title": "PatternTrace",
+        "type": "object"
+      },
+      "PatternsOutput": {
+        "additionalProperties": false,
+        "properties": {
+          "algorithm_version": {
+            "title": "Algorithm Version",
+            "type": "string"
+          },
+          "analyzed_on": {
+            "format": "date",
+            "title": "Analyzed On",
+            "type": "string"
+          },
+          "excluded_records": {
+            "items": {
+              "$ref": "#/components/schemas/PatternExclusion"
+            },
+            "title": "Excluded Records",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "$ref": "#/components/schemas/LimitationCode"
+            },
+            "title": "Limitations",
+            "type": "array"
+          },
+          "parameters": {
+            "$ref": "#/components/schemas/PatternParameters"
+          },
+          "request_sha256": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Sha256"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/PatternResult"
+            },
+            "title": "Results",
+            "type": "array"
+          },
+          "schema_version": {
+            "default": "1.0",
+            "title": "Schema Version",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AnalyticsStatus"
+          },
+          "trace": {
+            "items": {
+              "$ref": "#/components/schemas/PatternTrace"
+            },
+            "title": "Trace",
+            "type": "array"
+          }
+        },
+        "required": [
+          "status",
+          "analyzed_on",
+          "algorithm_version",
+          "parameters",
+          "results",
+          "limitations"
+        ],
+        "title": "PatternsOutput",
+        "type": "object"
+      },
+      "PredictionCandidate": {
+        "additionalProperties": false,
+        "properties": {
+          "algorithm_version": {
+            "title": "Algorithm Version",
+            "type": "string"
+          },
+          "calibration_basis": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CalibrationBasis"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "confidence": {
+            "anyOf": [
+              {
+                "maximum": 1.0,
+                "minimum": 0.0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Confidence"
+          },
+          "context_flags": {
+            "items": {
+              "$ref": "#/components/schemas/ContextFlag"
+            },
+            "title": "Context Flags",
+            "type": "array"
+          },
+          "disclaimers": {
+            "items": {
+              "$ref": "#/components/schemas/DisclaimerCode"
+            },
+            "title": "Disclaimers",
+            "type": "array"
+          },
+          "evidence_record_ids": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Evidence Record Ids",
+            "type": "array"
+          },
+          "explanation": {
+            "title": "Explanation",
+            "type": "string"
+          },
+          "intervals": {
+            "items": {
+              "$ref": "#/components/schemas/IntervalBand"
+            },
+            "maxItems": 4,
+            "title": "Intervals",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Limitations",
+            "type": "array"
+          },
+          "model_contributions": {
+            "items": {
+              "$ref": "#/components/schemas/ModelContribution"
+            },
+            "maxItems": 16,
+            "title": "Model Contributions",
+            "type": "array"
+          },
+          "predicted_date": {
+            "format": "date",
+            "title": "Predicted Date",
+            "type": "string"
+          },
+          "type": {
+            "$ref": "#/components/schemas/PredictionType"
+          }
+        },
+        "required": [
+          "type",
+          "predicted_date",
+          "explanation",
+          "algorithm_version"
+        ],
+        "title": "PredictionCandidate",
+        "type": "object"
+      },
+      "PredictionType": {
+        "enum": [
+          "NEXT_PERIOD",
+          "OVULATION",
+          "FERTILE_WINDOW_START",
+          "FERTILE_WINDOW_END"
+        ],
+        "title": "PredictionType",
+        "type": "string"
+      },
+      "Profile": {
+        "additionalProperties": false,
+        "properties": {
+          "index": {
+            "exclusiveMaximum": 120.0,
+            "minimum": 0.0,
+            "title": "Index",
+            "type": "integer"
+          },
+          "points": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "prefixItems": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            "title": "Points",
+            "type": "array"
+          }
+        },
+        "required": [
+          "index",
+          "points"
+        ],
+        "title": "Profile",
+        "type": "object"
+      },
+      "RecordSource": {
+        "enum": [
+          "USER_ENTERED",
+          "AI_EXTRACTED",
+          "CLINICIAN_ENTERED",
+          "DEVICE_IMPORTED",
+          "SYSTEM_GENERATED"
+        ],
+        "title": "RecordSource",
+        "type": "string"
+      },
+      "ReproductiveIntelligenceOutput": {
+        "additionalProperties": false,
+        "properties": {
+          "abstention_reasons": {
+            "items": {
+              "$ref": "#/components/schemas/AbstentionReason"
+            },
+            "title": "Abstention Reasons",
+            "type": "array"
+          },
+          "algorithm_version": {
+            "title": "Algorithm Version",
+            "type": "string"
+          },
+          "analyzed_on": {
+            "format": "date",
+            "title": "Analyzed On",
+            "type": "string"
+          },
+          "backtest": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/BacktestSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "context_flags": {
+            "items": {
+              "$ref": "#/components/schemas/ContextFlag"
+            },
+            "title": "Context Flags",
+            "type": "array"
+          },
+          "cycle_analysis": {
+            "$ref": "#/components/schemas/CycleAnalysis"
+          },
+          "data_quality": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DataQuality"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "disclaimers": {
+            "items": {
+              "$ref": "#/components/schemas/DisclaimerCode"
+            },
+            "title": "Disclaimers",
+            "type": "array"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Limitations",
+            "type": "array"
+          },
+          "predictions": {
+            "items": {
+              "$ref": "#/components/schemas/PredictionCandidate"
+            },
+            "title": "Predictions",
+            "type": "array"
+          },
+          "request_sha256": {
+            "anyOf": [
+              {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Request Sha256"
+          },
+          "schema_version": {
+            "default": "1.0",
+            "title": "Schema Version",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AnalysisStatus"
+          }
+        },
+        "required": [
+          "status",
+          "analyzed_on",
+          "cycle_analysis",
+          "algorithm_version"
+        ],
+        "title": "ReproductiveIntelligenceOutput",
+        "type": "object"
+      },
+      "SeriesResult": {
+        "additionalProperties": false,
+        "properties": {
+          "earlier_median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Earlier Median"
+          },
+          "first": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First"
+          },
+          "id": {
+            "pattern": "^t[0-9]{1,3}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "const": "series",
+            "title": "Kind",
+            "type": "string"
+          },
+          "last": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last"
+          },
+          "later_median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Later Median"
+          },
+          "maximum": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum"
+          },
+          "median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Median"
+          },
+          "minimum": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum"
+          },
+          "points": {
+            "title": "Points",
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "COMPUTED",
+              "NOT_ENOUGH_DATA"
+            ],
+            "title": "Status",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "points",
+          "first",
+          "last",
+          "minimum",
+          "maximum",
+          "median",
+          "earlier_median",
+          "later_median"
+        ],
+        "title": "SeriesResult",
+        "type": "object"
+      },
+      "Status": {
+        "enum": [
+          "SEARCHED",
+          "NOT_YET_DUE",
+          "TOO_SHORT",
+          "LOGGING_TOO_THIN",
+          "CYCLE_CHECK_NOT_POSSIBLE",
+          "TOO_FEW_CYCLES",
+          "TOO_LARGE"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "Trend": {
+        "additionalProperties": false,
+        "properties": {
+          "alpha": {
+            "title": "Alpha",
+            "type": "number"
+          },
+          "change_over_window_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Change Over Window Days"
+          },
+          "direction": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TrendDirection"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "earlier_median_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Earlier Median Days"
+          },
+          "later_median_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Later Median Days"
+          },
+          "method": {
+            "title": "Method",
+            "type": "string"
+          },
+          "p_value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "P Value"
+          },
+          "sample_size": {
+            "title": "Sample Size",
+            "type": "integer"
+          },
+          "series": {
+            "$ref": "#/components/schemas/TrendSeries"
+          },
+          "slope_days_per_cycle": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slope Days Per Cycle"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AnalyticsStatus"
+          }
+        },
+        "required": [
+          "series",
+          "status",
+          "direction",
+          "sample_size",
+          "slope_days_per_cycle",
+          "change_over_window_days",
+          "earlier_median_days",
+          "later_median_days",
+          "p_value",
+          "alpha",
+          "method"
+        ],
+        "title": "Trend",
+        "type": "object"
+      },
+      "TrendDirection": {
+        "enum": [
+          "LENGTHENING",
+          "SHORTENING",
+          "NO_CLEAR_TREND"
+        ],
+        "title": "TrendDirection",
+        "type": "string"
+      },
+      "TrendSeries": {
+        "enum": [
+          "CYCLE_LENGTH",
+          "PERIOD_LENGTH"
+        ],
+        "title": "TrendSeries",
+        "type": "string"
+      },
+      "TypeSuggestion": {
+        "properties": {
+          "level": {
+            "enum": [
+              "STRONG",
+              "WEAK"
+            ],
+            "title": "Level",
+            "type": "string"
+          },
+          "rulesVersion": {
+            "title": "Rulesversion",
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "LAB_REPORT",
+              "PRESCRIPTION",
+              "SCAN_REPORT",
+              "DISCHARGE_SUMMARY",
+              "MEDICAL_CERTIFICATE",
+              "MEDICAL_HISTORY"
+            ],
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "type",
+          "level",
+          "rulesVersion"
+        ],
+        "title": "TypeSuggestion",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      },
+      "VariabilityFlag": {
+        "additionalProperties": false,
+        "properties": {
+          "exceeds_threshold": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Exceeds Threshold"
+          },
+          "max_range_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Range Days"
+          },
+          "observed_range_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed Range Days"
+          },
+          "status": {
+            "$ref": "#/components/schemas/FlagStatus"
+          },
+          "window_cycles": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Window Cycles"
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "title": "VariabilityFlag",
+        "type": "object"
+      },
+      "VariabilityWindow": {
+        "additionalProperties": false,
+        "properties": {
+          "coefficient_of_variation": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Coefficient Of Variation"
+          },
+          "interval_count": {
+            "title": "Interval Count",
+            "type": "integer"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "mad_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mad Days"
+          },
+          "maximum_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Days"
+          },
+          "mean_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mean Days"
+          },
+          "median_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Median Days"
+          },
+          "minimum_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Days"
+          },
+          "range_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Range Days"
+          },
+          "standard_deviation_days": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Standard Deviation Days"
+          }
+        },
+        "required": [
+          "label",
+          "interval_count",
+          "median_days",
+          "mean_days",
+          "minimum_days",
+          "maximum_days",
+          "range_days",
+          "mad_days",
+          "standard_deviation_days",
+          "coefficient_of_variation"
+        ],
+        "title": "VariabilityWindow",
+        "type": "object"
+      },
+      "VerificationStatus": {
+        "enum": [
+          "UNVERIFIED",
+          "USER_CONFIRMED",
+          "CLINICIAN_CONFIRMED",
+          "REJECTED"
+        ],
+        "title": "VerificationStatus",
+        "type": "string"
+      },
+      "app__cross_condition__contracts__PairResult": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "pattern": "^t[0-9]{1,3}$",
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "const": "pair",
+            "title": "Kind",
+            "type": "string"
+          },
+          "pairs": {
+            "title": "Pairs",
+            "type": "integer"
+          },
+          "status": {
+            "enum": [
+              "COMPUTED",
+              "NOT_ENOUGH_DATA",
+              "TOO_LARGE"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "tau": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tau"
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "pairs",
+          "tau"
+        ],
+        "title": "PairResult",
+        "type": "object"
+      },
+      "app__discovery__contracts__PairResult": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "$ref": "#/components/schemas/Code"
+          },
+          "days": {
+            "title": "Days",
+            "type": "integer"
+          },
+          "events": {
+            "title": "Events",
+            "type": "integer"
+          },
+          "expected": {
+            "title": "Expected",
+            "type": "number"
+          },
+          "first": {
+            "exclusiveMaximum": 120.0,
+            "minimum": 0.0,
+            "title": "First",
+            "type": "integer"
+          },
+          "hits": {
+            "title": "Hits",
+            "type": "integer"
+          },
+          "second": {
+            "exclusiveMaximum": 120.0,
+            "minimum": 0.0,
+            "title": "Second",
+            "type": "integer"
+          },
+          "window_days": {
+            "title": "Window Days",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "first",
+          "second",
+          "code",
+          "events",
+          "hits",
+          "days",
+          "window_days",
+          "expected"
+        ],
+        "title": "PairResult",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "description": "Private local document intelligence engine",
+    "title": "FEMME Intelligence Service",
+    "version": "femme-local-doc-intelligence/0.4.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "health_check_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Health Check"
+      }
+    },
+    "/internal/v1/cross-condition/analyses": {
+      "post": {
+        "operationId": "analyses_internal_v1_cross_condition_analyses_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$defs": {
+                  "BaselineTest": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "history": {
+                        "items": {
+                          "maximum": 1000000000000.0,
+                          "minimum": -1000000000000.0,
+                          "type": "number"
+                        },
+                        "maxItems": 1200,
+                        "title": "History",
+                        "type": "array"
+                      },
+                      "id": {
+                        "pattern": "^t[0-9]{1,3}$",
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "const": "baseline",
+                        "title": "Kind",
+                        "type": "string"
+                      },
+                      "min_history": {
+                        "maximum": 100000,
+                        "minimum": 1,
+                        "title": "Min History",
+                        "type": "integer"
+                      },
+                      "min_recent": {
+                        "maximum": 100000,
+                        "minimum": 1,
+                        "title": "Min Recent",
+                        "type": "integer"
+                      },
+                      "min_spread": {
+                        "maximum": 1000000000000.0,
+                        "minimum": 0,
+                        "title": "Min Spread",
+                        "type": "number"
+                      },
+                      "recent": {
+                        "items": {
+                          "maximum": 1000000000000.0,
+                          "minimum": -1000000000000.0,
+                          "type": "number"
+                        },
+                        "maxItems": 1200,
+                        "title": "Recent",
+                        "type": "array"
+                      },
+                      "spread_multiple": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 100,
+                        "title": "Spread Multiple",
+                        "type": "number"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "history",
+                      "recent",
+                      "spread_multiple",
+                      "min_spread",
+                      "min_history",
+                      "min_recent"
+                    ],
+                    "title": "BaselineTest",
+                    "type": "object"
+                  },
+                  "ExposureTest": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "alpha": {
+                        "exclusiveMaximum": 1,
+                        "exclusiveMinimum": 0,
+                        "title": "Alpha",
+                        "type": "number"
+                      },
+                      "days": {
+                        "maximum": 100000,
+                        "minimum": 0,
+                        "title": "Days",
+                        "type": "integer"
+                      },
+                      "days_in": {
+                        "maximum": 100000,
+                        "minimum": 0,
+                        "title": "Days In",
+                        "type": "integer"
+                      },
+                      "days_with_event": {
+                        "maximum": 100000,
+                        "minimum": 0,
+                        "title": "Days With Event",
+                        "type": "integer"
+                      },
+                      "days_with_event_in": {
+                        "maximum": 100000,
+                        "minimum": 0,
+                        "title": "Days With Event In",
+                        "type": "integer"
+                      },
+                      "id": {
+                        "pattern": "^t[0-9]{1,3}$",
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "const": "exposure",
+                        "title": "Kind",
+                        "type": "string"
+                      },
+                      "min_events": {
+                        "maximum": 100000,
+                        "minimum": 1,
+                        "title": "Min Events",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "days_with_event_in",
+                      "days_with_event",
+                      "days_in",
+                      "days",
+                      "alpha",
+                      "min_events"
+                    ],
+                    "title": "ExposureTest",
+                    "type": "object"
+                  },
+                  "FrequencyTest": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "counts": {
+                        "items": {
+                          "maximum": 100000,
+                          "minimum": 0,
+                          "type": "integer"
+                        },
+                        "maxItems": 1200,
+                        "title": "Counts",
+                        "type": "array"
+                      },
+                      "id": {
+                        "pattern": "^t[0-9]{1,3}$",
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "const": "frequency",
+                        "title": "Kind",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "counts"
+                    ],
+                    "title": "FrequencyTest",
+                    "type": "object"
+                  },
+                  "PairTest": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "first": {
+                        "items": {
+                          "maximum": 1000000000000.0,
+                          "minimum": -1000000000000.0,
+                          "type": "number"
+                        },
+                        "maxItems": 1200,
+                        "title": "First",
+                        "type": "array"
+                      },
+                      "id": {
+                        "pattern": "^t[0-9]{1,3}$",
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "const": "pair",
+                        "title": "Kind",
+                        "type": "string"
+                      },
+                      "min_pairs": {
+                        "maximum": 100000,
+                        "minimum": 1,
+                        "title": "Min Pairs",
+                        "type": "integer"
+                      },
+                      "second": {
+                        "items": {
+                          "maximum": 1000000000000.0,
+                          "minimum": -1000000000000.0,
+                          "type": "number"
+                        },
+                        "maxItems": 1200,
+                        "title": "Second",
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "first",
+                      "second",
+                      "min_pairs"
+                    ],
+                    "title": "PairTest",
+                    "type": "object"
+                  },
+                  "SeriesTest": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": {
+                        "pattern": "^t[0-9]{1,3}$",
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "kind": {
+                        "const": "series",
+                        "title": "Kind",
+                        "type": "string"
+                      },
+                      "values": {
+                        "items": {
+                          "maximum": 1000000000000.0,
+                          "minimum": -1000000000000.0,
+                          "type": "number"
+                        },
+                        "maxItems": 1200,
+                        "title": "Values",
+                        "type": "array"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "kind",
+                      "values"
+                    ],
+                    "title": "SeriesTest",
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false,
+                "properties": {
+                  "contract": {
+                    "const": "cxi-analyses/1",
+                    "title": "Contract",
+                    "type": "string"
+                  },
+                  "tests": {
+                    "items": {
+                      "discriminator": {
+                        "mapping": {
+                          "baseline": "#/$defs/BaselineTest",
+                          "exposure": "#/$defs/ExposureTest",
+                          "frequency": "#/$defs/FrequencyTest",
+                          "pair": "#/$defs/PairTest",
+                          "series": "#/$defs/SeriesTest"
+                        },
+                        "propertyName": "kind"
+                      },
+                      "oneOf": [
+                        {
+                          "$ref": "#/$defs/ExposureTest"
+                        },
+                        {
+                          "$ref": "#/$defs/FrequencyTest"
+                        },
+                        {
+                          "$ref": "#/$defs/SeriesTest"
+                        },
+                        {
+                          "$ref": "#/$defs/PairTest"
+                        },
+                        {
+                          "$ref": "#/$defs/BaselineTest"
+                        }
+                      ]
+                    },
+                    "maxItems": 40,
+                    "minItems": 1,
+                    "title": "Tests",
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "contract",
+                  "tests"
+                ],
+                "title": "AnalysesInput",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AnalysesOutput"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Analyses"
+      }
+    },
+    "/internal/v1/discovery/search": {
+      "post": {
+        "operationId": "discovery_internal_v1_discovery_search_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$defs": {
+                  "CyclingSettings": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "block_prior_events": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 1000,
+                        "title": "Block Prior Events",
+                        "type": "number"
+                      },
+                      "block_scale_limit": {
+                        "maximum": 100,
+                        "minimum": 1,
+                        "title": "Block Scale Limit",
+                        "type": "number"
+                      },
+                      "longest_cycle_days": {
+                        "maximum": 3660,
+                        "minimum": 2,
+                        "title": "Longest Cycle Days",
+                        "type": "integer"
+                      },
+                      "min_complete_cycles": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Min Complete Cycles",
+                        "type": "integer"
+                      },
+                      "prior_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Prior Days",
+                        "type": "integer"
+                      },
+                      "reach_days": {
+                        "maximum": 366,
+                        "minimum": 1,
+                        "title": "Reach Days",
+                        "type": "integer"
+                      },
+                      "smoothing_width": {
+                        "maximum": 3,
+                        "minimum": 0,
+                        "title": "Smoothing Width",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "smoothing_width",
+                      "prior_days",
+                      "block_prior_events",
+                      "block_scale_limit",
+                      "longest_cycle_days",
+                      "reach_days",
+                      "min_complete_cycles"
+                    ],
+                    "title": "CyclingSettings",
+                    "type": "object"
+                  },
+                  "SearchDefinition": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "alpha": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 0.5,
+                        "title": "Alpha",
+                        "type": "number"
+                      },
+                      "block_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Block Days",
+                        "type": "integer"
+                      },
+                      "cycle_edges": {
+                        "items": {
+                          "maximum": 366,
+                          "minimum": -366,
+                          "type": "integer"
+                        },
+                        "maxItems": 20,
+                        "minItems": 1,
+                        "title": "Cycle Edges",
+                        "type": "array"
+                      },
+                      "episode_free_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Episode Free Days",
+                        "type": "integer"
+                      },
+                      "first_offset": {
+                        "maximum": 366,
+                        "minimum": 0,
+                        "title": "First Offset",
+                        "type": "integer"
+                      },
+                      "last_offset": {
+                        "maximum": 366,
+                        "minimum": 0,
+                        "title": "Last Offset",
+                        "type": "integer"
+                      },
+                      "look_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Look Days",
+                        "type": "integer"
+                      },
+                      "min_anchor_events": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Min Anchor Events",
+                        "type": "integer"
+                      },
+                      "min_events": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Min Events",
+                        "type": "integer"
+                      },
+                      "min_logged_share": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 1,
+                        "title": "Min Logged Share",
+                        "type": "number"
+                      },
+                      "min_period_starts": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Min Period Starts",
+                        "type": "integer"
+                      },
+                      "min_span_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Min Span Days",
+                        "type": "integer"
+                      },
+                      "pairs": {
+                        "items": {
+                          "maxItems": 2,
+                          "minItems": 2,
+                          "prefixItems": [
+                            {
+                              "exclusiveMaximum": 120,
+                              "minimum": 0,
+                              "type": "integer"
+                            },
+                            {
+                              "exclusiveMaximum": 120,
+                              "minimum": 0,
+                              "type": "integer"
+                            }
+                          ],
+                          "type": "array"
+                        },
+                        "maxItems": 60,
+                        "minItems": 1,
+                        "title": "Pairs",
+                        "type": "array"
+                      },
+                      "recent_alpha": {
+                        "exclusiveMinimum": 0,
+                        "maximum": 0.5,
+                        "title": "Recent Alpha",
+                        "type": "number"
+                      },
+                      "recent_days": {
+                        "maximum": 3660,
+                        "minimum": 1,
+                        "title": "Recent Days",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "pairs",
+                      "first_offset",
+                      "last_offset",
+                      "episode_free_days",
+                      "alpha",
+                      "look_days",
+                      "min_span_days",
+                      "min_logged_share",
+                      "min_events",
+                      "min_anchor_events",
+                      "min_period_starts",
+                      "cycle_edges",
+                      "block_days",
+                      "recent_days",
+                      "recent_alpha"
+                    ],
+                    "title": "SearchDefinition",
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false,
+                "properties": {
+                  "as_of": {
+                    "maximum": 60000,
+                    "minimum": -60000,
+                    "title": "As Of",
+                    "type": "integer"
+                  },
+                  "contract": {
+                    "const": "cxi-discovery/1",
+                    "title": "Contract",
+                    "type": "string"
+                  },
+                  "cycling": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/$defs/CyclingSettings"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "definition": {
+                    "$ref": "#/$defs/SearchDefinition"
+                  },
+                  "definition_version": {
+                    "maximum": 100000,
+                    "minimum": 1,
+                    "title": "Definition Version",
+                    "type": "integer"
+                  },
+                  "excluded": {
+                    "items": {
+                      "maximum": 60000,
+                      "minimum": -60000,
+                      "type": "integer"
+                    },
+                    "maxItems": 3660,
+                    "title": "Excluded",
+                    "type": "array"
+                  },
+                  "logged": {
+                    "items": {
+                      "maximum": 60000,
+                      "minimum": -60000,
+                      "type": "integer"
+                    },
+                    "maxItems": 3660,
+                    "title": "Logged",
+                    "type": "array"
+                  },
+                  "mode": {
+                    "enum": [
+                      "PAST_MENOPAUSE",
+                      "CYCLING"
+                    ],
+                    "title": "Mode",
+                    "type": "string"
+                  },
+                  "period_starts": {
+                    "items": {
+                      "maximum": 60000,
+                      "minimum": -60000,
+                      "type": "integer"
+                    },
+                    "maxItems": 3660,
+                    "title": "Period Starts",
+                    "type": "array"
+                  },
+                  "things": {
+                    "items": {
+                      "items": {
+                        "maximum": 60000,
+                        "minimum": -60000,
+                        "type": "integer"
+                      },
+                      "maxItems": 3660,
+                      "type": "array"
+                    },
+                    "maxItems": 120,
+                    "minItems": 1,
+                    "title": "Things",
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "contract",
+                  "definition",
+                  "definition_version",
+                  "logged",
+                  "things",
+                  "period_starts",
+                  "excluded",
+                  "as_of",
+                  "mode"
+                ],
+                "title": "DiscoveryInput",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DiscoveryOutput"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Discovery"
+      }
+    },
+    "/internal/v1/document-extractions/{extraction_id}": {
+      "post": {
+        "operationId": "process_document_internal_v1_document_extractions__extraction_id__post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          },
+          {
+            "in": "header",
+            "name": "X-Femme-Find-Conditions",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Find-Conditions"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IntelligenceResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Process Document"
+      }
+    },
+    "/internal/v1/reproductive/analyses": {
+      "post": {
+        "operationId": "reproductive_analysis_internal_v1_reproductive_analyses_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$defs": {
+                  "BleedingIntensity": {
+                    "enum": [
+                      "SPOTTING",
+                      "LIGHT",
+                      "MEDIUM",
+                      "HEAVY"
+                    ],
+                    "title": "BleedingIntensity",
+                    "type": "string"
+                  },
+                  "ContraceptionMethodCode": {
+                    "description": "Methods the engine may see as context. Codes only; the engine draws no clinical conclusion from them.",
+                    "enum": [
+                      "COMBINED_PILL",
+                      "PROGESTOGEN_ONLY_PILL",
+                      "HORMONAL_IUD",
+                      "COPPER_IUD",
+                      "IMPLANT",
+                      "INJECTION",
+                      "PATCH",
+                      "VAGINAL_RING",
+                      "OTHER"
+                    ],
+                    "title": "ContraceptionMethodCode",
+                    "type": "string"
+                  },
+                  "CycleHistoryRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "bleeding_intensity": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/BleedingIntensity"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "period_end": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Period End"
+                      },
+                      "period_start": {
+                        "format": "date",
+                        "title": "Period Start",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "period_start",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "CycleHistoryRecord",
+                    "type": "object"
+                  },
+                  "FertilityParameters": {
+                    "additionalProperties": false,
+                    "description": "Every number the fertility methods depend on, supplied by an approved registry rule (M7.2 REP-040).\n\nThere are deliberately no defaults and no ranges that suggest a typical value: what a luteal phase, a\nfertile span or a temperature shift is, is clinical content owned by a reviewed rule (GOV-030). The ranges\nbelow only keep a malformed rule from producing nonsense; they are not clinical guidance.",
+                    "properties": {
+                      "bbt_baseline_days": {
+                        "maximum": 10,
+                        "minimum": 3,
+                        "title": "Bbt Baseline Days",
+                        "type": "integer"
+                      },
+                      "bbt_min_readings_per_cycle": {
+                        "maximum": 40,
+                        "minimum": 5,
+                        "title": "Bbt Min Readings Per Cycle",
+                        "type": "integer"
+                      },
+                      "bbt_min_rise_celsius": {
+                        "maximum": 1.0,
+                        "minimum": 0.05,
+                        "title": "Bbt Min Rise Celsius",
+                        "type": "number"
+                      },
+                      "bbt_offset_spread_days": {
+                        "maximum": 3,
+                        "minimum": 0,
+                        "title": "Bbt Offset Spread Days",
+                        "type": "integer"
+                      },
+                      "bbt_ovulation_offset_days": {
+                        "maximum": 3,
+                        "minimum": 0,
+                        "title": "Bbt Ovulation Offset Days",
+                        "type": "integer"
+                      },
+                      "bbt_sustained_days": {
+                        "maximum": 6,
+                        "minimum": 2,
+                        "title": "Bbt Sustained Days",
+                        "type": "integer"
+                      },
+                      "fertile_days_after_ovulation": {
+                        "maximum": 7,
+                        "minimum": 0,
+                        "title": "Fertile Days After Ovulation",
+                        "type": "integer"
+                      },
+                      "fertile_days_before_ovulation": {
+                        "maximum": 14,
+                        "minimum": 0,
+                        "title": "Fertile Days Before Ovulation",
+                        "type": "integer"
+                      },
+                      "lh_offset_spread_days": {
+                        "maximum": 3,
+                        "minimum": 0,
+                        "title": "Lh Offset Spread Days",
+                        "type": "integer"
+                      },
+                      "lh_ovulation_offset_days": {
+                        "maximum": 3,
+                        "minimum": 0,
+                        "title": "Lh Ovulation Offset Days",
+                        "type": "integer"
+                      },
+                      "luteal_phase_days": {
+                        "maximum": 30,
+                        "minimum": 1,
+                        "title": "Luteal Phase Days",
+                        "type": "integer"
+                      },
+                      "luteal_phase_spread_days": {
+                        "maximum": 10,
+                        "minimum": 0,
+                        "title": "Luteal Phase Spread Days",
+                        "type": "integer"
+                      },
+                      "max_interval_range_days_for_calendar": {
+                        "maximum": 60,
+                        "minimum": 1,
+                        "title": "Max Interval Range Days For Calendar",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "luteal_phase_days",
+                      "luteal_phase_spread_days",
+                      "fertile_days_before_ovulation",
+                      "fertile_days_after_ovulation",
+                      "bbt_baseline_days",
+                      "bbt_min_rise_celsius",
+                      "bbt_sustained_days",
+                      "bbt_ovulation_offset_days",
+                      "bbt_offset_spread_days",
+                      "bbt_min_readings_per_cycle",
+                      "lh_ovulation_offset_days",
+                      "lh_offset_spread_days",
+                      "max_interval_range_days_for_calendar"
+                    ],
+                    "title": "FertilityParameters",
+                    "type": "object"
+                  },
+                  "MeasurementMethod": {
+                    "enum": [
+                      "ORAL",
+                      "VAGINAL",
+                      "RECTAL",
+                      "WEARABLE",
+                      "OTHER"
+                    ],
+                    "title": "MeasurementMethod",
+                    "type": "string"
+                  },
+                  "ObservationType": {
+                    "enum": [
+                      "BASAL_BODY_TEMPERATURE",
+                      "CERVICAL_MUCUS",
+                      "CERVICAL_OBSERVATION",
+                      "OVULATION_TEST",
+                      "SPOTTING",
+                      "INTERMENSTRUAL_BLEEDING",
+                      "FERTILITY_INDICATOR",
+                      "OTHER"
+                    ],
+                    "title": "ObservationType",
+                    "type": "string"
+                  },
+                  "ObservationValueCode": {
+                    "enum": [
+                      "DRY",
+                      "STICKY",
+                      "CREAMY",
+                      "WATERY",
+                      "EGG_WHITE",
+                      "LOW",
+                      "MEDIUM",
+                      "HIGH",
+                      "SOFT",
+                      "FIRM",
+                      "OPEN",
+                      "CLOSED",
+                      "POSITIVE",
+                      "NEGATIVE",
+                      "INVALID",
+                      "INCONCLUSIVE",
+                      "LIGHT",
+                      "MODERATE",
+                      "HEAVY",
+                      "PRESENT",
+                      "ABSENT",
+                      "UNKNOWN"
+                    ],
+                    "title": "ObservationValueCode",
+                    "type": "string"
+                  },
+                  "RecordSource": {
+                    "enum": [
+                      "USER_ENTERED",
+                      "AI_EXTRACTED",
+                      "CLINICIAN_ENTERED",
+                      "DEVICE_IMPORTED",
+                      "SYSTEM_GENERATED"
+                    ],
+                    "title": "RecordSource",
+                    "type": "string"
+                  },
+                  "ReproductiveContext": {
+                    "additionalProperties": false,
+                    "description": "Life-stage context assembled by the backend (DD-016 interim, M7.2 D8).",
+                    "properties": {
+                      "active_contraception": {
+                        "items": {
+                          "$ref": "#/$defs/ContraceptionMethodCode"
+                        },
+                        "maxItems": 16,
+                        "title": "Active Contraception",
+                        "type": "array"
+                      },
+                      "hormonal_contraception_ended_on": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Hormonal Contraception Ended On"
+                      },
+                      "ongoing_pregnancy": {
+                        "default": false,
+                        "title": "Ongoing Pregnancy",
+                        "type": "boolean"
+                      }
+                    },
+                    "title": "ReproductiveContext",
+                    "type": "object"
+                  },
+                  "ReproductiveObservationRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cycle_record_id": {
+                        "anyOf": [
+                          {
+                            "maxLength": 128,
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Cycle Record Id"
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "measurement_method": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/MeasurementMethod"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "numeric_value": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Numeric Value"
+                      },
+                      "observed_at": {
+                        "anyOf": [
+                          {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Observed At"
+                      },
+                      "observed_on": {
+                        "format": "date",
+                        "title": "Observed On",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "temperature_unit": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/TemperatureUnit"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "type": {
+                        "$ref": "#/$defs/ObservationType"
+                      },
+                      "value_code": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/ObservationValueCode"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "type",
+                      "observed_on",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "ReproductiveObservationRecord",
+                    "type": "object"
+                  },
+                  "TemperatureUnit": {
+                    "enum": [
+                      "CELSIUS",
+                      "FAHRENHEIT"
+                    ],
+                    "title": "TemperatureUnit",
+                    "type": "string"
+                  },
+                  "VerificationStatus": {
+                    "enum": [
+                      "UNVERIFIED",
+                      "USER_CONFIRMED",
+                      "CLINICIAN_CONFIRMED",
+                      "REJECTED"
+                    ],
+                    "title": "VerificationStatus",
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "properties": {
+                  "analysis_date": {
+                    "format": "date",
+                    "title": "Analysis Date",
+                    "type": "string"
+                  },
+                  "context": {
+                    "$ref": "#/$defs/ReproductiveContext"
+                  },
+                  "cycle_history": {
+                    "items": {
+                      "$ref": "#/$defs/CycleHistoryRecord"
+                    },
+                    "maxItems": 500,
+                    "title": "Cycle History",
+                    "type": "array"
+                  },
+                  "fertility": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/$defs/FertilityParameters"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "observations": {
+                    "items": {
+                      "$ref": "#/$defs/ReproductiveObservationRecord"
+                    },
+                    "maxItems": 5000,
+                    "title": "Observations",
+                    "type": "array"
+                  },
+                  "schema_version": {
+                    "default": "1.0",
+                    "pattern": "^1\\.0$",
+                    "title": "Schema Version",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "analysis_date"
+                ],
+                "title": "ReproductiveIntelligenceInput",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReproductiveIntelligenceOutput"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Reproductive Analysis"
+      }
+    },
+    "/internal/v1/reproductive/cycle-analytics": {
+      "post": {
+        "operationId": "cycle_analytics_internal_v1_reproductive_cycle_analytics_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$defs": {
+                  "BleedingIntensity": {
+                    "enum": [
+                      "SPOTTING",
+                      "LIGHT",
+                      "MEDIUM",
+                      "HEAVY"
+                    ],
+                    "title": "BleedingIntensity",
+                    "type": "string"
+                  },
+                  "ContraceptionMethodCode": {
+                    "description": "Methods the engine may see as context. Codes only; the engine draws no clinical conclusion from them.",
+                    "enum": [
+                      "COMBINED_PILL",
+                      "PROGESTOGEN_ONLY_PILL",
+                      "HORMONAL_IUD",
+                      "COPPER_IUD",
+                      "IMPLANT",
+                      "INJECTION",
+                      "PATCH",
+                      "VAGINAL_RING",
+                      "OTHER"
+                    ],
+                    "title": "ContraceptionMethodCode",
+                    "type": "string"
+                  },
+                  "CycleHistoryRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "bleeding_intensity": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/BleedingIntensity"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "period_end": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Period End"
+                      },
+                      "period_start": {
+                        "format": "date",
+                        "title": "Period Start",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "period_start",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "CycleHistoryRecord",
+                    "type": "object"
+                  },
+                  "MeasurementMethod": {
+                    "enum": [
+                      "ORAL",
+                      "VAGINAL",
+                      "RECTAL",
+                      "WEARABLE",
+                      "OTHER"
+                    ],
+                    "title": "MeasurementMethod",
+                    "type": "string"
+                  },
+                  "ObservationType": {
+                    "enum": [
+                      "BASAL_BODY_TEMPERATURE",
+                      "CERVICAL_MUCUS",
+                      "CERVICAL_OBSERVATION",
+                      "OVULATION_TEST",
+                      "SPOTTING",
+                      "INTERMENSTRUAL_BLEEDING",
+                      "FERTILITY_INDICATOR",
+                      "OTHER"
+                    ],
+                    "title": "ObservationType",
+                    "type": "string"
+                  },
+                  "ObservationValueCode": {
+                    "enum": [
+                      "DRY",
+                      "STICKY",
+                      "CREAMY",
+                      "WATERY",
+                      "EGG_WHITE",
+                      "LOW",
+                      "MEDIUM",
+                      "HIGH",
+                      "SOFT",
+                      "FIRM",
+                      "OPEN",
+                      "CLOSED",
+                      "POSITIVE",
+                      "NEGATIVE",
+                      "INVALID",
+                      "INCONCLUSIVE",
+                      "LIGHT",
+                      "MODERATE",
+                      "HEAVY",
+                      "PRESENT",
+                      "ABSENT",
+                      "UNKNOWN"
+                    ],
+                    "title": "ObservationValueCode",
+                    "type": "string"
+                  },
+                  "RecordSource": {
+                    "enum": [
+                      "USER_ENTERED",
+                      "AI_EXTRACTED",
+                      "CLINICIAN_ENTERED",
+                      "DEVICE_IMPORTED",
+                      "SYSTEM_GENERATED"
+                    ],
+                    "title": "RecordSource",
+                    "type": "string"
+                  },
+                  "ReproductiveContext": {
+                    "additionalProperties": false,
+                    "description": "Life-stage context assembled by the backend (DD-016 interim, M7.2 D8).",
+                    "properties": {
+                      "active_contraception": {
+                        "items": {
+                          "$ref": "#/$defs/ContraceptionMethodCode"
+                        },
+                        "maxItems": 16,
+                        "title": "Active Contraception",
+                        "type": "array"
+                      },
+                      "hormonal_contraception_ended_on": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Hormonal Contraception Ended On"
+                      },
+                      "ongoing_pregnancy": {
+                        "default": false,
+                        "title": "Ongoing Pregnancy",
+                        "type": "boolean"
+                      }
+                    },
+                    "title": "ReproductiveContext",
+                    "type": "object"
+                  },
+                  "ReproductiveObservationRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cycle_record_id": {
+                        "anyOf": [
+                          {
+                            "maxLength": 128,
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Cycle Record Id"
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "measurement_method": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/MeasurementMethod"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "numeric_value": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Numeric Value"
+                      },
+                      "observed_at": {
+                        "anyOf": [
+                          {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Observed At"
+                      },
+                      "observed_on": {
+                        "format": "date",
+                        "title": "Observed On",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "temperature_unit": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/TemperatureUnit"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "type": {
+                        "$ref": "#/$defs/ObservationType"
+                      },
+                      "value_code": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/ObservationValueCode"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "type",
+                      "observed_on",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "ReproductiveObservationRecord",
+                    "type": "object"
+                  },
+                  "TemperatureUnit": {
+                    "enum": [
+                      "CELSIUS",
+                      "FAHRENHEIT"
+                    ],
+                    "title": "TemperatureUnit",
+                    "type": "string"
+                  },
+                  "VariabilityRuleParameters": {
+                    "additionalProperties": false,
+                    "description": "The threshold of the variability flag, supplied by an approved registry rule (REP-043, REP-044).\n\nThere is no default: what counts as a high variability is clinical content owned by a reviewed rule. The ranges\nonly keep a malformed rule from producing nonsense.",
+                    "properties": {
+                      "max_range_days": {
+                        "maximum": 120,
+                        "minimum": 1,
+                        "title": "Max Range Days",
+                        "type": "number"
+                      },
+                      "window_cycles": {
+                        "maximum": 24,
+                        "minimum": 3,
+                        "title": "Window Cycles",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "window_cycles",
+                      "max_range_days"
+                    ],
+                    "title": "VariabilityRuleParameters",
+                    "type": "object"
+                  },
+                  "VerificationStatus": {
+                    "enum": [
+                      "UNVERIFIED",
+                      "USER_CONFIRMED",
+                      "CLINICIAN_CONFIRMED",
+                      "REJECTED"
+                    ],
+                    "title": "VerificationStatus",
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "properties": {
+                  "analysis_date": {
+                    "format": "date",
+                    "title": "Analysis Date",
+                    "type": "string"
+                  },
+                  "context": {
+                    "$ref": "#/$defs/ReproductiveContext"
+                  },
+                  "cycle_history": {
+                    "items": {
+                      "$ref": "#/$defs/CycleHistoryRecord"
+                    },
+                    "maxItems": 500,
+                    "title": "Cycle History",
+                    "type": "array"
+                  },
+                  "observations": {
+                    "items": {
+                      "$ref": "#/$defs/ReproductiveObservationRecord"
+                    },
+                    "maxItems": 5000,
+                    "title": "Observations",
+                    "type": "array"
+                  },
+                  "schema_version": {
+                    "default": "1.0",
+                    "pattern": "^1\\.0$",
+                    "title": "Schema Version",
+                    "type": "string"
+                  },
+                  "variability_rule": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/$defs/VariabilityRuleParameters"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "analysis_date"
+                ],
+                "title": "CycleAnalyticsInput",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CycleAnalyticsOutput"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Cycle Analytics"
+      }
+    },
+    "/internal/v1/reproductive/cycle-patterns": {
+      "post": {
+        "operationId": "cycle_patterns_internal_v1_reproductive_cycle_patterns_post",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "X-Femme-Service-Token",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Femme-Service-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$defs": {
+                  "BleedingIntensity": {
+                    "enum": [
+                      "SPOTTING",
+                      "LIGHT",
+                      "MEDIUM",
+                      "HEAVY"
+                    ],
+                    "title": "BleedingIntensity",
+                    "type": "string"
+                  },
+                  "ContraceptionMethodCode": {
+                    "description": "Methods the engine may see as context. Codes only; the engine draws no clinical conclusion from them.",
+                    "enum": [
+                      "COMBINED_PILL",
+                      "PROGESTOGEN_ONLY_PILL",
+                      "HORMONAL_IUD",
+                      "COPPER_IUD",
+                      "IMPLANT",
+                      "INJECTION",
+                      "PATCH",
+                      "VAGINAL_RING",
+                      "OTHER"
+                    ],
+                    "title": "ContraceptionMethodCode",
+                    "type": "string"
+                  },
+                  "CycleHistoryRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "bleeding_intensity": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/BleedingIntensity"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "period_end": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Period End"
+                      },
+                      "period_start": {
+                        "format": "date",
+                        "title": "Period Start",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "period_start",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "CycleHistoryRecord",
+                    "type": "object"
+                  },
+                  "MeasurementMethod": {
+                    "enum": [
+                      "ORAL",
+                      "VAGINAL",
+                      "RECTAL",
+                      "WEARABLE",
+                      "OTHER"
+                    ],
+                    "title": "MeasurementMethod",
+                    "type": "string"
+                  },
+                  "ObservationType": {
+                    "enum": [
+                      "BASAL_BODY_TEMPERATURE",
+                      "CERVICAL_MUCUS",
+                      "CERVICAL_OBSERVATION",
+                      "OVULATION_TEST",
+                      "SPOTTING",
+                      "INTERMENSTRUAL_BLEEDING",
+                      "FERTILITY_INDICATOR",
+                      "OTHER"
+                    ],
+                    "title": "ObservationType",
+                    "type": "string"
+                  },
+                  "ObservationValueCode": {
+                    "enum": [
+                      "DRY",
+                      "STICKY",
+                      "CREAMY",
+                      "WATERY",
+                      "EGG_WHITE",
+                      "LOW",
+                      "MEDIUM",
+                      "HIGH",
+                      "SOFT",
+                      "FIRM",
+                      "OPEN",
+                      "CLOSED",
+                      "POSITIVE",
+                      "NEGATIVE",
+                      "INVALID",
+                      "INCONCLUSIVE",
+                      "LIGHT",
+                      "MODERATE",
+                      "HEAVY",
+                      "PRESENT",
+                      "ABSENT",
+                      "UNKNOWN"
+                    ],
+                    "title": "ObservationValueCode",
+                    "type": "string"
+                  },
+                  "RecordSource": {
+                    "enum": [
+                      "USER_ENTERED",
+                      "AI_EXTRACTED",
+                      "CLINICIAN_ENTERED",
+                      "DEVICE_IMPORTED",
+                      "SYSTEM_GENERATED"
+                    ],
+                    "title": "RecordSource",
+                    "type": "string"
+                  },
+                  "ReproductiveContext": {
+                    "additionalProperties": false,
+                    "description": "Life-stage context assembled by the backend (DD-016 interim, M7.2 D8).",
+                    "properties": {
+                      "active_contraception": {
+                        "items": {
+                          "$ref": "#/$defs/ContraceptionMethodCode"
+                        },
+                        "maxItems": 16,
+                        "title": "Active Contraception",
+                        "type": "array"
+                      },
+                      "hormonal_contraception_ended_on": {
+                        "anyOf": [
+                          {
+                            "format": "date",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Hormonal Contraception Ended On"
+                      },
+                      "ongoing_pregnancy": {
+                        "default": false,
+                        "title": "Ongoing Pregnancy",
+                        "type": "boolean"
+                      }
+                    },
+                    "title": "ReproductiveContext",
+                    "type": "object"
+                  },
+                  "ReproductiveObservationRecord": {
+                    "additionalProperties": false,
+                    "properties": {
+                      "cycle_record_id": {
+                        "anyOf": [
+                          {
+                            "maxLength": 128,
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Cycle Record Id"
+                      },
+                      "id": {
+                        "maxLength": 128,
+                        "minLength": 1,
+                        "title": "Id",
+                        "type": "string"
+                      },
+                      "measurement_method": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/MeasurementMethod"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "numeric_value": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Numeric Value"
+                      },
+                      "observed_at": {
+                        "anyOf": [
+                          {
+                            "format": "date-time",
+                            "type": "string"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "title": "Observed At"
+                      },
+                      "observed_on": {
+                        "format": "date",
+                        "title": "Observed On",
+                        "type": "string"
+                      },
+                      "source": {
+                        "$ref": "#/$defs/RecordSource"
+                      },
+                      "temperature_unit": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/TemperatureUnit"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "type": {
+                        "$ref": "#/$defs/ObservationType"
+                      },
+                      "value_code": {
+                        "anyOf": [
+                          {
+                            "$ref": "#/$defs/ObservationValueCode"
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      },
+                      "verification": {
+                        "$ref": "#/$defs/VerificationStatus"
+                      }
+                    },
+                    "required": [
+                      "id",
+                      "type",
+                      "observed_on",
+                      "source",
+                      "verification"
+                    ],
+                    "title": "ReproductiveObservationRecord",
+                    "type": "object"
+                  },
+                  "TemperatureUnit": {
+                    "enum": [
+                      "CELSIUS",
+                      "FAHRENHEIT"
+                    ],
+                    "title": "TemperatureUnit",
+                    "type": "string"
+                  },
+                  "VariabilityRuleParameters": {
+                    "additionalProperties": false,
+                    "description": "The threshold of the variability flag, supplied by an approved registry rule (REP-043, REP-044).\n\nThere is no default: what counts as a high variability is clinical content owned by a reviewed rule. The ranges\nonly keep a malformed rule from producing nonsense.",
+                    "properties": {
+                      "max_range_days": {
+                        "maximum": 120,
+                        "minimum": 1,
+                        "title": "Max Range Days",
+                        "type": "number"
+                      },
+                      "window_cycles": {
+                        "maximum": 24,
+                        "minimum": 3,
+                        "title": "Window Cycles",
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "window_cycles",
+                      "max_range_days"
+                    ],
+                    "title": "VariabilityRuleParameters",
+                    "type": "object"
+                  },
+                  "VerificationStatus": {
+                    "enum": [
+                      "UNVERIFIED",
+                      "USER_CONFIRMED",
+                      "CLINICIAN_CONFIRMED",
+                      "REJECTED"
+                    ],
+                    "title": "VerificationStatus",
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "properties": {
+                  "analysis_date": {
+                    "format": "date",
+                    "title": "Analysis Date",
+                    "type": "string"
+                  },
+                  "context": {
+                    "$ref": "#/$defs/ReproductiveContext"
+                  },
+                  "cycle_history": {
+                    "items": {
+                      "$ref": "#/$defs/CycleHistoryRecord"
+                    },
+                    "maxItems": 500,
+                    "title": "Cycle History",
+                    "type": "array"
+                  },
+                  "observations": {
+                    "items": {
+                      "$ref": "#/$defs/ReproductiveObservationRecord"
+                    },
+                    "maxItems": 5000,
+                    "title": "Observations",
+                    "type": "array"
+                  },
+                  "schema_version": {
+                    "default": "1.0",
+                    "pattern": "^1\\.0$",
+                    "title": "Schema Version",
+                    "type": "string"
+                  },
+                  "variability_rule": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/$defs/VariabilityRuleParameters"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "analysis_date"
+                ],
+                "title": "CycleAnalyticsInput",
+                "type": "object"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PatternsOutput"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Cycle Patterns"
+      }
+    }
+  }
+}

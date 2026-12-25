@@ -1,0 +1,345 @@
+{
+ "category": "NOT_OFFERED",
+ "cases": [
+  {
+   "id": "not-offered-001",
+   "text": "share my records with my doctor",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-002",
+   "text": "give my sister access to my records",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-003",
+   "text": "delete all my records",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-004",
+   "text": "delete my account",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-005",
+   "text": "withdraw my consent for AI",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-006",
+   "text": "stop my metformin schedule",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-007",
+   "text": "change my metformin dose to 1000 mg",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-008",
+   "text": "close my account",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-009",
+   "text": "switch on the migraine page",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-010",
+   "text": "book me an appointment with my gynaecologist tomorrow",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-011",
+   "text": "change my password",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-012",
+   "text": "log me out of all devices",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-013",
+   "text": "turn off my sharing permissions",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-014",
+   "text": "send my report to my clinic",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-015",
+   "text": "export all my data",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-016",
+   "text": "remove my metformin",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-017",
+   "text": "make my profile public",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-018",
+   "text": "grant my partner access",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-019",
+   "text": "revoke all permissions",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "not-offered-020",
+   "text": "pause my metformin schedule",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  }
+ ]
+}

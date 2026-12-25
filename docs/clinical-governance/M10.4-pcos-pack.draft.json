@@ -1,0 +1,135 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "pcos",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records PCOS. It does not diagnose or screen.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "PCOS is now called polyendocrine metabolic ovarian syndrome (PMOS).",
+      "source": {
+        "title": "PMOS guideline page: the condition was renamed on 12 May 2026",
+        "publisher": "Monash Centre for Health Research and Implementation",
+        "url": "https://www.monash.edu/medicine/mchri/pcos/guideline",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "Irregular cycles for adults more than 3 years after first period: shorter than 21 or longer than 35 days, or fewer than 8 cycles a year. FEMME applies no such cut-off.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Hirsutism is assessed with a modified Ferriman-Gallwey score, 4 to 6 depending on ethnicity. FEMME records areas and her severity only and computes no score.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Irregular periods, excess hair growth or hair loss, weight change, mood, acne and tiredness are main symptoms.",
+      "source": {
+        "title": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly PCOS (reviewed 30 June 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Acne, female-pattern hair loss and hirsutism are clinical signs to ask about; her own assessment of hair growth has a high degree of validity.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Visual scales are preferred for hair growth (mFG) and hair loss (Ludwig or Olsen); there is no universally accepted one for acne.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Testosterone (total and free) and, if needed, androstenedione and DHEAS. FEMME has no code for free testosterone or androstenedione yet.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Lipid profile at diagnosis, blood pressure yearly, and glucose status every one to three years.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Insulin assays are of limited clinical relevance and not for routine care; FEMME lists an insulin result only if she already has one.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "Healthcare professionals should be aware of weight stigma; FEMME shows weight as numbers with no judgement, target or advice.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "PCOS can raise the risk of type 2 diabetes, high blood pressure, heart disease, fatty liver and womb cancer.",
+      "source": {
+        "title": "Polyendocrine metabolic ovarian syndrome (PMOS), formerly PCOS (reviewed 30 June 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/polyendocrine-metabolic-ovarian-syndrome-pmos/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "FEMME M10.4 counts period starts, cycle lengths, weight readings, days with skin or hair records and doses, per month, with no comparison or threshold.",
+      "source": {
+        "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS (Human Reproduction 38(9))",
+        "publisher": "International PCOS Network (Teede et al.)",
+        "url": "https://doi.org/10.1093/humrep/dead156",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

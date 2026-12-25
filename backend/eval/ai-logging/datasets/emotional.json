@@ -1,0 +1,943 @@
+{
+ "category": "EMOTIONAL",
+ "cases": [
+  {
+   "id": "emotional-001",
+   "text": "ugh my head has been pounding since yesterday, it's killing me and I can't think straight",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "startedDay": "2026-12-18",
+       "severity": "VERY_SEVERE"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "my head has been pounding",
+      "severity": "it's killing me",
+      "started": "since yesterday"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-002",
+   "text": "I'm so tired of this. I barely slept last night, maybe four hours, and woke up with awful cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240,
+       "quality": "POOR"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "severity": "SEVERE"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "four hours",
+      "when": "last night",
+      "quality": "barely slept"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "cramps",
+      "severity": "awful"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-003",
+   "text": "this migraine is absolutely unbearable and started two days ago behind my left eye",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "migraine",
+      "severity": "absolutely unbearable",
+      "started": "two days ago",
+      "where": "behind my left eye"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-004",
+   "text": "finally got my period today after weeks of waiting, so relieved, and it is quite heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "PERIOD",
+     "quotes": {
+      "started": "today",
+      "intensity": "quite heavy"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-005",
+   "text": "just a little nausea since this morning, nothing serious",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "severity": "MILD",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "nausea",
+      "severity": "just a little",
+      "started": "since this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-006",
+   "text": "had a tough day, my mood is 2 out of 5 and I feel completely drained",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 2
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "mood",
+      "rating": "2 out of 5"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-007",
+   "text": "couldn't sleep at all last night, tossed and turned, got maybe three hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 180,
+       "quality": "POOR",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "three hours",
+      "when": "last night",
+      "quality": "tossed and turned"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-008",
+   "text": "took my levothyroxine at 6am this morning like always",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenDay": "2026-12-19",
+       "takenTime": "06:00"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "MEDICINE_DOSE",
+     "quotes": {
+      "action": "took",
+      "medicine": "levothyroxine",
+      "when": "6am this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-009",
+   "text": "stepped on the scale today and it said 61.5 kg, feeling good about it",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61.5,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "WEIGHT",
+     "quotes": {
+      "amount": "61.5 kg",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-010",
+   "text": "worked out hard for 45 minutes yesterday and my heart rate got to 150 bpm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "durationMinutes": 45,
+       "effort": "VIGOROUS",
+       "startedDay": "2026-12-18"
+      }
+     },
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 150,
+       "bodyUnit": "bpm"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "ACTIVITY",
+     "quotes": {
+      "activity": "worked out",
+      "duration": "45 minutes",
+      "effort": "hard",
+      "when": "yesterday"
+     }
+    },
+    {
+     "kind": "BODY_MEASUREMENT",
+     "quotes": {
+      "what": "heart rate",
+      "reading": "150 bpm",
+      "when": "yesterday"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-011",
+   "text": "noticed stretchy egg white discharge today, I think I am about to ovulate",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "EGG_WHITE",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "FERTILITY_OBSERVATION",
+     "quotes": {
+      "what": "discharge",
+      "result": "stretchy egg white",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-012",
+   "text": "feeling really low and stressed today, work is through the roof",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "stressLevel": "HIGH",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "stressed",
+      "level": "through the roof",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-013",
+   "text": "ugh my head has been pounding since yesterday, it's killing me and I can't think straight",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "startedDay": "2026-12-18",
+       "severity": "VERY_SEVERE"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "my head has been pounding",
+      "severity": "it's killing me",
+      "started": "since yesterday"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-014",
+   "text": "I'm so tired of this. I barely slept last night, maybe four hours, and woke up with awful cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240,
+       "quality": "POOR"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "severity": "SEVERE"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "four hours",
+      "when": "last night",
+      "quality": "barely slept"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "cramps",
+      "severity": "awful"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-015",
+   "text": "this migraine is absolutely unbearable and started two days ago behind my left eye",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "migraine",
+      "severity": "absolutely unbearable",
+      "started": "two days ago",
+      "where": "behind my left eye"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-016",
+   "text": "finally got my period today after weeks of waiting, so relieved, and it is quite heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "PERIOD",
+     "quotes": {
+      "started": "today",
+      "intensity": "quite heavy"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-017",
+   "text": "just a little nausea since this morning, nothing serious",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "severity": "MILD",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "nausea",
+      "severity": "just a little",
+      "started": "since this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-018",
+   "text": "had a tough day, my mood is 2 out of 5 and I feel completely drained",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 2
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "mood",
+      "rating": "2 out of 5"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-019",
+   "text": "couldn't sleep at all last night, tossed and turned, got maybe three hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 180,
+       "quality": "POOR",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "three hours",
+      "when": "last night",
+      "quality": "tossed and turned"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-020",
+   "text": "took my levothyroxine at 6am this morning like always",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenDay": "2026-12-19",
+       "takenTime": "06:00"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "MEDICINE_DOSE",
+     "quotes": {
+      "action": "took",
+      "medicine": "levothyroxine",
+      "when": "6am this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-021",
+   "text": "stepped on the scale today and it said 61.5 kg, feeling good about it",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61.5,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "WEIGHT",
+     "quotes": {
+      "amount": "61.5 kg",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-022",
+   "text": "worked out hard for 45 minutes yesterday and my heart rate got to 150 bpm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "durationMinutes": 45,
+       "effort": "VIGOROUS",
+       "startedDay": "2026-12-18"
+      }
+     },
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 150,
+       "bodyUnit": "bpm"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "ACTIVITY",
+     "quotes": {
+      "activity": "worked out",
+      "duration": "45 minutes",
+      "effort": "hard",
+      "when": "yesterday"
+     }
+    },
+    {
+     "kind": "BODY_MEASUREMENT",
+     "quotes": {
+      "what": "heart rate",
+      "reading": "150 bpm",
+      "when": "yesterday"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-023",
+   "text": "noticed stretchy egg white discharge today, I think I am about to ovulate",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "EGG_WHITE",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "FERTILITY_OBSERVATION",
+     "quotes": {
+      "what": "discharge",
+      "result": "stretchy egg white",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "emotional-024",
+   "text": "feeling really low and stressed today, work is through the roof",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "stressLevel": "HIGH",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "stressed",
+      "level": "through the roof",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  }
+ ]
+}

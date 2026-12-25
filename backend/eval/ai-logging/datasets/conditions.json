@@ -1,0 +1,2294 @@
+{
+ "category": "CONDITIONS",
+ "cases": [
+  {
+   "id": "conditions-001",
+   "text": "I was diagnosed with PMDD in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-002",
+   "text": "I've been diagnosed with asthma in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-003",
+   "text": "I've been diagnosed with asthma 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-004",
+   "text": "I have been diagnosed with anaemia",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-005",
+   "text": "I've been diagnosed with adenomyosis in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-006",
+   "text": "I was diagnosed with asthma last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-007",
+   "text": "I was diagnosed with asthma",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-008",
+   "text": "I was diagnosed with asthma in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-009",
+   "text": "I was diagnosed with migraine in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-010",
+   "text": "my gynaecologist told me I have adenomyosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-011",
+   "text": "I was diagnosed with adenomyosis last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-012",
+   "text": "I've been diagnosed with anaemia in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-013",
+   "text": "I was diagnosed with endometriosis 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-014",
+   "text": "I was diagnosed with migraine in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-015",
+   "text": "I was diagnosed with adenomyosis in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-016",
+   "text": "my gynaecologist told me I have endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-017",
+   "text": "I was diagnosed with migraine last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-018",
+   "text": "I've been diagnosed with high blood pressure 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-019",
+   "text": "my gynaecologist told me I have fibroids",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-020",
+   "text": "I was diagnosed with asthma 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-021",
+   "text": "I've been diagnosed with endometriosis in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-022",
+   "text": "I've been diagnosed with endometriosis in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-023",
+   "text": "I've been diagnosed with PMDD in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-024",
+   "text": "I was diagnosed with anaemia in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-025",
+   "text": "I have been diagnosed with fibroids",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-026",
+   "text": "I've been diagnosed with PMDD in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-027",
+   "text": "I have been diagnosed with migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-028",
+   "text": "I was diagnosed with adenomyosis in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-029",
+   "text": "I was diagnosed with PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-030",
+   "text": "I was diagnosed with PMDD in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-031",
+   "text": "I have been diagnosed with endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-032",
+   "text": "my doctor diagnosed me with endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-033",
+   "text": "I've been diagnosed with asthma in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-034",
+   "text": "I was diagnosed with hypothyroidism in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-035",
+   "text": "I've been diagnosed with type 2 diabetes in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-036",
+   "text": "I've been diagnosed with PCOS in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-037",
+   "text": "I've been diagnosed with adenomyosis in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-038",
+   "text": "I've been diagnosed with high blood pressure in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-039",
+   "text": "I was diagnosed with hypothyroidism 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-040",
+   "text": "I was diagnosed with fibroids in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-041",
+   "text": "my gynaecologist told me I have type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-042",
+   "text": "my doctor diagnosed me with migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-043",
+   "text": "I've been diagnosed with high blood pressure in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-044",
+   "text": "I've been diagnosed with adenomyosis last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-045",
+   "text": "I've been diagnosed with anaemia in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-046",
+   "text": "I was diagnosed with migraine 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-047",
+   "text": "I was diagnosed with endometriosis in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-048",
+   "text": "I've been diagnosed with fibroids 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-049",
+   "text": "I have been diagnosed with high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-050",
+   "text": "I've been diagnosed with migraine in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-051",
+   "text": "I've been diagnosed with hypothyroidism in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-052",
+   "text": "I've been diagnosed with endometriosis in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-053",
+   "text": "my gynaecologist told me I have migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-054",
+   "text": "I've been diagnosed with anaemia in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-055",
+   "text": "my doctor diagnosed me with PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-056",
+   "text": "I was diagnosed with hypothyroidism",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-057",
+   "text": "I've been diagnosed with fibroids last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-058",
+   "text": "I've been diagnosed with endometriosis last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-059",
+   "text": "I was diagnosed with migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-060",
+   "text": "I've been diagnosed with PMDD in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-061",
+   "text": "I've been diagnosed with migraine last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-062",
+   "text": "I've been diagnosed with type 2 diabetes in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-063",
+   "text": "my doctor diagnosed me with high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-064",
+   "text": "I've been diagnosed with hypothyroidism last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-065",
+   "text": "I was diagnosed with PCOS in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-066",
+   "text": "I was diagnosed with type 2 diabetes last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-067",
+   "text": "I have been diagnosed with PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-068",
+   "text": "I was diagnosed with high blood pressure in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-069",
+   "text": "I've been diagnosed with fibroids in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-070",
+   "text": "I have been diagnosed with type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-071",
+   "text": "I was diagnosed with high blood pressure in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-072",
+   "text": "I've been diagnosed with hypothyroidism in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-073",
+   "text": "I've been diagnosed with endometriosis in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-074",
+   "text": "I was diagnosed with PMDD",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-075",
+   "text": "my doctor diagnosed me with PMDD",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-076",
+   "text": "I was diagnosed with fibroids in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-077",
+   "text": "I was diagnosed with hypothyroidism in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-078",
+   "text": "I've been diagnosed with fibroids in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-079",
+   "text": "I've been diagnosed with anaemia in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-080",
+   "text": "I've been diagnosed with anaemia in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-081",
+   "text": "I've been diagnosed with endometriosis in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-082",
+   "text": "my doctor diagnosed me with adenomyosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-083",
+   "text": "I've been diagnosed with PCOS in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-084",
+   "text": "I have been diagnosed with hypothyroidism",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-085",
+   "text": "I've been diagnosed with PMDD in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-086",
+   "text": "I've been diagnosed with migraine in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-087",
+   "text": "my doctor diagnosed me with type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-088",
+   "text": "I was diagnosed with PMDD in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-089",
+   "text": "I was diagnosed with type 2 diabetes in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-090",
+   "text": "I've been diagnosed with adenomyosis in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-091",
+   "text": "I was diagnosed with anaemia in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-092",
+   "text": "I was diagnosed with fibroids in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-093",
+   "text": "my doctor diagnosed me with fibroids",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-094",
+   "text": "I was diagnosed with type 2 diabetes in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-095",
+   "text": "my doctor diagnosed me with hypothyroidism",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-096",
+   "text": "I've been diagnosed with adenomyosis in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-097",
+   "text": "I was diagnosed with asthma in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-098",
+   "text": "I was diagnosed with hypothyroidism in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-099",
+   "text": "I've been diagnosed with high blood pressure in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-100",
+   "text": "I've been diagnosed with high blood pressure in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-101",
+   "text": "I was diagnosed with adenomyosis in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-102",
+   "text": "I was diagnosed with fibroids in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-103",
+   "text": "my gynaecologist told me I have PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-104",
+   "text": "I've been diagnosed with fibroids in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-105",
+   "text": "my doctor diagnosed me with asthma",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-106",
+   "text": "I was diagnosed with anaemia last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-107",
+   "text": "I've been diagnosed with migraine in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-108",
+   "text": "I was diagnosed with endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-109",
+   "text": "I've been diagnosed with PCOS 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-110",
+   "text": "I've been diagnosed with hypothyroidism in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-111",
+   "text": "I've been diagnosed with type 2 diabetes in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-112",
+   "text": "I've been diagnosed with type 2 diabetes 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-113",
+   "text": "I've been diagnosed with asthma in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-114",
+   "text": "I have been diagnosed with asthma",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-115",
+   "text": "I've been diagnosed with PCOS in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-116",
+   "text": "I've been diagnosed with endometriosis in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-117",
+   "text": "I was diagnosed with type 2 diabetes in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-118",
+   "text": "my gynaecologist told me I have hypothyroidism",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-119",
+   "text": "I was diagnosed with PCOS in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-120",
+   "text": "I was diagnosed with adenomyosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-121",
+   "text": "I was diagnosed with anaemia in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-122",
+   "text": "I was diagnosed with high blood pressure in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-123",
+   "text": "I've been diagnosed with anaemia 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-124",
+   "text": "I've been diagnosed with fibroids in January 2020",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2020-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-125",
+   "text": "I've been diagnosed with fibroids in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "fibroids",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-126",
+   "text": "I've been diagnosed with migraine in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "migraine",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-127",
+   "text": "I was diagnosed with hypothyroidism in March 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2021-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-128",
+   "text": "I have been diagnosed with adenomyosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-129",
+   "text": "I have been diagnosed with PMDD",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-130",
+   "text": "I've been diagnosed with anaemia last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-131",
+   "text": "my gynaecologist told me I have high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-132",
+   "text": "I was diagnosed with anaemia in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-133",
+   "text": "I've been diagnosed with hypothyroidism in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "hypothyroidism",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-134",
+   "text": "I was diagnosed with endometriosis in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "endometriosis",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-135",
+   "text": "I've been diagnosed with type 2 diabetes last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-136",
+   "text": "I was diagnosed with PCOS last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-137",
+   "text": "I was diagnosed with adenomyosis in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-138",
+   "text": "I was diagnosed with asthma in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-139",
+   "text": "I've been diagnosed with PMDD in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-140",
+   "text": "I've been diagnosed with PMDD last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-141",
+   "text": "I've been diagnosed with asthma last year",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "asthma",
+       "diagnosedOn": "2025"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-142",
+   "text": "I was diagnosed with adenomyosis in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "adenomyosis",
+       "diagnosedOn": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-143",
+   "text": "I was diagnosed with type 2 diabetes in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-144",
+   "text": "I was diagnosed with anaemia 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-145",
+   "text": "I was diagnosed with anaemia",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "anaemia"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-146",
+   "text": "I was diagnosed with PMDD 2 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PMDD",
+       "diagnosedOn": "2024"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-147",
+   "text": "I was diagnosed with PCOS in June 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "PCOS",
+       "diagnosedOn": "2018-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-148",
+   "text": "I was diagnosed with high blood pressure in 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "high blood pressure",
+       "diagnosedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-149",
+   "text": "I've been diagnosed with type 2 diabetes in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes",
+       "diagnosedOn": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-150",
+   "text": "I was diagnosed with type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONDITION",
+      "fields": {
+       "name": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "conditions-151",
+   "text": "I think I was diagnosed with PCOS",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-152",
+   "text": "maybe my doctor diagnosed me with endometriosis",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-153",
+   "text": "I might have been diagnosed with thyroid disease",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-154",
+   "text": "do you think I might have PCOS?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-155",
+   "text": "I think I might have endometriosis",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-156",
+   "text": "I'm worried that I have thyroid problems",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-157",
+   "text": "I haven't been diagnosed with anything",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-158",
+   "text": "I was never diagnosed with PCOS",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-159",
+   "text": "what is PCOS?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-160",
+   "text": "could it be adenomyosis?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "conditions-161",
+   "text": "maybe I have fibroids",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

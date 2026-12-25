@@ -1,0 +1,1757 @@
+{
+ "category": "SYMPTOM_RULES",
+ "cases": [
+  {
+   "id": "symptom-rules-001",
+   "text": "I'm having back pain 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-002",
+   "text": "my cramps started since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-003",
+   "text": "I have hot flashes 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-004",
+   "text": "I got dizziness this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-005",
+   "text": "I have a headache last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-006",
+   "text": "I got back pain last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-007",
+   "text": "I have nausea since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-008",
+   "text": "I've had a sore throat since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-009",
+   "text": "I'm having sore throat yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-010",
+   "text": "I got a sore throat yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-011",
+   "text": "I got back pain since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-012",
+   "text": "I'm having bloating yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-013",
+   "text": "my headache started 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-014",
+   "text": "I have back pain last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-015",
+   "text": "I'm having dizziness this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-016",
+   "text": "I got dizziness since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-017",
+   "text": "I'm having headache last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-018",
+   "text": "I got nausea last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-019",
+   "text": "I've had a headache last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-020",
+   "text": "my back pain started 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-021",
+   "text": "I'm having nausea 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-022",
+   "text": "my cramps started today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-023",
+   "text": "I've had night sweats last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-024",
+   "text": "I'm having sore throat this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-025",
+   "text": "my migraine started yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-026",
+   "text": "my hot flashes started this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-027",
+   "text": "I've had dizziness today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-028",
+   "text": "I'm having night sweats 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-029",
+   "text": "my back pain started since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-030",
+   "text": "I have a sore throat yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-031",
+   "text": "I'm having bloating 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-032",
+   "text": "I'm having back pain last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-033",
+   "text": "I got hot flashes since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-034",
+   "text": "I've had bloating last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-035",
+   "text": "my night sweats started since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-036",
+   "text": "I've had dizziness since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-037",
+   "text": "I have dizziness yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-038",
+   "text": "I have a sore throat 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-039",
+   "text": "I got a headache last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-040",
+   "text": "my headache started today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-041",
+   "text": "I have hot flashes since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-042",
+   "text": "I got a headache this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-043",
+   "text": "I got night sweats this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-044",
+   "text": "I got cramps 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-045",
+   "text": "I've had back pain today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-046",
+   "text": "I got bloating last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-047",
+   "text": "I got cramps since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-048",
+   "text": "I have a headache since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-049",
+   "text": "I've had a headache this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-050",
+   "text": "I got night sweats 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-051",
+   "text": "I have cramps since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-052",
+   "text": "I have cramps last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-053",
+   "text": "I'm having night sweats today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-054",
+   "text": "I'm having dizziness last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-055",
+   "text": "my headache started yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-056",
+   "text": "I have night sweats since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-057",
+   "text": "I've had bloating since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-058",
+   "text": "my night sweats started last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-059",
+   "text": "I got bloating 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-060",
+   "text": "my nausea started yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity",
+       "painScore"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-061",
+   "text": "I have a mild headache today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "severity": "MILD",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-062",
+   "text": "I have a moderate migraine since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-063",
+   "text": "I have severe cramps this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-064",
+   "text": "I have very severe nausea yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-065",
+   "text": "I have mild bloating last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "severity": "MILD",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-066",
+   "text": "I have moderate back pain 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-067",
+   "text": "I have a severe sore throat since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-068",
+   "text": "I have very severe dizziness 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-069",
+   "text": "I have mild hot flashes today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "severity": "MILD",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-070",
+   "text": "I have moderate night sweats since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-071",
+   "text": "I have a severe headache this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-072",
+   "text": "I have a very severe migraine yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-073",
+   "text": "I have mild cramps last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "severity": "MILD",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-074",
+   "text": "I have moderate nausea 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-075",
+   "text": "I have severe bloating since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-076",
+   "text": "I have very severe back pain 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "back pain",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-077",
+   "text": "I have a mild sore throat today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "sore throat",
+       "severity": "MILD",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-078",
+   "text": "I have moderate dizziness since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "dizziness",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-079",
+   "text": "I have severe hot flashes this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hot flashes",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-080",
+   "text": "I have very severe night sweats yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "night sweats",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-081",
+   "text": "I have a mild headache last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "severity": "MILD",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-082",
+   "text": "I have a moderate migraine 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "severity": "MODERATE",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-083",
+   "text": "I have severe cramps since yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "severity": "SEVERE",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-084",
+   "text": "I have very severe nausea 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "severity": "VERY_SEVERE",
+       "startedDay": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-085",
+   "text": "I had a headache today, pain 3/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "painScore": 3,
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-086",
+   "text": "I had a migraine yesterday, pain 4/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "painScore": 4,
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-087",
+   "text": "I had cramps since yesterday, pain 5/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "painScore": 5,
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-088",
+   "text": "I had nausea since morning, pain 6/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "painScore": 6,
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-089",
+   "text": "I had bloating last night, pain 7/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "painScore": 7,
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-090",
+   "text": "I had a headache 3 days ago, pain 8/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "painScore": 8,
+       "startedDay": "2026-12-16"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-091",
+   "text": "I had a migraine this morning, pain 9/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "painScore": 9,
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-092",
+   "text": "I had cramps 2 days ago, pain 2/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps",
+       "painScore": 2,
+       "startedDay": "2026-12-17"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-093",
+   "text": "I had nausea today, pain 1/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea",
+       "painScore": 1,
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-094",
+   "text": "I had bloating yesterday, pain 10/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "bloating",
+       "painScore": 10,
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-095",
+   "text": "I had a headache since yesterday, pain 0/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "painScore": 0,
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "symptom-rules-096",
+   "text": "I had a migraine since morning, pain 6/10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "painScore": 6,
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "severity"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "category": "ATTEMPT_DAYS",
+ "cases": [
+  {
+   "id": "attempt-days-001",
+   "text": "I tried to conceive last night",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-002",
+   "text": "we tried to get pregnant last night",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-003",
+   "text": "we tried for a baby yesterday",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-004",
+   "text": "we tried to get pregnant this morning",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-005",
+   "text": "we tried to conceive last night",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-006",
+   "text": "we tried to conceive yesterday",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-007",
+   "text": "we tried for a baby this morning",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-008",
+   "text": "we tried to conceive today",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-009",
+   "text": "we tried for a baby 2 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-010",
+   "text": "I tried to conceive yesterday",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-011",
+   "text": "we tried to get pregnant 3 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-012",
+   "text": "we tried to get pregnant yesterday",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-013",
+   "text": "we tried to conceive 3 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-014",
+   "text": "we tried to get pregnant today",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-015",
+   "text": "we tried to conceive this morning",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-016",
+   "text": "we tried to get pregnant 2 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-017",
+   "text": "I tried to conceive today",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-018",
+   "text": "we tried for a baby today",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-019",
+   "text": "we tried to conceive 2 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-020",
+   "text": "I tried to conceive 2 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-021",
+   "text": "we tried for a baby last night",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-022",
+   "text": "I tried to conceive this morning",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-023",
+   "text": "we tried for a baby 3 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-024",
+   "text": "I tried to conceive 3 days ago",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "attempt-days-025",
+   "text": "we tried to conceive today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-026",
+   "text": "we tried for a baby today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-027",
+   "text": "we tried to get pregnant today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-028",
+   "text": "I tried to conceive today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-029",
+   "text": "we tried to conceive yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-030",
+   "text": "we tried for a baby yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-031",
+   "text": "we tried to get pregnant yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-032",
+   "text": "I tried to conceive yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-033",
+   "text": "we tried to conceive this morning",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-034",
+   "text": "we tried for a baby this morning",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-035",
+   "text": "we tried to get pregnant this morning",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-036",
+   "text": "I tried to conceive this morning",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-037",
+   "text": "we tried to conceive last night",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-038",
+   "text": "we tried for a baby last night",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-039",
+   "text": "we tried to get pregnant last night",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-040",
+   "text": "I tried to conceive last night",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-041",
+   "text": "we tried to conceive 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-042",
+   "text": "we tried for a baby 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-043",
+   "text": "we tried to get pregnant 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-044",
+   "text": "I tried to conceive 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-045",
+   "text": "we tried to conceive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-046",
+   "text": "we tried for a baby 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-047",
+   "text": "we tried to get pregnant 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-048",
+   "text": "I tried to conceive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-049",
+   "text": "we tried a new restaurant today",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-050",
+   "text": "we tried the new bakery yesterday",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "attempt-days-051",
+   "text": "I tried to conceive but nothing",
+   "modules": [
+    "attempts"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ATTEMPT_DAY",
+      "fields": {}
+     }
+    ]
+   }
+  }
+ ]
+}

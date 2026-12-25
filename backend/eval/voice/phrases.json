@@ -1,0 +1,95 @@
+{
+ "version": "voice-eval/1",
+ "note": "Synthetic made-up phrases, spoken by the machine's built-in voices. They prove the pipeline and give a baseline; they say nothing about real speakers, accents or noise. Native speakers must review the wording.",
+ "languages": {
+  "en": {
+   "voice": "Aman",
+   "phrases": [
+    "my period started today",
+    "I have had a headache since morning",
+    "I slept only five hours last night",
+    "I took thyroxine 50 mcg this morning",
+    "my weight today is 62 kg",
+    "I drank 2 litres of water today",
+    "the cramps are 7 out of 10 and on the left side",
+    "I am getting periods from 3 days and also headache",
+    "I feel low and anxious today",
+    "my blood pressure was 120 over 80 this evening"
+   ]
+  },
+  "hi": {
+   "voice": "Lekha",
+   "phrases": [
+    "मेरे पीरियड्स आज शुरू हुए",
+    "सुबह से सिर में दर्द है",
+    "कल रात मैं सिर्फ पाँच घंटे सोई",
+    "मैंने आज सुबह थायरॉक्सिन 50 एमसीजी ली",
+    "आज मेरा वजन 62 किलो है",
+    "मुझे 3 दिन से पीरियड्स आ रहे हैं और सिरदर्द भी है",
+    "पेट के बाईं तरफ दर्द है",
+    "आज मन उदास और घबराहट है",
+    "मैंने आज 2 लीटर पानी पिया",
+    "मुझे बहुत ज्यादा ब्लीडिंग हो रही है और चक्कर आ रहे हैं"
+   ]
+  },
+  "te": {
+   "voice": "Geeta",
+   "phrases": [
+    "నాకు ఈరోజు పీరియడ్స్ మొదలయ్యాయి",
+    "ఉదయం నుండి తలనొప్పిగా ఉంది",
+    "నిన్న రాత్రి నేను ఐదు గంటలే నిద్రపోయాను",
+    "నేను ఈ ఉదయం థైరాక్సిన్ 50 ఎంసిజి వేసుకున్నాను",
+    "ఈరోజు నా బరువు 62 కిలోలు",
+    "నాకు 3 రోజులుగా పీరియడ్స్ వస్తున్నాయి తలనొప్పి కూడా ఉంది",
+    "ఎడమ వైపు కడుపు నొప్పిగా ఉంది",
+    "ఈరోజు నాకు దిగులుగా ఆందోళనగా ఉంది",
+    "నేను ఈరోజు 2 లీటర్ల నీళ్లు తాగాను",
+    "నాకు చాలా రక్తస్రావం అవుతోంది కళ్లు తిరుగుతున్నాయి"
+   ]
+  },
+  "kn": {
+   "voice": "Soumya",
+   "phrases": [
+    "ನನಗೆ ಇಂದು ಮುಟ್ಟು ಶುರುವಾಯಿತು",
+    "ಬೆಳಿಗ್ಗೆಯಿಂದ ತಲೆನೋವು ಇದೆ",
+    "ನಿನ್ನೆ ರಾತ್ರಿ ನಾನು ಐದು ಗಂಟೆ ಮಾತ್ರ ನಿದ್ದೆ ಮಾಡಿದೆ",
+    "ನಾನು ಇಂದು ಬೆಳಿಗ್ಗೆ ಥೈರಾಕ್ಸಿನ್ 50 ಎಂಸಿಜಿ ತೆಗೆದುಕೊಂಡೆ",
+    "ಇಂದು ನನ್ನ ತೂಕ 62 ಕಿಲೋ",
+    "ನನಗೆ 3 ದಿನಗಳಿಂದ ಮುಟ್ಟು ಆಗುತ್ತಿದೆ ಮತ್ತು ತಲೆನೋವು ಕೂಡ ಇದೆ",
+    "ಹೊಟ್ಟೆಯ ಎಡಭಾಗದಲ್ಲಿ ನೋವಿದೆ",
+    "ಇಂದು ನನಗೆ ಬೇಸರ ಮತ್ತು ಆತಂಕವಾಗಿದೆ",
+    "ನಾನು ಇಂದು 2 ಲೀಟರ್ ನೀರು ಕುಡಿದೆ",
+    "ನನಗೆ ತುಂಬಾ ರಕ್ತಸ್ರಾವ ಆಗುತ್ತಿದೆ ತಲೆ ಸುತ್ತುತ್ತಿದೆ"
+   ]
+  }
+ },
+ "mixed": {
+  "hi": {
+   "voice": "Lekha",
+   "phrases": [
+    "मुझे आज headache है और period late है",
+    "मैंने सुबह thyroid की tablet ली",
+    "आज मेरा mood बहुत low है",
+    "मुझे cramps हो रहे हैं और थोड़ी nausea भी है"
+   ]
+  },
+  "te": {
+   "voice": "Geeta",
+   "phrases": [
+    "నాకు ఈరోజు headache ఉంది",
+    "నేను ఉదయం thyroid tablet వేసుకున్నాను",
+    "నా period late అయింది",
+    "నాకు cramps ఉన్నాయి మరియు nausea కూడా ఉంది"
+   ]
+  },
+  "kn": {
+   "voice": "Soumya",
+   "phrases": [
+    "ನನಗೆ ಇಂದು headache ಇದೆ",
+    "ನಾನು ಬೆಳಿಗ್ಗೆ thyroid tablet ತೆಗೆದುಕೊಂಡೆ",
+    "ನನ್ನ period late ಆಗಿದೆ",
+    "ನನಗೆ cramps ಇದೆ ಮತ್ತು nausea ಕೂಡ ಇದೆ"
+   ]
+  }
+ }
+}

@@ -1,0 +1,559 @@
+{
+ "category": "MULTI",
+ "cases": [
+  {
+   "id": "multi-001",
+   "text": "I slept 5 hours last night and I have a headache this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "5 hours",
+      "when": "last night"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "headache",
+      "started": "this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-002",
+   "text": "my period started today and I have cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "PERIOD",
+     "quotes": {
+      "started": "today"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "cramps"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-003",
+   "text": "I drank 2 litres of water today and I weigh 61 kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 2,
+       "unit": "L",
+       "occurredDay": "2026-12-19"
+      }
+     },
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61,
+       "unit": "kg"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "DRINK",
+     "quotes": {
+      "amount": "2 litres",
+      "when": "today"
+     }
+    },
+    {
+     "kind": "WEIGHT",
+     "quotes": {
+      "amount": "61 kg"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-004",
+   "text": "I have a headache since yesterday, my mood is 2 out of 5 and I slept 4 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      }
+     },
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 2
+      }
+     },
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "headache",
+      "started": "since yesterday"
+     }
+    },
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "mood",
+      "rating": "2 out of 5"
+     }
+    },
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "4 hours",
+      "when": "last night"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-005",
+   "text": "had a long walk for an hour today and my BP afterwards was 124/82",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "walk",
+       "durationMinutes": 60
+      }
+     },
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 124,
+       "diastolic": 82
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "ACTIVITY",
+     "quotes": {
+      "activity": "walk",
+      "duration": "an hour",
+      "when": "today"
+     }
+    },
+    {
+     "kind": "BLOOD_PRESSURE",
+     "quotes": {
+      "reading": "124/82",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-006",
+   "text": "I took my medication just now and I have nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "MEDICINE_DOSE",
+     "quotes": {
+      "action": "took",
+      "medicine": "my medication",
+      "when": "just now"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "nausea"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-007",
+   "text": "I slept 5 hours last night and I have a headache this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "5 hours",
+      "when": "last night"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "headache",
+      "started": "this morning"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-008",
+   "text": "my period started today and I have cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "PERIOD",
+     "quotes": {
+      "started": "today"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "cramps"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-009",
+   "text": "I drank 2 litres of water today and I weigh 61 kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 2,
+       "unit": "L",
+       "occurredDay": "2026-12-19"
+      }
+     },
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61,
+       "unit": "kg"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "DRINK",
+     "quotes": {
+      "amount": "2 litres",
+      "when": "today"
+     }
+    },
+    {
+     "kind": "WEIGHT",
+     "quotes": {
+      "amount": "61 kg"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-010",
+   "text": "I have a headache since yesterday, my mood is 2 out of 5 and I slept 4 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      }
+     },
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 2
+      }
+     },
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "headache",
+      "started": "since yesterday"
+     }
+    },
+    {
+     "kind": "CHECK_IN",
+     "quotes": {
+      "aspect": "mood",
+      "rating": "2 out of 5"
+     }
+    },
+    {
+     "kind": "SLEEP",
+     "quotes": {
+      "duration": "4 hours",
+      "when": "last night"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-011",
+   "text": "had a long walk for an hour today and my BP afterwards was 124/82",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "walk",
+       "durationMinutes": 60
+      }
+     },
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 124,
+       "diastolic": 82
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "ACTIVITY",
+     "quotes": {
+      "activity": "walk",
+      "duration": "an hour",
+      "when": "today"
+     }
+    },
+    {
+     "kind": "BLOOD_PRESSURE",
+     "quotes": {
+      "reading": "124/82",
+      "when": "today"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "multi-012",
+   "text": "I took my medication just now and I have nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1"
+      }
+     },
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "nausea"
+      }
+     }
+    ],
+    "anyOrder": true
+   },
+   "proposal": [
+    {
+     "kind": "MEDICINE_DOSE",
+     "quotes": {
+      "action": "took",
+      "medicine": "my medication",
+      "when": "just now"
+     }
+    },
+    {
+     "kind": "SYMPTOM",
+     "quotes": {
+      "name": "nausea"
+     }
+    }
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  }
+ ]
+}

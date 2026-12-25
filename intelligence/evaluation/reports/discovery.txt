@@ -1,0 +1,29 @@
+nothing real                             24 months: shown something false   0.0%  {'EXPLAINED_BY_TIME': 1}
+both follow the period                   24 months: shown something false   0.5%  {'EXPLAINED_BY_CYCLE': 30, 'EXPLAINED_BY_TIME': 3}
+both follow a mid-cycle day              24 months: shown something false   0.0%  {'EXPLAINED_BY_CYCLE': 18, 'EXPLAINED_BY_TIME': 1}
+a bad two months                         24 months: shown something false   0.2%  {'EXPLAINED_BY_TIME': 1, 'EXPLAINED_BY_CYCLE': 2}
+a very bad two months                    24 months: shown something false   2.4%  {'EXPLAINED_BY_TIME': 81, 'EXPLAINED_BY_CYCLE': 12}
+everything slowly getting more frequent  24 months: shown something false   0.1%  {'EXPLAINED_BY_TIME': 5, 'EXPLAINED_BY_CYCLE': 1}
+logs mostly on bad days                  24 months: shown something false   0.0%  {}
+period, bad months and uneven logging    24 months: shown something false   0.3%  {'EXPLAINED_BY_CYCLE': 8, 'EXPLAINED_BY_TIME': 1}
+past menopause, nothing real             24 months: shown something false   0.1%  {}
+past menopause, a very bad two months    24 months: shown something false   2.7%  {'EXPLAINED_BY_TIME': 88}
+past menopause, slowly more frequent     24 months: shown something false   0.3%  {'EXPLAINED_BY_TIME': 4}
+past menopause, logs mostly on bad days  24 months: shown something false   0.0%  {}
+true link, half the time                  6 months: found   9.2%  false  0.0%
+true link, half the time                 12 months: found  36.3%  false  0.0%
+true link, half the time                 24 months: found  80.6%  false  0.0%
+true link, 3 in 10                        6 months: found   2.2%  false  0.0%
+true link, 3 in 10                       12 months: found   4.5%  false  0.0%
+true link, 3 in 10                       24 months: found  20.3%  false  0.0%
+past menopause, true link, half           6 months: found  12.6%  false  0.1%
+past menopause, true link, half          12 months: found  45.2%  false  0.0%
+past menopause, true link, half          24 months: found  87.2%  false  0.0%
+past menopause, nothing real             24 months, 10 versions: shown something false   0.1%
+past menopause, a very bad two months    24 months, 10 versions: shown something false   2.7%
+past menopause, slowly more frequent     24 months, 10 versions: shown something false   0.3%
+past menopause, logs mostly on bad days  24 months, 10 versions: shown something false   0.0%
+a link that stopped at 36 months, searched at  36 months: still stated  95.9%
+a link that stopped at 36 months, searched at  48 months: still stated   2.4%
+a link that stopped at 36 months, searched at  60 months: still stated   2.6%
+a link that stopped at 36 months, searched at  96 months: still stated   1.6%

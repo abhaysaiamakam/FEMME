@@ -1,0 +1,137 @@
+{
+  "analysis_date": "2025-09-12",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [
+    {
+      "bleeding_intensity": null,
+      "id": "c000",
+      "period_end": "2025-01-05",
+      "period_start": "2025-01-01",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c001",
+      "period_end": "2025-02-02",
+      "period_start": "2025-01-29",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c002",
+      "period_end": "2025-03-02",
+      "period_start": "2025-02-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c003",
+      "period_end": "2025-03-30",
+      "period_start": "2025-03-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c004",
+      "period_end": "2025-04-27",
+      "period_start": "2025-04-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c005",
+      "period_end": "2025-05-25",
+      "period_start": "2025-05-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c006",
+      "period_end": "2025-06-22",
+      "period_start": "2025-06-18",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c007",
+      "period_end": "2025-07-20",
+      "period_start": "2025-07-16",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c008",
+      "period_end": "2025-08-17",
+      "period_start": "2025-08-13",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "observations": [
+    {
+      "cycle_record_id": null,
+      "id": "s001",
+      "measurement_method": null,
+      "numeric_value": null,
+      "observed_at": null,
+      "observed_on": "2025-02-10",
+      "source": "USER_ENTERED",
+      "temperature_unit": null,
+      "type": "SPOTTING",
+      "value_code": "PRESENT",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "cycle_record_id": null,
+      "id": "s002",
+      "measurement_method": null,
+      "numeric_value": null,
+      "observed_at": null,
+      "observed_on": "2025-03-11",
+      "source": "USER_ENTERED",
+      "temperature_unit": null,
+      "type": "SPOTTING",
+      "value_code": "PRESENT",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "cycle_record_id": null,
+      "id": "s003",
+      "measurement_method": null,
+      "numeric_value": null,
+      "observed_at": null,
+      "observed_on": "2025-04-09",
+      "source": "USER_ENTERED",
+      "temperature_unit": null,
+      "type": "SPOTTING",
+      "value_code": "PRESENT",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "cycle_record_id": null,
+      "id": "s004",
+      "measurement_method": null,
+      "numeric_value": null,
+      "observed_at": null,
+      "observed_on": "2025-05-09",
+      "source": "USER_ENTERED",
+      "temperature_unit": null,
+      "type": "SPOTTING",
+      "value_code": "PRESENT",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "schema_version": "1.0",
+  "variability_rule": null
+}

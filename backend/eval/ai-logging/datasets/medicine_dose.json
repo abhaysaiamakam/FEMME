@@ -1,0 +1,581 @@
+{
+ "category": "MEDICINE_DOSE",
+ "cases": [
+  {
+   "id": "medicine-dose-001",
+   "text": "I took my medication just now",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN",
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "10:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-002",
+   "text": "I took my metformin at 8am today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN",
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-003",
+   "text": "I took my metformin 500 mg today at 9:30 pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "doseAmount": 500,
+       "doseUnit": "mg",
+       "takenTime": "21:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-004",
+   "text": "I took my medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "medicationId",
+       "takenTime"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-005",
+   "text": "I took my medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "medicationId"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-006",
+   "text": "I took my levothyroxine at 7:30 am today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenTime": "07:30",
+       "takenDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-007",
+   "text": "I took my levothyroxine at 7am yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenTime": "07:00",
+       "takenDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-008",
+   "text": "I took my pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "takenTime",
+       "takenDay"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-009",
+   "text": "I just took my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "10:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-010",
+   "text": "I took my tablets at 8pm yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "takenTime": "20:00",
+       "takenDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-011",
+   "text": "I took my medication just now",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN",
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "10:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-012",
+   "text": "I took my metformin at 8am today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN",
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "08:00"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-013",
+   "text": "I took my metformin 500 mg today at 9:30 pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "doseAmount": 500,
+       "doseUnit": "mg",
+       "takenTime": "21:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-014",
+   "text": "I took my medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "medicationId",
+       "takenTime"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-015",
+   "text": "I took my medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "medicationId"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-016",
+   "text": "I took my levothyroxine at 7:30 am today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenTime": "07:30",
+       "takenDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-017",
+   "text": "I took my levothyroxine at 7am yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m2",
+       "takenTime": "07:00",
+       "takenDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-018",
+   "text": "I took my pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "status": "TAKEN"
+      },
+      "absent": [
+       "takenTime",
+       "takenDay"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-019",
+   "text": "I just took my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "takenDay": "2026-12-19",
+       "takenTime": "10:30"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-020",
+   "text": "I took my tablets at 8pm yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1",
+       "takenTime": "20:00",
+       "takenDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-021",
+   "text": "I took 2 tablets of metformin today at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {
+       "medicationId": "m1"
+      },
+      "absent": [
+       "doseAmount"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-022",
+   "text": "I missed my medication yesterday",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-023",
+   "text": "I forgot my pill",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-024",
+   "text": "I stopped taking my medicine",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-025",
+   "text": "I want to take my medication",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "medicine-dose-026",
+   "text": "did I take my medicine?",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  }
+ ]
+}

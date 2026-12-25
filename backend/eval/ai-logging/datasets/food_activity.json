@@ -1,0 +1,395 @@
+{
+ "category": "FOOD_ACTIVITY",
+ "cases": [
+  {
+   "id": "food-activity-001",
+   "text": "I had idli and sambar for breakfast today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "idli and sambar",
+       "mealType": "BREAKFAST",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-002",
+   "text": "I had dal rice for lunch today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "dal rice",
+       "mealType": "LUNCH",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-003",
+   "text": "I had roti and sabzi for dinner yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "roti and sabzi",
+       "mealType": "DINNER",
+       "occurredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-004",
+   "text": "I had a banana for snack today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "a banana",
+       "mealType": "SNACK",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-005",
+   "text": "I had oats with fruit for breakfast yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "oats with fruit",
+       "mealType": "BREAKFAST",
+       "occurredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-006",
+   "text": "I had pasta for dinner today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "pasta",
+       "mealType": "DINNER",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-007",
+   "text": "I had idli and sambar for breakfast today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "idli and sambar",
+       "mealType": "BREAKFAST",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-008",
+   "text": "I had dal rice for lunch today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "dal rice",
+       "mealType": "LUNCH",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-009",
+   "text": "I had roti and sabzi for dinner yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "roti and sabzi",
+       "mealType": "DINNER",
+       "occurredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-010",
+   "text": "I had a banana for snack today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "a banana",
+       "mealType": "SNACK",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-011",
+   "text": "I had oats with fruit for breakfast yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "oats with fruit",
+       "mealType": "BREAKFAST",
+       "occurredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-012",
+   "text": "I had pasta for dinner today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {
+       "description": "pasta",
+       "mealType": "DINNER",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-013",
+   "text": "I went for a walk for 40 minutes yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "walk",
+       "durationMinutes": 40,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-014",
+   "text": "I did yoga today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "yoga",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-015",
+   "text": "I went for a run for 30 minutes today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "run",
+       "durationMinutes": 30
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-016",
+   "text": "I swam for an hour yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "swam",
+       "durationMinutes": 60
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-017",
+   "text": "I did pilates today, it was easy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "pilates",
+       "effort": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-018",
+   "text": "I went for a hike for 2 hours today, it was hard",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "hike",
+       "durationMinutes": 120,
+       "effort": "VIGOROUS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-019",
+   "text": "I went for a walk for 40 minutes yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "walk",
+       "durationMinutes": 40,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-020",
+   "text": "I did yoga today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "yoga",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-021",
+   "text": "I went for a run for 30 minutes today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "run",
+       "durationMinutes": 30
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-022",
+   "text": "I swam for an hour yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "swam",
+       "durationMinutes": 60
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-023",
+   "text": "I did pilates today, it was easy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "pilates",
+       "effort": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-024",
+   "text": "I went for a hike for 2 hours today, it was hard",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "hike",
+       "durationMinutes": 120,
+       "effort": "VIGOROUS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "food-activity-025",
+   "text": "I want to go for a walk",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "food-activity-026",
+   "text": "I should do yoga more",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

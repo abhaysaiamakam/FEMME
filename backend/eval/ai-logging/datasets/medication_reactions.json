@@ -1,0 +1,1613 @@
+{
+ "category": "MEDICATION_REACTIONS",
+ "cases": [
+  {
+   "id": "medication-reactions-001",
+   "text": "Metformin gave me nausea today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "nausea",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-002",
+   "text": "Metformin gave me nausea yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "nausea",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-003",
+   "text": "Metformin gave me nausea 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "nausea",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-004",
+   "text": "I had nausea after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "nausea"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-005",
+   "text": "Metformin gave me a rash today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "rash",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-006",
+   "text": "Metformin gave me a rash yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "rash",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-007",
+   "text": "Metformin gave me a rash 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "rash",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-008",
+   "text": "I had a rash after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "rash"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-009",
+   "text": "Metformin gave me dizziness today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "dizziness",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-010",
+   "text": "Metformin gave me dizziness yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-011",
+   "text": "Metformin gave me dizziness 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "dizziness",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-012",
+   "text": "I had dizziness after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "dizziness"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-013",
+   "text": "Metformin gave me diarrhoea today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-014",
+   "text": "Metformin gave me diarrhoea yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-015",
+   "text": "Metformin gave me diarrhoea 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-016",
+   "text": "I had diarrhoea after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "diarrhoea"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-017",
+   "text": "Metformin gave me headaches today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "headaches",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-018",
+   "text": "Metformin gave me headaches yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "headaches",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-019",
+   "text": "Metformin gave me headaches 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "headaches",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-020",
+   "text": "I had headaches after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "headaches"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-021",
+   "text": "Metformin gave me palpitations today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "palpitations",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-022",
+   "text": "Metformin gave me palpitations yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "palpitations",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-023",
+   "text": "Metformin gave me palpitations 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "palpitations",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-024",
+   "text": "I had palpitations after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "palpitations"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-025",
+   "text": "Metformin gave me stomach pain today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "stomach pain",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-026",
+   "text": "Metformin gave me stomach pain yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "stomach pain",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-027",
+   "text": "Metformin gave me stomach pain 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "stomach pain",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-028",
+   "text": "I had stomach pain after taking Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m1",
+       "name": "stomach pain"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-029",
+   "text": "Levothyroxine gave me nausea today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "nausea",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-030",
+   "text": "Levothyroxine gave me nausea yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "nausea",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-031",
+   "text": "Levothyroxine gave me nausea 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "nausea",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-032",
+   "text": "I had nausea after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "nausea"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-033",
+   "text": "Levothyroxine gave me a rash today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "rash",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-034",
+   "text": "Levothyroxine gave me a rash yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "rash",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-035",
+   "text": "Levothyroxine gave me a rash 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "rash",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-036",
+   "text": "I had a rash after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "rash"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-037",
+   "text": "Levothyroxine gave me dizziness today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "dizziness",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-038",
+   "text": "Levothyroxine gave me dizziness yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "dizziness",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-039",
+   "text": "Levothyroxine gave me dizziness 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "dizziness",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-040",
+   "text": "I had dizziness after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "dizziness"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-041",
+   "text": "Levothyroxine gave me diarrhoea today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-042",
+   "text": "Levothyroxine gave me diarrhoea yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-043",
+   "text": "Levothyroxine gave me diarrhoea 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "diarrhoea",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-044",
+   "text": "I had diarrhoea after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "diarrhoea"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-045",
+   "text": "Levothyroxine gave me headaches today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "headaches",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-046",
+   "text": "Levothyroxine gave me headaches yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "headaches",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-047",
+   "text": "Levothyroxine gave me headaches 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "headaches",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-048",
+   "text": "I had headaches after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "headaches"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-049",
+   "text": "Levothyroxine gave me palpitations today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "palpitations",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-050",
+   "text": "Levothyroxine gave me palpitations yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "palpitations",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-051",
+   "text": "Levothyroxine gave me palpitations 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "palpitations",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-052",
+   "text": "I had palpitations after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "palpitations"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-053",
+   "text": "Levothyroxine gave me stomach pain today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "stomach pain",
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-054",
+   "text": "Levothyroxine gave me stomach pain yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "stomach pain",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-055",
+   "text": "Levothyroxine gave me stomach pain 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "stomach pain",
+       "startedDay": "2026-12-17"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-056",
+   "text": "I had stomach pain after taking Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REACTION",
+      "fields": {
+       "medicationId": "m2",
+       "name": "stomach pain"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-057",
+   "text": "Letrozole gave me nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-058",
+   "text": "I had a rash after taking aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-059",
+   "text": "my medicine gave me nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-060",
+   "text": "I think Metformin gave me a rash",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-061",
+   "text": "Metformin and Levothyroxine gave me nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-062",
+   "text": "I had a rash after taking Metformin and Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-063",
+   "text": "does Metformin cause nausea?",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  },
+  {
+   "id": "medication-reactions-064",
+   "text": "what are the side effects of Levothyroxine?",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine"
+    }
+   ]
+  }
+ ]
+}

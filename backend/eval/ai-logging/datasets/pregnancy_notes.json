@@ -1,0 +1,1977 @@
+{
+ "category": "PREGNANCY_NOTES",
+ "cases": [
+  {
+   "id": "pregnancy-notes-001",
+   "text": "I heard the baby heartbeat today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-002",
+   "text": "I heard the baby heartbeat yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-003",
+   "text": "I heard the baby heartbeat this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-004",
+   "text": "I heard the baby heartbeat last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-005",
+   "text": "I heard the baby heartbeat 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-006",
+   "text": "I heard the baby heartbeat 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I heard the baby heartbeat 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-007",
+   "text": "we had our first scan today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-008",
+   "text": "we had our first scan yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-009",
+   "text": "we had our first scan this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-010",
+   "text": "we had our first scan last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-011",
+   "text": "we had our first scan 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-012",
+   "text": "we had our first scan 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our first scan 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-013",
+   "text": "I felt the baby kick today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-014",
+   "text": "I felt the baby kick yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-015",
+   "text": "I felt the baby kick this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-016",
+   "text": "I felt the baby kick last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-017",
+   "text": "I felt the baby kick 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-018",
+   "text": "I felt the baby kick 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the baby kick 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-019",
+   "text": "we told my parents today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-020",
+   "text": "we told my parents yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-021",
+   "text": "we told my parents this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-022",
+   "text": "we told my parents last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-023",
+   "text": "we told my parents 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-024",
+   "text": "we told my parents 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we told my parents 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-025",
+   "text": "we found out we are having a girl today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-026",
+   "text": "we found out we are having a girl yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-027",
+   "text": "we found out we are having a girl this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-028",
+   "text": "we found out we are having a girl last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-029",
+   "text": "we found out we are having a girl 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-030",
+   "text": "we found out we are having a girl 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we found out we are having a girl 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-031",
+   "text": "I felt the first kick today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-032",
+   "text": "I felt the first kick yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-033",
+   "text": "I felt the first kick this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-034",
+   "text": "I felt the first kick last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-035",
+   "text": "I felt the first kick 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-036",
+   "text": "I felt the first kick 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "I felt the first kick 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-037",
+   "text": "we booked the anomaly scan today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-038",
+   "text": "we booked the anomaly scan yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-039",
+   "text": "we booked the anomaly scan this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-040",
+   "text": "we booked the anomaly scan last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-041",
+   "text": "we booked the anomaly scan 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-042",
+   "text": "we booked the anomaly scan 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we booked the anomaly scan 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-043",
+   "text": "we had the 12-week scan today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-044",
+   "text": "we had the 12-week scan yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-045",
+   "text": "we had the 12-week scan this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-046",
+   "text": "we had the 12-week scan last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-047",
+   "text": "we had the 12-week scan 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-048",
+   "text": "we had the 12-week scan 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had the 12-week scan 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-049",
+   "text": "we set up the nursery today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-050",
+   "text": "we set up the nursery yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-051",
+   "text": "we set up the nursery this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-052",
+   "text": "we set up the nursery last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-053",
+   "text": "we set up the nursery 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-054",
+   "text": "we set up the nursery 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we set up the nursery 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-055",
+   "text": "we had our baby shower today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-056",
+   "text": "we had our baby shower yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-057",
+   "text": "we had our baby shower this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-058",
+   "text": "we had our baby shower last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-059",
+   "text": "we had our baby shower 2 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower 2 days ago",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-060",
+   "text": "we had our baby shower 3 days ago",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_MILESTONE",
+      "fields": {
+       "title": "we had our baby shower 3 days ago",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-061",
+   "text": "my ankles are swollen today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my ankles are swollen today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-062",
+   "text": "my ankles are swollen yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my ankles are swollen yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-063",
+   "text": "my ankles are swollen this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my ankles are swollen this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-064",
+   "text": "my ankles are swollen last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my ankles are swollen last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-065",
+   "text": "my feet are swollen today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my feet are swollen today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-066",
+   "text": "my feet are swollen yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my feet are swollen yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-067",
+   "text": "my feet are swollen this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my feet are swollen this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-068",
+   "text": "my feet are swollen last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SWELLING",
+       "note": "my feet are swollen last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-069",
+   "text": "my bump is growing today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my bump is growing today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-070",
+   "text": "my bump is growing yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my bump is growing yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-071",
+   "text": "my bump is growing this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my bump is growing this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-072",
+   "text": "my bump is growing last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my bump is growing last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-073",
+   "text": "my belly is bigger today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my belly is bigger today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-074",
+   "text": "my belly is bigger yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my belly is bigger yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-075",
+   "text": "my belly is bigger this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my belly is bigger this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-076",
+   "text": "my belly is bigger last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BELLY",
+       "note": "my belly is bigger last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-077",
+   "text": "my breasts are bigger today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are bigger today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-078",
+   "text": "my breasts are bigger yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are bigger yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-079",
+   "text": "my breasts are bigger this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are bigger this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-080",
+   "text": "my breasts are bigger last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are bigger last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-081",
+   "text": "my breasts are tender today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are tender today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-082",
+   "text": "my breasts are tender yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are tender yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-083",
+   "text": "my breasts are tender this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are tender this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-084",
+   "text": "my breasts are tender last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "BREASTS",
+       "note": "my breasts are tender last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-085",
+   "text": "I have stretch marks today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "I have stretch marks today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-086",
+   "text": "I have stretch marks yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "I have stretch marks yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-087",
+   "text": "I have stretch marks this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "I have stretch marks this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-088",
+   "text": "I have stretch marks last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "I have stretch marks last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-089",
+   "text": "my skin is darker today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "my skin is darker today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-090",
+   "text": "my skin is darker yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "my skin is darker yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-091",
+   "text": "my skin is darker this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "my skin is darker this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-092",
+   "text": "my skin is darker last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "SKIN",
+       "note": "my skin is darker last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-093",
+   "text": "my hair is thicker today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "HAIR",
+       "note": "my hair is thicker today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-094",
+   "text": "my hair is thicker yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "HAIR",
+       "note": "my hair is thicker yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-095",
+   "text": "my hair is thicker this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "HAIR",
+       "note": "my hair is thicker this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-096",
+   "text": "my hair is thicker last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "HAIR",
+       "note": "my hair is thicker last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-097",
+   "text": "I have more energy today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have more energy today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-098",
+   "text": "I have more energy yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have more energy yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-099",
+   "text": "I have more energy this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have more energy this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-100",
+   "text": "I have more energy last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have more energy last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-101",
+   "text": "I have less energy today",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have less energy today",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-102",
+   "text": "I have less energy yesterday",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have less energy yesterday",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-103",
+   "text": "I have less energy this morning",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have less energy this morning",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-104",
+   "text": "I have less energy last night",
+   "modules": [
+    "pregnancy"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_BODY_CHANGE",
+      "fields": {
+       "category": "ENERGY",
+       "note": "I have less energy last night",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-notes-105",
+   "text": "I heard the baby heartbeat today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-106",
+   "text": "we had our first scan today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-107",
+   "text": "I felt the baby kick today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-108",
+   "text": "we told my parents today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-109",
+   "text": "my ankles are swollen today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-110",
+   "text": "my feet are swollen today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-notes-111",
+   "text": "my bump is growing today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

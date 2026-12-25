@@ -1,0 +1,922 @@
+{
+ "category": "EPISODE_MARK",
+ "cases": [
+  {
+   "id": "episode-mark-001",
+   "text": "that headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-002",
+   "text": "that headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-003",
+   "text": "that headache turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-004",
+   "text": "that headache is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-005",
+   "text": "that headache was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-006",
+   "text": "my headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-007",
+   "text": "my headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-008",
+   "text": "my headache turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-009",
+   "text": "my headache is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-010",
+   "text": "my headache was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-011",
+   "text": "the headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-012",
+   "text": "the headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-013",
+   "text": "the headache turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-014",
+   "text": "the headache is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-015",
+   "text": "the headache was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-016",
+   "text": "this headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-017",
+   "text": "this headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-018",
+   "text": "this headache turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-019",
+   "text": "this headache is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-020",
+   "text": "this headache was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-021",
+   "text": "my headache today was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-022",
+   "text": "my headache today was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-023",
+   "text": "my headache today turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-024",
+   "text": "my headache today is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-025",
+   "text": "my headache today was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-026",
+   "text": "my headache yesterday was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-027",
+   "text": "my headache yesterday was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-028",
+   "text": "my headache yesterday turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-029",
+   "text": "my headache yesterday is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-030",
+   "text": "my headache yesterday was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-031",
+   "text": "the headache I had was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-032",
+   "text": "the headache I had was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-033",
+   "text": "the headache I had turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-034",
+   "text": "the headache I had is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-035",
+   "text": "the headache I had was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-036",
+   "text": "my headache this morning was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-037",
+   "text": "my headache this morning was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-038",
+   "text": "my headache this morning turned out to be a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-039",
+   "text": "my headache this morning is a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-040",
+   "text": "my headache this morning was actually migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-041",
+   "text": "Actually, that headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-042",
+   "text": "Actually, my headache yesterday was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-043",
+   "text": "Actually, the headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-044",
+   "text": "Just to say, that headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-045",
+   "text": "Just to say, my headache yesterday was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-046",
+   "text": "Just to say, the headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-047",
+   "text": "Update: that headache was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-048",
+   "text": "Update: my headache yesterday was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true,
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-049",
+   "text": "Update: the headache was actually a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "EPISODE_MARK",
+      "fields": {
+       "marked": true
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-050",
+   "text": "that headache was a migraine",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "episode-mark-051",
+   "text": "my headache today was a migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "episode-mark-052",
+   "text": "was that headache a migraine?",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-053",
+   "text": "maybe that headache was a migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-054",
+   "text": "my sister's headache was a migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-055",
+   "text": "what is a migraine?",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ]
+  },
+  {
+   "id": "episode-mark-056",
+   "text": "a migraine is worse than a headache",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ]
+  }
+ ]
+}

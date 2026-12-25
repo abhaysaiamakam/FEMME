@@ -1,0 +1,60 @@
+{
+  "analysis_date": "2026-06-30",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [
+    {
+      "bleeding_intensity": null,
+      "id": "c0",
+      "period_end": "2026-01-05",
+      "period_start": "2026-01-01",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c1",
+      "period_end": "2026-02-02",
+      "period_start": "2026-01-29",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c2",
+      "period_end": "2026-03-02",
+      "period_start": "2026-02-26",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c3",
+      "period_end": "2026-03-30",
+      "period_start": "2026-03-26",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c4",
+      "period_end": "2026-04-27",
+      "period_start": "2026-04-23",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c5",
+      "period_end": "2026-05-25",
+      "period_start": "2026-05-21",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED"
+    }
+  ],
+  "observations": [],
+  "schema_version": "1.0",
+  "variability_rule": null
+}

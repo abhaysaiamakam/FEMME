@@ -1,0 +1,1522 @@
+{
+ "category": "ACTION_CHECK_INS",
+ "cases": [
+  {
+   "id": "action-check-ins-001",
+   "text": "remind me every day at 8pm to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-002",
+   "text": "remind me daily at 8pm to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-003",
+   "text": "remind me to log symptoms every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-004",
+   "text": "remind me every day at 8am to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-005",
+   "text": "remind me daily at 8am to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-006",
+   "text": "remind me to log symptoms every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-007",
+   "text": "remind me every day at 9:30pm to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-008",
+   "text": "remind me daily at 9:30pm to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-009",
+   "text": "remind me to log symptoms every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-010",
+   "text": "remind me every day at 7am to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-011",
+   "text": "remind me daily at 7am to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-012",
+   "text": "remind me to log symptoms every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-013",
+   "text": "remind me every day at 8pm to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-014",
+   "text": "remind me daily at 8pm to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-015",
+   "text": "remind me to log my mood every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-016",
+   "text": "remind me every day at 8am to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-017",
+   "text": "remind me daily at 8am to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-018",
+   "text": "remind me to log my mood every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-019",
+   "text": "remind me every day at 9:30pm to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-020",
+   "text": "remind me daily at 9:30pm to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-021",
+   "text": "remind me to log my mood every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-022",
+   "text": "remind me every day at 7am to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-023",
+   "text": "remind me daily at 7am to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-024",
+   "text": "remind me to log my mood every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-025",
+   "text": "remind me every day at 8pm to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-026",
+   "text": "remind me daily at 8pm to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-027",
+   "text": "remind me to log my sleep every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-028",
+   "text": "remind me every day at 8am to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-029",
+   "text": "remind me daily at 8am to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-030",
+   "text": "remind me to log my sleep every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-031",
+   "text": "remind me every day at 9:30pm to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-032",
+   "text": "remind me daily at 9:30pm to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-033",
+   "text": "remind me to log my sleep every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-034",
+   "text": "remind me every day at 7am to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-035",
+   "text": "remind me daily at 7am to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-036",
+   "text": "remind me to log my sleep every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-037",
+   "text": "remind me every day at 8pm to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-038",
+   "text": "remind me daily at 8pm to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-039",
+   "text": "remind me to log my water every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-040",
+   "text": "remind me every day at 8am to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-041",
+   "text": "remind me daily at 8am to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-042",
+   "text": "remind me to log my water every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-043",
+   "text": "remind me every day at 9:30pm to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-044",
+   "text": "remind me daily at 9:30pm to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-045",
+   "text": "remind me to log my water every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-046",
+   "text": "remind me every day at 7am to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-047",
+   "text": "remind me daily at 7am to log my water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-048",
+   "text": "remind me to log my water every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "HYDRATION",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-049",
+   "text": "remind me every day at 8pm to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-050",
+   "text": "remind me daily at 8pm to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-051",
+   "text": "remind me to log my temperature every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-052",
+   "text": "remind me every day at 8am to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-053",
+   "text": "remind me daily at 8am to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-054",
+   "text": "remind me to log my temperature every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-055",
+   "text": "remind me every day at 9:30pm to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-056",
+   "text": "remind me daily at 9:30pm to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-057",
+   "text": "remind me to log my temperature every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-058",
+   "text": "remind me every day at 7am to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-059",
+   "text": "remind me daily at 7am to log my temperature",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-060",
+   "text": "remind me to log my temperature every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "BASAL_TEMPERATURE",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-061",
+   "text": "remind me every day at 8pm to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-062",
+   "text": "remind me daily at 8pm to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-063",
+   "text": "remind me to log an ovulation test every day at 8pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "20:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-064",
+   "text": "remind me every day at 8am to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-065",
+   "text": "remind me daily at 8am to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-066",
+   "text": "remind me to log an ovulation test every day at 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-067",
+   "text": "remind me every day at 9:30pm to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-068",
+   "text": "remind me daily at 9:30pm to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-069",
+   "text": "remind me to log an ovulation test every day at 9:30pm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "21:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-070",
+   "text": "remind me every day at 7am to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-071",
+   "text": "remind me daily at 7am to log an ovulation test",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-072",
+   "text": "remind me to log an ovulation test every day at 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "OVULATION_TEST",
+       "frequency": "DAILY",
+       "atTime": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-073",
+   "text": "remind me every day to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "DAILY"
+      },
+      "absent": [
+       "atTime"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-074",
+   "text": "remind me weekly to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "WEEKLY"
+      },
+      "absent": [
+       "atTime",
+       "weekdays"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-075",
+   "text": "remind me every Monday and Thursday at 7pm to log symptoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SYMPTOMS",
+       "frequency": "WEEKLY",
+       "weekdays": "1,4",
+       "atTime": "19:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-076",
+   "text": "remind me every day to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "DAILY"
+      },
+      "absent": [
+       "atTime"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-077",
+   "text": "remind me weekly to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "WEEKLY"
+      },
+      "absent": [
+       "atTime",
+       "weekdays"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-078",
+   "text": "remind me every Monday and Thursday at 7pm to log my mood",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "MOOD",
+       "frequency": "WEEKLY",
+       "weekdays": "1,4",
+       "atTime": "19:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-079",
+   "text": "remind me every day to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "DAILY"
+      },
+      "absent": [
+       "atTime"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-080",
+   "text": "remind me weekly to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "WEEKLY"
+      },
+      "absent": [
+       "atTime",
+       "weekdays"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-081",
+   "text": "remind me every Monday and Thursday at 7pm to log my sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN_CREATE",
+      "fields": {
+       "trackingKind": "SLEEP",
+       "frequency": "WEEKLY",
+       "weekdays": "1,4",
+       "atTime": "19:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-082",
+   "text": "pause all my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-083",
+   "text": "pause all my check-in reminders",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-084",
+   "text": "turn off all my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-085",
+   "text": "switch off all my follow-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-086",
+   "text": "stop all my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-087",
+   "text": "disable all my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-088",
+   "text": "please pause all my follow-ups",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-089",
+   "text": "pause all of my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-090",
+   "text": "turn off my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-091",
+   "text": "stop my check-ins",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_INS_PAUSE_ALL",
+      "fields": {
+       "stated": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-check-ins-092",
+   "text": "how do I pause my check-ins?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-093",
+   "text": "can you pause my check-ins?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-094",
+   "text": "maybe pause all my check-ins",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-095",
+   "text": "my sister's check-ins should be paused",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-096",
+   "text": "I should pause my check-ins",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-097",
+   "text": "what is a check-in?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-098",
+   "text": "remind me what a check-in is?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-099",
+   "text": "I think I should remind myself to log symptoms",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-check-ins-100",
+   "text": "should I set a reminder to log my sleep?",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

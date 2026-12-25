@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FEMME</string>
+    <string name="title_activity_main">FEMME</string>
+    <string name="package_name">app.femme.demo</string>
+    <string name="custom_url_scheme">app.femme.demo</string>
+</resources>

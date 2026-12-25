@@ -1,0 +1,84 @@
+{
+  "analysis_date": "2025-09-24",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [
+    {
+      "bleeding_intensity": null,
+      "id": "c000",
+      "period_end": "2025-01-05",
+      "period_start": "2025-01-01",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c001",
+      "period_end": "2025-01-31",
+      "period_start": "2025-01-27",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c002",
+      "period_end": "2025-02-27",
+      "period_start": "2025-02-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c003",
+      "period_end": "2025-03-27",
+      "period_start": "2025-03-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c004",
+      "period_end": "2025-04-25",
+      "period_start": "2025-04-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c005",
+      "period_end": "2025-05-25",
+      "period_start": "2025-05-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c006",
+      "period_end": "2025-06-25",
+      "period_start": "2025-06-21",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c007",
+      "period_end": "2025-07-27",
+      "period_start": "2025-07-23",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c008",
+      "period_end": "2025-08-29",
+      "period_start": "2025-08-25",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "observations": [],
+  "schema_version": "1.0",
+  "variability_rule": null
+}

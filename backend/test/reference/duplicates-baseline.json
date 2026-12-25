@@ -1,0 +1,5515 @@
+{
+ "periodList": [
+  {
+   "id": "dupbase-p7",
+   "userId": "USER",
+   "periodStart": "2026-04-18",
+   "periodEnd": "2026-04-22",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:10.000Z",
+   "updatedAt": "2026-05-01T00:00:10.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p6-near",
+   "userId": "USER",
+   "periodStart": "2026-03-23",
+   "periodEnd": null,
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:09.000Z",
+   "updatedAt": "2026-05-01T00:00:09.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p6",
+   "userId": "USER",
+   "periodStart": "2026-03-21",
+   "periodEnd": null,
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:08.000Z",
+   "updatedAt": "2026-05-01T00:00:08.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p5-again",
+   "userId": "USER",
+   "periodStart": "2026-02-21",
+   "periodEnd": "2026-02-25",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:07.000Z",
+   "updatedAt": "2026-05-01T00:00:07.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p5",
+   "userId": "USER",
+   "periodStart": "2026-02-21",
+   "periodEnd": "2026-02-25",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:06.000Z",
+   "updatedAt": "2026-05-01T00:00:06.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p4-import",
+   "userId": "USER",
+   "periodStart": "2026-01-25",
+   "periodEnd": "2026-01-29",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "DEVICE_IMPORTED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "CONNECTED_DATA",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:05.000Z",
+   "updatedAt": "2026-05-01T00:00:05.000Z",
+   "provenance": {
+    "informationClass": "IMPORTED",
+    "source": "DEVICE_IMPORTED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "CONNECTED_DATA"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p4",
+   "userId": "USER",
+   "periodStart": "2026-01-24",
+   "periodEnd": "2026-01-28",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:04.000Z",
+   "updatedAt": "2026-05-01T00:00:04.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p3",
+   "userId": "USER",
+   "periodStart": "2025-12-27",
+   "periodEnd": "2025-12-31",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:03.000Z",
+   "updatedAt": "2026-05-01T00:00:03.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p2",
+   "userId": "USER",
+   "periodStart": "2025-11-29",
+   "periodEnd": "2025-12-03",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:02.000Z",
+   "updatedAt": "2026-05-01T00:00:02.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-p1",
+   "userId": "USER",
+   "periodStart": "2025-11-01",
+   "periodEnd": "2025-11-05",
+   "bleedingIntensity": null,
+   "cycleNotes": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:01.000Z",
+   "updatedAt": "2026-05-01T00:00:01.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  }
+ ],
+ "periodDetail": {
+  "id": "dupbase-p4-import",
+  "userId": "USER",
+  "periodStart": "2026-01-25",
+  "periodEnd": "2026-01-29",
+  "bleedingIntensity": null,
+  "cycleNotes": null,
+  "source": "DEVICE_IMPORTED",
+  "verification": "UNVERIFIED",
+  "inputChannel": "CONNECTED_DATA",
+  "revision": 1,
+  "lastCorrectedAt": null,
+  "revisionBaselineLegacy": false,
+  "createdAt": "2026-05-01T00:00:05.000Z",
+  "updatedAt": "2026-05-01T00:00:05.000Z",
+  "provenance": {
+   "informationClass": "IMPORTED",
+   "source": "DEVICE_IMPORTED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "CONNECTED_DATA"
+  },
+  "edited": false,
+  "corrected": false
+ },
+ "symptomList": [
+  {
+   "id": "dupbase-s2",
+   "userId": "USER",
+   "conditionId": null,
+   "name": "Synthetic cramps",
+   "termVocabulary": null,
+   "termCode": null,
+   "termDisplay": null,
+   "termVersion": null,
+   "termMapping": "LEGACY_UNCHECKED",
+   "description": null,
+   "severity": "SEVERE",
+   "bodyLocation": null,
+   "painScore": null,
+   "painLocations": [],
+   "painLocationsVersion": null,
+   "startedAt": null,
+   "endedAt": null,
+   "startedOn": {
+    "value": "2026-03-22",
+    "precision": "DAY"
+   },
+   "endedOn": null,
+   "associatedFactors": null,
+   "impact": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:13.000Z",
+   "updatedAt": "2026-05-01T00:00:13.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-s1-again",
+   "userId": "USER",
+   "conditionId": null,
+   "name": "Synthetic cramps",
+   "termVocabulary": null,
+   "termCode": null,
+   "termDisplay": null,
+   "termVersion": null,
+   "termMapping": "LEGACY_UNCHECKED",
+   "description": null,
+   "severity": "MILD",
+   "bodyLocation": null,
+   "painScore": null,
+   "painLocations": [],
+   "painLocationsVersion": null,
+   "startedAt": null,
+   "endedAt": null,
+   "startedOn": {
+    "value": "2026-03-22",
+    "precision": "DAY"
+   },
+   "endedOn": null,
+   "associatedFactors": null,
+   "impact": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:12.000Z",
+   "updatedAt": "2026-05-01T00:00:12.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-s1",
+   "userId": "USER",
+   "conditionId": null,
+   "name": "Synthetic cramps",
+   "termVocabulary": null,
+   "termCode": null,
+   "termDisplay": null,
+   "termVersion": null,
+   "termMapping": "LEGACY_UNCHECKED",
+   "description": null,
+   "severity": "MILD",
+   "bodyLocation": null,
+   "painScore": null,
+   "painLocations": [],
+   "painLocationsVersion": null,
+   "startedAt": null,
+   "endedAt": null,
+   "startedOn": {
+    "value": "2026-03-22",
+    "precision": "DAY"
+   },
+   "endedOn": null,
+   "associatedFactors": null,
+   "impact": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "createdAt": "2026-05-01T00:00:11.000Z",
+   "updatedAt": "2026-05-01T00:00:11.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false
+  }
+ ],
+ "symptomDetail": {
+  "id": "dupbase-s1",
+  "userId": "USER",
+  "conditionId": null,
+  "name": "Synthetic cramps",
+  "termVocabulary": null,
+  "termCode": null,
+  "termDisplay": null,
+  "termVersion": null,
+  "termMapping": "LEGACY_UNCHECKED",
+  "description": null,
+  "severity": "MILD",
+  "bodyLocation": null,
+  "painScore": null,
+  "painLocations": [],
+  "painLocationsVersion": null,
+  "startedAt": null,
+  "endedAt": null,
+  "startedOn": {
+   "value": "2026-03-22",
+   "precision": "DAY"
+  },
+  "endedOn": null,
+  "associatedFactors": null,
+  "impact": null,
+  "source": "USER_ENTERED",
+  "verification": "UNVERIFIED",
+  "inputChannel": "FORM",
+  "revision": 1,
+  "lastCorrectedAt": null,
+  "revisionBaselineLegacy": false,
+  "createdAt": "2026-05-01T00:00:11.000Z",
+  "updatedAt": "2026-05-01T00:00:11.000Z",
+  "provenance": {
+   "informationClass": "USER_REPORTED",
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM"
+  },
+  "edited": false,
+  "corrected": false
+ },
+ "measurementList": {
+  "data": [
+   {
+    "id": "dupbase-bp2-s",
+    "userId": "USER",
+    "type": "BLOOD_PRESSURE_SYSTOLIC",
+    "value": "118",
+    "unit": "mmHg",
+    "unitCode": "mm[Hg]",
+    "unitMapping": "NORMALISED",
+    "measuredAt": "2026-03-11T09:00:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-11T09:00:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": "dupbase-bp2",
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:18.000Z",
+    "updatedAt": "2026-05-01T00:00:18.000Z",
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   },
+   {
+    "id": "dupbase-bp2-d",
+    "userId": "USER",
+    "type": "BLOOD_PRESSURE_DIASTOLIC",
+    "value": "76",
+    "unit": "mmHg",
+    "unitCode": "mm[Hg]",
+    "unitMapping": "NORMALISED",
+    "measuredAt": "2026-03-11T09:00:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-11T09:00:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": "dupbase-bp2",
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:19.000Z",
+    "updatedAt": "2026-05-01T00:00:19.000Z",
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   },
+   {
+    "id": "dupbase-bp1-s",
+    "userId": "USER",
+    "type": "BLOOD_PRESSURE_SYSTOLIC",
+    "value": "118",
+    "unit": "mmHg",
+    "unitCode": "mm[Hg]",
+    "unitMapping": "NORMALISED",
+    "measuredAt": "2026-03-11T09:00:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-11T09:00:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": "dupbase-bp1",
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:16.000Z",
+    "updatedAt": "2026-05-01T00:00:16.000Z",
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   },
+   {
+    "id": "dupbase-bp1-d",
+    "userId": "USER",
+    "type": "BLOOD_PRESSURE_DIASTOLIC",
+    "value": "76",
+    "unit": "mmHg",
+    "unitCode": "mm[Hg]",
+    "unitMapping": "NORMALISED",
+    "measuredAt": "2026-03-11T09:00:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-11T09:00:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": "dupbase-bp1",
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:17.000Z",
+    "updatedAt": "2026-05-01T00:00:17.000Z",
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   },
+   {
+    "id": "dupbase-w1-import",
+    "userId": "USER",
+    "type": "WEIGHT",
+    "value": "60",
+    "unit": "kg",
+    "unitCode": "kg",
+    "unitMapping": "EXACT",
+    "measuredAt": "2026-03-10T08:05:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-10T08:05:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "DEVICE_IMPORTED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "CONNECTED_DATA",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": null,
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:15.000Z",
+    "updatedAt": "2026-05-01T00:00:15.000Z",
+    "provenance": {
+     "informationClass": "IMPORTED",
+     "source": "DEVICE_IMPORTED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "CONNECTED_DATA"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   },
+   {
+    "id": "dupbase-w1",
+    "userId": "USER",
+    "type": "WEIGHT",
+    "value": "60",
+    "unit": "kg",
+    "unitCode": "kg",
+    "unitMapping": "EXACT",
+    "measuredAt": "2026-03-10T08:00:00.000Z",
+    "measuredOn": {
+     "value": "2026-03-10T08:00:00.000Z",
+     "precision": "DATETIME",
+     "timeZone": null,
+     "timeZoneSource": "NOT_CAPTURED"
+    },
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "revisionBaselineLegacy": false,
+    "metadata": null,
+    "pairingId": null,
+    "pairingReviewRequired": false,
+    "createdAt": "2026-05-01T00:00:14.000Z",
+    "updatedAt": "2026-05-01T00:00:14.000Z",
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "display": null
+   }
+  ],
+  "nextCursor": null
+ },
+ "measurementDetail": {
+  "id": "dupbase-w1-import",
+  "userId": "USER",
+  "type": "WEIGHT",
+  "value": "60",
+  "unit": "kg",
+  "unitCode": "kg",
+  "unitMapping": "EXACT",
+  "measuredAt": "2026-03-10T08:05:00.000Z",
+  "measuredOn": {
+   "value": "2026-03-10T08:05:00.000Z",
+   "precision": "DATETIME",
+   "timeZone": null,
+   "timeZoneSource": "NOT_CAPTURED"
+  },
+  "source": "DEVICE_IMPORTED",
+  "verification": "UNVERIFIED",
+  "inputChannel": "CONNECTED_DATA",
+  "revision": 1,
+  "lastCorrectedAt": null,
+  "revisionBaselineLegacy": false,
+  "metadata": null,
+  "pairingId": null,
+  "pairingReviewRequired": false,
+  "createdAt": "2026-05-01T00:00:15.000Z",
+  "updatedAt": "2026-05-01T00:00:15.000Z",
+  "provenance": {
+   "informationClass": "IMPORTED",
+   "source": "DEVICE_IMPORTED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "CONNECTED_DATA"
+  },
+  "edited": false,
+  "corrected": false,
+  "display": null
+ },
+ "bloodPressure": {
+  "pairingId": "dupbase-bp1",
+  "measuredAt": "2026-03-11T09:00:00.000Z",
+  "measuredOn": {
+   "value": "2026-03-11T09:00:00.000Z",
+   "precision": "DATETIME",
+   "timeZone": null,
+   "timeZoneSource": "NOT_CAPTURED"
+  },
+  "unit": "mmHg",
+  "revision": 1,
+  "systolic": {
+   "id": "dupbase-bp1-s",
+   "userId": "USER",
+   "type": "BLOOD_PRESSURE_SYSTOLIC",
+   "value": "118",
+   "unit": "mmHg",
+   "unitCode": "mm[Hg]",
+   "unitMapping": "NORMALISED",
+   "measuredAt": "2026-03-11T09:00:00.000Z",
+   "measuredOn": {
+    "value": "2026-03-11T09:00:00.000Z",
+    "precision": "DATETIME",
+    "timeZone": null,
+    "timeZoneSource": "NOT_CAPTURED"
+   },
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "metadata": null,
+   "pairingId": "dupbase-bp1",
+   "pairingReviewRequired": false,
+   "createdAt": "2026-05-01T00:00:16.000Z",
+   "updatedAt": "2026-05-01T00:00:16.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false,
+   "display": null
+  },
+  "diastolic": {
+   "id": "dupbase-bp1-d",
+   "userId": "USER",
+   "type": "BLOOD_PRESSURE_DIASTOLIC",
+   "value": "76",
+   "unit": "mmHg",
+   "unitCode": "mm[Hg]",
+   "unitMapping": "NORMALISED",
+   "measuredAt": "2026-03-11T09:00:00.000Z",
+   "measuredOn": {
+    "value": "2026-03-11T09:00:00.000Z",
+    "precision": "DATETIME",
+    "timeZone": null,
+    "timeZoneSource": "NOT_CAPTURED"
+   },
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "metadata": null,
+   "pairingId": "dupbase-bp1",
+   "pairingReviewRequired": false,
+   "createdAt": "2026-05-01T00:00:17.000Z",
+   "updatedAt": "2026-05-01T00:00:17.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM"
+   },
+   "edited": false,
+   "corrected": false,
+   "display": null
+  }
+ },
+ "laboratoryList": [
+  {
+   "id": "dupbase-l1-again",
+   "userId": "USER",
+   "conditionId": null,
+   "sourceDocumentId": null,
+   "sourceObservationId": null,
+   "testName": "Synthetic TSH",
+   "testCode": null,
+   "value": "2.1",
+   "textValue": null,
+   "unit": "mIU/L",
+   "unitCode": null,
+   "unitMapping": null,
+   "referenceRange": null,
+   "collectedAt": null,
+   "reportedAt": null,
+   "collectedOn": {
+    "value": "2026-02-02",
+    "precision": "DAY"
+   },
+   "reportedOn": {
+    "value": null,
+    "precision": "UNKNOWN",
+    "basis": "NOT_CAPTURED"
+   },
+   "laboratoryName": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "metadata": null,
+   "createdAt": "2026-05-01T00:00:21.000Z",
+   "updatedAt": "2026-05-01T00:00:21.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "sourceDocumentId": null,
+    "sourceObservationId": null
+   },
+   "edited": false,
+   "corrected": false
+  },
+  {
+   "id": "dupbase-l1",
+   "userId": "USER",
+   "conditionId": null,
+   "sourceDocumentId": null,
+   "sourceObservationId": null,
+   "testName": "Synthetic TSH",
+   "testCode": null,
+   "value": "2.1",
+   "textValue": null,
+   "unit": "mIU/L",
+   "unitCode": null,
+   "unitMapping": null,
+   "referenceRange": null,
+   "collectedAt": null,
+   "reportedAt": null,
+   "collectedOn": {
+    "value": "2026-02-02",
+    "precision": "DAY"
+   },
+   "reportedOn": {
+    "value": null,
+    "precision": "UNKNOWN",
+    "basis": "NOT_CAPTURED"
+   },
+   "laboratoryName": null,
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "revision": 1,
+   "lastCorrectedAt": null,
+   "revisionBaselineLegacy": false,
+   "metadata": null,
+   "createdAt": "2026-05-01T00:00:20.000Z",
+   "updatedAt": "2026-05-01T00:00:20.000Z",
+   "provenance": {
+    "informationClass": "USER_REPORTED",
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "sourceDocumentId": null,
+    "sourceObservationId": null
+   },
+   "edited": false,
+   "corrected": false
+  }
+ ],
+ "laboratoryDetail": {
+  "id": "dupbase-l1",
+  "userId": "USER",
+  "conditionId": null,
+  "sourceDocumentId": null,
+  "sourceObservationId": null,
+  "testName": "Synthetic TSH",
+  "testCode": null,
+  "value": "2.1",
+  "textValue": null,
+  "unit": "mIU/L",
+  "unitCode": null,
+  "unitMapping": null,
+  "referenceRange": null,
+  "collectedAt": null,
+  "reportedAt": null,
+  "collectedOn": {
+   "value": "2026-02-02",
+   "precision": "DAY"
+  },
+  "reportedOn": {
+   "value": null,
+   "precision": "UNKNOWN",
+   "basis": "NOT_CAPTURED"
+  },
+  "laboratoryName": null,
+  "source": "USER_ENTERED",
+  "verification": "UNVERIFIED",
+  "inputChannel": "FORM",
+  "revision": 1,
+  "lastCorrectedAt": null,
+  "revisionBaselineLegacy": false,
+  "metadata": null,
+  "createdAt": "2026-05-01T00:00:20.000Z",
+  "updatedAt": "2026-05-01T00:00:20.000Z",
+  "provenance": {
+   "informationClass": "USER_REPORTED",
+   "source": "USER_ENTERED",
+   "verification": "UNVERIFIED",
+   "inputChannel": "FORM",
+   "sourceDocumentId": null,
+   "sourceObservationId": null
+  },
+  "edited": false,
+  "corrected": false
+ },
+ "calendar": {
+  "from": "2026-01-01",
+  "to": "2026-04-30",
+  "today": "2026-05-01",
+  "estimatesSuppressed": null,
+  "days": [
+   {
+    "date": "2026-01-01",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 6,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-02",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 7,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-03",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 8,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-04",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 9,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-05",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 10,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-06",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 11,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-07",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 12,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-08",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 13,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-09",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 14,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-10",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 15,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-11",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 16,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-12",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 17,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-13",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 18,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-14",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 19,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-15",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 20,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-16",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 21,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-17",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 22,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-18",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 23,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-19",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 24,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-20",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 25,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-21",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 26,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-22",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 27,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-23",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 28,
+     "periodRecordId": "dupbase-p3",
+     "periodStart": "2025-12-27",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-24",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4",
+      "dayOfPeriod": 1
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p4",
+     "periodStart": "2026-01-24",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-25",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4",
+      "dayOfPeriod": 2
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-26",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4",
+      "dayOfPeriod": 3
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 2,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-27",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4",
+      "dayOfPeriod": 4
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 3,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-28",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4",
+      "dayOfPeriod": 5
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 4,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-29",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p4-import",
+      "dayOfPeriod": 5
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 5,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-30",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 6,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-01-31",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 7,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-01",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 8,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-02",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 9,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-03",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 10,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-04",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 11,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-05",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 12,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-06",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 13,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-07",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 14,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-08",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 15,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-09",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 16,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-10",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 17,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-11",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 18,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-12",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 19,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-13",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 20,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-14",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 21,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-15",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 22,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-16",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 23,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-17",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 24,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-18",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 25,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-19",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 26,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-20",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 27,
+     "periodRecordId": "dupbase-p4-import",
+     "periodStart": "2026-01-25",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-21",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p5",
+      "dayOfPeriod": 1
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-22",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p5",
+      "dayOfPeriod": 2
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 2,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-23",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p5",
+      "dayOfPeriod": 3
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 3,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-24",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p5",
+      "dayOfPeriod": 4
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 4,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-25",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p5",
+      "dayOfPeriod": 5
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 5,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-26",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 6,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-27",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 7,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-02-28",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 8,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-01",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 9,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-02",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 10,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-03",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 11,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-04",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 12,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-05",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 13,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-06",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 14,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-07",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 15,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-08",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 16,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-09",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 17,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-10",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 18,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-11",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 19,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-12",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 20,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-13",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 21,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-14",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 22,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-15",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 23,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-16",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 24,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-17",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 25,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-18",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 26,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-19",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 27,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-20",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_OVULATION_ESTIMATE_FOR_CYCLE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 28,
+     "periodRecordId": "dupbase-p5",
+     "periodStart": "2026-02-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-21",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p6",
+      "dayOfPeriod": 1
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p6",
+     "periodStart": "2026-03-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-22",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_SYMPTOM",
+      "recordId": "dupbase-s1",
+      "dayOfEntry": 1,
+      "termCode": null,
+      "termDisplay": null,
+      "severity": "MILD",
+      "painScore": null,
+      "painLocations": []
+     },
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_SYMPTOM",
+      "recordId": "dupbase-s1-again",
+      "dayOfEntry": 1,
+      "termCode": null,
+      "termDisplay": null,
+      "severity": "MILD",
+      "painScore": null,
+      "painLocations": []
+     },
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_SYMPTOM",
+      "recordId": "dupbase-s2",
+      "dayOfEntry": 1,
+      "termCode": null,
+      "termDisplay": null,
+      "severity": "SEVERE",
+      "painScore": null,
+      "painLocations": []
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 2,
+     "periodRecordId": "dupbase-p6",
+     "periodStart": "2026-03-21",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-23",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p6-near",
+      "dayOfPeriod": 1
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-24",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 2,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-25",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 3,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-26",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 4,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-27",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 5,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-28",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 6,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-29",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 7,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-30",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 8,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-03-31",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 9,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-01",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 10,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-02",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_OBSERVATION",
+      "recordId": "dupbase-o1",
+      "type": "SPOTTING",
+      "valueCode": "PRESENT"
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 11,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-03",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 12,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-04",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 13,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-05",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 14,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-06",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 15,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-07",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 16,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-08",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 17,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-09",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 18,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-10",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 19,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-11",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 20,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-12",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 21,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-13",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 22,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-14",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 23,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-15",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 24,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-16",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 25,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-17",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "PERIOD_END_NOT_RECORDED",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 26,
+     "periodRecordId": "dupbase-p6-near",
+     "periodStart": "2026-03-23",
+     "cycleComplete": true,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-18",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p7",
+      "dayOfPeriod": 1
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 1,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-19",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p7",
+      "dayOfPeriod": 2
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 2,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-20",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p7",
+      "dayOfPeriod": 3
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 3,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-21",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p7",
+      "dayOfPeriod": 4
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 4,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-22",
+    "isToday": false,
+    "recorded": [
+     {
+      "kind": "RECORDED",
+      "labelCode": "RECORDED_PERIOD",
+      "recordId": "dupbase-p7",
+      "dayOfPeriod": 5
+     }
+    ],
+    "estimated": [],
+    "phase": {
+     "label": "MENSTRUAL",
+     "labelCode": "PHASE_MENSTRUAL_RECORDED",
+     "basis": "RECORDED",
+     "reason": null,
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 5,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-23",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 6,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-24",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 7,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-25",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 8,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-26",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 9,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-27",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 10,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-28",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 11,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-29",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 12,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   },
+   {
+    "date": "2026-04-30",
+    "isToday": false,
+    "recorded": [],
+    "estimated": [],
+    "phase": {
+     "label": "UNKNOWN",
+     "labelCode": "PHASE_UNKNOWN",
+     "basis": null,
+     "reason": "NO_CURRENT_OVULATION_ESTIMATE",
+     "findingId": null,
+     "methodVersion": null,
+     "current": null
+    },
+    "cycleDay": {
+     "cycleDay": 13,
+     "periodRecordId": "dupbase-p7",
+     "periodStart": "2026-04-18",
+     "cycleComplete": false,
+     "reason": null
+    }
+   }
+  ],
+  "truncated": {
+   "observations": false,
+   "symptoms": false,
+   "checkIns": false
+  },
+  "staleEstimates": [],
+  "timeZone": "UTC",
+  "asOfSupplied": false
+ },
+ "timeline": [
+  {
+   "data": [
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p7",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-04-22",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p7",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p7"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p7",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-04-18",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p7",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p7"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "REPRODUCTIVE_OBSERVATION:dupbase-o1",
+     "type": "REPRODUCTIVE_OBSERVATION",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-04-02",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "OBSERVED_ON",
+     "title": "Spotting recorded",
+     "summary": null,
+     "provenance": {
+      "sourceType": "ReproductiveObservation",
+      "sourceId": "dupbase-o1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "reproductive-observations",
+      "recordId": "dupbase-o1"
+     },
+     "relationships": {
+      "observationId": "dupbase-o1"
+     }
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p6-near",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-03-23",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p6-near",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p6-near"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "SYMPTOM:dupbase-s1",
+     "type": "SYMPTOM",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-03-22",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "STARTED_AT",
+     "title": "Synthetic cramps",
+     "summary": "MILD",
+     "provenance": {
+      "sourceType": "SymptomEntry",
+      "sourceId": "dupbase-s1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "symptoms",
+      "recordId": "dupbase-s1"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "SYMPTOM:dupbase-s1-again",
+     "type": "SYMPTOM",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-03-22",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "STARTED_AT",
+     "title": "Synthetic cramps",
+     "summary": "MILD",
+     "provenance": {
+      "sourceType": "SymptomEntry",
+      "sourceId": "dupbase-s1-again",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "symptoms",
+      "recordId": "dupbase-s1-again"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "SYMPTOM:dupbase-s2",
+     "type": "SYMPTOM",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-03-22",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "STARTED_AT",
+     "title": "Synthetic cramps",
+     "summary": "SEVERE",
+     "provenance": {
+      "sourceType": "SymptomEntry",
+      "sourceId": "dupbase-s2",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "symptoms",
+      "recordId": "dupbase-s2"
+     },
+     "relationships": {}
+    }
+   ],
+   "undatedCount": 0,
+   "pageInfo": {
+    "limit": 7,
+    "hasMore": true,
+    "nextCursor": "CURSOR"
+   },
+   "appliedFilters": {
+    "from": null,
+    "to": null,
+    "types": null,
+    "includePredictions": false,
+    "domains": null,
+    "conditionId": null,
+    "symptomCode": null,
+    "symptomId": null
+   }
+  },
+  {
+   "data": [
+    {
+     "id": "CYCLE_RECORD:dupbase-p6",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-03-21",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p6",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p6"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-bp1-d",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-11T09:00:00.000Z",
+     "date": {
+      "value": "2026-03-11T09:00:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "BLOOD_PRESSURE_DIASTOLIC",
+     "summary": "76.0000 mmHg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-bp1-d",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-bp1-d"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-bp1-s",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-11T09:00:00.000Z",
+     "date": {
+      "value": "2026-03-11T09:00:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "BLOOD_PRESSURE_SYSTOLIC",
+     "summary": "118.0000 mmHg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-bp1-s",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-bp1-s"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-bp2-d",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-11T09:00:00.000Z",
+     "date": {
+      "value": "2026-03-11T09:00:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "BLOOD_PRESSURE_DIASTOLIC",
+     "summary": "76.0000 mmHg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-bp2-d",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-bp2-d"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-bp2-s",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-11T09:00:00.000Z",
+     "date": {
+      "value": "2026-03-11T09:00:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "BLOOD_PRESSURE_SYSTOLIC",
+     "summary": "118.0000 mmHg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-bp2-s",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-bp2-s"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-w1-import",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-10T08:05:00.000Z",
+     "date": {
+      "value": "2026-03-10T08:05:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "WEIGHT",
+     "summary": "60.0000 kg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-w1-import",
+      "source": "DEVICE_IMPORTED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "CONNECTED_DATA",
+      "informationClass": "IMPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-w1-import"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "MEASUREMENT:dupbase-w1",
+     "type": "MEASUREMENT",
+     "occurredAt": "2026-03-10T08:00:00.000Z",
+     "date": {
+      "value": "2026-03-10T08:00:00.000Z",
+      "precision": "DATETIME",
+      "timeZone": null,
+      "timeZoneSource": "NOT_CAPTURED"
+     },
+     "datePrecision": "DATETIME",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "MEASURED_AT",
+     "title": "WEIGHT",
+     "summary": "60.0000 kg",
+     "provenance": {
+      "sourceType": "Measurement",
+      "sourceId": "dupbase-w1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "measurements",
+      "recordId": "dupbase-w1"
+     },
+     "relationships": {}
+    }
+   ],
+   "undatedCount": 0,
+   "pageInfo": {
+    "limit": 7,
+    "hasMore": true,
+    "nextCursor": "CURSOR"
+   },
+   "appliedFilters": {
+    "from": null,
+    "to": null,
+    "types": null,
+    "includePredictions": false,
+    "domains": null,
+    "conditionId": null,
+    "symptomCode": null,
+    "symptomId": null
+   }
+  },
+  {
+   "data": [
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p5",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-25",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p5",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p5"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p5-again",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-25",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p5-again",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p5-again"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p5",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-21",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p5",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p5"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p5-again",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-21",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p5-again",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p5-again"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "LABORATORY_RESULT:dupbase-l1",
+     "type": "LABORATORY_RESULT",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-02",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "COLLECTED_AT",
+     "title": "Synthetic TSH",
+     "summary": "2.10000 · mIU/L",
+     "provenance": {
+      "sourceType": "LaboratoryResult",
+      "sourceId": "dupbase-l1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "laboratory-results",
+      "recordId": "dupbase-l1"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "LABORATORY_RESULT:dupbase-l1-again",
+     "type": "LABORATORY_RESULT",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-02-02",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "COLLECTED_AT",
+     "title": "Synthetic TSH",
+     "summary": "2.10000 · mIU/L",
+     "provenance": {
+      "sourceType": "LaboratoryResult",
+      "sourceId": "dupbase-l1-again",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "laboratory-results",
+      "recordId": "dupbase-l1-again"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p4-import",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-01-29",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p4-import",
+      "source": "DEVICE_IMPORTED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "CONNECTED_DATA",
+      "informationClass": "IMPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p4-import"
+     },
+     "relationships": {}
+    }
+   ],
+   "undatedCount": 0,
+   "pageInfo": {
+    "limit": 7,
+    "hasMore": true,
+    "nextCursor": "CURSOR"
+   },
+   "appliedFilters": {
+    "from": null,
+    "to": null,
+    "types": null,
+    "includePredictions": false,
+    "domains": null,
+    "conditionId": null,
+    "symptomCode": null,
+    "symptomId": null
+   }
+  },
+  {
+   "data": [
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p4",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-01-28",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p4",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p4"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p4-import",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-01-25",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p4-import",
+      "source": "DEVICE_IMPORTED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "CONNECTED_DATA",
+      "informationClass": "IMPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p4-import"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p4",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2026-01-24",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p4",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p4"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p3",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-12-31",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p3",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p3"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p3",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-12-27",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p3",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p3"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p2",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-12-03",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p2",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p2"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p2",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-11-29",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p2",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p2"
+     },
+     "relationships": {}
+    }
+   ],
+   "undatedCount": 0,
+   "pageInfo": {
+    "limit": 7,
+    "hasMore": true,
+    "nextCursor": "CURSOR"
+   },
+   "appliedFilters": {
+    "from": null,
+    "to": null,
+    "types": null,
+    "includePredictions": false,
+    "domains": null,
+    "conditionId": null,
+    "symptomCode": null,
+    "symptomId": null
+   }
+  },
+  {
+   "data": [
+    {
+     "id": "CYCLE_PERIOD_ENDED:dupbase-p1",
+     "type": "CYCLE_PERIOD_ENDED",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-11-05",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_END",
+     "title": "Menstrual period ended",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p1"
+     },
+     "relationships": {}
+    },
+    {
+     "id": "CYCLE_RECORD:dupbase-p1",
+     "type": "CYCLE_RECORD",
+     "occurredAt": null,
+     "date": {
+      "value": "2025-11-01",
+      "precision": "DAY"
+     },
+     "datePrecision": "DAY",
+     "dateMatch": "CERTAIN",
+     "dateBasis": "PERIOD_START",
+     "title": "Menstrual cycle record",
+     "summary": null,
+     "provenance": {
+      "sourceType": "CycleRecord",
+      "sourceId": "dupbase-p1",
+      "source": "USER_ENTERED",
+      "verification": "UNVERIFIED",
+      "inputChannel": "FORM",
+      "informationClass": "USER_REPORTED"
+     },
+     "revision": {
+      "revision": 1,
+      "edited": false,
+      "corrected": false,
+      "lastCorrectedAt": null
+     },
+     "history": {
+      "recordType": "cycles",
+      "recordId": "dupbase-p1"
+     },
+     "relationships": {}
+    }
+   ],
+   "undatedCount": 0,
+   "pageInfo": {
+    "limit": 7,
+    "hasMore": false,
+    "nextCursor": null
+   },
+   "appliedFilters": {
+    "from": null,
+    "to": null,
+    "types": null,
+    "includePredictions": false,
+    "domains": null,
+    "conditionId": null,
+    "symptomCode": null,
+    "symptomId": null
+   }
+  }
+ ],
+ "timelineUndated": {
+  "data": [],
+  "pageInfo": {
+   "limit": 30,
+   "hasMore": false,
+   "nextCursor": null
+  },
+  "appliedFilters": {
+   "types": null,
+   "includePredictions": false,
+   "domains": null,
+   "conditionId": null,
+   "symptomCode": null,
+   "symptomId": null
+  }
+ },
+ "analytics_history": {
+  "analytics": {
+   "state": "AVAILABLE",
+   "reasons": [],
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "analysisDate": "2026-05-01"
+  },
+  "truncated": false,
+  "cycles": [
+   {
+    "id": "dupbase-p1",
+    "periodStart": "2025-11-01",
+    "periodEnd": "2025-11-05",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p2",
+    "periodStart": "2025-11-29",
+    "periodEnd": "2025-12-03",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p3",
+    "periodStart": "2025-12-27",
+    "periodEnd": "2025-12-31",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p4",
+    "periodStart": "2026-01-24",
+    "periodEnd": "2026-01-28",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": true,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p4-import",
+    "periodStart": "2026-01-25",
+    "periodEnd": "2026-01-29",
+    "bleedingIntensity": null,
+    "source": "DEVICE_IMPORTED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "CONNECTED_DATA",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "IMPORTED",
+     "source": "DEVICE_IMPORTED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "CONNECTED_DATA"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "EXCLUDED",
+     "exclusionReason": "OVERLAPPING_PERIOD",
+     "intervalToNextDays": null,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p5",
+    "periodStart": "2026-02-21",
+    "periodEnd": "2026-02-25",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": true,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p5-again",
+    "periodStart": "2026-02-21",
+    "periodEnd": "2026-02-25",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "EXCLUDED",
+     "exclusionReason": "DUPLICATE_RECORD",
+     "intervalToNextDays": null,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p6",
+    "periodStart": "2026-03-21",
+    "periodEnd": null,
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": null,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": 28,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 1
+    }
+   },
+   {
+    "id": "dupbase-p6-near",
+    "periodStart": "2026-03-23",
+    "periodEnd": null,
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": null,
+     "state": "MERGED_AS_SAME_PERIOD",
+     "exclusionReason": null,
+     "intervalToNextDays": null,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   },
+   {
+    "id": "dupbase-p7",
+    "periodStart": "2026-04-18",
+    "periodEnd": "2026-04-22",
+    "bleedingIntensity": null,
+    "source": "USER_ENTERED",
+    "verification": "UNVERIFIED",
+    "inputChannel": "FORM",
+    "revision": 1,
+    "lastCorrectedAt": null,
+    "provenance": {
+     "informationClass": "USER_REPORTED",
+     "source": "USER_ENTERED",
+     "verification": "UNVERIFIED",
+     "inputChannel": "FORM"
+    },
+    "edited": false,
+    "corrected": false,
+    "computed": {
+     "periodLengthDays": 5,
+     "state": "INCLUDED",
+     "exclusionReason": null,
+     "intervalToNextDays": null,
+     "intervalSetAside": false,
+     "recoveredFromOverlap": false,
+     "linkedObservationCount": 0
+    }
+   }
+  ]
+ },
+ "analytics_summary": {
+  "analytics": {
+   "state": "AVAILABLE",
+   "reasons": [],
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "analysisDate": "2026-05-01"
+  },
+  "truncated": false,
+  "dataQuality": {
+   "accepted_cycle_count": 7,
+   "interval_count": 6,
+   "used_interval_count": 6,
+   "set_aside_interval_count": 0,
+   "excluded_record_count": 2,
+   "merged_record_count": 1,
+   "span_days": 168,
+   "period_length_recorded_count": 6,
+   "unverified_share": 1
+  },
+  "variability": [
+   {
+    "label": "LAST_6",
+    "intervalCount": 6,
+    "medianDays": 28,
+    "meanDays": 28,
+    "minimumDays": 28,
+    "maximumDays": 28,
+    "rangeDays": 0,
+    "madDays": 0,
+    "standardDeviationDays": 0,
+    "coefficientOfVariation": 0
+   },
+   {
+    "label": "LAST_12",
+    "intervalCount": 6,
+    "medianDays": 28,
+    "meanDays": 28,
+    "minimumDays": 28,
+    "maximumDays": 28,
+    "rangeDays": 0,
+    "madDays": 0,
+    "standardDeviationDays": 0,
+    "coefficientOfVariation": 0
+   },
+   {
+    "label": "LAST_24",
+    "intervalCount": 6,
+    "medianDays": 28,
+    "meanDays": 28,
+    "minimumDays": 28,
+    "maximumDays": 28,
+    "rangeDays": 0,
+    "madDays": 0,
+    "standardDeviationDays": 0,
+    "coefficientOfVariation": 0
+   },
+   {
+    "label": "ALL",
+    "intervalCount": 6,
+    "medianDays": 28,
+    "meanDays": 28,
+    "minimumDays": 28,
+    "maximumDays": 28,
+    "rangeDays": 0,
+    "madDays": 0,
+    "standardDeviationDays": 0,
+    "coefficientOfVariation": 0
+   }
+  ],
+  "variabilityFlag": {
+   "status": "FLAG_INACTIVE",
+   "exceedsThreshold": null,
+   "windowCycles": null,
+   "maxRangeDays": null,
+   "observedRangeDays": null,
+   "rule": null
+  },
+  "limitations": [
+   "OVERLAPPING_RECORDS_CONSOLIDATED",
+   "UNVERIFIED_RECORDS_INCLUDED",
+   "PERIOD_END_MISSING"
+  ]
+ },
+ "analytics_trends": {
+  "analytics": {
+   "state": "AVAILABLE",
+   "reasons": [],
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "analysisDate": "2026-05-01"
+  },
+  "method": "THEIL_SEN_MANN_KENDALL_EXACT",
+  "trends": [
+   {
+    "series": "CYCLE_LENGTH",
+    "status": "GENERATED",
+    "direction": "NO_CLEAR_TREND",
+    "sampleSize": 6,
+    "slopeDaysPerCycle": 0,
+    "changeOverWindowDays": 0,
+    "earlierMedianDays": 28,
+    "laterMedianDays": 28,
+    "pValue": 1,
+    "alpha": 0.05
+   },
+   {
+    "series": "PERIOD_LENGTH",
+    "status": "GENERATED",
+    "direction": "NO_CLEAR_TREND",
+    "sampleSize": 6,
+    "slopeDaysPerCycle": 0,
+    "changeOverWindowDays": 0,
+    "earlierMedianDays": 5,
+    "laterMedianDays": 5,
+    "pValue": 1,
+    "alpha": 0.05
+   }
+  ],
+  "limitations": [
+   "OVERLAPPING_RECORDS_CONSOLIDATED",
+   "UNVERIFIED_RECORDS_INCLUDED",
+   "PERIOD_END_MISSING"
+  ]
+ },
+ "finding_next-period": {
+  "outcome": "RESULT",
+  "result": {
+   "intervals": [
+    {
+     "level": 0.8,
+     "lower": "2026-05-15",
+     "upper": "2026-05-17"
+    },
+    {
+     "level": 0.9,
+     "lower": "2026-05-15",
+     "upper": "2026-05-17"
+    }
+   ],
+   "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+   ],
+   "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+   "contextFlags": [
+    "OVERLAPPING_RECORDS_CONSOLIDATED",
+    "SMALL_SAMPLE_WIDENED",
+    "UNVERIFIED_RECORDS_USED"
+   ],
+   "engineVersion": "reproductive-engine-1.0.0",
+   "predictedDate": "2026-05-16",
+   "predictionType": "NEXT_PERIOD",
+   "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+   "observedCoverage": null,
+   "evidenceRecordIds": [
+    "dupbase-p1",
+    "dupbase-p2",
+    "dupbase-p3",
+    "dupbase-p4",
+    "dupbase-p5",
+    "dupbase-p6",
+    "dupbase-p7"
+   ],
+   "modelContributions": [
+    {
+     "weight": 1,
+     "modelId": "personal_median_recent",
+     "modelVersion": "1.0.0",
+     "backtestPoints": 3,
+     "forecastIntervalDays": 28,
+     "backtestMeanAbsoluteErrorDays": 0
+    }
+   ]
+  },
+  "insufficientReasons": [],
+  "limitations": [
+   "3 period record(s) started within a few days of another record and were treated as the same period logged twice; the earliest was kept. This is an assumption, not a fact.",
+   "Some of the period records used are unverified.",
+   "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+   "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+   "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+  ]
+ },
+ "finding_recurring-short-cycles": {
+  "outcome": "RESULT",
+  "result": {
+   "kind": "RECURRING_SHORT_CYCLES",
+   "present": false,
+   "cycleDayTo": null,
+   "parameters": {
+    "min_intervals": 6,
+    "window_cycles": 8,
+    "band_floor_days": 3,
+    "min_occurrences": 3,
+    "band_mad_multiple": 2,
+    "spotting_min_cycles": 4,
+    "spotting_window_days": 5
+   },
+   "occurrences": 0,
+   "cycleDayFrom": null,
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "cyclesConsidered": 6,
+   "evidenceRecordIds": [],
+   "usualRangeLowDays": 25,
+   "usualRangeHighDays": 31,
+   "evidenceObservationIds": []
+  },
+  "insufficientReasons": [],
+  "limitations": [
+   "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+   "PERIOD_END_MISSING"
+  ]
+ },
+ "finding_recurring-long-cycles": {
+  "outcome": "RESULT",
+  "result": {
+   "kind": "RECURRING_LONG_CYCLES",
+   "present": false,
+   "cycleDayTo": null,
+   "parameters": {
+    "min_intervals": 6,
+    "window_cycles": 8,
+    "band_floor_days": 3,
+    "min_occurrences": 3,
+    "band_mad_multiple": 2,
+    "spotting_min_cycles": 4,
+    "spotting_window_days": 5
+   },
+   "occurrences": 0,
+   "cycleDayFrom": null,
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "cyclesConsidered": 6,
+   "evidenceRecordIds": [],
+   "usualRangeLowDays": 25,
+   "usualRangeHighDays": 31,
+   "evidenceObservationIds": []
+  },
+  "insufficientReasons": [],
+  "limitations": [
+   "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+   "PERIOD_END_MISSING"
+  ]
+ },
+ "finding_recurring-spotting-timing": {
+  "outcome": "RESULT",
+  "result": {
+   "kind": "RECURRING_SPOTTING_TIMING",
+   "present": false,
+   "cycleDayTo": null,
+   "parameters": {
+    "min_intervals": 6,
+    "window_cycles": 8,
+    "band_floor_days": 3,
+    "min_occurrences": 3,
+    "band_mad_multiple": 2,
+    "spotting_min_cycles": 4,
+    "spotting_window_days": 5
+   },
+   "occurrences": 0,
+   "cycleDayFrom": null,
+   "engineVersion": "reproductive-analytics-engine-1.0.0",
+   "cyclesConsidered": 7,
+   "evidenceRecordIds": [],
+   "usualRangeLowDays": null,
+   "usualRangeHighDays": null,
+   "evidenceObservationIds": []
+  },
+  "insufficientReasons": [],
+  "limitations": [
+   "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+   "PERIOD_END_MISSING"
+  ]
+ },
+ "intelligenceRequests": [
+  "/internal/v1/reproductive/analyses {\"schema_version\":\"1.0\",\"analysis_date\":\"2026-05-01\",\"cycle_history\":[{\"id\":\"dupbase-p1\",\"period_start\":\"2025-11-01\",\"period_end\":\"2025-11-05\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p2\",\"period_start\":\"2025-11-29\",\"period_end\":\"2025-12-03\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p3\",\"period_start\":\"2025-12-27\",\"period_end\":\"2025-12-31\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4\",\"period_start\":\"2026-01-24\",\"period_end\":\"2026-01-28\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4-import\",\"period_start\":\"2026-01-25\",\"period_end\":\"2026-01-29\",\"source\":\"DEVICE_IMPORTED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5-again\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6\",\"period_start\":\"2026-03-21\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6-near\",\"period_start\":\"2026-03-23\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p7\",\"period_start\":\"2026-04-18\",\"period_end\":\"2026-04-22\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"}],\"observations\":[],\"context\":{\"ongoing_pregnancy\":false,\"active_contraception\":[]}}",
+  "/internal/v1/reproductive/cycle-analytics {\"schema_version\":\"1.0\",\"analysis_date\":\"2026-05-01\",\"cycle_history\":[{\"id\":\"dupbase-p1\",\"period_start\":\"2025-11-01\",\"period_end\":\"2025-11-05\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p2\",\"period_start\":\"2025-11-29\",\"period_end\":\"2025-12-03\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p3\",\"period_start\":\"2025-12-27\",\"period_end\":\"2025-12-31\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4\",\"period_start\":\"2026-01-24\",\"period_end\":\"2026-01-28\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4-import\",\"period_start\":\"2026-01-25\",\"period_end\":\"2026-01-29\",\"source\":\"DEVICE_IMPORTED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5-again\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6\",\"period_start\":\"2026-03-21\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6-near\",\"period_start\":\"2026-03-23\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p7\",\"period_start\":\"2026-04-18\",\"period_end\":\"2026-04-22\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"}],\"observations\":[{\"id\":\"dupbase-o1\",\"cycle_record_id\":\"dupbase-p6\",\"type\":\"SPOTTING\",\"observed_on\":\"2026-04-02\",\"value_code\":\"PRESENT\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"}],\"context\":{\"ongoing_pregnancy\":false,\"active_contraception\":[]}}",
+  "/internal/v1/reproductive/cycle-patterns {\"schema_version\":\"1.0\",\"analysis_date\":\"2026-05-01\",\"cycle_history\":[{\"id\":\"dupbase-p1\",\"period_start\":\"2025-11-01\",\"period_end\":\"2025-11-05\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p2\",\"period_start\":\"2025-11-29\",\"period_end\":\"2025-12-03\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p3\",\"period_start\":\"2025-12-27\",\"period_end\":\"2025-12-31\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4\",\"period_start\":\"2026-01-24\",\"period_end\":\"2026-01-28\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p4-import\",\"period_start\":\"2026-01-25\",\"period_end\":\"2026-01-29\",\"source\":\"DEVICE_IMPORTED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p5-again\",\"period_start\":\"2026-02-21\",\"period_end\":\"2026-02-25\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6\",\"period_start\":\"2026-03-21\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p6-near\",\"period_start\":\"2026-03-23\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"},{\"id\":\"dupbase-p7\",\"period_start\":\"2026-04-18\",\"period_end\":\"2026-04-22\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"}],\"observations\":[{\"id\":\"dupbase-o1\",\"cycle_record_id\":\"dupbase-p6\",\"type\":\"SPOTTING\",\"observed_on\":\"2026-04-02\",\"value_code\":\"PRESENT\",\"source\":\"USER_ENTERED\",\"verification\":\"UNVERIFIED\"}],\"context\":{\"ongoing_pregnancy\":false,\"active_contraception\":[]}}"
+ ],
+ "findingPeriodRows": [
+  {
+   "id": "dupbase-p1",
+   "source": "USER_ENTERED",
+   "periodEnd": "2025-11-05",
+   "periodStart": "2025-11-01",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p2",
+   "source": "USER_ENTERED",
+   "periodEnd": "2025-12-03",
+   "periodStart": "2025-11-29",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p3",
+   "source": "USER_ENTERED",
+   "periodEnd": "2025-12-31",
+   "periodStart": "2025-12-27",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p4",
+   "source": "USER_ENTERED",
+   "periodEnd": "2026-01-28",
+   "periodStart": "2026-01-24",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p4-import",
+   "source": "DEVICE_IMPORTED",
+   "periodEnd": "2026-01-29",
+   "periodStart": "2026-01-25",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p5",
+   "source": "USER_ENTERED",
+   "periodEnd": "2026-02-25",
+   "periodStart": "2026-02-21",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p5-again",
+   "source": "USER_ENTERED",
+   "periodEnd": "2026-02-25",
+   "periodStart": "2026-02-21",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p6",
+   "source": "USER_ENTERED",
+   "periodEnd": null,
+   "periodStart": "2026-03-21",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p6-near",
+   "source": "USER_ENTERED",
+   "periodEnd": null,
+   "periodStart": "2026-03-23",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  },
+  {
+   "id": "dupbase-p7",
+   "source": "USER_ENTERED",
+   "periodEnd": "2026-04-22",
+   "periodStart": "2026-04-18",
+   "verification": "UNVERIFIED",
+   "bleedingIntensity": null
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "status": "DRAFT - NOT CLINICALLY REVIEWED - NOT ACTIVE",
+  "rules": [
+    {
+      "draft": "D1",
+      "key": "pelvic-pain-severe",
+      "sources": "S2",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "EMERGENCY_NOW",
+        "guidanceContentKey": "safety-guidance-emergency",
+        "subject": "symptom",
+        "terms": [
+          "PELVIC_PAIN"
+        ],
+        "minSeverity": "SEVERE"
+      }
+    },
+    {
+      "draft": "D2",
+      "key": "pelvic-pain-in-pregnancy",
+      "sources": "S2",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "SAME_DAY",
+        "guidanceContentKey": "safety-guidance-same-day",
+        "subject": "symptom",
+        "terms": [
+          "PELVIC_PAIN"
+        ],
+        "whilePregnancyRecorded": true
+      }
+    },
+    {
+      "draft": "D3",
+      "key": "headache-very-severe",
+      "sources": "S6",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "EMERGENCY_NOW",
+        "guidanceContentKey": "safety-guidance-emergency",
+        "subject": "symptom",
+        "terms": [
+          "HEADACHE"
+        ],
+        "minSeverity": "VERY_SEVERE"
+      }
+    },
+    {
+      "draft": "D4",
+      "key": "headache-severe-in-pregnancy",
+      "sources": "S7, S1",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "EMERGENCY_NOW",
+        "guidanceContentKey": "safety-guidance-emergency",
+        "subject": "symptom",
+        "terms": [
+          "HEADACHE"
+        ],
+        "minSeverity": "SEVERE",
+        "whilePregnancyRecorded": true
+      }
+    },
+    {
+      "draft": "D5",
+      "key": "bleeding-in-pregnancy",
+      "sources": "S7, S1",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "EMERGENCY_NOW",
+        "guidanceContentKey": "safety-guidance-emergency",
+        "subject": "bleeding",
+        "intensityAtLeast": "LIGHT",
+        "whilePregnancyRecorded": true
+      }
+    },
+    {
+      "draft": "D6",
+      "key": "heavy-bleeding",
+      "sources": "S3",
+      "parameters": {
+        "format": "safety-rule/1",
+        "level": "CONTACT_CLINICIAN",
+        "guidanceContentKey": "safety-guidance-clinician",
+        "subject": "bleeding",
+        "intensityAtLeast": "HEAVY"
+      }
+    }
+  ],
+  "wording": {
+    "safety-guidance-emergency": {
+      "title": "Get emergency help now",
+      "body": "Get medical help now. Call the emergency number or go to the nearest hospital. Ask someone to take you; do not drive yourself. FEMME cannot tell what is wrong."
+    },
+    "safety-guidance-same-day": {
+      "title": "Speak to a clinician today",
+      "body": "Contact a doctor, midwife or maternity unit today. If it becomes severe or you feel faint, get emergency help. FEMME cannot tell what is wrong."
+    },
+    "safety-guidance-clinician": {
+      "title": "Talk to a clinician",
+      "body": "Arrange to talk to a doctor about this. If you feel very unwell, get help sooner. FEMME cannot tell what is wrong."
+    }
+  }
+}

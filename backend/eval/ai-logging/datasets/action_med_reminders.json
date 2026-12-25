@@ -1,0 +1,974 @@
+{
+ "category": "ACTION_MED_REMINDERS",
+ "cases": [
+  {
+   "id": "action-med-reminders-001",
+   "text": "remind me 5 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 5
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-002",
+   "text": "remind me 5 minutes before I take my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 5
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-003",
+   "text": "remind me 10 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 10
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-004",
+   "text": "remind me 10 minutes before I take my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 10
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-005",
+   "text": "remind me 15 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 15
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-006",
+   "text": "remind me 15 minutes before I take my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 15
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-007",
+   "text": "remind me 30 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 30
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-008",
+   "text": "remind me 30 minutes before I take my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 30
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-009",
+   "text": "remind me 60 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 60
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-010",
+   "text": "remind me 60 minutes before I take my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": true,
+       "leadMinutes": 60
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-011",
+   "text": "turn off the reminders for my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-012",
+   "text": "switch off my metformin reminders",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-013",
+   "text": "stop the reminders for my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-014",
+   "text": "disable the reminder for my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-015",
+   "text": "stop the metformin reminders",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Metformin 500 mg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-016",
+   "text": "turn on the reminders for my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "enabled": true
+      },
+      "absent": [
+       "leadMinutes"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-017",
+   "text": "remind me 5 minutes before my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 5
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-018",
+   "text": "remind me 5 minutes before I take my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 5
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-019",
+   "text": "remind me 10 minutes before my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 10
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-020",
+   "text": "remind me 10 minutes before I take my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 10
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-021",
+   "text": "remind me 15 minutes before my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 15
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-022",
+   "text": "remind me 15 minutes before I take my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 15
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-023",
+   "text": "remind me 30 minutes before my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 30
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-024",
+   "text": "remind me 30 minutes before I take my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 30
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-025",
+   "text": "remind me 60 minutes before my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 60
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-026",
+   "text": "remind me 60 minutes before I take my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": true,
+       "leadMinutes": 60
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-027",
+   "text": "turn off the reminders for my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-028",
+   "text": "switch off my levothyroxine reminders",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-029",
+   "text": "stop the reminders for my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-030",
+   "text": "disable the reminder for my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-031",
+   "text": "stop the levothyroxine reminders",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Levothyroxine 50 mcg",
+       "enabled": false
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-032",
+   "text": "turn on the reminders for my levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m2",
+       "enabled": true
+      },
+      "absent": [
+       "leadMinutes"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-033",
+   "text": "turn off the reminders for my aspirin",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-034",
+   "text": "remind me 15 minutes before my aspirin",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-035",
+   "text": "turn off the reminders for my metformin and levothyroxine",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-036",
+   "text": "should I turn off my metformin reminders?",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-037",
+   "text": "my sister turned off her metformin reminders",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  },
+  {
+   "id": "action-med-reminders-038",
+   "text": "remind me 500 minutes before my metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICATION_REMINDER",
+      "fields": {
+       "medicationId": "m1",
+       "enabled": true
+      },
+      "absent": [
+       "leadMinutes"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Levothyroxine 50 mcg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "analysis_date": "2025-07-26",
+  "context": {
+    "active_contraception": [],
+    "ongoing_pregnancy": false
+  },
+  "cycle_history": [
+    {
+      "bleeding_intensity": null,
+      "id": "c000",
+      "period_end": "2025-01-05",
+      "period_start": "2025-01-01",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c001",
+      "period_end": "2025-02-02",
+      "period_start": "2025-01-29",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c002",
+      "period_end": "2025-03-03",
+      "period_start": "2025-02-27",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c003",
+      "period_end": "2025-03-30",
+      "period_start": "2025-03-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c004",
+      "period_end": "2025-05-04",
+      "period_start": "2025-04-30",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c005",
+      "period_end": "2025-06-01",
+      "period_start": "2025-05-28",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "bleeding_intensity": null,
+      "id": "c006",
+      "period_end": "2025-06-30",
+      "period_start": "2025-06-26",
+      "source": "USER_ENTERED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "observations": [],
+  "schema_version": "1.0",
+  "variability_rule": {
+    "max_range_days": 8.0,
+    "window_cycles": 6
+  }
+}

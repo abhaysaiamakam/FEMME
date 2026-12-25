@@ -1,0 +1,3 @@
+TD-122 by hand {"status":"SENT","snoozeCount":0,"logs":["MISSED"]}
+TD-122 real snooze {"status":"PLANNED","snoozeCount":1,"logs":[]}
+TD-122 lapsed {"reminder":"SENT","deliveries":[{"channel":"IN_APP","status":"SUPPRESSED","failureCode":"EXPIRED"}],"logs":["MISSED"]}

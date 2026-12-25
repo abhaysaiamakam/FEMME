@@ -1,0 +1,58 @@
+{
+  "abstention_reasons": [
+    "INSUFFICIENT_INTERVALS"
+  ],
+  "algorithm_version": "reproductive-engine-1.0.0",
+  "analyzed_on": "2026-02-28",
+  "backtest": null,
+  "context_flags": [],
+  "cycle_analysis": {
+    "accepted_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002"
+    ],
+    "accepted_observation_ids": [],
+    "excluded_records": [],
+    "limitations": [
+      "One or more accepted cycles have no period end date; their interval overlap could not be fully assessed."
+    ],
+    "maximum_observed_interval_days": 28,
+    "median_observed_interval_days": 28.0,
+    "minimum_observed_interval_days": 28,
+    "observation_association_findings": [],
+    "observation_excluded_records": [],
+    "observed_interval_count": 2,
+    "observed_start_intervals_days": [
+      28,
+      28
+    ],
+    "unverified_cycle_record_ids": [],
+    "unverified_observation_ids": []
+  },
+  "data_quality": {
+    "accepted_interval_count": 2,
+    "bbt_reading_count": null,
+    "days_since_last_period_start": 2,
+    "interval_mad_days": 0.0,
+    "interval_median_days": 28.0,
+    "interval_range_days": 0,
+    "lh_positive_count": null,
+    "merged_record_ids": [],
+    "recovered_record_ids": [],
+    "set_aside_interval_count": 0,
+    "unverified_share": 0.0,
+    "used_interval_count": 2
+  },
+  "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+  ],
+  "limitations": [
+    "At least four accepted period start dates, producing three usable intervals, are required for a next-period estimate."
+  ],
+  "predictions": [],
+  "request_sha256": "98892d9e21372d4798605dd24631c7484d4bd64b58eeff981ebe318741c3b326",
+  "schema_version": "1.0",
+  "status": "INSUFFICIENT_DATA"
+}

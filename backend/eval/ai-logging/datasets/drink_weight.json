@@ -1,0 +1,415 @@
+{
+ "category": "DRINK_WEIGHT",
+ "cases": [
+  {
+   "id": "drink-weight-001",
+   "text": "I drank 500 ml of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 500,
+       "unit": "mL",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-002",
+   "text": "I drank 2 litres of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 2,
+       "unit": "L",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-003",
+   "text": "I drank 750 ml of water yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 750,
+       "unit": "mL",
+       "occurredDay": "2026-12-18",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-004",
+   "text": "I drank 1 litre of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 1,
+       "unit": "L",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-005",
+   "text": "I drank 250 ml of water this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 250,
+       "unit": "mL",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-006",
+   "text": "I drank 1.5 litres of water yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 1.5,
+       "unit": "L",
+       "occurredDay": "2026-12-18",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-007",
+   "text": "I drank 500 ml of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 500,
+       "unit": "mL",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-008",
+   "text": "I drank 2 litres of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 2,
+       "unit": "L",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-009",
+   "text": "I drank 750 ml of water yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 750,
+       "unit": "mL",
+       "occurredDay": "2026-12-18",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-010",
+   "text": "I drank 1 litre of water today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 1,
+       "unit": "L",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-011",
+   "text": "I drank 250 ml of water this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 250,
+       "unit": "mL",
+       "occurredDay": "2026-12-19",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-012",
+   "text": "I drank 1.5 litres of water yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 1.5,
+       "unit": "L",
+       "occurredDay": "2026-12-18",
+       "drink": "water"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-013",
+   "text": "I weigh 62.5 kg today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 62.5,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-014",
+   "text": "my weight is 61 kg yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61,
+       "unit": "kg",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-015",
+   "text": "I weigh 140 lbs today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 140,
+       "unit": "lb",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-016",
+   "text": "my weight is 58.2 kg this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 58.2,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-017",
+   "text": "I weigh 135.5 lbs yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 135.5,
+       "unit": "lb",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-018",
+   "text": "my weight is 70 kg today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 70,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-019",
+   "text": "I weigh 62.5 kg today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 62.5,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-020",
+   "text": "my weight is 61 kg yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 61,
+       "unit": "kg",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-021",
+   "text": "I weigh 140 lbs today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 140,
+       "unit": "lb",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-022",
+   "text": "my weight is 58.2 kg this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 58.2,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-023",
+   "text": "I weigh 135.5 lbs yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 135.5,
+       "unit": "lb",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-024",
+   "text": "my weight is 70 kg today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 70,
+       "unit": "kg",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drink-weight-025",
+   "text": "I weigh 0 kg",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "drink-weight-026",
+   "text": "I drank 2 glasses of water",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

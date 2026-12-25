@@ -1,0 +1,1 @@
+Noto Sans, Noto Sans Devanagari, Noto Sans Telugu and Noto Sans Kannada, Copyright The Noto Project Authors, are licensed under the SIL Open Font License 1.1 (OFL.txt). They are bundled so that a report can show her own words in these scripts.

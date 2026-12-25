@@ -1,0 +1,99 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "menopause",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records perimenopause or menopause. It does not identify either.",
+      "source": {
+        "title": "NG23 Menopause: identification and management (updated 15 April 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "Menopause is not having had a period for 12 months; perimenopause is the time before it. FEMME applies neither rule to her records.",
+      "source": {
+        "title": "Symptoms of menopause and perimenopause",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "For those aged 45 or over, clinicians identify these from symptoms and cycle changes without laboratory tests; a period-free year applies only without hormonal contraception.",
+      "source": {
+        "title": "NG23 Menopause: identification and management (updated 15 April 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Changes to periods, hot flushes and night sweats, sleep problems, mood changes and memory, weight gain, vaginal problems, urinary symptoms.",
+      "source": {
+        "title": "Symptoms of menopause and perimenopause",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Palpitations, joint and muscle pain, headaches, hair and skin changes, reduced sex drive and mouth problems are also reported. FEMME has no words for several of these yet.",
+      "source": {
+        "title": "Symptoms of menopause and perimenopause",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Vasomotor, genitourinary, mood, musculoskeletal and sexual symptoms.",
+      "source": {
+        "title": "NG23 Menopause: identification and management (updated 15 April 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "Contact a doctor for any vaginal bleeding after 12 months or more without a period, for more bleeding than before, or for palpitations. For a clinician to turn into rules.",
+      "source": {
+        "title": "Symptoms of menopause and perimenopause",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Information should cover contraception, bone health and keeping muscle strength.",
+      "source": {
+        "title": "NG23 Menopause: identification and management (updated 15 April 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "FEMME counts days with hot flushes, night sweats and disturbed sleep, and period starts and cycle lengths, per month, with no comparison.",
+      "source": {
+        "title": "NG23 Menopause: identification and management (updated 15 April 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

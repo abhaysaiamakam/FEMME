@@ -1,0 +1,1158 @@
+{
+ "category": "PREGNANCY_ENTRIES",
+ "cases": [
+  {
+   "id": "pregnancy-entries-001",
+   "text": "I had a miscarriage in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-002",
+   "text": "I had a miscarriage in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-003",
+   "text": "I had a miscarriage in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-004",
+   "text": "I had a miscarriage in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-005",
+   "text": "I had a miscarriage in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-006",
+   "text": "I had a miscarriage 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-007",
+   "text": "I lost a pregnancy in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-008",
+   "text": "I lost a pregnancy in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-009",
+   "text": "I lost a pregnancy in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-010",
+   "text": "I lost a pregnancy in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-011",
+   "text": "I lost a pregnancy in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-012",
+   "text": "I lost a pregnancy 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MISCARRIAGE",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-013",
+   "text": "I had an ectopic pregnancy in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-014",
+   "text": "I had an ectopic pregnancy in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-015",
+   "text": "I had an ectopic pregnancy in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-016",
+   "text": "I had an ectopic pregnancy in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-017",
+   "text": "I had an ectopic pregnancy in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-018",
+   "text": "I had an ectopic pregnancy 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "ECTOPIC",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-019",
+   "text": "I had a stillbirth in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-020",
+   "text": "I had a stillbirth in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-021",
+   "text": "I had a stillbirth in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-022",
+   "text": "I had a stillbirth in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-023",
+   "text": "I had a stillbirth in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-024",
+   "text": "I had a stillbirth 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "STILLBIRTH",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-025",
+   "text": "I had a termination in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-026",
+   "text": "I had a termination in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-027",
+   "text": "I had a termination in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-028",
+   "text": "I had a termination in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-029",
+   "text": "I had a termination in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-030",
+   "text": "I had a termination 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "TERMINATION",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-031",
+   "text": "I had a molar pregnancy in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-032",
+   "text": "I had a molar pregnancy in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-033",
+   "text": "I had a molar pregnancy in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-034",
+   "text": "I had a molar pregnancy in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-035",
+   "text": "I had a molar pregnancy in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-036",
+   "text": "I had a molar pregnancy 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "MOLAR",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-037",
+   "text": "I gave birth in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-038",
+   "text": "I gave birth in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-039",
+   "text": "I gave birth in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-040",
+   "text": "I gave birth in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-041",
+   "text": "I gave birth in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-042",
+   "text": "I gave birth 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-043",
+   "text": "I had my son in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-044",
+   "text": "I had my son in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-045",
+   "text": "I had my son in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-046",
+   "text": "I had my son in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-047",
+   "text": "I had my son in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-048",
+   "text": "I had my son 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-049",
+   "text": "I had my daughter in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-050",
+   "text": "I had my daughter in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-051",
+   "text": "I had my daughter in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-052",
+   "text": "I had my daughter in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-053",
+   "text": "I had my daughter in 2015",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2015"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-054",
+   "text": "I had my daughter 3 years ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "status": "ENDED",
+       "outcome": "LIVE_BIRTH",
+       "endedWhen": "2023"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-055",
+   "text": "I gave birth by c-section in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "CAESAREAN",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-056",
+   "text": "I gave birth in 2019 vaginally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "VAGINAL",
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-057",
+   "text": "I had a miscarriage at 9 weeks in 2019",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "MISCARRIAGE",
+       "gestationWeeksAtEnd": 9,
+       "endedWhen": "2019"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-058",
+   "text": "I gave birth by c-section in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "CAESAREAN",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-059",
+   "text": "I gave birth in 2021 vaginally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "VAGINAL",
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-060",
+   "text": "I had a miscarriage at 9 weeks in 2021",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "MISCARRIAGE",
+       "gestationWeeksAtEnd": 9,
+       "endedWhen": "2021"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-061",
+   "text": "I gave birth by c-section in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "CAESAREAN",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-062",
+   "text": "I gave birth in March 2018 vaginally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "VAGINAL",
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-063",
+   "text": "I had a miscarriage at 9 weeks in March 2018",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "MISCARRIAGE",
+       "gestationWeeksAtEnd": 9,
+       "endedWhen": "2018-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-064",
+   "text": "I gave birth by c-section in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "CAESAREAN",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-065",
+   "text": "I gave birth in June 2022 vaginally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "LIVE_BIRTH",
+       "deliveryMode": "VAGINAL",
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-066",
+   "text": "I had a miscarriage at 9 weeks in June 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "MISCARRIAGE",
+       "gestationWeeksAtEnd": 9,
+       "endedWhen": "2022-06"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-067",
+   "text": "I had a miscarriage",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "MISCARRIAGE"
+      },
+      "absent": [
+       "endedWhen"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-068",
+   "text": "I had an ectopic pregnancy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PREGNANCY_ENTRY",
+      "fields": {
+       "outcome": "ECTOPIC"
+      },
+      "absent": [
+       "endedWhen"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-069",
+   "text": "my sister had a miscarriage in 2019",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-entries-070",
+   "text": "what is a molar pregnancy?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-entries-071",
+   "text": "I'm afraid of a miscarriage",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-entries-072",
+   "text": "I think I had a miscarriage",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "pregnancy-entries-073",
+   "text": "I gave birth last week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-074",
+   "text": "I just gave birth",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pregnancy-entries-075",
+   "text": "do miscarriages hurt?",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

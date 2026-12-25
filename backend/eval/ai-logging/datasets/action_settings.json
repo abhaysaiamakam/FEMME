@@ -1,0 +1,669 @@
+{
+ "category": "ACTION_SETTINGS",
+ "cases": [
+  {
+   "id": "action-settings-001",
+   "text": "set my quiet hours from 10pm to 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-002",
+   "text": "set quiet hours from 10pm until 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-003",
+   "text": "I want quiet hours between 10pm and 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-004",
+   "text": "please set my quiet hours from 10pm to 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-005",
+   "text": "don't notify me between 10pm and 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-006",
+   "text": "turn on quiet hours from 10pm to 7am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:00",
+       "quietEnd": "07:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-007",
+   "text": "set my quiet hours from 11pm to 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-008",
+   "text": "set quiet hours from 11pm until 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-009",
+   "text": "I want quiet hours between 11pm and 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-010",
+   "text": "please set my quiet hours from 11pm to 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-011",
+   "text": "don't notify me between 11pm and 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-012",
+   "text": "turn on quiet hours from 11pm to 6am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "23:00",
+       "quietEnd": "06:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-013",
+   "text": "set my quiet hours from 9pm to 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-014",
+   "text": "set quiet hours from 9pm until 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-015",
+   "text": "I want quiet hours between 9pm and 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-016",
+   "text": "please set my quiet hours from 9pm to 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-017",
+   "text": "don't notify me between 9pm and 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-018",
+   "text": "turn on quiet hours from 9pm to 8am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "21:00",
+       "quietEnd": "08:00"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-019",
+   "text": "set my quiet hours from 10:30pm to 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-020",
+   "text": "set quiet hours from 10:30pm until 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-021",
+   "text": "I want quiet hours between 10:30pm and 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-022",
+   "text": "please set my quiet hours from 10:30pm to 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-023",
+   "text": "don't notify me between 10:30pm and 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-024",
+   "text": "turn on quiet hours from 10:30pm to 6:30am",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true,
+       "quietStart": "22:30",
+       "quietEnd": "06:30"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-025",
+   "text": "turn off quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-026",
+   "text": "switch off my quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-027",
+   "text": "stop my quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-028",
+   "text": "disable quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-029",
+   "text": "remove my quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-030",
+   "text": "turn on quiet hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "QUIET_HOURS",
+      "fields": {
+       "quietEnabled": true
+      },
+      "absent": [
+       "quietStart",
+       "quietEnd"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-031",
+   "text": "show my weight in pounds",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "LB"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-032",
+   "text": "show my weight in kilograms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "KG"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-033",
+   "text": "display my weight in kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "KG"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-034",
+   "text": "use pounds for my weight",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "LB"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-035",
+   "text": "switch to kilos for my weight",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "KG"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-036",
+   "text": "change my weight to lbs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "LB"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-037",
+   "text": "set my weight unit to kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "KG"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-038",
+   "text": "show my weight in lbs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "UNIT_PREFERENCE",
+      "fields": {
+       "weightUnit": "LB"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-039",
+   "text": "I weigh 60 kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-040",
+   "text": "my weight is 132 lbs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "action-settings-041",
+   "text": "how much is 60 kg in pounds?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-042",
+   "text": "what is my weight in pounds?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-043",
+   "text": "should I show my weight in pounds?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-044",
+   "text": "my sister uses pounds for her weight",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-045",
+   "text": "what are quiet hours?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-046",
+   "text": "how do I set quiet hours?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-047",
+   "text": "should I set quiet hours from 10pm to 7am?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "action-settings-048",
+   "text": "maybe set my quiet hours from 10pm to 7am",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

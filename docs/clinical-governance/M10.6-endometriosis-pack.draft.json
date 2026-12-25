@@ -1,0 +1,81 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "endometriosis",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records endometriosis. It does not diagnose or stage.",
+      "source": {
+        "title": "NG73 Endometriosis: diagnosis and management (updated 11 November 2024)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "Cells similar to the womb lining growing elsewhere in the body.",
+      "source": {
+        "title": "Endometriosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/endometriosis/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Chronic pelvic pain, period pain affecting daily life, deep pain during or after sex, period-related bowel symptoms including painful bowel movements, and urinary symptoms including blood in urine or pain passing urine.",
+      "source": {
+        "title": "NG73 Endometriosis: diagnosis and management (updated 11 November 2024)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Severe period pain, heavy periods, lower tummy and back pain, pain when passing urine or opening bowels, pain during or after sex, extreme tiredness, low mood or anxiety.",
+      "source": {
+        "title": "Endometriosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/endometriosis/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "A pain and symptom diary can aid discussions.",
+      "source": {
+        "title": "NG73 Endometriosis: diagnosis and management (updated 11 November 2024)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "Bleeding or pain elsewhere, such as the chest with shortness of breath and coughing up blood. A warning sign for a clinician to turn into a rule.",
+      "source": {
+        "title": "Endometriosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/endometriosis/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "FEMME marks a pain record as during a period, outside one or unknown from her own period dates, and counts days. It assesses no pattern.",
+      "source": {
+        "title": "NG73 Endometriosis: diagnosis and management (updated 11 November 2024)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

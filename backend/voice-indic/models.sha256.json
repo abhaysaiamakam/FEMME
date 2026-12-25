@@ -1,0 +1,15 @@
+{
+  "_note": "SHA-256 of the AI4Bharat IndicConformer ONNX exports (community conversion by OpenVoiceOS-Model-Exports on Hugging Face; MIT licence). The engine refuses to start if a file differs.",
+  "source": "https://huggingface.co/OpenVoiceOS-Model-Exports",
+  "files": {
+    "te/config.json": "4bfb1d53736f8b675b784d6ece61f5b8e7ae73ca2c0ed4c232e9135ac44ab909",
+    "te/vocab.txt": "dc0b7bbb9eca8d3c8aebf1eb86e3144c90d692b4008cf5a32d46437b942b23ac",
+    "te/model.int8.onnx": "d615acecbfcffca3fa04ed8bc62284ba30cf48f90f537d4d0040b1b0e75f0b1c",
+    "kn/config.json": "4bfb1d53736f8b675b784d6ece61f5b8e7ae73ca2c0ed4c232e9135ac44ab909",
+    "kn/vocab.txt": "824b76f9295353912cc416dbf3c85d111ab397a2813108c7c171e9d75233b4cf",
+    "kn/model.int8.onnx": "40f8b318a22bb2f1ba943bb7d897369776707b98b746821e914420aa82619813",
+    "hi/config.json": "4bfb1d53736f8b675b784d6ece61f5b8e7ae73ca2c0ed4c232e9135ac44ab909",
+    "hi/vocab.txt": "152e58dc9469feb8f74fb006245616ad7cd91b3f7a5ace72ec53f970db10c981",
+    "hi/model.int8.onnx": "c2044177b6d44494fe40be755466845a4c7bd1b5a5d1f6a15b33b2b4ba6011cd"
+  }
+}

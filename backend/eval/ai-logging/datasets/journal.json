@@ -1,0 +1,83 @@
+{
+ "category": "JOURNAL",
+ "cases": [
+  {
+   "id": "journal-001",
+   "text": "Journal: I felt hopeful today even though work was heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "JOURNAL",
+      "fields": {
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal-002",
+   "text": "journal entry: we talked about the move and I cried",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "JOURNAL",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal-003",
+   "text": "Note to self: ask about the scan results",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "JOURNAL",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal-004",
+   "text": "dear diary, today was a lot",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "JOURNAL",
+      "fields": {
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal-005",
+   "text": "write this in my journal: I am proud of myself for walking",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "JOURNAL",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal-006",
+   "text": "I felt hopeful today even though work was heavy",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "journal-007",
+   "text": "we talked about the move and I cried",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

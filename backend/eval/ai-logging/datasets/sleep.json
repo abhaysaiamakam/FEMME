@@ -1,0 +1,378 @@
+{
+ "category": "SLEEP",
+ "cases": [
+  {
+   "id": "sleep-001",
+   "text": "I slept 4 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-002",
+   "text": "I slept 5 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-003",
+   "text": "I slept about 6 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 360,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-004",
+   "text": "I slept 7 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 420,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-005",
+   "text": "I slept 8 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 480,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-006",
+   "text": "I slept about 9 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 540,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-007",
+   "text": "I slept 5 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-008",
+   "text": "I slept 6 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 360,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-009",
+   "text": "I slept about 7 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 420,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-010",
+   "text": "I slept 4 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 240,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-011",
+   "text": "I slept 5 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-012",
+   "text": "I slept about 6 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 360,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-013",
+   "text": "I slept 7 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 420,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-014",
+   "text": "I slept 8 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 480,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-015",
+   "text": "I slept about 9 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 540,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-016",
+   "text": "I slept 5 hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-017",
+   "text": "I slept 6 hours last night and woke up tired",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 360,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-018",
+   "text": "I slept about 7 hours last night, I think",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 420,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-019",
+   "text": "I slept badly last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "quality": "POOR",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-020",
+   "text": "I slept well last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "quality": "GOOD",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-021",
+   "text": "I slept seven and a half hours last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 450,
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-022",
+   "text": "I slept 45 minutes last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 45
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-023",
+   "text": "I slept 6 hours but badly last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 360,
+       "quality": "POOR"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-024",
+   "text": "I slept 8 hours",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 480
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sleep-025",
+   "text": "I napped 30 minutes today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 30,
+       "startedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

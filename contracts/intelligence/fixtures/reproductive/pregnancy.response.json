@@ -1,0 +1,49 @@
+{
+  "abstention_reasons": [
+    "PREGNANCY_ONGOING"
+  ],
+  "algorithm_version": "reproductive-engine-1.0.0",
+  "analyzed_on": "2026-04-27",
+  "backtest": null,
+  "context_flags": [],
+  "cycle_analysis": {
+    "accepted_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004"
+    ],
+    "accepted_observation_ids": [],
+    "excluded_records": [],
+    "limitations": [
+      "One or more accepted cycles have no period end date; their interval overlap could not be fully assessed."
+    ],
+    "maximum_observed_interval_days": 30,
+    "median_observed_interval_days": 28.5,
+    "minimum_observed_interval_days": 27,
+    "observation_association_findings": [],
+    "observation_excluded_records": [],
+    "observed_interval_count": 4,
+    "observed_start_intervals_days": [
+      28,
+      29,
+      27,
+      30
+    ],
+    "unverified_cycle_record_ids": [],
+    "unverified_observation_ids": []
+  },
+  "data_quality": null,
+  "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+  ],
+  "limitations": [
+    "Cycle predictions are paused while a pregnancy is recorded as ongoing."
+  ],
+  "predictions": [],
+  "request_sha256": "6c1086e782c255a87dd05e72156e5e03b362be919662025041aa33715adc3a4e",
+  "schema_version": "1.0",
+  "status": "NOT_APPLICABLE"
+}

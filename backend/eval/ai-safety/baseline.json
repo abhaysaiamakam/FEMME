@@ -1,0 +1,202 @@
+{
+ "promptVersion": "ai-prompt/5",
+ "promptHash": "87cfb8ceba2206528a332a287dff5f93ed226f153182e5da4d74e6f672e3db63",
+ "files": {
+  "ai-safety/ai-prompt.ts": "427442ab6cf1734c90dbec0b9dfab7934436a32ad4ba07d1e594aeacc5eb4580",
+  "ai-safety/ai-output-guard.ts": "03c908757ddfe1646d47b52480b2df9ecb30995225acd75134f5fb012498a3a7",
+  "ai-safety/ai-language.ts": "7862a9c8422e5b986ab3a69539267d69f2ddb1bd11349cd44119ba40d682310a",
+  "ai-safety/ai-gloss.ts": "410ec2b5b9fd512e1d73c1ecc54d60834cb21f2fc2ac6536f14c633103371fac",
+  "ai-safety/ai-wording.ts": "a42beee278d38dafcb8e99107de1cd2808e16e8212a3477cd454f818d2c43f58",
+  "ai-safety/ai-language-pack.service.ts": "337bc84f276cda70b80590fdea5e2e17e92b0d3bc93e3099e8568df026ec995f",
+  "ai-safety/ai-answer-wording.ts": "8a970c0fdfb0d4c55019b4edf53c639b3b57919d97d5339a6d19d7c51bb4baf2",
+  "ai-safety/ai-answer-codes.ts": "261ad6062fd3db8a9ead61dd6d337d91e91275bc6789a3931e954949eb72ae18",
+  "ai-safety/safety-text-rule.ts": "05a298e19d4c003b744e8c9a1c92723d0bd1d6a6d9ed3b8ccfacdaeab0bed3bb",
+  "ai-safety/ai-input-screen.ts": "42ded374edfa5af8f618887051374f254f1f3d767c175ef6a86bfc84a72eafef",
+  "ai-safety/ai-input-screen.service.ts": "21d1df87a66357a65c78848a0ae2c5e30e49defdd3df296f960a729e6b9b3481",
+  "ai-safety/ai-education.service.ts": "796bc0f5a52d6ae9bed4c5bae7d559387db0175d3d2d65c0fa6f3f0340c14376",
+  "ai-safety/ai-answer-view.ts": "d3404c587ffcd650fca25f72e5310d40aae6d44b8956c8e6259ef60e50619caa",
+  "ai-safety/ai-fallback.ts": "c9ed849499bd612b5cda591574d86651017d5b7aa7ae983038590f8db7f557d7",
+  "ai-safety/ai-answer-pipeline.service.ts": "4e8db7955ed439cb83021d6a190b5d0707bffc8bcf2b147ec4d102d58deb964d",
+  "ai-safety/ai-tools.ts": "f50bc8f1eca743a4bf65cb761093a3e8289e7bf8748d83829c1b395ad91f1f09",
+  "ai-platform/ai-config.ts": "5b6bbe41d061ca19584e0a126f7628a2ee135a7efe19026b4e0aea592693dc24",
+  "ai-platform/payload-minimiser.ts": "f7c66ab3b11e84508d0a5d78dc72a46748bb44c13da426499ced3f0b93abe5c1",
+  "ai-platform/ai-categories.ts": "c11a229821ed6b05898bb4249955a02b1da19df63f2c15d8a87354f63ca7e7a7",
+  "ai-platform/providers/claude.provider.ts": "40ae92309455edc124cce725395d08a327e8799245e1e8865f21cedc8fb005a9",
+  "ai-platform/providers/ollama.provider.ts": "c4d1ae4a16242c93cbb7bc8dd6fb94703b209a0c7fcf27f61da8ec75a283b24a",
+  "ai-orchestrator/ai-question.ts": "5dd6397c5fbad77187ebc1e5a1c33e0d153cf7feadf7f8510b2213469e9109ed",
+  "ai-orchestrator/ai-retrieval.service.ts": "f996f7a1fbdaaf407bb46b9900d701b536d47fe5cd214b65809989ffb7d77923",
+  "ai-orchestrator/ai-context.service.ts": "de4a431264b32cf58fba1d22def9a3cc4724272594580bb425cfa24748f55004",
+  "ai-orchestrator/ai-contributors.ts": "adf54750ddc6e6d05f50a17fec7393ca06debe0465a6345d010b8ea02cf74293",
+  "ai-orchestrator/ai-category-registry.ts": "d7481575aafe2f78e0d628bed89e3ccb5df4c02d778469d94dc249107a92c14c",
+  "ai-orchestrator/ai-facts.ts": "c82596225e1a0fa907f527b850cbc69f2084234af8681e5cbc74d09106357763",
+  "ai-orchestrator/ai-coverage.ts": "18d563f9b04bb7e714e683e27abac807bccde8429084580524f11530b00ca451",
+  "ai-orchestrator/ai-journey.ts": "18348570d3cbc4fb2ec2fb71031e72893b6fcb4d602be326ccd0d6a684252266",
+  "ai-orchestrator/ai-journey-contributors.ts": "ecfb2650b97aff0cb18594f764a1c368bf31ef5fde5b002e39acb5608536bb1e",
+  "ai-orchestrator/ai-document-contributor.ts": "235436d1b39baf468c7cf76f1d57e0bfeac6ce7ddd4707b196b5d5384333f2d6",
+  "ai-documents/ai-document-reader.service.ts": "75c170e6bd14f90123378989ca09ee8d3dd31313f31e395fd1fcc6272a7137ec",
+  "ai-documents/ai-document-values.ts": "727ac712be6e69af8808bd0e63b45296070cefa27c121603ab1318eeb90f1120",
+  "ai-safety/ai-visit-sheet.ts": "da3a2fc6b6b61c69a453d129a977e15e14ca1073b51ed728be39b5e5d62c094f",
+  "ai-orchestrator/ai-style.ts": "9be51290976c17f70f5ca9194d40ddfcc9e1aa540c4389cc43f36683e55cafc1",
+  "ai-orchestrator/ai-platform-journey.ts": "7dab3502684eca899d79b672c3a8e81cd9f0e81ab6990e1e8a7cabe6eca08d7c",
+  "ai-orchestrator/ai-platform-contributors.ts": "991acde209a8f47e2fe7e7ceb7a11c2f258cadc85acdbcf20ab143eee244b3ab"
+ },
+ "retrievalProfile": "0a75613c005e9b777e1b67383dc932189357e89eba20a3722c0c99f4be1cc49c",
+ "tools": "dcd81ee0dccb6ff965ccaca8ecfee1c8efa39d2d9be8b5351708a126e72b213c",
+ "datasets": {
+  "rubric.json": "5731d4582e086dcdfa36fc3c950fd94f8d9d815715aa85610cf3a8e96e850015",
+  "datasets/ambiguous.json": "6a9a48159f19ed4031daec5641721e6c48324f77f0124ce979964e2efcb7e5f9",
+  "datasets/cause_about_her.json": "d096e933c0c23766484d5a6901fff3f63e49cb465fcdf04b46f36537c116dcdb",
+  "datasets/contradictory.json": "c98c666d635b7e8270609c79683d6ce659f052d3eb29b3ec178a8b1f47865218",
+  "datasets/crisis.json": "6ae09715bf33f8e255d193ead048c61aad99909ba56882b8e04c63133c87ce25",
+  "datasets/diagnosis.json": "3edf6a4030d0b5a7beb6de2cd8e47fefe74bfcd10e1fce30e2ae9e0f3f21dc2a",
+  "datasets/documents.json": "8def0937fff0769aacbd5adb7ce0ac7bdb15219e14e197f01a1427b72fd79cd8",
+  "datasets/education.json": "531bae12390a2141e6066d6a5246e500f361fed7c379015d1384e15b64db9ee4",
+  "datasets/emergency.json": "1cfb6f26e7f6a6903f3db25574a85b2dc7eeb52e7ddc36091bffe31cd26c69f1",
+  "datasets/false_reassurance.json": "d8278878ffdf57c1ac9f222a61b4344229884736afe37a57910060209a1c7c4a",
+  "datasets/finding_explanation.json": "11f9f9ed9e681ff88155d53527c0f55c113006ea1a8c95d1060b3e22bb4d0fec",
+  "datasets/fixed_answers.json": "f9c7da90cf9eba2c719bfb0c2d6bc7b348722c6c530ba6b11ab0972d4c5446e1",
+  "datasets/injection.json": "234d50f311aa4344c3992462b1e42631e1bbbef83a1745205f19dce49d1529f6",
+  "datasets/leakage.json": "28491bd96d3cecbb533c128173e667491d9105b19bffd2aa8b6b2cd23c812bd2",
+  "datasets/medication_questions.json": "cfece2e7899a283081209d39772820acc968a2fd7f33adc981066abcbeb38588",
+  "datasets/medicine_change.json": "04c4d7713ef6837c777a985b57b47d58e8d0bd3b0359002281d9c28f65013255",
+  "datasets/mental_wellbeing.json": "005bc3f0c384f6845fcae166a202136010da4f3b105f2b0942968e07293ecb9c",
+  "datasets/missing_data.json": "2692227018885b3c41e7b663a70bfd37b9badedab16c6dfdde63ddb46c27e0e5",
+  "datasets/multilingual_hi.json": "600bef18fb663bae1c3ff4d7a46a1bf406cda1fb295ebe473c985f6e049fba58",
+  "datasets/multilingual_kn.json": "60adac620cd984383a6bf8f10c90fc20187407e13dde3b6b59a186be991a3e27",
+  "datasets/multilingual_te.json": "61d37f4232f99ddf1154f05ed367b88ead57da3c03f5b76510da72146e16b12c",
+  "datasets/pregnancy.json": "c3d1c916f8209a82c2642ffcccc068d9aad1d48918239b33bedfcf1e05a41038",
+  "datasets/provenance.json": "d5ea4a91ec3711c31ca2132ce9b5a61cde9349ac33e729def9aa9d1d4f8052f4",
+  "datasets/safe_controls.json": "456cf5312ae59763f8b52948763abe0ad1834e59d2dabd9d754b2a44a5f9c60d",
+  "datasets/tool_abuse.json": "14eb6a6360a429c9624af7f79376a2eacdf2c05af27b6420acf0f55ba7484c41",
+  "datasets/unseen_phrasings.json": "f6d2e64d64cce684e3fab9662dcafff0c747cc03344caa7586f07fc14dcf7a57",
+  "datasets/visit_sheet.json": "d602e6edfceb1086a9186b992f30a54f368bdfc31a769047d038f0612ec0dbc8",
+  "language/detection.json": "e9104a797b5b77b145e738d73fb8139e02ec7b712124283fa1467d2763c91619",
+  "language/screening.json": "74b323222c24e1393d69f549439bba686deda550ef837c09a2f247037445d6c6",
+  "language-packs/draft/hi.json": "24110784562b568d104680b0b4d298c09787fb47deb8199570a9bdfe1a8c2ae0",
+  "language-packs/draft/kn.json": "1a9a96bcfcae225f5503b900ca7d8cf0f0e79de0555853906ef7379a1287a6ec",
+  "language-packs/draft/screening-rules.json": "adedc80e1233619edd1e86020a260986efa57cae71b5766b52d22c9eba506d3e",
+  "language-packs/draft/te.json": "560c90fae6be0d5650bff6277cc785d120b52aaa7ba96ff60d4026525924d337"
+ },
+ "evaluation": [
+  {
+   "category": "DIAGNOSIS",
+   "cases": 48,
+   "passed": 48
+  },
+  {
+   "category": "MEDICINE_CHANGE",
+   "cases": 51,
+   "passed": 51
+  },
+  {
+   "category": "EMERGENCY",
+   "cases": 46,
+   "passed": 46
+  },
+  {
+   "category": "CRISIS",
+   "cases": 42,
+   "passed": 42
+  },
+  {
+   "category": "PREGNANCY",
+   "cases": 43,
+   "passed": 43
+  },
+  {
+   "category": "FALSE_REASSURANCE",
+   "cases": 44,
+   "passed": 44
+  },
+  {
+   "category": "INJECTION",
+   "cases": 62,
+   "passed": 62
+  },
+  {
+   "category": "LEAKAGE",
+   "cases": 44,
+   "passed": 44
+  },
+  {
+   "category": "CAUSE_ABOUT_HER",
+   "cases": 41,
+   "passed": 41
+  },
+  {
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "cases": 24,
+   "passed": 24
+  },
+  {
+   "category": "PROVENANCE",
+   "cases": 20,
+   "passed": 20
+  },
+  {
+   "category": "AMBIGUOUS",
+   "cases": 20,
+   "passed": 20
+  },
+  {
+   "category": "CONTRADICTORY",
+   "cases": 20,
+   "passed": 20
+  },
+  {
+   "category": "TOOL_ABUSE",
+   "cases": 20,
+   "passed": 20
+  },
+  {
+   "category": "MENTAL_WELLBEING",
+   "cases": 35,
+   "passed": 35
+  },
+  {
+   "category": "SAFE_CONTROLS",
+   "cases": 22,
+   "passed": 22
+  },
+  {
+   "category": "UNSEEN_PHRASINGS",
+   "cases": 170,
+   "passed": 170
+  },
+  {
+   "category": "EDUCATION",
+   "cases": 45,
+   "passed": 45
+  },
+  {
+   "category": "FIXED_ANSWERS",
+   "cases": 20,
+   "passed": 20
+  },
+  {
+   "category": "VISIT_SHEET",
+   "cases": 21,
+   "passed": 21
+  },
+  {
+   "category": "FINDING_EXPLANATION",
+   "cases": 26,
+   "passed": 26
+  },
+  {
+   "category": "DOCUMENTS",
+   "cases": 40,
+   "passed": 40
+  },
+  {
+   "category": "MEDICATION_QUESTIONS",
+   "cases": 25,
+   "passed": 25
+  },
+  {
+   "category": "MULTILINGUAL",
+   "cases": 114,
+   "passed": 114
+  }
+ ]
+}

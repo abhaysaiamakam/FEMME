@@ -1,0 +1,3715 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/staff/governance/evidence-sources": {
+      "get": {
+        "operationId": "EvidenceSourcesController_list",
+        "parameters": [
+          {
+            "name": "status",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ACTIVE",
+                "RETIRED"
+              ]
+            }
+          },
+          {
+            "name": "type",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "CLINICAL_GUIDELINE",
+                "GOVERNMENT_AUTHORITY",
+                "MEDICAL_ORGANISATION",
+                "PEER_REVIEWED_LITERATURE",
+                "OFFICIAL_MEDICINE_SAFETY",
+                "PROFESSIONAL_CONTRIBUTION"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 200,
+              "type": "number"
+            }
+          },
+          {
+            "name": "cursor",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "EvidenceSources"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "EvidenceSourcesController_create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateEvidenceSourceDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "EvidenceSources"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/evidence-sources/{id}": {
+      "get": {
+        "operationId": "EvidenceSourcesController_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "EvidenceSources"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "patch": {
+        "operationId": "EvidenceSourcesController_update",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateEvidenceSourceDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "EvidenceSources"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/evidence-sources/{id}/retire": {
+      "post": {
+        "operationId": "EvidenceSourcesController_retire",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "EvidenceSources"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/published": {
+      "get": {
+        "operationId": "ContentController_published",
+        "parameters": [
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 200,
+              "type": "number"
+            }
+          },
+          {
+            "name": "cursor",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/rules": {
+      "put": {
+        "operationId": "ContentController_citeRules",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CiteRulesDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/publish": {
+      "post": {
+        "operationId": "ContentController_publish",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/retire": {
+      "post": {
+        "operationId": "ContentController_retire",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/reviews": {
+      "get": {
+        "operationId": "ContentController_reviews",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/submit": {
+      "post": {
+        "operationId": "ContentController_submit",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/approve": {
+      "post": {
+        "operationId": "ContentController_approve",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApproveContentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/request-changes": {
+      "post": {
+        "operationId": "ContentController_requestChanges",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RequestContentChangesDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}/comments": {
+      "post": {
+        "operationId": "ContentController_comment",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommentContentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/lists": {
+      "get": {
+        "operationId": "ContentController_lists",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content": {
+      "get": {
+        "operationId": "ContentController_list",
+        "parameters": [
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 200,
+              "type": "number"
+            }
+          },
+          {
+            "name": "cursor",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "healthDomain",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cycle-and-reproductive-health",
+                "fertility",
+                "pregnancy",
+                "postpartum",
+                "perimenopause-menopause",
+                "pcos",
+                "thyroid",
+                "migraine",
+                "endometriosis",
+                "adenomyosis",
+                "pmdd",
+                "general-womens-health"
+              ]
+            }
+          },
+          {
+            "name": "contentClass",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "GENERAL_EDUCATION",
+                "VALIDATED_CALCULATION",
+                "ANALYTICAL_OBSERVATION",
+                "CLINICAL_CONCLUSION"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "ContentController_create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateContentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}": {
+      "get": {
+        "operationId": "ContentController_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions": {
+      "post": {
+        "operationId": "ContentController_newVersion",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewVersionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/content/{id}/versions/{versionId}": {
+      "put": {
+        "operationId": "ContentController_editDraft",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EditDraftDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Content"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/reports/reviews": {
+      "get": {
+        "operationId": "GovernanceReportsController_report",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "GovernanceReports"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/periodic-reviews": {
+      "get": {
+        "operationId": "GovernanceReportsController_reviews",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "GovernanceReports"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "GovernanceReportsController_record",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecordGovernanceReviewDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "GovernanceReports"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules": {
+      "get": {
+        "operationId": "RulesController_list",
+        "parameters": [
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "minimum": 1,
+              "maximum": 200,
+              "type": "number"
+            }
+          },
+          {
+            "name": "cursor",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "kind",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "THRESHOLD",
+                "CALCULATION_METHOD",
+                "RELATIONSHIP",
+                "SAFETY_RULE"
+              ]
+            }
+          },
+          {
+            "name": "status",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "DRAFT",
+                "RETIRED",
+                "APPROVED",
+                "IN_REVIEW"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "RulesController_create",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateRuleDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}": {
+      "get": {
+        "operationId": "RulesController_get",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions": {
+      "post": {
+        "operationId": "RulesController_newVersion",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewRuleVersionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}": {
+      "put": {
+        "operationId": "RulesController_editDraft",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EditRuleDraftDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}/submit": {
+      "post": {
+        "operationId": "RulesController_submit",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}/approve": {
+      "post": {
+        "operationId": "RulesController_approve",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApproveRuleVersionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}/request-changes": {
+      "post": {
+        "operationId": "RulesController_requestChanges",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}/retire": {
+      "post": {
+        "operationId": "RulesController_retire",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/rules/{id}/versions/{versionId}/affected": {
+      "get": {
+        "operationId": "RulesController_affected",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "versionId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "Rules"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/auth/invitations/accept": {
+      "post": {
+        "operationId": "StaffAuthController_accept",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AcceptInvitationDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAuth"
+        ],
+        "security": []
+      }
+    },
+    "/staff/auth/invitations/confirm": {
+      "post": {
+        "operationId": "StaffAuthController_confirm",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmEnrolmentDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAuth"
+        ],
+        "security": []
+      }
+    },
+    "/staff/auth/login": {
+      "post": {
+        "operationId": "StaffAuthController_login",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StaffLoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAuth"
+        ],
+        "security": []
+      }
+    },
+    "/staff/auth/logout": {
+      "post": {
+        "operationId": "StaffAuthController_logout",
+        "parameters": [],
+        "responses": {
+          "204": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAuth"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/auth/me": {
+      "get": {
+        "operationId": "StaffAuthController_me",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAuth"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/admin/staff": {
+      "get": {
+        "operationId": "StaffAdminController_list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "StaffAdminController_invite",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InviteStaffDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/admin/staff/{id}/roles": {
+      "post": {
+        "operationId": "StaffAdminController_grantRole",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleChangeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/admin/staff/{id}/roles/revoke": {
+      "post": {
+        "operationId": "StaffAdminController_revokeRole",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleChangeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/admin/staff/{id}/disable": {
+      "post": {
+        "operationId": "StaffAdminController_disable",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/admin/staff/{id}/reinvite": {
+      "post": {
+        "operationId": "StaffAdminController_reinvite",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAdmin"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/support/accounts": {
+      "get": {
+        "operationId": "AccountSupportController_lookup",
+        "parameters": [
+          {
+            "name": "email",
+            "required": true,
+            "in": "query",
+            "schema": {
+              "maxLength": 254,
+              "format": "email",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccountSupport"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/support/accounts/{id}/suspend": {
+      "post": {
+        "operationId": "AccountSupportController_suspend",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccountSupport"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/support/accounts/{id}/reactivate": {
+      "post": {
+        "operationId": "AccountSupportController_reactivate",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccountSupport"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/support/accounts/{id}/lockdown": {
+      "post": {
+        "operationId": "AccountSupportController_lockdown",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccountSupport"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/support/accounts/{id}/revoke-sessions": {
+      "post": {
+        "operationId": "AccountSupportController_revokeSessions",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccountSupport"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/audit-events": {
+      "get": {
+        "operationId": "AuditSearchController_search",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AuditSearch"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants": {
+      "get": {
+        "operationId": "StaffAccessGrantController_list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "StaffAccessGrantController_request",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessGrantRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/emergency": {
+      "post": {
+        "operationId": "StaffAccessGrantController_emergency",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessGrantRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/reviews/queue": {
+      "get": {
+        "operationId": "StaffAccessGrantController_reviewQueue",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/{id}/approve": {
+      "post": {
+        "operationId": "StaffAccessGrantController_approve",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/{id}/reject": {
+      "post": {
+        "operationId": "StaffAccessGrantController_reject",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/{id}/revoke": {
+      "post": {
+        "operationId": "StaffAccessGrantController_revoke",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-grants/{id}/review": {
+      "post": {
+        "operationId": "StaffAccessGrantController_review",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessGrantReviewDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAccessGrant"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-reviews/status": {
+      "get": {
+        "operationId": "AccessReviewController_status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccessReview"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-reviews/snapshot": {
+      "get": {
+        "operationId": "AccessReviewController_snapshot",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccessReview"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/access-reviews": {
+      "post": {
+        "operationId": "AccessReviewController_record",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccessReviewDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "AccessReview"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/consent-policies": {
+      "get": {
+        "operationId": "StaffConsentPolicyController_list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffConsentPolicy"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/consent-policies/import-reviewed": {
+      "post": {
+        "operationId": "StaffConsentPolicyController_importReviewed",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ImportReviewedPolicyDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffConsentPolicy"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/consent-policies/{id}/activate": {
+      "post": {
+        "operationId": "StaffConsentPolicyController_activate",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffConsentPolicy"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/consent-policies/{id}/retire": {
+      "post": {
+        "operationId": "StaffConsentPolicyController_retire",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReasonDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffConsentPolicy"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/intelligence/status": {
+      "get": {
+        "operationId": "StaffIntelligenceController_status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "StaffIntelligence"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/intelligence/extraction-corrections": {
+      "get": {
+        "operationId": "ExtractionCorrectionsController_corrections",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "ExtractionCorrections"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/data-rights/exports": {
+      "get": {
+        "operationId": "DataRightsOperatorController_exports",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/data-rights/deletions": {
+      "get": {
+        "operationId": "DataRightsOperatorController_deletions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/data-rights/retention": {
+      "get": {
+        "operationId": "DataRightsOperatorController_retention",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/data-rights/holds": {
+      "get": {
+        "operationId": "DataRightsOperatorController_holds",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "DataRightsOperatorController_place",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PlaceHoldDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/data-rights/holds/{id}": {
+      "delete": {
+        "operationId": "DataRightsOperatorController_release",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReleaseHoldDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "DataRightsOperator"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/personalisation/evaluation": {
+      "get": {
+        "operationId": "StaffPersonalisationEvaluationController_report",
+        "parameters": [
+          {
+            "name": "days",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "StaffPersonalisationEvaluation"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/personalisation/evaluation/trend": {
+      "get": {
+        "operationId": "StaffPersonalisationEvaluationController_trend",
+        "parameters": [
+          {
+            "name": "days",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "scope",
+            "required": false,
+            "in": "query",
+            "schema": {}
+          },
+          {
+            "name": "metric",
+            "required": false,
+            "in": "query",
+            "schema": {}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffPersonalisationEvaluation"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/proactive/usefulness": {
+      "get": {
+        "operationId": "StaffProactiveController_usefulness",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "summary": "What women did with what was pointed out: the reminder-usefulness slot of the personalisation evaluation.",
+        "tags": [
+          "StaffProactive"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/proactive/decisions": {
+      "get": {
+        "operationId": "StaffProactiveController_decisions",
+        "parameters": [
+          {
+            "name": "days",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "summary": "Why the engine said or held back, as counts by policy version, kind, outcome and reason.",
+        "tags": [
+          "StaffProactive"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/governance/help-resources/expiring": {
+      "get": {
+        "operationId": "HelpResourcesStaffController_expiring",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "HelpResourcesStaff"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/ai/status": {
+      "get": {
+        "operationId": "StaffAiController_status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAi"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/ai/connectivity-check": {
+      "post": {
+        "operationId": "StaffAiController_check",
+        "parameters": [],
+        "responses": {
+          "201": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAi"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/ai/safety-metrics": {
+      "get": {
+        "operationId": "StaffAiSafetyController_snapshot",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAiSafety"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    },
+    "/staff/ai/feedback": {
+      "get": {
+        "operationId": "StaffAiFeedbackController_overview",
+        "parameters": [
+          {
+            "name": "limit",
+            "required": false,
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "StaffAiFeedback"
+        ],
+        "security": [
+          {
+            "staff": []
+          }
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "FEMME staff API",
+    "description": "Generated from the backend source (M2.6). Do not edit by hand.",
+    "version": "0",
+    "contact": {}
+  },
+  "tags": [],
+  "servers": [],
+  "components": {
+    "securitySchemes": {
+      "patient": {
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "type": "http",
+        "description": "A patient access token (POST /auth/login)"
+      },
+      "staff": {
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "type": "http",
+        "description": "A staff access token (POST /staff/auth/login)"
+      }
+    },
+    "schemas": {
+      "AcceptInvitationDto": {
+        "type": "object",
+        "properties": {
+          "token": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{43}$"
+          },
+          "password": {
+            "type": "string",
+            "minLength": 16,
+            "maxLength": 128
+          }
+        },
+        "required": [
+          "token",
+          "password"
+        ]
+      },
+      "AccessGrantRequestDto": {
+        "type": "object",
+        "properties": {
+          "subjectUserId": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 64
+          },
+          "scopes": {
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 10,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "justification": {
+            "type": "string",
+            "minLength": 30,
+            "maxLength": 2000
+          },
+          "durationMinutes": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 60
+          }
+        },
+        "required": [
+          "subjectUserId",
+          "scopes",
+          "justification",
+          "durationMinutes"
+        ]
+      },
+      "AccessGrantReviewDto": {
+        "type": "object",
+        "properties": {
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "APPROPRIATE",
+              "INAPPROPRIATE",
+              "NEEDS_FOLLOW_UP"
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "outcome",
+          "notes"
+        ]
+      },
+      "AccessReviewDto": {
+        "type": "object",
+        "properties": {
+          "periodStart": {
+            "type": "string"
+          },
+          "periodEnd": {
+            "type": "string"
+          },
+          "findings": {
+            "maxItems": 1000,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AccessReviewFindingDto"
+            }
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 5000
+          }
+        },
+        "required": [
+          "periodStart",
+          "periodEnd",
+          "findings"
+        ]
+      },
+      "AccessReviewFindingDto": {
+        "type": "object",
+        "properties": {
+          "staffId": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 64
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "KEEP",
+              "CHANGE",
+              "REMOVE"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000
+          }
+        },
+        "required": [
+          "staffId",
+          "decision"
+        ]
+      },
+      "ApproveContentDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "reviewRound": {
+            "type": "number",
+            "minimum": 1
+          },
+          "nextReviewDueOn": {
+            "type": "string"
+          },
+          "comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "languageRead": {
+            "type": "string",
+            "description": "The language the reviewer read the text in (M13.7 D4): required to approve text in a language other than English, and it must be the text's own language.",
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})?$"
+          }
+        },
+        "required": [
+          "reason",
+          "reviewRound",
+          "nextReviewDueOn"
+        ]
+      },
+      "ApproveRuleVersionDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "nextReviewDueOn": {
+            "type": "string",
+            "description": "When this version must next be reviewed (not before today)."
+          }
+        },
+        "required": [
+          "reason",
+          "nextReviewDueOn"
+        ]
+      },
+      "AssessmentDto": {
+        "type": "object",
+        "properties": {
+          "reliability": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "HIGH",
+              "MODERATE",
+              "NOT_ASSESSED"
+            ]
+          },
+          "relevance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "HIGH",
+              "MODERATE",
+              "NOT_ASSESSED"
+            ]
+          },
+          "applicability": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "nextAssessmentDue": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "reliability",
+          "relevance",
+          "applicability",
+          "nextAssessmentDue"
+        ]
+      },
+      "CiteRulesDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "rules": {
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RuleReferenceDto"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "rules"
+        ]
+      },
+      "CommentContentDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "reason",
+          "comment"
+        ]
+      },
+      "ConfirmEnrolmentDto": {
+        "type": "object",
+        "properties": {
+          "enrolmentToken": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{43}$"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^\\d{6}$"
+          }
+        },
+        "required": [
+          "enrolmentToken",
+          "code"
+        ]
+      },
+      "CreateContentDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "key": {
+            "type": "string"
+          },
+          "contentClass": {
+            "type": "string",
+            "enum": [
+              "GENERAL_EDUCATION",
+              "VALIDATED_CALCULATION",
+              "ANALYTICAL_OBSERVATION",
+              "CLINICAL_CONCLUSION"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "maxLength": 8,
+            "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})?$"
+          },
+          "healthDomain": {
+            "type": "string",
+            "enum": [
+              "cycle-and-reproductive-health",
+              "fertility",
+              "pregnancy",
+              "postpartum",
+              "perimenopause-menopause",
+              "pcos",
+              "thyroid",
+              "migraine",
+              "endometriosis",
+              "adenomyosis",
+              "pmdd",
+              "general-womens-health"
+            ]
+          },
+          "specialty": {
+            "type": "string",
+            "enum": [
+              "gynaecology",
+              "obstetrics",
+              "endocrinology",
+              "neurology",
+              "general-practice",
+              "clinical-pharmacy"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50000
+          },
+          "evidenceSourceIds": {
+            "uniqueItems": true,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "key",
+          "contentClass",
+          "healthDomain",
+          "specialty",
+          "title",
+          "body"
+        ]
+      },
+      "CreateEvidenceSourceDto": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "CLINICAL_GUIDELINE",
+              "GOVERNMENT_AUTHORITY",
+              "MEDICAL_ORGANISATION",
+              "PEER_REVIEWED_LITERATURE",
+              "OFFICIAL_MEDICINE_SAFETY",
+              "PROFESSIONAL_CONTRIBUTION"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "edition": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "reference": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "publicationYear": {
+            "type": "number",
+            "minimum": 1800,
+            "maximum": 2200
+          },
+          "publishedOn": {
+            "type": "string"
+          },
+          "assessment": {
+            "$ref": "#/components/schemas/AssessmentDto"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "type",
+          "title",
+          "publisher",
+          "publicationYear",
+          "reason"
+        ]
+      },
+      "CreateRuleDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "key": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "THRESHOLD",
+              "CALCULATION_METHOD",
+              "RELATIONSHIP",
+              "SAFETY_RULE"
+            ]
+          },
+          "healthDomains": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+              "type": "string",
+              "enum": [
+                "cycle-and-reproductive-health",
+                "fertility",
+                "pregnancy",
+                "postpartum",
+                "perimenopause-menopause",
+                "pcos",
+                "thyroid",
+                "migraine",
+                "endometriosis",
+                "adenomyosis",
+                "pmdd",
+                "general-womens-health"
+              ]
+            }
+          },
+          "analyticalPurpose": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "requiredInputs": {
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "parameters": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Kind-specific values; opaque and size-limited until M3.4 defines per-kind schemas (plan D3)."
+          },
+          "evidenceSourceIds": {
+            "uniqueItems": true,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "key",
+          "kind",
+          "healthDomains",
+          "analyticalPurpose",
+          "requiredInputs",
+          "method",
+          "rationale",
+          "limitations"
+        ]
+      },
+      "EditDraftDto": {
+        "type": "object",
+        "properties": {}
+      },
+      "EditRuleDraftDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "healthDomains": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+              "type": "string",
+              "enum": [
+                "cycle-and-reproductive-health",
+                "fertility",
+                "pregnancy",
+                "postpartum",
+                "perimenopause-menopause",
+                "pcos",
+                "thyroid",
+                "migraine",
+                "endometriosis",
+                "adenomyosis",
+                "pmdd",
+                "general-womens-health"
+              ]
+            }
+          },
+          "analyticalPurpose": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "requiredInputs": {
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "parameters": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Kind-specific values; opaque and size-limited until M3.4 defines per-kind schemas (plan D3)."
+          },
+          "evidenceSourceIds": {
+            "uniqueItems": true,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "healthDomains",
+          "analyticalPurpose",
+          "requiredInputs",
+          "method",
+          "rationale",
+          "limitations"
+        ]
+      },
+      "ImportReviewedPolicyDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      },
+      "InviteStaffDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          },
+          "displayName": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 100
+          },
+          "roles": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 6,
+            "items": {
+              "type": "string",
+              "enum": [
+                "SECURITY",
+                "ADMIN",
+                "SUPPORT",
+                "CLINICAL_REVIEWER",
+                "MODERATOR",
+                "VERIFIER"
+              ]
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "email",
+          "displayName",
+          "roles"
+        ]
+      },
+      "NewRuleVersionDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "healthDomains": {
+            "type": "array",
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+              "type": "string",
+              "enum": [
+                "cycle-and-reproductive-health",
+                "fertility",
+                "pregnancy",
+                "postpartum",
+                "perimenopause-menopause",
+                "pcos",
+                "thyroid",
+                "migraine",
+                "endometriosis",
+                "adenomyosis",
+                "pmdd",
+                "general-womens-health"
+              ]
+            }
+          },
+          "analyticalPurpose": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          },
+          "requiredInputs": {
+            "uniqueItems": true,
+            "minItems": 1,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "parameters": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Kind-specific values; opaque and size-limited until M3.4 defines per-kind schemas (plan D3)."
+          },
+          "evidenceSourceIds": {
+            "uniqueItems": true,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "healthDomains",
+          "analyticalPurpose",
+          "requiredInputs",
+          "method",
+          "rationale",
+          "limitations"
+        ]
+      },
+      "NewVersionDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 50000
+          },
+          "evidenceSourceIds": {
+            "uniqueItems": true,
+            "maxItems": 50,
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "reason",
+          "title",
+          "body"
+        ]
+      },
+      "PlaceHoldDto": {
+        "type": "object",
+        "properties": {}
+      },
+      "ReasonDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      },
+      "RecordGovernanceReviewDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "reviewedOn": {
+            "type": "string"
+          },
+          "nextDueOn": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string",
+            "description": "What was reviewed and decided. No patient data.",
+            "minLength": 10,
+            "maxLength": 4000
+          }
+        },
+        "required": [
+          "reason",
+          "reviewedOn",
+          "nextDueOn",
+          "summary"
+        ]
+      },
+      "ReleaseHoldDto": {
+        "type": "object",
+        "properties": {}
+      },
+      "RequestContentChangesDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "reviewRound": {
+            "type": "number",
+            "description": "The round the reviewer read (the version's `reviewRound`).",
+            "minimum": 1
+          },
+          "comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "reason",
+          "reviewRound",
+          "comment"
+        ]
+      },
+      "RoleChangeDto": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "role": {
+            "enum": [
+              "SECURITY",
+              "ADMIN",
+              "SUPPORT",
+              "CLINICAL_REVIEWER",
+              "MODERATOR",
+              "VERIFIER"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "reason",
+          "role"
+        ]
+      },
+      "RuleReferenceDto": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "version": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 100000
+          }
+        },
+        "required": [
+          "key",
+          "version"
+        ]
+      },
+      "StaffLoginDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254,
+            "format": "email"
+          },
+          "password": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^\\d{6}$"
+          }
+        },
+        "required": [
+          "email",
+          "password",
+          "code"
+        ]
+      },
+      "UpdateEvidenceSourceDto": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "edition": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "reference": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "publishedOn": {
+            "type": "string"
+          },
+          "assessment": {
+            "description": "Reassessment: replaces the whole assessment.",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AssessmentDto"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      }
+    }
+  }
+}

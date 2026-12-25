@@ -1,0 +1,17 @@
+/* Notifications: what it adds to the Follow-ups styles it shares. */
+.fm.nt{
+.lead{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}.lead h2{font-size:30px;line-height:1.1;letter-spacing:-.015em}
+.new{margin-top:12px}.new li{display:grid;grid-template-columns:26px minmax(0,1fr) 44px;gap:0 14px;padding:16px 0 18px;border-top:1px solid var(--line);line-height:1.3}.new li:last-child{border-bottom:1px solid var(--line)}
+.new b{display:block;font-weight:600;font-size:18px;text-wrap:balance;overflow-wrap:anywhere}.new p{color:var(--soft);font-size:16px;margin-top:3px;text-wrap:pretty;overflow-wrap:anywhere}.new .x{margin:-10px -8px 0 0}
+.two{display:flex;gap:10px;margin-top:13px;flex-wrap:wrap}
+.lst li{border-top:1px solid var(--line)}.lst li:last-child{border-bottom:1px solid var(--line)}.cr{width:100%}
+.old .cr{color:var(--soft)}.old b{font-weight:500;color:var(--ink)}
+.sky{display:block;width:100%;margin-top:14px;text-align:left}.band{display:block;position:relative;height:54px;border-radius:27px;overflow:hidden;background:linear-gradient(90deg,#8a3d5c,#f3a27c 27%,#ffd9a8 44%,#ffe3bd 60%,#f7a77f 78%,#8a3d5c)}
+.band .q{position:absolute;top:0;bottom:0;background:#2a1030}.band .m{position:absolute;top:21px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#fff5ee;box-shadow:0 0 0 2px #6d1230}
+.hrs{display:flex;justify-content:space-between;margin-top:6px;font-size:14px;color:var(--soft)}
+.dot2{width:24px;height:24px;border-radius:50%;border:2px solid var(--soft);flex:none;display:grid;place-items:center}.op[aria-pressed=true] .dot2{border-color:var(--wine)}.op[aria-pressed=true] .dot2::after{content:'';width:12px;height:12px;border-radius:50%;background:var(--wine)}
+.sr{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;font-weight:600;margin-top:8px}.sw:disabled{opacity:.45}
+.tt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}.tt label{font-size:16px;color:var(--soft)}.tt .tm{display:block;width:100%;min-width:0;height:52px;border-radius:26px;padding:0 12px;margin-top:4px}
+@container (max-width:359px){.lead h2{font-size:26px}.new li{gap:0 11px}}
+@container (min-width:960px){.lead h2{font-size:42px}.new b{font-size:20px}}
+}

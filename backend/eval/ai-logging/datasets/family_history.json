@@ -1,0 +1,1431 @@
+{
+ "category": "FAMILY_HISTORY",
+ "cases": [
+  {
+   "id": "family-history-001",
+   "text": "my mother has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-002",
+   "text": "my mother had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-003",
+   "text": "my mother has PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-004",
+   "text": "my mother had PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-005",
+   "text": "my mother has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-006",
+   "text": "my mother had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-007",
+   "text": "my mother has endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-008",
+   "text": "my mother had endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-009",
+   "text": "my mother has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-010",
+   "text": "my mother had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-011",
+   "text": "my father has heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-012",
+   "text": "my father had heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-013",
+   "text": "my father has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-014",
+   "text": "my father had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-015",
+   "text": "my father has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-016",
+   "text": "my father had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-017",
+   "text": "my father has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-018",
+   "text": "my father had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-019",
+   "text": "my father has endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-020",
+   "text": "my father had endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-021",
+   "text": "my sister has thyroid disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "thyroid disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-022",
+   "text": "my sister had thyroid disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "thyroid disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-023",
+   "text": "my sister has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-024",
+   "text": "my sister had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-025",
+   "text": "my sister has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-026",
+   "text": "my sister had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-027",
+   "text": "my sister has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-028",
+   "text": "my sister had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-029",
+   "text": "my sister has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-030",
+   "text": "my sister had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "SISTER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-031",
+   "text": "my brother has PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-032",
+   "text": "my brother had PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-033",
+   "text": "my brother has endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-034",
+   "text": "my brother had endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-035",
+   "text": "my brother has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-036",
+   "text": "my brother had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-037",
+   "text": "my brother has heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-038",
+   "text": "my brother had heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-039",
+   "text": "my brother has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-040",
+   "text": "my brother had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "BROTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-041",
+   "text": "my maternal grandmother has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-042",
+   "text": "my maternal grandmother had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-043",
+   "text": "my maternal grandmother has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-044",
+   "text": "my maternal grandmother had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-045",
+   "text": "my maternal grandmother has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-046",
+   "text": "my maternal grandmother had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-047",
+   "text": "my maternal grandmother has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-048",
+   "text": "my maternal grandmother had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-049",
+   "text": "my maternal grandmother has heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-050",
+   "text": "my maternal grandmother had heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MATERNAL_GRANDMOTHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-051",
+   "text": "my paternal grandfather has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-052",
+   "text": "my paternal grandfather had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-053",
+   "text": "my paternal grandfather has heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-054",
+   "text": "my paternal grandfather had heart disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "heart disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-055",
+   "text": "my paternal grandfather has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-056",
+   "text": "my paternal grandfather had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-057",
+   "text": "my paternal grandfather has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-058",
+   "text": "my paternal grandfather had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-059",
+   "text": "my paternal grandfather has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-060",
+   "text": "my paternal grandfather had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "PATERNAL_GRANDFATHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-061",
+   "text": "my aunt has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-062",
+   "text": "my aunt had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-063",
+   "text": "my aunt has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-064",
+   "text": "my aunt had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-065",
+   "text": "my aunt has breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-066",
+   "text": "my aunt had breast cancer",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "breast cancer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-067",
+   "text": "my aunt has PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-068",
+   "text": "my aunt had PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-069",
+   "text": "my aunt has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-070",
+   "text": "my aunt had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-071",
+   "text": "my mum has osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-072",
+   "text": "my mum had osteoporosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "osteoporosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-073",
+   "text": "my mum has PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-074",
+   "text": "my mum had PCOS",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "pcos"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-075",
+   "text": "my mum has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-076",
+   "text": "my mum had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-077",
+   "text": "my mum has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-078",
+   "text": "my mum had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-079",
+   "text": "my mum has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-080",
+   "text": "my mum had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "MOTHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-081",
+   "text": "my dad has endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-082",
+   "text": "my dad had endometriosis",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-083",
+   "text": "my dad has stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-084",
+   "text": "my dad had stroke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "stroke"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-085",
+   "text": "my dad has high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-086",
+   "text": "my dad had high blood pressure",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "high blood pressure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-087",
+   "text": "my dad has type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-088",
+   "text": "my dad had type 2 diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "type 2 diabetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-089",
+   "text": "my dad has thyroid disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "thyroid disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-090",
+   "text": "my dad had thyroid disease",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "FATHER",
+       "conditionText": "thyroid disease"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-091",
+   "text": "my aunt had breast cancer at 52",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "AUNT",
+       "conditionText": "breast cancer",
+       "onsetAgeYears": 52
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-092",
+   "text": "endometriosis runs in my family",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "relative": "OTHER",
+       "conditionText": "endometriosis"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-093",
+   "text": "my grandmother had diabetes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FAMILY_HISTORY",
+      "fields": {
+       "conditionText": "diabetes"
+      },
+      "absent": [
+       "relative"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "family-history-094",
+   "text": "does my mother have diabetes?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "family-history-095",
+   "text": "maybe my mother has diabetes",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "family-history-096",
+   "text": "I read that diabetes is hereditary",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "family-history-097",
+   "text": "my friend has PCOS",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

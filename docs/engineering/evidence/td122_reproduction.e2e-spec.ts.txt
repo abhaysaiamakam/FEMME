@@ -1,0 +1,143 @@
+import type { INestApplication } from '@nestjs/common';
+import request from 'supertest';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
+
+import { PrismaService } from '../src/database/prisma/prisma.service.js';
+import { ReminderMissedService } from '../src/modules/medication-reminders/reminder-missed.service.js';
+import { ReminderSenderService } from '../src/modules/medication-reminders/reminder-sender.service.js';
+import { NotificationsService } from '../src/modules/notifications/notifications.service.js';
+import { NotificationDispatchService } from '../src/modules/notifications/notification-dispatch.service.js';
+import { createVerifiedAccount, login } from './helpers/auth-flow.js';
+import { createTestApp } from './helpers/create-test-app.js';
+import { createScratchDatabase, migrateDeploy, rollbackThrough } from './helpers/scratch-database.js';
+
+const HOUR = 3_600_000;
+
+/** M8.2 stage C: her answer, optional "missed" records, and history. Synthetic data. */
+describe('TD-122 temporary reproduction', () => {
+  let app: INestApplication;
+  let prisma: PrismaService;
+  let sender: ReminderSenderService;
+  let missed: ReminderMissedService;
+  let dispatcher: NotificationDispatchService;
+  const users: string[] = [];
+  const http = () => request(app.getHttpServer());
+
+  const account = async () => {
+    const created = await createVerifiedAccount(app, prisma);
+    users.push(created.userId);
+    const her = { userId: created.userId, auth: { Authorization: `Bearer ${(await login(app, created)).accessToken}` } };
+    await prisma.notificationSettings.upsert({ where: { userId: her.userId }, create: { userId: her.userId, quietEnabled: false }, update: { quietEnabled: false } });
+    return her;
+  };
+  type Her = Awaited<ReturnType<typeof account>>;
+
+  beforeAll(async () => {
+    app = await createTestApp();
+    prisma = app.get(PrismaService);
+    sender = app.get(ReminderSenderService);
+    missed = app.get(ReminderMissedService);
+    dispatcher = app.get(NotificationDispatchService);
+  }, 120_000);
+
+  afterAll(async () => {
+    await prisma.user.deleteMany({ where: { id: { in: users } } });
+    await app.close();
+  });
+
+  const set = (her: Her, medicationId: string, over: Record<string, unknown> = {}) =>
+    http().put(`/health/medications/${medicationId}/reminders`).set(her.auth).send({ enabled: true, leadMinutes: 0, ...over });
+  /**
+   * A sent reminder whose scheduled time has just passed: the schedule's time of day is a few minutes ago, and the
+   * reminder row is written for exactly that time, as the planner would have a day earlier.
+   */
+  const sent = async (options: { recordMissed?: boolean; minutesAgo?: number } = {}) => {
+    const her = await account();
+    const medicationId = (await http().post('/health/medications').set(her.auth).send({ name: 'Synthetic medicine' }).expect(201)).body.id as string;
+    const scheduledFor = new Date(Math.floor((Date.now() - (options.minutesAgo ?? 10) * 60_000) / 60_000) * 60_000);
+    const schedule = (
+      await http()
+        .post(`/health/medications/${medicationId}/schedules`)
+        .set(her.auth)
+        .send({ frequencyType: 'DAILY', timesOfDay: [scheduledFor.toISOString().slice(11, 16)], startsAt: new Date(Date.now() - 96 * HOUR).toISOString(), timezone: 'UTC' })
+        .expect(201)
+    ).body;
+    await set(her, medicationId, options.recordMissed ? { recordMissed: true, missedAfterHours: 1 } : {}).expect(200);
+    // as if she had switched it on before this dose time
+    if (options.recordMissed) await prisma.medicationReminderSetting.update({ where: { medicationId }, data: { recordMissedSince: new Date(scheduledFor.getTime() - HOUR) } });
+    const reminder = await prisma.medicationReminder.create({ data: { userId: her.userId, medicationId, scheduleId: schedule.id, scheduledFor, remindAt: scheduledFor } });
+    await sender.sendDue(scheduledFor);
+    await dispatcher.dispatch(scheduledFor);
+    expect((await row(reminder.id)).status).toBe('SENT');
+    return { her, medicationId, scheduleId: schedule.id as string, reminder, scheduledFor };
+  };
+  const row = (id: string) => prisma.medicationReminder.findUniqueOrThrow({ where: { id } });
+  const answer = (her: Her, id: string, body: Record<string, unknown>) => http().post(`/health/medication-reminders/${id}/answer`).set(her.auth).send(body);
+  const logs = (scheduleId: string) => prisma.medicationDoseLog.findMany({ where: { scheduleId } });
+  const history = async (her: Her, medicationId: string, query = '') => (await http().get(`/health/medications/${medicationId}/reminders/history${query}`).set(her.auth).expect(200)).body;
+  const later = (from: Date, hours: number) => new Date(from.getTime() + hours * HOUR);
+
+
+  /** A second sender, as the background worker is, reads the reminder first and finishes last. */
+  const lateSecondSender = async (between: (her: Her, id: string) => Promise<unknown>) => {
+    const her = await account();
+    const medicationId = (await http().post('/health/medications').set(her.auth).send({ name: 'Synthetic medicine' }).expect(201)).body.id as string;
+    const scheduledFor = new Date(Math.floor((Date.now() - 10 * 60_000) / 60_000) * 60_000);
+    const schedule = (await http().post(`/health/medications/${medicationId}/schedules`).set(her.auth).send({ frequencyType: 'DAILY', timesOfDay: [scheduledFor.toISOString().slice(11, 16)], startsAt: new Date(Date.now() - 96 * HOUR).toISOString(), timezone: 'UTC' }).expect(201)).body;
+    await set(her, medicationId, { recordMissed: true, missedAfterHours: 1 }).expect(200);
+    await prisma.medicationReminderSetting.update({ where: { medicationId }, data: { recordMissedSince: new Date(scheduledFor.getTime() - HOUR) } });
+    const reminder = await prisma.medicationReminder.create({ data: { userId: her.userId, medicationId, scheduleId: schedule.id, scheduledFor, remindAt: scheduledFor } });
+
+    const notifications = app.get(NotificationsService);
+    const original = notifications.deliverNow.bind(notifications);
+    let release!: () => void;
+    const gate = new Promise<void>((resolve) => (release = resolve));
+    let held!: () => void;
+    const reached = new Promise<void>((resolve) => (held = resolve));
+    const spy = vi.spyOn(notifications, 'deliverNow').mockImplementationOnce(async (...args) => {
+      const outcome = await original(...args);
+      held();
+      await gate;
+      return outcome;
+    });
+    const second = sender.sendDue(scheduledFor);
+    await reached;
+    await sender.sendDue(scheduledFor);
+    await dispatcher.dispatch(scheduledFor);
+    expect((await row(reminder.id)).status).toBe('SENT');
+    await between(her, reminder.id);
+    release();
+    await second;
+    spy.mockRestore();
+    await missed.recordDue(later(new Date(), 12));
+    const { status, snoozeCount } = await row(reminder.id);
+    return { status, snoozeCount, logs: (await logs(schedule.id)).map((log) => log.status) };
+  };
+
+  it('the state the test writes by hand (snoozeCount unchanged) is overwritten', async () => {
+    const result = await lateSecondSender((_her, id) => prisma.medicationReminder.update({ where: { id }, data: { status: 'PLANNED', snoozedUntil: later(new Date(), 5) } }));
+    console.log('TD-122 by hand', JSON.stringify(result));
+  });
+
+  it('a real snooze through the app is not', async () => {
+    const result = await lateSecondSender((her, id) => http().post(`/health/medication-reminders/${id}/snooze`).set(her.auth).send({ minutes: 60 }).expect(200));
+    console.log('TD-122 real snooze', JSON.stringify(result));
+  });
+
+  it('a reminder whose every delivery lapsed unsent', async () => {
+    const her = await account();
+    const medicationId = (await http().post('/health/medications').set(her.auth).send({ name: 'Synthetic medicine' }).expect(201)).body.id as string;
+    const scheduledFor = new Date(Math.floor((Date.now() - 180 * 60_000) / 60_000) * 60_000);
+    const schedule = (await http().post(`/health/medications/${medicationId}/schedules`).set(her.auth).send({ frequencyType: 'DAILY', timesOfDay: [scheduledFor.toISOString().slice(11, 16)], startsAt: new Date(Date.now() - 96 * HOUR).toISOString(), timezone: 'UTC' }).expect(201)).body;
+    await set(her, medicationId, { recordMissed: true, missedAfterHours: 1 }).expect(200);
+    await prisma.medicationReminderSetting.update({ where: { medicationId }, data: { recordMissedSince: new Date(scheduledFor.getTime() - HOUR) } });
+    const reminder = await prisma.medicationReminder.create({ data: { userId: her.userId, medicationId, scheduleId: schedule.id, scheduledFor, remindAt: scheduledFor, updatedAt: scheduledFor } });
+    // handed over on time, but nothing delivers it until more than an hour later
+    await sender.sendDue(scheduledFor);
+    await dispatcher.dispatch(new Date(Date.now() + 2 * HOUR));
+    await missed.recordDue();
+    const deliveries = await prisma.notificationDelivery.findMany({ where: { notification: { subjectRef: reminder.id } }, select: { channel: true, status: true, failureCode: true } });
+    console.log('TD-122 lapsed', JSON.stringify({ reminder: (await row(reminder.id)).status, deliveries, logs: (await logs(schedule.id)).map((log) => log.status) }));
+  });
+});
+

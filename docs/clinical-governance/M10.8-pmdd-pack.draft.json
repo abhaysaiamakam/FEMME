@@ -1,0 +1,72 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "pmdd",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records PMDD. It does not diagnose, score or screen.",
+      "source": {
+        "title": "PMS (premenstrual syndrome) (reviewed 18 June 2024)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "PMDD may be indicated when premenstrual symptoms are severe and make it difficult to work, socialise or keep relationships.",
+      "source": {
+        "title": "PMS (premenstrual syndrome) (reviewed 18 June 2024)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Mood swings, feeling depressed or irritable, anxiety, tiredness or poor sleep, bloating or cramping, breast tenderness, headaches, skin and appetite changes.",
+      "source": {
+        "title": "PMS (premenstrual syndrome) (reviewed 18 June 2024)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "A symptom diary for at least 2 menstrual cycles can be taken to a doctor.",
+      "source": {
+        "title": "PMS (premenstrual syndrome) (reviewed 18 June 2024)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "People who have self-harmed should be given information that includes what to do in an emergency. FEMME provides no such support and asks no question about self-harm.",
+      "source": {
+        "title": "NG225 Self-harm: assessment, management and preventing recurrence (7 September 2022)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng225/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "FEMME shows the day of the cycle from her recorded periods and counts days at each level. It assesses no pattern.",
+      "source": {
+        "title": "PMS (premenstrual syndrome) (reviewed 18 June 2024)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

@@ -1,0 +1,135 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "thyroid",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records a thyroid condition, underactive or overactive. It does not diagnose.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "It never suggests starting, stopping, timing or changing a medicine.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "TSH, free and total T4, free and total T3 and thyroid peroxidase antibodies are different tests and are kept apart.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Overt hypothyroidism is raised TSH with low free T4; subclinical is raised TSH with normal free T4. FEMME applies neither.",
+      "source": {
+        "title": "Standard Treatment Workflow: Hypothyroidism (July 2022)",
+        "publisher": "ICMR, Ministry of Health and Family Welfare, Government of India",
+        "url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Underactive: tiredness, feeling cold, weight gain, constipation, poor concentration, low mood, dry skin or hair loss, hoarse voice, irregular or heavy periods.",
+      "source": {
+        "title": "Underactive thyroid (hypothyroidism)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Overactive: anxiety and irritability, mood swings, poor sleep, tiredness, heat intolerance, neck swelling, fast or irregular heartbeat, trembling, weight loss.",
+      "source": {
+        "title": "Overactive thyroid (hyperthyroidism) (reviewed 11 April 2023; past its review date)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Symptoms can lag behind treatment changes by weeks to months.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "In pregnancy or when planning it, a person with a thyroid condition should tell a doctor; the dose of medicine is likely to need changing.",
+      "source": {
+        "title": "Underactive thyroid (hypothyroidism)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Warning signs for an enlarged thyroid: shortness of breath, rapid growth of a lump, hoarse voice, difficulty swallowing.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "A severe underactive thyroid (myxoedema coma) and a flare of an overactive one (thyroid storm) are emergencies. For a clinician to turn into rules.",
+      "source": {
+        "title": "Underactive thyroid (hypothyroidism)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "A high intake of biotin can make thyroid test results falsely high or low.",
+      "source": {
+        "title": "NG145 Thyroid disease: assessment and management (updated 12 October 2023)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "Targets and follow-up intervals for TSH differ by age and pregnancy. FEMME applies none and shows only the range printed on her report.",
+      "source": {
+        "title": "Standard Treatment Workflow: Hypothyroidism (July 2022)",
+        "publisher": "ICMR, Ministry of Health and Family Welfare, Government of India",
+        "url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "The Billewicz score is used to suspect hypothyroidism. FEMME computes no score.",
+      "source": {
+        "title": "Standard Treatment Workflow: Hypothyroidism (July 2022)",
+        "publisher": "ICMR, Ministry of Health and Family Welfare, Government of India",
+        "url": "https://icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

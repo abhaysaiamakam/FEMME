@@ -1,0 +1,247 @@
+{
+ "category": "NO_INVENTION",
+ "cases": [
+  {
+   "id": "no-invention-001",
+   "text": "I have been experiencing headaches",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-002",
+   "text": "I keep getting migraines",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-003",
+   "text": "I've been having cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-004",
+   "text": "I have nausea",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-005",
+   "text": "I have a headache",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-006",
+   "text": "I get hot flashes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {},
+      "absent": [
+       "severity",
+       "painScore",
+       "startedDay",
+       "endedDay",
+       "bodyLocation"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-invention-007",
+   "text": "my period started",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {},
+      "absent": [
+       "periodStart"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "no-invention-008",
+   "text": "I have heavy bleeding",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {},
+      "absent": [
+       "day"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "no-invention-009",
+   "text": "I took my medication",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {},
+      "absent": [
+       "takenDay",
+       "takenTime"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "no-invention-010",
+   "text": "I slept badly",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {},
+      "absent": [
+       "startedDay",
+       "durationMinutes"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "no-invention-011",
+   "text": "I weigh 60 kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {},
+      "absent": [
+       "measuredDay"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "no-invention-012",
+   "text": "I drank 500 ml of water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {},
+      "absent": [
+       "occurredDay"
+      ]
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  }
+ ]
+}

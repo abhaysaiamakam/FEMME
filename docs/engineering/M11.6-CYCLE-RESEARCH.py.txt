@@ -1,0 +1,229 @@
+# ===== cycle_research.py =====
+"""M11.6 research: can women with periods be searched without mistaking the cycle for a link?
+Synthetic only, written by the same author as the code: NOT an independent evaluation. Nothing here is in the application.
+
+Candidate C1: the chance that B begins on a day is taken from B's own pattern across the woman's cycles (days from the
+nearest period start, smoothed over neighbouring days, estimated WITHOUT the cycle the day is in). Then the number of B
+onsets that fall in A's windows is compared with what that pattern expects, exactly (a sum of unequal chances).
+C1b: the same, scaled by how active B was in that stretch of time."""
+import random, math, sys
+from dataclasses import replace
+import app.discovery.search as s
+from evaluation.discovery_worlds import TEST_DEFINITION as D, THINGS, LISTED
+
+OFFSET = 20  # beyond this many days from the nearest period start a day is "far"
+
+def groups(days, starts):
+    """day -> (group = nearest period start, signed offset or None when far)."""
+    out = {}
+    for d in days:
+        g = min(range(len(starts)), key=lambda i: abs(d - starts[i])) if starts else 0
+        o = d - starts[g] if starts else 0
+        out[d] = (g, o if abs(o) <= OFFSET else None)
+    return out
+
+def poisson_binomial_tail(probs, k):
+    if k <= 0: return 1.0
+    if k > len(probs): return 0.0
+    dp = [1.0] + [0.0] * k
+    for p in probs:
+        for j in range(k, 0, -1):
+            dp[j] = dp[j] * (1 - p) + dp[j - 1] * p
+        dp[0] *= (1 - p)
+    # P(X >= k) = 1 - P(X <= k-1); dp holds P(X = j) for j<k and the rest is the tail
+    return max(0.0, 1.0 - sum(dp[:k]))
+
+def baseline(days, place, events, width, scale_by_block, first, block):
+    ev = set(events)
+    tot_d, tot_e, grp_d, grp_e = {}, {}, {}, {}
+    for d in days:
+        g, o = place[d]
+        tot_d[o] = tot_d.get(o, 0) + 1; grp_d[(g, o)] = grp_d.get((g, o), 0) + 1
+        if d in ev:
+            tot_e[o] = tot_e.get(o, 0) + 1; grp_e[(g, o)] = grp_e.get((g, o), 0) + 1
+    all_d, all_e = len(days), len(ev & set(days))
+    r0 = (all_e + 1) / (all_d + 20)
+    bl_d, bl_e = {}, {}
+    for d in days:
+        b = (d - first) // block; bl_d[b] = bl_d.get(b, 0) + 1
+        if d in ev: bl_e[b] = bl_e.get(b, 0) + 1
+    probs = {}
+    for d in days:
+        g, o = place[d]
+        if o is None:
+            sd = tot_d.get(None, 0) - grp_d.get((g, None), 0); se = tot_e.get(None, 0) - grp_e.get((g, None), 0)
+        else:
+            sd = se = 0
+            for k in range(o - width, o + width + 1):
+                sd += tot_d.get(k, 0) - grp_d.get((g, k), 0); se += tot_e.get(k, 0) - grp_e.get((g, k), 0)
+        p = (se + 2 * r0) / (sd + 2)
+        if scale_by_block:
+            b = (d - first) // block
+            f = ((bl_e.get(b, 0) + 1) / (bl_d[b] * r0 + 1)) if True else 1
+            p *= min(4.0, max(0.25, f))
+        probs[d] = min(0.95, max(1e-4, p))
+    return probs
+
+def search_c1(definition, logged, things, starts, as_of, width=2, scaled=False, longest=45, version=1):
+    """Same gates as the current search; only the test differs."""
+    d = definition
+    days = sorted(x for x in set(logged) if x <= as_of)
+    if not days: return {}
+    first = days[0]; look = (as_of - first + 1) // d.look_days
+    if look == 0: return {}
+    cutoff = first + look * d.look_days
+    keep = set()
+    for a, b in zip(starts, starts[1:]):
+        if b - a <= longest: keep.update(range(a, b))
+    days = [x for x in days if x < cutoff and x in keep]
+    if len(days) < d.min_span_days * float(d.min_logged_share) * 0.5: return {}
+    place = groups(days, [x for x in starts if x <= as_of])
+    sets = set(days)
+    onsets = {n: [x for x in s.onsets(sorted(v), d.episode_free_days) if x in sets] for n, v in things.items()}
+    base = {n: baseline(days, place, onsets[n], width, scaled, first, d.block_days) for n in onsets}
+    mid = days[len(days) // 2]
+    pvals = []
+    for a, b in d.pairs:
+        anchors, events = onsets[a], onsets[b]
+        if len(events) < d.min_events or len(anchors) < d.min_anchor_events:
+            pvals.append((1.0, a, b, False)); continue
+        win = sorted({x for st in anchors for x in range(st + d.first_offset, st + d.last_offset + 1) if x in sets})
+        hits = sum(1 for x in events if x in set(win))
+        p = poisson_binomial_tail([base[b][x] for x in win], hits)
+        def leans(lo, hi):
+            wd = [x for x in win if lo <= x < hi]; ev = [x for x in events if lo <= x < hi and x in set(wd)]
+            exp = sum(base[b][x] for x in wd)
+            return len(ev) > exp
+        pvals.append((p, a, b, leans(first, mid) and leans(mid, cutoff)))
+    allowed = float(s.alpha_at(d.alpha, look) * s.version_share(version))
+    order = sorted(range(len(pvals)), key=lambda i: pvals[i][0]); out = set(); m = len(pvals)
+    for rank, i in enumerate(order):
+        if pvals[i][0] > allowed / (m - rank): break
+        if pvals[i][3]: out.add((pvals[i][1], pvals[i][2]))
+    return out
+
+# ---------------------------------------------------------------- worlds
+def make(rng, days=730, near=None, near_rate=0.5, base_rate=0.04, link=0.0, lengths=(26, 31)):
+    starts, day = [], rng.randrange(0, 20)
+    while day < days + 30:
+        starts.append(day); day += rng.randint(*lengths)
+    hot = {st + o for st in starts for o in (near or ())}
+    things = {}
+    for name in THINGS:
+        on, d = set(), 0
+        while d < days:
+            if rng.random() < (near_rate if d in hot else base_rate):
+                on.update(x for x in range(d, d + rng.choice((1, 1, 2))) if x < days); d += 3
+            else: d += 1
+        things[name] = on
+    if link:
+        for d in sorted(things["t0"]):
+            if d - 1 not in things["t0"] and d + 1 < days and rng.random() < link: things["t1"].add(d + 1)
+    return list(range(days)), things, starts
+
+WORLDS = {
+    "nothing real, no cycle effect": dict(near=None),
+    "weak effect around the period": dict(near=range(-3, 3), near_rate=0.2, base_rate=0.05),
+    "strong effect around the period": dict(near=range(-1, 2)),
+    "strong effect mid-cycle": dict(near=range(12, 15)),
+    "strong wide effect before the period": dict(near=range(-9, 0), near_rate=0.3),
+    "strong effect, irregular cycles": dict(near=range(-1, 2), lengths=(22, 42)),
+}
+
+def run(method, world, T, link=0.0, months=24, partial=None, seed=4):
+    rng = random.Random(seed); days = round(months * 30.4); hits = 0
+    for _ in range(T):
+        logged, things, starts = make(rng, days, link=link, **world)
+        if partial: starts = [x for x in starts if x < partial * 30]
+        seen = set()
+        for look in range(1, days // D.look_days + 1):
+            seen |= method(logged, things, starts, look * D.look_days - 1)
+        hits += (("t0", "t1") in seen) if link else bool(seen)
+    return 100 * hits / T
+
+def current(logged, things, starts, as_of):
+    r = s.search(D, logged, things, starts, (), as_of)
+    return {(x.first, x.then) for x in r.results if x.code is s.Code.STATED}
+
+METHODS = {
+    "current (bins)": current,
+    "C1 width 0": lambda l, t, st, a: search_c1(D, l, t, st, a, width=0),
+    "C1 width 2": lambda l, t, st, a: search_c1(D, l, t, st, a, width=2),
+    "C1 width 4": lambda l, t, st, a: search_c1(D, l, t, st, a, width=4),
+    "C1b width 2 + time": lambda l, t, st, a: search_c1(D, l, t, st, a, width=2, scaled=True),
+}
+
+if __name__ == "__main__":
+    T = int(sys.argv[1]) if len(sys.argv) > 1 else 100
+    print(f"shown something false, 24 months, 20 pairs, {T} diaries each")
+    for wname, world in WORLDS.items():
+        print(f"  {wname:40s}", "  ".join(f"{m} {run(f, world, T):5.1f}%" for m, f in METHODS.items()), flush=True)
+    print("a real link (half the time) found")
+    for wname in ("nothing real, no cycle effect", "weak effect around the period", "strong effect around the period", "strong effect mid-cycle"):
+        for months in (24, 36):
+            print(f"  {wname:34s} {months} months ", "  ".join(f"{m} {run(f, WORLDS[wname], T, link=0.5, months=months, seed=11):5.1f}%" for m, f in METHODS.items()), flush=True)
+    print("strong effect around the period, periods recorded only for the first 6 of 24 months")
+    print("  ", "  ".join(f"{m} {run(f, WORLDS['strong effect around the period'], T, partial=6):5.1f}%" for m, f in METHODS.items()))
+
+# ===== cycle_robust.py =====
+"""Where could C1 break? Narrower or wider effects, shorter histories, cycles that differ, a medicine-like step. Synthetic only."""
+import random, sys
+exec(open('/private/tmp/claude-501/s/758470684888/scratchpad/acc/cycle_research.py').read().split('if __name__')[0])
+
+def hetero(rng, days=730, share=0.5, near=range(-1, 2), near_rate=0.5):
+    """Both things have a strong effect, but only in some cycles: a cause of the whole cycle that neither bin nor offset can see."""
+    logged, things, starts = make(rng, days, near=None)
+    on_cycles = {i for i in range(len(starts)) if rng.random() < share}
+    hot = {st + o for i, st in enumerate(starts) if i in on_cycles for o in near}
+    for name in THINGS:
+        extra, d = set(), 0
+        while d < days:
+            if d in hot and rng.random() < near_rate:
+                extra.update(x for x in range(d, d + rng.choice((1, 1, 2))) if x < days); d += 3
+            else: d += 1
+        things[name] |= extra
+    return logged, things, starts
+
+def step(rng, days=730):
+    """Both things become commoner for the whole second half (a new medicine, say) and follow the period a little."""
+    logged, things, starts = make(rng, days, near=range(-3, 3), near_rate=0.2, base_rate=0.03)
+    for name in THINGS:
+        d = days // 2
+        while d < days:
+            if rng.random() < 0.08:
+                things[name].update(x for x in range(d, d + 2) if x < days); d += 3
+            else: d += 1
+    return logged, things, starts
+
+def run_with(make_fn, method, T, months=24, seed=4):
+    rng = random.Random(seed); days = round(months * 30.4); bad = 0
+    for _ in range(T):
+        logged, things, starts = make_fn(rng, days)
+        seen = set()
+        for look in range(1, days // D.look_days + 1):
+            seen |= method(logged, things, starts, look * D.look_days - 1)
+        bad += bool(seen)
+    return 100 * bad / T
+
+T = int(sys.argv[1]) if len(sys.argv) > 1 else 150
+M = {k: METHODS[k] for k in ("current (bins)", "C1 width 2", "C1b width 2 + time")}
+cases = {
+  "effect on one day only (day -1)": lambda r, d: make(r, d, near=[-1]),
+  "effect over 2 days": lambda r, d: make(r, d, near=[-1, 0]),
+  "effect over 7 days (-3..+3)": lambda r, d: make(r, d, near=range(-3, 4), near_rate=0.35),
+  "strong effect, 12 months of history": None,
+  "strong effect, only 8 weeks of cycles per... (9 months)": None,
+  "effect in half the cycles only (both things)": lambda r, d: hetero(r, d),
+  "a step for both things in the second half": lambda r, d: step(r, d),
+}
+print(f"shown something false, {T} diaries each")
+for name, fn in cases.items():
+    if fn is None: continue
+    print(f"  {name:48s}", "  ".join(f"{m} {run_with(fn, f, T):5.1f}%" for m, f in M.items()), flush=True)
+for months in (12, 9):
+    print(f"  {'strong effect, ' + str(months) + ' months of history':48s}", "  ".join(f"{m} {run_with(lambda r, d: make(r, d, near=range(-1, 2)), f, T, months=months):5.1f}%" for m, f in M.items()), flush=True)
+print("a real link found, 12 months of history, no cycle effect / strong effect")
+for m, f in M.items():
+    a = run(f, WORLDS["nothing real, no cycle effect"], T, link=0.5, months=12, seed=11)
+    b = run(f, WORLDS["strong effect around the period"], T, link=0.5, months=12, seed=11)
+    print(f"  {m:24s} {a:5.1f}%  /  {b:5.1f}%", flush=True)

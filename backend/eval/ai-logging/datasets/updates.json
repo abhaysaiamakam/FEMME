@@ -1,0 +1,161 @@
+{
+ "category": "UPDATES",
+ "cases": [
+  {
+   "id": "updates-001",
+   "text": "my headache is gone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM_UPDATE",
+      "fields": {
+       "name": "headache"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-002",
+   "text": "my migraine has stopped",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM_UPDATE",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-003",
+   "text": "the headache I logged yesterday has stopped",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM_UPDATE",
+      "fields": {
+       "name": "headache",
+       "referenceDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-004",
+   "text": "my cramps are gone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM_UPDATE",
+      "fields": {
+       "name": "cramps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-005",
+   "text": "my migraine ended this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM_UPDATE",
+      "fields": {
+       "name": "migraine",
+       "endedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-006",
+   "text": "my period ended yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD_END",
+      "fields": {
+       "periodEnd": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-007",
+   "text": "my period ended today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD_END",
+      "fields": {
+       "periodEnd": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-008",
+   "text": "my period stopped 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD_END",
+      "fields": {
+       "periodEnd": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-009",
+   "text": "my period is over",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD_END",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-010",
+   "text": "I had a headache yesterday which has now stopped",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "updates-011",
+   "text": "my headache that I had since yesterday has stopped",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

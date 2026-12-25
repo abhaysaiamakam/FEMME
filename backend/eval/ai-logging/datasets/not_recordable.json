@@ -1,0 +1,103 @@
+{
+ "category": "NOT_RECORDABLE",
+ "cases": [
+  {
+   "id": "not-recordable-001",
+   "text": "I would like to understand my thyroid results",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-002",
+   "text": "I am worried about my results",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-003",
+   "text": "I have an appointment tomorrow",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-004",
+   "text": "I think I might be pregnant",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-005",
+   "text": "my sister has migraines too",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-006",
+   "text": "my mother had cramps when she was young",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-007",
+   "text": "I read that headaches are common in pregnancy",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-008",
+   "text": "I did not have a headache",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-009",
+   "text": "my headache is much better",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-010",
+   "text": "my cramps are easing",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-011",
+   "text": "I don't have any pain today",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-012",
+   "text": "no nausea today at all",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-013",
+   "text": "I am going to the doctor on Monday",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "not-recordable-014",
+   "text": "I need to buy tablets",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,1443 @@
+{
+ "category": "SKIN_HAIR",
+ "cases": [
+  {
+   "id": "skin-hair-001",
+   "text": "I have hair growth on my upper lip and chest last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "UPPER_LIP",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-002",
+   "text": "I have acne on my upper lip and face since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "FACE",
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-003",
+   "text": "I have hair loss on my upper back today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-004",
+   "text": "I have acne on my face last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "FACE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-005",
+   "text": "I have acne on my chest since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-006",
+   "text": "I have hair loss on my upper lip 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-007",
+   "text": "I have acne on my lower back and upper lip this morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-008",
+   "text": "I have hair growth on my chin and lower back today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-009",
+   "text": "I have hair loss on my jaw since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-010",
+   "text": "I have hair loss on my upper lip today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-011",
+   "text": "I have hair growth on my chin and jaw last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-012",
+   "text": "I have acne on my scalp 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "SCALP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-013",
+   "text": "I have hair loss on my chest since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-014",
+   "text": "I have hair loss on my neck 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "NECK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-015",
+   "text": "I have hair growth on my chin and neck 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "CHIN",
+        "NECK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-016",
+   "text": "I have hair loss on my scalp 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "SCALP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-017",
+   "text": "I have hair loss on my chest and lower back since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHEST",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-018",
+   "text": "I have acne on my upper back and chin this morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN",
+        "UPPER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-019",
+   "text": "I have hair loss on my lower back and upper back since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "UPPER_BACK",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-020",
+   "text": "I have hair growth on my upper lip and jaw today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP",
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-021",
+   "text": "I have hair growth on my chin and jaw this morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-022",
+   "text": "I have hair growth on my upper lip and lower back 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "UPPER_LIP",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-023",
+   "text": "I have hair growth on my jaw 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-024",
+   "text": "I have hair growth on my upper back since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-025",
+   "text": "I have hair growth on my upper back and scalp since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "SCALP",
+        "UPPER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-026",
+   "text": "I have hair loss on my chest yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-027",
+   "text": "I have acne on my scalp and face yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "SCALP",
+        "FACE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-028",
+   "text": "I have hair loss on my lower back yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-029",
+   "text": "I have acne on my face 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "FACE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-030",
+   "text": "I have acne on my neck since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "NECK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-031",
+   "text": "I have acne on my lower back and face today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "FACE",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-032",
+   "text": "I have acne on my chin today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-033",
+   "text": "I have acne on my face and chest last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "FACE",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-034",
+   "text": "I have hair growth on my jaw and lower back today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-035",
+   "text": "I have hair loss on my neck and chin yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN",
+        "NECK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-036",
+   "text": "I have hair loss on my upper lip and scalp 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "SCALP",
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-037",
+   "text": "I have acne on my chest and scalp 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "SCALP",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-038",
+   "text": "I have acne on my chest and scalp since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "SCALP",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-039",
+   "text": "I have hair loss on my scalp since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "SCALP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-040",
+   "text": "I have acne on my jaw and upper lip today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP",
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-041",
+   "text": "I have acne on my chin since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-042",
+   "text": "I have hair loss on my chin yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-043",
+   "text": "I have hair growth on my lower back since yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-044",
+   "text": "I have hair growth on my chest since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-045",
+   "text": "I have acne on my lower back and neck since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "NECK",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-046",
+   "text": "I have acne on my jaw today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-047",
+   "text": "I have hair growth on my scalp today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "SCALP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-048",
+   "text": "I have hair growth on my chin and upper back last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN",
+        "UPPER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-049",
+   "text": "I have hair growth on my upper lip today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-050",
+   "text": "I have hair loss on my scalp and chin 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "SCALP",
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-051",
+   "text": "I have hair growth on my face 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "FACE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-052",
+   "text": "I have hair growth on my lower back and upper back yesterday",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "UPPER_BACK",
+        "LOWER_BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-053",
+   "text": "I have hair growth on my chest 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-054",
+   "text": "I have acne on my chin and upper lip today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "UPPER_LIP",
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-055",
+   "text": "I have hair loss on my chest last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-056",
+   "text": "I have acne on my upper lip and scalp 3 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-16",
+       "skinAreas": [
+        "SCALP",
+        "UPPER_LIP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-057",
+   "text": "I have hair loss on my chin and chest this morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-058",
+   "text": "I have hair growth on my chest and jaw 2 days ago",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-17",
+       "skinAreas": [
+        "CHIN",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-059",
+   "text": "I have hair loss on my chest and scalp last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "SCALP",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-060",
+   "text": "I have hair growth on my jaw last night",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-18",
+       "skinAreas": [
+        "CHIN"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-061",
+   "text": "I have hair growth on my chest and chin since morning",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair growth",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "CHIN",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-062",
+   "text": "I have hair loss on my chest and scalp today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss",
+       "startedDay": "2026-12-19",
+       "skinAreas": [
+        "SCALP",
+        "CHEST"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-063",
+   "text": "I have acne today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "skin-hair-064",
+   "text": "I have acne on my knees today",
+   "modules": [
+    "pcos"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  }
+ ]
+}

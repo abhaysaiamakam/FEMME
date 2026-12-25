@@ -1,0 +1,240 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  COMPOSE_FILE: docker-compose.dev.yml
+  NODE_VERSION: "26"
+  PNPM_VERSION: "11.25.0"
+  PYTHON_VERSION: "3.14"
+
+jobs:
+  docs:
+    name: Docs traceability
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Coverage, references and links
+        run: python3 docs/tools/trace.py --check
+      - name: Threat model is current (M6.1)
+        run: |
+          python3 -m unittest discover -s docs/tools -p "test_*.py"
+          python3 docs/tools/threat_model.py --check
+      - name: Generated files are up to date
+        run: git diff --exit-code -- docs/
+
+  backend:
+    name: Backend (typecheck, lint, build, unit, e2e)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+          cache-dependency-path: backend/pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec prisma generate --config prisma7.config.ts
+      - name: Typecheck
+        run: pnpm exec tsc --noEmit -p tsconfig.json
+      - name: Lint
+        run: pnpm lint
+      - name: Build
+        run: pnpm build
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Generate throwaway CI secrets and env files
+        working-directory: .
+        run: |
+          set -euo pipefail
+          pg=$(openssl rand -hex 24); redis=$(openssl rand -hex 24)
+          jwt=$(openssl rand -hex 48); token=$(openssl rand -hex 32)
+          storage=$(openssl rand -base64 32)
+          for s in "$pg" "$redis" "$jwt" "$token" "$storage"; do echo "::add-mask::$s"; done
+          printf 'POSTGRES_PASSWORD=%s\nREDIS_PASSWORD=%s\nFEMME_INTELLIGENCE_URL=http://127.0.0.1:8010\nFEMME_INTELLIGENCE_TOKEN=%s\n' \
+            "$pg" "$redis" "$token" > .env
+          sed -e "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=$pg/" \
+              -e "s/^REDIS_PASSWORD=.*/REDIS_PASSWORD=$redis/" \
+              -e "s#femme_app:change-me@#femme_app:$pg@#" \
+              -e "s/^JWT_ACCESS_SECRET=.*/JWT_ACCESS_SECRET=$jwt/" \
+              -e "s/^FEMME_INTELLIGENCE_TOKEN=.*/FEMME_INTELLIGENCE_TOKEN=$token/" \
+              -e "s#^FEMME_STORAGE_MASTER_KEYS=.*#FEMME_STORAGE_MASTER_KEYS=ci:$storage#" \
+              backend/.env.e2e.example > backend/.env.e2e
+          if grep -q 'change-me' backend/.env.e2e; then echo "placeholder left in .env.e2e"; exit 1; fi
+
+      - name: OpenAPI documents are up to date (M2.6, ADR-055)
+        run: pnpm openapi:check
+
+      - name: Start PostgreSQL, Redis, Mailpit and intelligence service
+        working-directory: .
+        run: docker compose up -d --build --wait postgres-test redis mailpit intelligence
+
+      - name: Apply migrations to the e2e database
+        run: node --env-file=.env.e2e ./node_modules/prisma/build/index.js migrate deploy --config prisma7.config.ts
+
+      - name: E2E tests
+        run: pnpm test:e2e
+
+      - name: Service logs on failure
+        if: failure()
+        working-directory: .
+        run: docker compose logs --no-color --tail=200
+
+      - name: Stop services
+        if: always()
+        working-directory: .
+        run: docker compose down -v
+
+  intelligence:
+    name: Intelligence (ruff, pytest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: intelligence
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: intelligence/constraints.txt
+      - name: Install Tesseract OCR
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr
+      - run: pip install -r requirements-dev.txt -c constraints.txt
+      - name: Ruff
+        run: ruff check app tests evaluation
+      - name: Pytest
+        run: python -m pytest -q
+
+  extraction-gate:
+    name: Extraction release gate (synthetic set, DD-024)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build intelligence image
+        run: docker build -t femme-intelligence:gate ./intelligence
+      # Run in the service's own image: OCR differs between Tesseract versions, so only that result stands for a release.
+      # The command exits 1 when any approved threshold is not met; thresholds are never lowered without the owner.
+      - name: Evaluate and gate
+        shell: bash  # with pipefail, so the gate's exit code is not hidden by tee
+        run: >
+          docker run --rm --network none
+          -v "$PWD/intelligence/evaluation:/srv/evaluation:ro"
+          -w /srv femme-intelligence:gate
+          python -m evaluation.run --gate | tee "$RUNNER_TEMP/extraction-evaluation.md"
+      # M5.7 (DOC-077, plan D5): no wrong prompt on any case that must be silent; stated cases found 90% typed, 80% scanned.
+      - name: Evaluate and gate condition mentions
+        shell: bash
+        run: >
+          docker run --rm --network none
+          -v "$PWD/intelligence/evaluation:/srv/evaluation:ro"
+          -w /srv femme-intelligence:gate
+          python -m evaluation.mentions --gate | tee "$RUNNER_TEMP/condition-mentions-evaluation.md"
+      - name: Evaluation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: extraction-evaluation
+          path: |
+            ${{ runner.temp }}/extraction-evaluation.md
+            ${{ runner.temp }}/condition-mentions-evaluation.md
+
+  images:
+    name: Docker images build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build backend image
+        run: docker build -t femme-backend:ci ./backend
+      - name: Build intelligence image
+        run: docker build -t femme-intelligence:ci ./intelligence
+      - name: Backend image starts as non-root and has compiled entrypoint
+        run: |
+          test "$(docker run --rm --entrypoint id femme-backend:ci -un)" = node
+          docker run --rm --entrypoint test femme-backend:ci -f dist/main.js
+      - name: Intelligence image health check
+        run: |
+          docker run -d --name intel -e FEMME_INTELLIGENCE_TOKEN=ci-smoke -p 127.0.0.1:18010:8010 femme-intelligence:ci
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:18010/health && exit 0; sleep 2; done
+          docker logs intel; exit 1
+
+  secret-scan:
+    name: Secret scan (full history)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks
+        run: >
+          docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.30.0
+          git /repo --redact --verbose --exit-code 1
+
+  image-scan:
+    name: Intelligence image scan (M6.1 F-04)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      # Built on the current base with the distribution's fixes applied (see the Dockerfile).
+      - name: Build the image
+        run: docker build --pull -t femme-intelligence ./intelligence
+      # Fails on High and Critical findings that already have a fix. Findings with no fix yet are tracked as R-55
+      # and reviewed each milestone, not hidden.
+      - name: Trivy
+        run: >
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
+          aquasec/trivy:0.77.0 image --scanners vuln --severity HIGH,CRITICAL --ignore-unfixed
+          --exit-code 1 femme-intelligence
+
+  dependency-audit:
+    name: Dependency audit (production)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: ${{ env.PNPM_VERSION }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: pnpm audit (production dependencies, high and above)
+        working-directory: backend
+        run: pnpm audit --prod --audit-level=high
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: pip-audit (pinned lock)
+        working-directory: intelligence
+        run: |
+          pip install pip-audit==2.10.0
+          pip-audit --requirement constraints.txt --no-deps --disable-pip --progress-spinner off

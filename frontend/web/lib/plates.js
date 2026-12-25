@@ -1,0 +1,21 @@
+// Food pictures for the Pregnancy home screen. Only pictures: what is suggested comes from FEMME's reviewed content.
+// plates drawn from above: a steel bowl or a plate, then what is on it
+const e = (x, y, r, f, q, a) => ({ x, y, r, q: q || r, f, t: a ? `rotate(${a} ${x} ${y})` : '' });
+const rnd = (n) => { let s = n; return () => (s = (s * 16807) % 2147483647) / 2147483647; };
+const bowl = (c, c2) => [e(50, 50, 47, '#8f8a8c'), e(50, 49.2, 46, '#e9e4e2'), e(50, 50, 41, '#a9a3a4'), e(50, 50.6, 39, c2), e(50, 50, 38, c)], plate = [e(50, 50, 47, '#b9adaa'), e(50, 49.2, 46, '#f6efec'), e(50, 50, 38, '#e6dbd6'), e(50, 50.6, 37, '#f3ebe6')];
+const spread = (n, seed, R, fn) => { const r = rnd(seed), a = []; for (let i = 0; i < n; i++) { const d = Math.sqrt((i + .5) / n) * R, t = i * 2.4 + r() * .7; a.push(...fn(50 + Math.cos(t) * d, 50 + Math.sin(t) * d, r, i)); } return a; };
+const leaf = (x, y, r) => [e(x, y, 4.2, '#2f7a35', 2, r() * 180)];
+export const ART = {
+  dal: () => [...bowl('#f0b32f', '#b97a12'), e(40, 38, 15, '#f7c95c', 7, -30), ...spread(9, 7, 28, (x, y, r) => [e(x, y, 6.5, '#2f6b2c', 3.4, r() * 180), e(x, y, 4, '#4d9442', 1, r() * 180)]), ...spread(7, 31, 30, (x, y, r) => [e(x, y, 2.6, '#b8321f', 1.2, r() * 180)])],
+  roti: () => [...plate, e(50, 51.5, 32, '#b98a4e'), e(50, 50, 32, '#e2bd80'), ...spread(26, 5, 28, (x, y, r, i) => [e(x, y, 2 + r() * 3, i % 3 ? '#4f8a3f' : '#a8652c', 1.4 + r() * 1.6, r() * 180)]), e(42, 40, 13, '#f0d3a0', 5, -35)],
+  curd: () => [...bowl('#fff9f0', '#cfc3b4'), e(47, 47, 26, '#ffffff', 22), e(54, 55, 17, '#f3e9dc', 12, 20), e(50, 51, 9, '#ffffff', 6, 20), ...spread(5, 11, 14, leaf)],
+  chana: () => [...bowl('#a5461c', '#6d2a0e'), ...spread(26, 3, 33, (x, y) => [e(x, y + 1, 6.2, '#7a3812'), e(x, y, 6, '#d99a4c'), e(x - 1.6, y - 1.8, 2, '#f3cd92', 1.3)]), ...spread(7, 19, 28, leaf)],
+  guava: () => [...plate, ...[[36, 41, 0], [64, 41, 40], [50, 66, 80]].flatMap(([x, y, a]) => [e(x, y + 1.2, 16.5, '#5f8f34'), e(x, y, 16, '#a9c95c'), e(x, y, 14, '#fbd9cf'), e(x, y, 9.5, '#f28d86'), ...[0, 1, 2, 3, 4, 5, 6].map((i) => e(x + Math.cos(i * .9 + a) * 6, y + Math.sin(i * .9 + a) * 6, 1.3, '#fbeccb')), e(x, y, 3.4, '#f7b0a4')])],
+  orange: () => [...plate, ...[[36, 41], [64, 42], [50, 66]].flatMap(([x, y]) => [e(x, y + 1.2, 16.5, '#d2650a'), e(x, y, 16, '#f58a1f'), e(x, y, 13.6, '#ffe3b5'), ...[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const t = i * 45; return e(x + Math.cos(t * Math.PI / 180) * 7, y + Math.sin(t * Math.PI / 180) * 7, 5.4, '#ff9d2e', 2.5, t); })])],
+  nuts: () => [...bowl('#6d1230', '#4a0a20'), ...spread(17, 9, 31, (x, y, r, i) => { const a = r() * 180; return i % 3 === 2 ? [e(x, y + 1, 7, '#8d5a26', 5.6, a), e(x, y, 6.8, '#d8a45e', 5.2, a), e(x, y, 5.5, '#a8712f', 1, a), e(x, y, 4.6, '#a8712f', 1, a + 90)] : [e(x, y + 1, 8.4, '#5e2a10', 5, a), e(x, y, 8.2, '#a9592a', 4.7, a), e(x, y - .6, 6, '#c67a42', 1.2, a)]; })],
+  sprouts: () => [...bowl('#e9e3b4', '#a9a26a'), ...spread(34, 13, 33, (x, y, r) => { const a = r() * 180; return [e(x, y, 7, '#fbf6dc', 1.3, a), e(x, y + .6, 3.7, '#4e6e26', 2.8, a), e(x, y, 3.5, '#8fb045', 2.6, a)]; }), ...spread(8, 23, 28, (x, y, r) => [e(x, y, 2.9, '#d8392c', 2.2, r() * 180)])],
+  idli: () => [...plate, ...[[38, 38], [64, 44], [45, 66]].flatMap(([x, y]) => [e(x, y + 1.8, 16, '#c9beb0', 14), e(x, y, 16, '#fffdf7', 14), e(x - 3, y - 3, 8, '#ffffff', 5)]), e(72, 70, 9.5, '#8f8a8c'), e(72, 69.6, 8.6, '#5d9a45'), e(70, 68, 3, '#87bd68', 1.6)],
+  khichdi: () => [...bowl('#e8b648', '#a87a1c'), ...spread(46, 17, 34, (x, y, r, i) => [e(x, y, 3.2, i % 3 ? '#fbe3a0' : '#c98f28', 1.4, r() * 180)]), ...spread(9, 29, 29, (x, y, r, i) => [e(x, y, 3, i % 2 ? '#5b9a3c' : '#e8702a')]), e(50, 48, 9, '#fff3c4', 7)],
+  veg: () => [...bowl('#c4561f', '#7d300d'), ...spread(16, 21, 31, (x, y, r, i) => { const c = [['#e98a2b', '#f7b25c'], ['#4f8f36', '#7fb95a'], ['#f0dcae', '#fff3d2'], ['#7c2f7a', '#a457a0']][i % 4], a = r() * 180; return [e(x, y + 1, 7, 'rgba(70,15,0,.4)', 5.4, a), e(x, y, 6.8, c[0], 5.2, a), e(x - 1, y - 1, 4, c[1], 2.4, a)]; })],
+  egg: () => [...plate, ...[[37, 40, 20], [64, 43, -30], [49, 67, 80]].flatMap(([x, y, a]) => [e(x, y + 1.4, 15.5, '#cfc3b8', 12, a), e(x, y, 15.2, '#ffffff', 11.8, a), e(x, y, 7.4, '#f0a51e'), e(x - 1.6, y - 1.8, 2.8, '#ffcd61', 2)])],
+};

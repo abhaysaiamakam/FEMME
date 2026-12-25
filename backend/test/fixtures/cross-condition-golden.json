@@ -1,0 +1,37 @@
+{
+  "about": "Expected dataset of the two golden scenarios (M11.1, CXI-002), written by hand from the inputs in cross-condition-golden.e2e-spec.ts. Synthetic data only. Lines are sorted. Four values come from the writers' own defaults, not the inputs: the unit stored as 'lb', pairingReviewRequired and clinicalStatus.",
+  "pcosMigraine": {
+    "observations": [
+      "laboratory-results laboratory-result \"Fasting glucose\" code=GLUCOSE_FASTING/1558-6 q=99 mg/dL = 5.495237460867248385 mmol/L c=- t=2026-02-10 {} []",
+      "laboratory-results laboratory-result \"T3\" code=- q=1.2 ng/mL = - c=- t=2026-02-12 {} [REPORTED_DATE_USED,UNIT_UNKNOWN,UNMAPPED_TERM]",
+      "laboratory-results laboratory-result \"TSH (thyroid stimulating hormone)\" code=TSH/3016-3 q=2.4 mIU/L = - c=- t=2026-02-10 {} [UNIT_UNKNOWN]",
+      "measurements measurement.blood_glucose \"Blood glucose\" code=- q=99 mg/dL = 5.495237460867248385 mmol/L c=- t=2026-02-01@UTC {pairingReviewRequired=false} [ZONE_NOT_CAPTURED]",
+      "measurements measurement.weight \"Weight\" code=- q=150 lb = 68038.8555 g c=- t=2026-02-01 {pairingReviewRequired=false} []",
+      "medication-doses medication-dose \"Dose\" code=- q=- c=TAKEN t=2026-02-04@UTC {} [ZONE_NOT_CAPTURED]",
+      "reproductive-observations reproductive-observation.basal_body_temperature \"Basal body temperature\" code=- q=36.5 Cel = 36.5 Cel c=- t=2026-02-20 {measurementMethod=ORAL} []",
+      "symptoms symptom \"Cramps\" code=CRAMPS q=- c=- t=2026-02-05 {} []",
+      "symptoms symptom \"Headache\" code=HEADACHE q=- c=- t=2026-03-10@Asia/Kolkata {} []",
+      "symptoms symptom \"Headache\" code=HEADACHE q=5 {score} = 5 {score} c=MODERATE t=2026-02-04 {} []",
+      "symptoms symptom \"Headache\" code=HEADACHE q=7 {score} = 7 {score} c=SEVERE t=2026-01-02@Asia/Kolkata {} []"
+    ],
+    "spans": [
+      "conditions condition \"Migraine\" code=MIGRAINE c=ACTIVE 2023-06..- {} [COARSE_DATE,OPEN_ENDED]",
+      "conditions condition \"PCOS\" code=PCOS c=ACTIVE 2021..- {} [COARSE_DATE,OPEN_ENDED]",
+      "cycles cycle \"Menstrual cycle\" code=- c=- 2026-03-12..- {} [END_NOT_RECORDED]",
+      "cycles cycle \"Menstrual cycle\" code=- c=MEDIUM 2026-01-03..2026-01-07 {} []",
+      "cycles cycle \"Menstrual cycle\" code=- c=MEDIUM 2026-02-05..2026-02-09 {} []",
+      "medications medication \"Metformin\" code=- c=ACTIVE 2025-11-01..- {routeCode=ORAL,routeVersion=1} [OPEN_ENDED,UNMAPPED_TERM]"
+    ]
+  },
+  "partialAndUnmapped": {
+    "observations": [
+      "allergies allergy \"Latex\" code=- q=- c=LATEX t=- {assertion=SUSPECTED,clinicalStatus=ACTIVE} [UNMAPPED_TERM]",
+      "family-history family-history \"diabetes\" code=- q=- c=MOTHER t=- {} [UNMAPPED_TERM]",
+      "measurements measurement.other \"Other measurement\" code=- q=3 stone = - c=- t=2026-04 {pairingReviewRequired=false} [COARSE_DATE,UNIT_UNKNOWN]",
+      "symptoms symptom \"odd pulling feeling\" code=- q=- c=- t=2026-02 {} [COARSE_DATE,UNMAPPED_TERM]"
+    ],
+    "spans": [
+      "conditions condition \"Something unusual\" code=- c=ACTIVE -..- {} [OPEN_ENDED,START_NOT_RECORDED,UNMAPPED_TERM]"
+    ]
+  }
+}

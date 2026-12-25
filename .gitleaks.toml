@@ -1,0 +1,36 @@
+# gitleaks configuration (read automatically by `gitleaks git|dir` at the repository root,
+# including the CI secret-scan job).
+#
+# Default rules stay in force. Each allowlist below is scoped to ONE rule, ONE file and the
+# EXACT synthetic value, so any other value in those files, or the same value anywhere else,
+# is still reported. Reviewed by the owner's instruction on 2026-12-05 (TD-45 follow-up,
+# OWNER-DECISION-M2.1-M2.2 §2.3). New entries need the same review; never allowlist whole files.
+
+title = "FEMME gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Consent policy seed placeholder version string, not a credential (migration 20261205130100, M1.3)"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''backend/prisma/migrations/20261205130100_consent_policy_governance/migration\.sql$''']
+regexTarget = "secret"
+regexes = ['''^0\.1-placeholder$''']
+
+[[allowlists]]
+description = "Synthetic token in a log-redaction test (M0.5)"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''backend/src/observability/__tests__/json-logger\.spec\.ts$''']
+regexTarget = "secret"
+regexes = ['''^abc123-synthetic$''']
+
+[[allowlists]]
+description = "Unsigned test JWT (payload sub=user-123, signature is the literal text 'signature-value') in a redaction test (M0.5)"
+targetRules = ["jwt"]
+condition = "AND"
+paths = ['''backend/src/observability/__tests__/redaction\.spec\.ts$''']
+regexTarget = "secret"
+regexes = ['''^eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiJ1c2VyLTEyMyIsInNpZCI6InNlc3MifQ\.''']

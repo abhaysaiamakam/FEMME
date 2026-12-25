@@ -1,0 +1,140 @@
+{
+  "abstention_reasons": [],
+  "algorithm_version": "reproductive-engine-1.0.0",
+  "analyzed_on": "2026-06-23",
+  "backtest": {
+    "interval_hits": 0,
+    "interval_trials": 0,
+    "mean_absolute_error_days": 1.1666666666666667,
+    "naive_last_interval_error_days": 2.0,
+    "points": 3,
+    "skill_vs_naive": 0.41666666666666663
+  },
+  "context_flags": [
+    "SMALL_SAMPLE_WIDENED",
+    "UNVERIFIED_RECORDS_USED"
+  ],
+  "cycle_analysis": {
+    "accepted_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005",
+      "c006"
+    ],
+    "accepted_observation_ids": [],
+    "excluded_records": [],
+    "limitations": [
+      "One or more accepted cycles have no period end date; their interval overlap could not be fully assessed.",
+      "Some accepted evidence is unverified and should be interpreted with appropriate uncertainty."
+    ],
+    "maximum_observed_interval_days": 30,
+    "median_observed_interval_days": 28.5,
+    "minimum_observed_interval_days": 27,
+    "observation_association_findings": [],
+    "observation_excluded_records": [],
+    "observed_interval_count": 6,
+    "observed_start_intervals_days": [
+      28,
+      29,
+      27,
+      30,
+      28,
+      29
+    ],
+    "unverified_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005",
+      "c006"
+    ],
+    "unverified_observation_ids": []
+  },
+  "data_quality": {
+    "accepted_interval_count": 6,
+    "bbt_reading_count": null,
+    "days_since_last_period_start": 2,
+    "interval_mad_days": 0.5,
+    "interval_median_days": 28.5,
+    "interval_range_days": 3,
+    "lh_positive_count": null,
+    "merged_record_ids": [],
+    "recovered_record_ids": [],
+    "set_aside_interval_count": 0,
+    "unverified_share": 1.0,
+    "used_interval_count": 6
+  },
+  "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+  ],
+  "limitations": [
+    "Some of the period records used are unverified.",
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+  ],
+  "predictions": [
+    {
+      "algorithm_version": "reproductive-engine-1.0.0",
+      "calibration_basis": "WIDENED_SMALL_SAMPLE",
+      "confidence": null,
+      "context_flags": [
+        "SMALL_SAMPLE_WIDENED",
+        "UNVERIFIED_RECORDS_USED"
+      ],
+      "disclaimers": [
+        "ESTIMATE_NOT_GUARANTEE",
+        "NOT_CONTRACEPTION"
+      ],
+      "evidence_record_ids": [
+        "c000",
+        "c001",
+        "c002",
+        "c003",
+        "c004",
+        "c005",
+        "c006"
+      ],
+      "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+      "intervals": [
+        {
+          "level": 0.8,
+          "lower": "2026-07-17",
+          "upper": "2026-07-23"
+        },
+        {
+          "level": 0.9,
+          "lower": "2026-07-17",
+          "upper": "2026-07-23"
+        }
+      ],
+      "limitations": [
+        "Some of the period records used are unverified.",
+        "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+        "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+        "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+      ],
+      "model_contributions": [
+        {
+          "backtest_mean_absolute_error_days": 1.1666666666666667,
+          "backtest_points": 3,
+          "forecast_interval_days": 28.5,
+          "model_id": "personal_median_recent",
+          "model_version": "1.0.0",
+          "weight": 1.0
+        }
+      ],
+      "predicted_date": "2026-07-20",
+      "type": "NEXT_PERIOD"
+    }
+  ],
+  "request_sha256": "3605a69293c36a02b9c180befefe87e38d84c659c4f0cf671be411f6c38d3c99",
+  "schema_version": "1.0",
+  "status": "GENERATED"
+}

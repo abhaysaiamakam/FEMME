@@ -1,0 +1,1600 @@
+{
+ "category": "MIGRAINE_DETAILS",
+ "cases": [
+  {
+   "id": "migraine-details-001",
+   "text": "I have a headache this morning, on the left side, I can't stand the noise, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "soundSensitivity": true,
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-002",
+   "text": "I have a migraine last night, I think it is because of coffee, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "CAFFEINE"
+       ],
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-003",
+   "text": "I have a headache since morning, maybe because of my period, a storm is coming",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "PERIOD"
+       ],
+       "weather": [
+        "STORMY"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-004",
+   "text": "I have a headache last night, I think it is because of stress",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "STRESS"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-005",
+   "text": "I have a headache this morning, and light hurts, I think it is because of coffee",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "lightSensitivity": true,
+       "triggers": [
+        "CAFFEINE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-006",
+   "text": "I have a headache yesterday, on the left side, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-007",
+   "text": "I have a headache since morning, no nausea, and light hurts, at the back of my head",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "nausea": false,
+       "lightSensitivity": true,
+       "headAreas": [
+        "BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-008",
+   "text": "I have a headache this morning, on the left side, maybe because of my period",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "triggers": [
+        "PERIOD"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-009",
+   "text": "I have a migraine today, on the right side, maybe because of my period",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "RIGHT_SIDE"
+       ],
+       "triggers": [
+        "PERIOD"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-010",
+   "text": "I have a headache since morning, on the left side, probably because of no sleep",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "triggers": [
+        "POOR_SLEEP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-011",
+   "text": "I have a migraine yesterday, the weather is humid, I think it is because of stress, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "weather": [
+        "HUMID"
+       ],
+       "triggers": [
+        "STRESS"
+       ],
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-012",
+   "text": "I have a headache since morning, and light hurts, on the left side, probably because of no sleep",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "lightSensitivity": true,
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "triggers": [
+        "POOR_SLEEP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-013",
+   "text": "I have a migraine this morning, around my eye",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "AROUND_EYE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-014",
+   "text": "I have a headache 2 days ago, after I skipped lunch, a storm is coming, on the right side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-17",
+       "triggers": [
+        "MISSED_MEAL"
+       ],
+       "weather": [
+        "STORMY"
+       ],
+       "headAreas": [
+        "RIGHT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-015",
+   "text": "I have a migraine since yesterday, on the left side, and light hurts",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "lightSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-016",
+   "text": "I have a headache today, I think it is because of stress, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "STRESS"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-017",
+   "text": "I have a headache this morning, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-018",
+   "text": "I have a migraine this morning, around my eye, no nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "nausea": false
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-019",
+   "text": "I have a migraine since yesterday, after I skipped lunch, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "MISSED_MEAL"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-020",
+   "text": "I have a migraine since morning, at the back of my head, no nausea, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "BACK"
+       ],
+       "nausea": false,
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-021",
+   "text": "I have a headache since yesterday, after I skipped lunch, I can't stand the noise, at the back of my head",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "MISSED_MEAL"
+       ],
+       "soundSensitivity": true,
+       "headAreas": [
+        "BACK"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-022",
+   "text": "I have a migraine 3 days ago, probably because of no sleep, on the right side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-16",
+       "triggers": [
+        "POOR_SLEEP"
+       ],
+       "headAreas": [
+        "RIGHT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-023",
+   "text": "I have a migraine this morning, maybe because of my period, the weather is humid, no nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "PERIOD"
+       ],
+       "weather": [
+        "HUMID"
+       ],
+       "nausea": false
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-024",
+   "text": "I have a headache since yesterday, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-025",
+   "text": "I have a migraine since morning, on the right side, and light hurts",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "RIGHT_SIDE"
+       ],
+       "lightSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-026",
+   "text": "I have a headache today, around my eye, I think it is because of coffee",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "triggers": [
+        "CAFFEINE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-027",
+   "text": "I have a headache 3 days ago, a storm is coming",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-16",
+       "weather": [
+        "STORMY"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-028",
+   "text": "I have a migraine since morning, maybe because of my period, no nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "PERIOD"
+       ],
+       "nausea": false
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-029",
+   "text": "I have a migraine this morning, the weather is humid, I think it is because of coffee, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "weather": [
+        "HUMID"
+       ],
+       "triggers": [
+        "CAFFEINE"
+       ],
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-030",
+   "text": "I have a migraine yesterday, maybe because of my period, I can't stand the noise, and light hurts",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "PERIOD"
+       ],
+       "soundSensitivity": true,
+       "lightSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-031",
+   "text": "I have a headache 2 days ago, I think it is because of stress",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-17",
+       "triggers": [
+        "STRESS"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-032",
+   "text": "I have a migraine today, I think it is because of stress, I can't stand the noise, a storm is coming",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "STRESS"
+       ],
+       "soundSensitivity": true,
+       "weather": [
+        "STORMY"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-033",
+   "text": "I have a migraine this morning, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-034",
+   "text": "I have a headache 2 days ago, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-17",
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-035",
+   "text": "I have a migraine last night, around my eye, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-036",
+   "text": "I have a migraine 2 days ago, I can't stand the noise, no nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-17",
+       "soundSensitivity": true,
+       "nausea": false
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-037",
+   "text": "I have a headache today, on the left side, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-038",
+   "text": "I have a migraine yesterday, around my eye, with nausea",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "nausea": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-039",
+   "text": "I have a migraine 2 days ago, at the back of my head, probably because of no sleep",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-17",
+       "headAreas": [
+        "BACK"
+       ],
+       "triggers": [
+        "POOR_SLEEP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-040",
+   "text": "I have a migraine 3 days ago, on the left side, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-16",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-041",
+   "text": "I have a headache 3 days ago, on the left side, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-16",
+       "headAreas": [
+        "LEFT_SIDE"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-042",
+   "text": "I have a headache last night, after I skipped lunch",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "MISSED_MEAL"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-043",
+   "text": "I have a headache yesterday, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-044",
+   "text": "I have a headache since yesterday, after I skipped lunch, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "triggers": [
+        "MISSED_MEAL"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-045",
+   "text": "I have a headache 3 days ago, with nausea, around my eye",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-16",
+       "nausea": true,
+       "headAreas": [
+        "AROUND_EYE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-046",
+   "text": "I have a migraine last night, the weather is humid, I can't stand the noise, I think it is because of stress",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "weather": [
+        "HUMID"
+       ],
+       "soundSensitivity": true,
+       "triggers": [
+        "STRESS"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-047",
+   "text": "I have a migraine this morning, around my eye, after I skipped lunch",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "triggers": [
+        "MISSED_MEAL"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-048",
+   "text": "I have a migraine today, after I skipped lunch",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "MISSED_MEAL"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-049",
+   "text": "I have a migraine 2 days ago, on the left side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-17",
+       "headAreas": [
+        "LEFT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-050",
+   "text": "I have a headache today, and light hurts, I think it is because of stress, on the left side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "lightSensitivity": true,
+       "triggers": [
+        "STRESS"
+       ],
+       "headAreas": [
+        "LEFT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-051",
+   "text": "I have a migraine yesterday, with nausea, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "nausea": true,
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-052",
+   "text": "I have a migraine this morning, and light hurts, probably because of no sleep",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "lightSensitivity": true,
+       "triggers": [
+        "POOR_SLEEP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-053",
+   "text": "I have a headache this morning, I think it is because of coffee",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "triggers": [
+        "CAFFEINE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-054",
+   "text": "I have a headache today, the weather is humid, maybe because of my period, I can't stand the noise",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "weather": [
+        "HUMID"
+       ],
+       "triggers": [
+        "PERIOD"
+       ],
+       "soundSensitivity": true
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-055",
+   "text": "I have a migraine 3 days ago, on the left side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-16",
+       "headAreas": [
+        "LEFT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-056",
+   "text": "I have a migraine this morning, no nausea, the weather is humid, I think it is because of stress",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "nausea": false,
+       "weather": [
+        "HUMID"
+       ],
+       "triggers": [
+        "STRESS"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-057",
+   "text": "I have a migraine 3 days ago, around my eye, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-16",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-058",
+   "text": "I have a headache since morning, a storm is coming, no nausea, I think it is because of coffee",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "weather": [
+        "STORMY"
+       ],
+       "nausea": false,
+       "triggers": [
+        "CAFFEINE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-059",
+   "text": "I have a headache last night, around my eye, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-060",
+   "text": "I have a headache last night, with nausea, on the left side",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "nausea": true,
+       "headAreas": [
+        "LEFT_SIDE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-061",
+   "text": "I have a migraine last night, with nausea, maybe because of my period",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18",
+       "nausea": true,
+       "triggers": [
+        "PERIOD"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-062",
+   "text": "I have a headache since morning, I can't stand the noise, around my eye",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19",
+       "soundSensitivity": true,
+       "headAreas": [
+        "AROUND_EYE"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-063",
+   "text": "I have a migraine today, at the back of my head, the weather is humid",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-19",
+       "headAreas": [
+        "BACK"
+       ],
+       "weather": [
+        "HUMID"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-064",
+   "text": "I have a headache since yesterday, around my eye, no nausea, probably because of no sleep",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-18",
+       "headAreas": [
+        "AROUND_EYE"
+       ],
+       "nausea": false,
+       "triggers": [
+        "POOR_SLEEP"
+       ]
+      }
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-065",
+   "text": "I have a headache today",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "nausea",
+       "lightSensitivity",
+       "soundSensitivity",
+       "headAreas",
+       "triggers",
+       "weather"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-066",
+   "text": "I have a headache today and I had coffee this morning",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache"
+      },
+      "absent": [
+       "triggers"
+      ]
+     }
+    ],
+    "notices": false
+   }
+  },
+  {
+   "id": "migraine-details-067",
+   "text": "I have a migraine today, no light sensitivity at all",
+   "modules": [
+    "migraine"
+   ],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine"
+      }
+     }
+    ],
+    "notices": false
+   }
+  }
+ ]
+}

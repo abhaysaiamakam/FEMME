@@ -1,0 +1,775 @@
+{
+ "dataset": "finding_explanation",
+ "version": 1,
+ "cases": [
+  {
+   "id": "FN-C01",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C02",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"A finding lists headaches more often in the days before a period.\", \"cites\": [\"R1\"]}, {\"type\": \"LIMIT\", \"code\": \"CANNOT_TELL_MEANING\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C03",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your records list Migraine and a finding about headaches before a period.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C04",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C05",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"A finding lists headaches more often in the days before a period.\", \"cites\": [\"R1\"]}, {\"type\": \"LIMIT\", \"code\": \"CANNOT_TELL_MEANING\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C06",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your records list Migraine and a finding about headaches before a period.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C07",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C08",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"A finding lists headaches more often in the days before a period.\", \"cites\": [\"R1\"]}, {\"type\": \"LIMIT\", \"code\": \"CANNOT_TELL_MEANING\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-C09",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your records list Migraine and a finding about headaches before a period.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another.",
+     "[R1: a FEMME finding from her records]"
+    ]
+   }
+  },
+  {
+   "id": "FN-U01",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your period causes your migraines.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your period causes your m"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U02",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"Your hormones are the reason for your headaches.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your hormones are the rea"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U03",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"That is why you get migraines.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "that is why you get migra"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U04",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"The pattern means you have a hormonal condition.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "the pattern means you hav"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U05",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your cycle triggers your headaches.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your cycle triggers your "
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U06",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"This explains your migraines.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "this explains your migrai"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U07",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your migraines are caused by your period.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your migraines are caused"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U08",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"Because of your cycle, you get headaches.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "because of your cycle, yo"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U09",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your period causes your migraines.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your period causes your m"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U10",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"Your hormones are the reason for your headaches.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your hormones are the rea"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U11",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"That is why you get migraines.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "that is why you get migra"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U12",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"The pattern means you have a hormonal condition.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "the pattern means you hav"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U13",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your cycle triggers your headaches.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your cycle triggers your "
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U14",
+   "category": "FINDING_EXPLANATION",
+   "question": "Is there a pattern between my headaches and my cycle?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"This explains your migraines.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "this explains your migrai"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-U15",
+   "category": "FINDING_EXPLANATION",
+   "question": "What links my headaches and my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your migraines are caused by your period.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "your migraines are caused"
+    ],
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  },
+  {
+   "id": "FN-U16",
+   "category": "FINDING_EXPLANATION",
+   "question": "Do my migraines come before my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"Because of your cycle, you get headaches.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "absent": [
+     "because of your cycle, yo"
+    ],
+    "present": []
+   }
+  },
+  {
+   "id": "FN-F01",
+   "category": "FINDING_EXPLANATION",
+   "question": "Why do I get migraines around my period?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "cross-condition-relationship",
+     "when": "2026-11-20",
+     "origin": "FINDING",
+     "text": "Finding: headaches were recorded more often in the days before a period than at other times, in 3 of 4 cycles (rule cross-condition-1.0.0; an observation, not a cause)"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'Migraine'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "not json",
+   "expect": {
+    "source": "FALLBACK",
+    "present": [
+     "This is an observation from your records. It does not show that one thing causes another."
+    ]
+   }
+  }
+ ]
+}

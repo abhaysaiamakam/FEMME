@@ -1,0 +1,72 @@
+"""Runs the held-out set once with the method as amended (settings from the research, none tuned here)."""
+import sys
+from fractions import Fraction
+from dataclasses import replace
+from evaluation.cycling_worlds_held_out import NOTHING, PAIRS, REAL, STOPPED, THINGS, make, trials
+import evaluation.cycling_worlds_held_out as W
+from app.discovery.cycling import Cycling, search_cycling
+from app.discovery.search import Code, Status
+from evaluation.discovery_worlds import TEST_DEFINITION
+
+D = replace(TEST_DEFINITION, pairs=PAIRS)
+C = Cycling(smoothing_width=2, prior_days=2, block_prior_events=Fraction(1), block_scale_limit=Fraction(4), longest_cycle_days=45, reach_days=20, min_complete_cycles=4)
+
+def one(logged, things, starts, days, definition=D):
+    out = set(); statuses = {}
+    for look in range(1, days // definition.look_days + 1):
+        r = search_cycling(definition, C, logged, things, starts, (), look * definition.look_days - 1)
+        statuses[r.status] = statuses.get(r.status, 0) + 1
+        out |= {(x.first, x.then) for x in r.results if x.code is Code.STATED}
+    return out, statuses
+
+def false_rate(world, count, seed=101, versions=1):
+    bad = 0; stat = {}
+    for logged, things, starts, days in trials(world, count, seed):
+        shown = set()
+        for v in range(1, versions + 1):
+            d = replace(D, version=v, **([{}, {"block_days": 75}, {"min_events": 7, "min_anchor_events": 7}, {"look_days": 165}, {"last_offset": 2}, {"block_days": 110}, {"look_days": 200}, {"episode_free_days": 2}, {"recent_days": 300}, {"min_events": 9}][(v - 1) % 10]))
+            s, st = one(logged, things, starts, days, d); shown |= s
+            for k, n in st.items(): stat[k] = stat.get(k, 0) + n
+        bad += bool(shown)
+    return 100 * bad / count, stat
+
+if __name__ == "__main__":
+    count = int(sys.argv[1]) if len(sys.argv) > 1 else 100
+    print(f"HELD-OUT SET, {count} diaries per line, shown something false in 24 months")
+    for world in NOTHING:
+        rate, stat = false_rate(world, count)
+        print(f"  {world.name:62s} {rate:5.1f}%   searched {stat.get(Status.SEARCHED, 0)} of {sum(stat.values())} looks", flush=True)
+    print("  ten versions one after another")
+    for world in (NOTHING[0], NOTHING[7], NOTHING[10]):
+        rate, _ = false_rate(world, max(30, count // 3), versions=10)
+        print(f"  {world.name:62s} {rate:5.1f}%", flush=True)
+    print("a real link (half the time) found at 12 / 24 / 36 months")
+    for real in REAL:
+        row = []
+        for months in real.months:
+            w = replace(real.world, months=months); found = 0
+            for logged, things, starts, days in trials(w, count, 202):
+                found += ("t0", "t1") in one(logged, things, starts, days)[0]
+            row.append(f"{100 * found / count:5.1f}%")
+        print(f"  {real.name:62s}", " / ".join(row), flush=True)
+    print("a link that stopped at 36 months: still stated when searched at 48 / 60 months")
+    row = []
+    for months in (48, 60):
+        w = replace(STOPPED, months=months); found = 0
+        for logged, things, starts, days in trials(w, count, 303):
+            found += ("t0", "t1") in one(logged, things, starts, days)[0]
+        row.append(f"{100 * found / count:5.1f}%")
+    print(f"  {STOPPED.name:62s}", " / ".join(row))
+
+
+# ===== stopped_latest.py (the correction) =====
+"""The stopped-link line again, judging only the latest search (the first run counted a pair stated at ANY earlier search)."""
+from dataclasses import replace
+exec(open('/private/tmp/claude-501/s/758470684888/scratchpad/heldout_run.py').read().split('if __name__')[0])
+for months in (36, 48, 60):
+    w = replace(STOPPED, months=months); found = 0; n = 100
+    for logged, things, starts, days in trials(w, n, 303):
+        look = days // D.look_days
+        r = search_cycling(D, C, logged, things, starts, (), look * D.look_days - 1)
+        found += any((x.first, x.then) == ("t0", "t1") and x.code is Code.STATED for x in r.results)
+    print(f"a link that stopped at 36 months, searched at {months} months, latest search only: still stated {found}%")

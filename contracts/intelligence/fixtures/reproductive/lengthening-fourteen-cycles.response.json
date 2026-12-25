@@ -1,0 +1,179 @@
+{
+  "abstention_reasons": [],
+  "algorithm_version": "reproductive-engine-1.0.0",
+  "analyzed_on": "2027-03-08",
+  "backtest": {
+    "interval_hits": 0,
+    "interval_trials": 2,
+    "mean_absolute_error_days": 1.7599638923102525,
+    "naive_last_interval_error_days": 1.0,
+    "points": 11,
+    "skill_vs_naive": -0.7599638923102525
+  },
+  "context_flags": [
+    "DRIFT_DETECTED",
+    "SMALL_SAMPLE_WIDENED"
+  ],
+  "cycle_analysis": {
+    "accepted_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002",
+      "c003",
+      "c004",
+      "c005",
+      "c006",
+      "c007",
+      "c008",
+      "c009",
+      "c010",
+      "c011",
+      "c012",
+      "c013",
+      "c014"
+    ],
+    "accepted_observation_ids": [],
+    "excluded_records": [],
+    "limitations": [
+      "One or more accepted cycles have no period end date; their interval overlap could not be fully assessed."
+    ],
+    "maximum_observed_interval_days": 37,
+    "median_observed_interval_days": 30.5,
+    "minimum_observed_interval_days": 24,
+    "observation_association_findings": [],
+    "observation_excluded_records": [],
+    "observed_interval_count": 14,
+    "observed_start_intervals_days": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "unverified_cycle_record_ids": [],
+    "unverified_observation_ids": []
+  },
+  "data_quality": {
+    "accepted_interval_count": 14,
+    "bbt_reading_count": null,
+    "days_since_last_period_start": 4,
+    "interval_mad_days": 3.5,
+    "interval_median_days": 30.5,
+    "interval_range_days": 13,
+    "lh_positive_count": null,
+    "merged_record_ids": [],
+    "recovered_record_ids": [],
+    "set_aside_interval_count": 0,
+    "unverified_share": 0.0,
+    "used_interval_count": 14
+  },
+  "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+  ],
+  "limitations": [
+    "Her recent cycles are changing length; the estimate follows the recent trend cautiously.",
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+  ],
+  "predictions": [
+    {
+      "algorithm_version": "reproductive-engine-1.0.0",
+      "calibration_basis": "WIDENED_SMALL_SAMPLE",
+      "confidence": null,
+      "context_flags": [
+        "DRIFT_DETECTED",
+        "SMALL_SAMPLE_WIDENED"
+      ],
+      "disclaimers": [
+        "ESTIMATE_NOT_GUARANTEE",
+        "NOT_CONTRACEPTION"
+      ],
+      "evidence_record_ids": [
+        "c000",
+        "c001",
+        "c002",
+        "c003",
+        "c004",
+        "c005",
+        "c006",
+        "c007",
+        "c008",
+        "c009",
+        "c010",
+        "c011",
+        "c012",
+        "c013",
+        "c014"
+      ],
+      "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+      "intervals": [
+        {
+          "level": 0.8,
+          "lower": "2027-04-11",
+          "upper": "2027-04-14"
+        },
+        {
+          "level": 0.9,
+          "lower": "2027-04-10",
+          "upper": "2027-04-15"
+        }
+      ],
+      "limitations": [
+        "Her recent cycles are changing length; the estimate follows the recent trend cautiously.",
+        "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+        "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+        "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+      ],
+      "model_contributions": [
+        {
+          "backtest_mean_absolute_error_days": 3.227272727272727,
+          "backtest_points": 11,
+          "forecast_interval_days": 34.5,
+          "model_id": "personal_median_recent",
+          "model_version": "1.0.0",
+          "weight": 0.010555470743462808
+        },
+        {
+          "backtest_mean_absolute_error_days": 0.5,
+          "backtest_points": 8,
+          "forecast_interval_days": 37.5,
+          "model_id": "personal_drift_damped",
+          "model_version": "1.0.0",
+          "weight": 0.43975312411401657
+        },
+        {
+          "backtest_mean_absolute_error_days": 0.0,
+          "backtest_points": 8,
+          "forecast_interval_days": 38.0,
+          "model_id": "personal_drift_linear",
+          "model_version": "1.0.0",
+          "weight": 0.43975312411401657
+        },
+        {
+          "backtest_mean_absolute_error_days": 1.0,
+          "backtest_points": 11,
+          "forecast_interval_days": 37.0,
+          "model_id": "naive_last_interval",
+          "model_version": "1.0.0",
+          "weight": 0.10993828102850414
+        }
+      ],
+      "predicted_date": "2027-04-11",
+      "type": "NEXT_PERIOD"
+    }
+  ],
+  "request_sha256": "7a63aea34784a60cfbf421fbc7a466a77bd8a4bfd0fcfece8ecc629c3cfe797e",
+  "schema_version": "1.0",
+  "status": "GENERATED"
+}

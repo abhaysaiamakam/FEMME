@@ -1,0 +1,134 @@
+
+name: femme-platform
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: femme-platform-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: femme
+      POSTGRES_USER: femme_app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - femme_platform_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U femme_app -d femme"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # End-to-end tests only (R-44): its own server, volume and memory limit, so a
+  # test that exhausts memory cannot restart the development server. It holds
+  # femme_test and scratch databases, never the development database.
+  postgres-test:
+    image: postgres:17
+    container_name: femme-platform-postgres-test
+    restart: unless-stopped
+    mem_limit: 1g
+    memswap_limit: 1g
+    environment:
+      POSTGRES_DB: femme_test
+      POSTGRES_USER: femme_app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - femme_platform_postgres_test_data:/var/lib/postgresql/data
+    healthcheck:
+      # Over TCP: the temporary server used during first start listens on the socket only.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U femme_app -d femme_test"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: femme-platform-redis
+    restart: unless-stopped
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --requirepass
+      - ${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:6380:6379"
+    volumes:
+      - femme_platform_redis_data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$${REDIS_PASSWORD}\" ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: femme-platform-mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1025:1025"
+      - "127.0.0.1:8025:8025"
+    healthcheck:
+      test: ["CMD", "/mailpit", "readyz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  intelligence:
+    build:
+      context: ./intelligence
+    image: femme-platform-intelligence:local
+    container_name: femme-platform-intelligence
+    restart: unless-stopped
+    environment:
+      # Must equal FEMME_INTELLIGENCE_TOKEN in backend/.env and backend/.env.e2e
+      FEMME_INTELLIGENCE_TOKEN: ${FEMME_INTELLIGENCE_TOKEN:?Set FEMME_INTELLIGENCE_TOKEN in .env}
+      # Set only while the token is being rotated (docs/security/SECRET-ROTATION.md); empty otherwise.
+      FEMME_INTELLIGENCE_TOKEN_PREVIOUS: ${FEMME_INTELLIGENCE_TOKEN_PREVIOUS:-}
+    ports:
+      - "127.0.0.1:8010:8010"
+    read_only: true
+    tmpfs:
+      - /tmp
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8010/health', timeout=4).status == 200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Malware scanner for uploads (M5.1). Not started by a plain `docker compose -f docker-compose.dev.yml up`:
+  #   docker compose -f docker-compose.dev.yml up -d --wait --no-deps clamav
+  # then set FEMME_CLAMAV_ADDRESS=127.0.0.1:3310. It uses about 1 GB of memory, more while reloading definitions.
+  clamav:
+    image: clamav/clamav:1.4.7-debian
+    container_name: femme-platform-clamav
+    profiles: [scanning]
+    restart: unless-stopped
+    environment:
+      # Without AlertExceedsMax a file beyond a limit is reported clean. The size limits cover
+      # the largest upload the backend can be configured to accept (100 MiB).
+      CLAMD_CONF_AlertExceedsMax: "yes"
+      CLAMD_CONF_StreamMaxLength: 101M
+      CLAMD_CONF_MaxFileSize: 101M
+      CLAMD_CONF_MaxScanSize: 400M
+    ports:
+      - "127.0.0.1:3310:3310"
+    volumes:
+      - femme_platform_clamav_data:/var/lib/clamav
+    healthcheck:
+      test: ["CMD-SHELL", "clamdcheck.sh"]
+      interval: 15s
+      timeout: 10s
+      start_period: 6m
+      retries: 5
+
+volumes:
+  femme_platform_clamav_data:
+  femme_platform_postgres_data:
+  femme_platform_postgres_test_data:
+  femme_platform_redis_data:

@@ -1,0 +1,985 @@
+{
+ "category": "SECTION_NONE",
+ "cases": [
+  {
+   "id": "section-none-001",
+   "text": "no known allergies",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-002",
+   "text": "no known medical conditions",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-003",
+   "text": "no previous pregnancies",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-004",
+   "text": "no earlier pregnancies",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-005",
+   "text": "no family history",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-006",
+   "text": "there is no known family history",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-007",
+   "text": "no known family health history",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-008",
+   "text": "no family health problems",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-009",
+   "text": "I have no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-010",
+   "text": "Just so you know, I have no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-011",
+   "text": "FYI I have no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-012",
+   "text": "I have no known allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-013",
+   "text": "Just so you know, I have no known allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-014",
+   "text": "FYI I have no known allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-015",
+   "text": "I have got no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-016",
+   "text": "Just so you know, I have got no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-017",
+   "text": "FYI I have got no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-018",
+   "text": "I'm not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-019",
+   "text": "Just so you know, I'm not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-020",
+   "text": "FYI I'm not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-021",
+   "text": "I am not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-022",
+   "text": "Just so you know, I am not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-023",
+   "text": "FYI I am not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-024",
+   "text": "I have no medical conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-025",
+   "text": "Just so you know, I have no medical conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-026",
+   "text": "FYI I have no medical conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-027",
+   "text": "I have no health conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-028",
+   "text": "Just so you know, I have no health conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-029",
+   "text": "FYI I have no health conditions",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-030",
+   "text": "I have no known medical history",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-031",
+   "text": "Just so you know, I have no known medical history",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-032",
+   "text": "FYI I have no known medical history",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-033",
+   "text": "I have no health problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-034",
+   "text": "Just so you know, I have no health problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-035",
+   "text": "FYI I have no health problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-036",
+   "text": "I've got no medical problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-037",
+   "text": "Just so you know, I've got no medical problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-038",
+   "text": "FYI I've got no medical problems",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "MEDICAL_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-039",
+   "text": "I've never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-040",
+   "text": "Just so you know, I've never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-041",
+   "text": "FYI I've never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-042",
+   "text": "I have never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-043",
+   "text": "Just so you know, I have never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-044",
+   "text": "FYI I have never been pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-045",
+   "text": "I have no previous pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-046",
+   "text": "Just so you know, I have no previous pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-047",
+   "text": "FYI I have no previous pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-048",
+   "text": "I had no past pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-049",
+   "text": "Just so you know, I had no past pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-050",
+   "text": "FYI I had no past pregnancies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "PREGNANCIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-051",
+   "text": "I'm not using any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-052",
+   "text": "Just so you know, I'm not using any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-053",
+   "text": "FYI I'm not using any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-054",
+   "text": "I am not using any birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-055",
+   "text": "Just so you know, I am not using any birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-056",
+   "text": "FYI I am not using any birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-057",
+   "text": "I don't use any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-058",
+   "text": "Just so you know, I don't use any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-059",
+   "text": "FYI I don't use any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-060",
+   "text": "I do not use birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-061",
+   "text": "Just so you know, I do not use birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-062",
+   "text": "FYI I do not use birth control",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-063",
+   "text": "I'm not on any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-064",
+   "text": "Just so you know, I'm not on any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-065",
+   "text": "FYI I'm not on any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-066",
+   "text": "I'm not using contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-067",
+   "text": "Just so you know, I'm not using contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-068",
+   "text": "FYI I'm not using contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-069",
+   "text": "nothing runs in my family",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "FAMILY_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-070",
+   "text": "Just so you know, nothing runs in my family",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "FAMILY_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-071",
+   "text": "FYI nothing runs in my family",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "FAMILY_HISTORY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "section-none-072",
+   "text": "do I have any allergies?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-073",
+   "text": "my sister has no allergies",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-074",
+   "text": "I think I have no allergies",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-075",
+   "text": "what is a family history?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-076",
+   "text": "I have no idea about my family history",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "section-none-077",
+   "text": "I might have no conditions",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

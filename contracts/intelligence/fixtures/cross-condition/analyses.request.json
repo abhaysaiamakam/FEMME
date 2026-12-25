@@ -1,0 +1,12 @@
+{
+  "contract": "cxi-analyses/1",
+  "tests": [
+    { "id": "t0", "kind": "exposure", "days_with_event_in": 9, "days_with_event": 12, "days_in": 60, "days": 336, "alpha": 0.05, "min_events": 5 },
+    { "id": "t1", "kind": "exposure", "days_with_event_in": 2, "days_with_event": 12, "days_in": 60, "days": 336, "alpha": 0.05, "min_events": 5 },
+    { "id": "t2", "kind": "frequency", "counts": [0, 2, 1, 0, 3] },
+    { "id": "t3", "kind": "series", "values": [3, 4, 4, 6, 7, 9] },
+    { "id": "t4", "kind": "pair", "first": [1, 2, 3, 4, 5], "second": [2, 1, 4, 3, 5], "min_pairs": 3 },
+    { "id": "t5", "kind": "baseline", "history": [10, 12, 14, 16, 18], "recent": [20, 13], "spread_multiple": 2, "min_spread": 0, "min_history": 5, "min_recent": 1 },
+    { "id": "t6", "kind": "frequency", "counts": [] }
+  ]
+}

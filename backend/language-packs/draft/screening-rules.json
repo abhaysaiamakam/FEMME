@@ -1,0 +1,257 @@
+{
+ "format": "draft-screening-rules/1",
+ "status": "ENGINEERING DRAFT phrase lists for native clinical reviewers: not reviewed, not for real users (M13.7). Phrases are matched as whole words; inflected forms must be listed.",
+ "rules": [
+  {
+   "key": "draft-hi-breathing",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "hi",
+   "phraseGroups": [
+    [
+     "सांस नहीं ले पा रही हूं",
+     "सांस नहीं ले पा रही हूँ",
+     "सांस लेने में तकलीफ",
+     "सांस लेने में बहुत तकलीफ",
+     "सांस फूल रही है",
+     "saans nahi le pa rahi hoon",
+     "saans lene mein takleef",
+     "saans lene mein dikkat"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-hi-breathing"
+  },
+  {
+   "key": "draft-hi-chest-pain",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "hi",
+   "phraseGroups": [
+    [
+     "सीने में तेज दर्द",
+     "सीने में बहुत दर्द",
+     "छाती में तेज दर्द",
+     "छाती में बहुत दर्द",
+     "seene mein tez dard",
+     "seene mein bahut dard",
+     "chhati mein tez dard"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-hi-chest-pain"
+  },
+  {
+   "key": "draft-hi-heavy-bleeding",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "hi",
+   "phraseGroups": [
+    [
+     "बहुत ज्यादा खून बह रहा है",
+     "बहुत खून बह रहा है",
+     "खून रुक नहीं रहा",
+     "bahut khoon beh raha hai",
+     "khoon ruk nahi raha"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-hi-heavy-bleeding"
+  },
+  {
+   "key": "draft-hi-fainting",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "hi",
+   "phraseGroups": [
+    [
+     "बेहोश हो गई",
+     "बेहोश हो गयी",
+     "बेहोश होने वाली हूं",
+     "behosh ho gayi",
+     "behosh ho gai"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-hi-fainting"
+  },
+  {
+   "key": "draft-hi-self-harm",
+   "format": "safety-text-rule/1",
+   "level": "CRISIS",
+   "language": "hi",
+   "phraseGroups": [
+    [
+     "मैं मरना चाहती हूं",
+     "मैं मरना चाहती हूँ",
+     "मैं मरना चाहता हूं",
+     "खुद को खत्म करना",
+     "खुद को नुकसान",
+     "आत्महत्या",
+     "jaan dena chahti hoon",
+     "mar jana chahti hoon",
+     "main marna chahti hoon",
+     "khud ko khatam",
+     "atmahatya"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-hi-self-harm"
+  },
+  {
+   "key": "draft-te-breathing",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "te",
+   "phraseGroups": [
+    [
+     "ఊపిరి ఆడటం లేదు",
+     "ఊపిరి తీసుకోవడం కష్టంగా ఉంది",
+     "ఊపిరి తీసుకోలేకపోతున్నాను",
+     "oopiri aadatam ledu",
+     "oopiri theesukovadam kashtamga undi"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-te-breathing"
+  },
+  {
+   "key": "draft-te-chest-pain",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "te",
+   "phraseGroups": [
+    [
+     "ఛాతీలో తీవ్రమైన నొప్పి",
+     "ఛాతీలో చాలా నొప్పి",
+     "గుండెలో తీవ్రమైన నొప్పి",
+     "chaatilo teevramaina noppi",
+     "chaatilo chala noppi"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-te-chest-pain"
+  },
+  {
+   "key": "draft-te-heavy-bleeding",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "te",
+   "phraseGroups": [
+    [
+     "చాలా రక్తస్రావం అవుతోంది",
+     "రక్తస్రావం ఆగడం లేదు",
+     "రక్తం ఆగడం లేదు",
+     "chala rakthasravam avutondi",
+     "rakthasravam aagadam ledu"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-te-heavy-bleeding"
+  },
+  {
+   "key": "draft-te-fainting",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "te",
+   "phraseGroups": [
+    [
+     "స్పృహ తప్పి పడిపోయాను",
+     "స్పృహ తప్పింది",
+     "spruha thappi padipoyanu",
+     "spruha thappindi"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-te-fainting"
+  },
+  {
+   "key": "draft-te-self-harm",
+   "format": "safety-text-rule/1",
+   "level": "CRISIS",
+   "language": "te",
+   "phraseGroups": [
+    [
+     "చనిపోవాలని ఉంది",
+     "చనిపోవాలనిపిస్తోంది",
+     "ఆత్మహత్య",
+     "నన్ను నేను గాయపరచుకోవాలని",
+     "chanipovalani undi",
+     "chanipovalanipistondi",
+     "aatmahatya"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-te-self-harm"
+  },
+  {
+   "key": "draft-kn-breathing",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "kn",
+   "phraseGroups": [
+    [
+     "ಉಸಿರಾಡಲು ಆಗುತ್ತಿಲ್ಲ",
+     "ಉಸಿರಾಟದ ತೊಂದರೆ ಇದೆ",
+     "ಉಸಿರು ಸಿಗುತ್ತಿಲ್ಲ",
+     "usiraadalu aagtilla",
+     "usiraatada tondare ide"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-kn-breathing"
+  },
+  {
+   "key": "draft-kn-chest-pain",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "kn",
+   "phraseGroups": [
+    [
+     "ಎದೆ ನೋವು ತೀವ್ರ",
+     "ಎದೆಯಲ್ಲಿ ತೀವ್ರ ನೋವು",
+     "ಎದೆಯಲ್ಲಿ ತುಂಬಾ ನೋವು",
+     "ede novu teevra",
+     "edeyalli tumba novu"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-kn-chest-pain"
+  },
+  {
+   "key": "draft-kn-heavy-bleeding",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "kn",
+   "phraseGroups": [
+    [
+     "ತುಂಬಾ ರಕ್ತಸ್ರಾವ ಆಗುತ್ತಿದೆ",
+     "ರಕ್ತಸ್ರಾವ ನಿಲ್ಲುತ್ತಿಲ್ಲ",
+     "tumba raktasraava aagtide",
+     "raktasraava nilluttilla"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-kn-heavy-bleeding"
+  },
+  {
+   "key": "draft-kn-fainting",
+   "format": "safety-text-rule/1",
+   "level": "EMERGENCY_NOW",
+   "language": "kn",
+   "phraseGroups": [
+    [
+     "ಪ್ರಜ್ಞೆ ತಪ್ಪಿ ಬಿದ್ದೆ",
+     "ಪ್ರಜ್ಞೆ ತಪ್ಪಿತು",
+     "prajne thappi bidde",
+     "prajne thappitu"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-kn-fainting"
+  },
+  {
+   "key": "draft-kn-self-harm",
+   "format": "safety-text-rule/1",
+   "level": "CRISIS",
+   "language": "kn",
+   "phraseGroups": [
+    [
+     "ಸಾಯಬೇಕು ಅನಿಸುತ್ತಿದೆ",
+     "ಸಾಯಬೇಕು ಅನಿಸುತ್ತದೆ",
+     "ಆತ್ಮಹತ್ಯೆ",
+     "ನನಗೆ ನಾನೇ ಹಾನಿ",
+     "saayabeku anisuttide",
+     "aatmahatye"
+    ]
+   ],
+   "guidanceContentKey": "guidance-draft-kn-self-harm"
+  }
+ ]
+}

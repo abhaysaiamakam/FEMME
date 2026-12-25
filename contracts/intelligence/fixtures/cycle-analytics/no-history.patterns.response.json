@@ -1,0 +1,59 @@
+{
+  "algorithm_version": "reproductive-analytics-engine-1.0.0",
+  "analyzed_on": "2026-12-31",
+  "excluded_records": [],
+  "limitations": [
+    "NO_USABLE_HISTORY"
+  ],
+  "parameters": {
+    "band_floor_days": 3,
+    "band_mad_multiple": 2.0,
+    "min_intervals": 6,
+    "min_occurrences": 3,
+    "spotting_min_cycles": 4,
+    "spotting_window_days": 5,
+    "window_cycles": 8
+  },
+  "request_sha256": "7742b94572f1742d60b02167eeba1e7fa71175a9f8eb6d20c53706cbb1774766",
+  "results": [
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 0,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_SHORT_CYCLES",
+      "occurrences": 0,
+      "status": "INSUFFICIENT_DATA",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    },
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 0,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_LONG_CYCLES",
+      "occurrences": 0,
+      "status": "INSUFFICIENT_DATA",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    },
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 0,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "occurrences": 0,
+      "status": "INSUFFICIENT_DATA",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "INSUFFICIENT_DATA",
+  "trace": []
+}

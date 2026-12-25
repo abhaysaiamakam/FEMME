@@ -1,0 +1,164 @@
+{
+  "status": "DRAFT: approves nothing; not reviewed by a clinician",
+  "sources": {},
+  "relationships": [
+    {
+      "key": "headache-low-fluid-intake",
+      "requirement": "CXI-055",
+      "healthDomains": [
+        "migraine"
+      ],
+      "analyticalPurpose": "Show headaches recorded on the same day as a day whose recorded drinks add up to less than the stated amount.",
+      "method": "Each day's recorded drinks are added in millilitres; each headache entry is checked for such a day under the stated amount on the same day; monthly counts of both beside each other.",
+      "rationale": "Not drinking enough is often mentioned as a possible headache trigger; no source has been checked for this draft, which is why it only counts and does not conclude.",
+      "limitations": "No published source is attached. Weak evidence. Co-occurrence only. The total is only what she recorded: a day she logged one drink may not be a day of low intake, and a day with nothing recorded is unknown. All drinks count alike. A headache may also lead her to drink or to log differently. Numbers not set by a clinician: requiredInputs.1 (1000 mL), analyses.0.minPairs.",
+      "requiredInputs": [
+        "symptoms.headache",
+        "hydration__lt1000"
+      ],
+      "sources": [],
+      "clinicianSets": [
+        "requiredInputs.1 (1000 mL)",
+        "analyses.0.minPairs"
+      ],
+      "numbers": {
+        "1000 mL": "CLINICIAN",
+        "same day": "the narrowest window"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "event-window",
+            "of": "symptoms.headache",
+            "around": "hydration__lt1000",
+            "daysBefore": 0,
+            "daysAfter": 0
+          }
+        ],
+        "analyses": [
+          {
+            "type": "together",
+            "first": "symptoms.headache",
+            "second": "hydration__lt1000",
+            "per": "month",
+            "minPairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "key": "headache-against-her-usual",
+      "requirement": "CXI-055",
+      "healthDomains": [
+        "migraine"
+      ],
+      "analyticalPurpose": "Show how the number of headache days in her recent cycles compares with her own earlier cycles.",
+      "method": "Headache days are counted in each cycle; the last two cycles are placed against the range of her earlier cycles.",
+      "rationale": "A change from her own usual is worth bringing to a visit; no source has been checked for this draft, so it only describes.",
+      "limitations": "No published source is attached. Describes her record only, never a cause. Fewer logged days can look like fewer headaches. Numbers not set by a clinician: analyses.0 (recentPeriods, spreadMultiple, minSpread, minHistory, minRecent).",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.headache"
+      ],
+      "sources": [],
+      "clinicianSets": [
+        "analyses.0.recentPeriods",
+        "analyses.0.spreadMultiple",
+        "analyses.0.minSpread",
+        "analyses.0.minHistory"
+      ],
+      "numbers": {
+        "2 recent cycles": "CLINICIAN",
+        "6 earlier cycles": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "series",
+            "of": "symptoms.headache",
+            "per": "cycle"
+          }
+        ],
+        "analyses": [
+          {
+            "type": "baseline",
+            "of": "symptoms.headache",
+            "per": "cycle",
+            "measure": "count",
+            "recentPeriods": 2,
+            "spreadMultiple": 2,
+            "minSpread": 1,
+            "minHistory": 6,
+            "minRecent": 2
+          }
+        ]
+      }
+    },
+    {
+      "key": "headache-period-with-sleep-and-water",
+      "requirement": "CXI-055",
+      "healthDomains": [
+        "migraine"
+      ],
+      "analyticalPurpose": "Show headaches around her period, with how often short sleep and low recorded drinks fell on those same days and on other days.",
+      "method": "The recurrence count around each period start, with the named records counted inside and outside those days.",
+      "rationale": "Several things may be recorded on the same days; showing them side by side avoids reading one alone.",
+      "limitations": "No published source is attached. Recorded together is not a cause. Drinks and sleep are only what she logged. Numbers not set by a clinician: the window, 360 minutes and 1000 mL.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.headache",
+        "sleep__lt360",
+        "hydration__lt1000"
+      ],
+      "sources": [],
+      "clinicianSets": [
+        "the window",
+        "360 minutes",
+        "1000 mL"
+      ],
+      "numbers": {
+        "360 minutes": "CLINICIAN",
+        "1000 mL": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "recordedWithinDays": 2,
+        "features": [
+          {
+            "type": "cycle-position",
+            "of": "symptoms.headache"
+          }
+        ],
+        "minimumCycles": 3,
+        "episodeFreeDays": 1,
+        "analyses": [
+          {
+            "type": "recurrence",
+            "of": "symptoms.headache",
+            "window": {
+              "daysBefore": 2,
+              "daysAfter": 2
+            },
+            "atLeast": {
+              "cycles": 2,
+              "of": 3
+            },
+            "coverage": {
+              "minOutsideShare": 0.3,
+              "minOutsideToInside": 0.5
+            },
+            "halves": {
+              "minCycles": 3
+            },
+            "alsoRecorded": [
+              "sleep__lt360",
+              "hydration__lt1000"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

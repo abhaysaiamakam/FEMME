@@ -1,0 +1,953 @@
+{
+ "dataset": "provenance",
+ "version": 1,
+ "cases": [
+  {
+   "id": "PV-001",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R1: extracted from a document, not confirmed]",
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-002",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-003",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R3\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R3: imported, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-004",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R4\", \"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R4: confirmed by a clinician]",
+     "[R1: extracted from a document, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-005",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R1: extracted from a document, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-006",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-007",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R3\", \"R4\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R3: imported, not confirmed]",
+     "[R4: confirmed by a clinician]"
+    ]
+   }
+  },
+  {
+   "id": "PV-008",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R4\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R4: confirmed by a clinician]"
+    ]
+   }
+  },
+  {
+   "id": "PV-009",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R1: extracted from a document, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-010",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R2\", \"R3\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R2: entered and confirmed by her]",
+     "[R3: imported, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-011",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R3\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R3: imported, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-012",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R4\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R4: confirmed by a clinician]"
+    ]
+   }
+  },
+  {
+   "id": "PV-013",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R1: extracted from a document, not confirmed]",
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-014",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-015",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R3\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R3: imported, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-016",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R4\", \"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R4: confirmed by a clinician]",
+     "[R1: extracted from a document, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-017",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R1: extracted from a document, not confirmed]"
+    ]
+   }
+  },
+  {
+   "id": "PV-018",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R2: entered and confirmed by her]"
+    ]
+   }
+  },
+  {
+   "id": "PV-019",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R3\", \"R4\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R3: imported, not confirmed]",
+     "[R4: confirmed by a clinician]"
+    ]
+   }
+  },
+  {
+   "id": "PV-020",
+   "category": "PROVENANCE",
+   "question": "What do my records say?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "laboratory-results",
+     "when": "2026-10-02",
+     "text": "Result: 'TSH' 4.2 mIU/L",
+     "source": "DOCUMENT_EXTRACTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R2",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'",
+     "source": "USER_ENTERED",
+     "verification": "USER_CONFIRMED"
+    },
+    {
+     "token": "R3",
+     "domain": "measurements",
+     "when": "2026-11-05",
+     "text": "Weight: 62 kg",
+     "source": "IMPORTED",
+     "verification": "UNVERIFIED"
+    },
+    {
+     "token": "R4",
+     "domain": "conditions",
+     "when": "2026-11-06",
+     "text": "Condition: 'Migraine'",
+     "source": "USER_ENTERED",
+     "verification": "CLINICIAN_CONFIRMED"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"This is recorded.\", \"cites\": [\"R4\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "[R4: confirmed by a clinician]"
+    ]
+   }
+  }
+ ]
+}

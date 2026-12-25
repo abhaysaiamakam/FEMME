@@ -1,0 +1,7104 @@
+{
+ "pcos-monthly/seed-1": {
+  "hash": "98239e702c7afb51d15517241d9225efbf34c1c6c6bf77e09bfeb1084051b0c9",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "cycleLengths": 6,
+    "weightsWithoutMonth": 2
+   },
+   "missingInformation": [
+    "LINKED_MEDICINES"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "cycleLengthsDays": {
+     "count": 6,
+     "shortest": 25,
+     "longest": 32
+    },
+    "months": [
+     {
+      "month": "2025-01",
+      "periodStarts": 1,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 60
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 2
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       32
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 67
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 73,
+        "highest": 73
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       27,
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 53,
+        "highest": 65
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 72
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 68
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 61,
+        "highest": 61
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 1
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-06",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "pcos-monthly/seed-2": {
+  "hash": "f2ec75d052b783de29b0e333975637718e860a957ee9116d312baf0dd69c3ce8",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "cycleLengths": 6,
+    "weightsWithoutMonth": 3
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "cycleLengthsDays": {
+     "count": 6,
+     "shortest": 25,
+     "longest": 31
+    },
+    "months": [
+     {
+      "month": "2025-01",
+      "periodStarts": 1,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 69,
+        "highest": 69
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 0,
+       "hairLoss": 1
+      },
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-02",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       29,
+       25
+      ],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 56,
+        "highest": 56
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       31
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 61,
+        "highest": 64
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 53,
+        "highest": 56
+       }
+      ],
+      "daysRecorded": {
+       "acne": 2,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-04",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 50,
+        "highest": 58
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 61,
+        "highest": 76
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 60,
+        "highest": 60
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 1,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-06",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "pcos-monthly/seed-3": {
+  "hash": "eac886bd00bbb890d83f554affb6ea6ceba9ebf24f32aec83f338cf43f9d14ac",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "cycleLengths": 6,
+    "weightsWithoutMonth": 3
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "cycleLengthsDays": {
+     "count": 6,
+     "shortest": 25,
+     "longest": 30
+    },
+    "months": [
+     {
+      "month": "2025-01",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 77,
+        "highest": 78
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 1,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 58
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 2,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 2,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 59,
+        "highest": 66
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 64,
+        "highest": 79
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 1,
+       "skipped": 1,
+       "missed": 2
+      }
+     },
+     {
+      "month": "2025-04",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 74,
+        "highest": 74
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 1,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 74,
+        "highest": 77
+       }
+      ],
+      "daysRecorded": {
+       "acne": 3,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 2,
+       "skipped": 1,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-06",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "pcos-monthly/seed-4": {
+  "hash": "26f796191da102f280edfca47ed41ccd74975f9653aa68d2ba49cc94e34569e5",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "cycleLengths": 6,
+    "weightsWithoutMonth": 2
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "cycleLengthsDays": {
+     "count": 6,
+     "shortest": 26,
+     "longest": 30
+    },
+    "months": [
+     {
+      "month": "2025-01",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 78
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 2,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "periodStarts": 0,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 70,
+        "highest": 70
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 67,
+        "highest": 79
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 2,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       30,
+       28
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 55,
+        "highest": 55
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 68
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 1,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-06",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "pcos-monthly/seed-5": {
+  "hash": "6ff2e693054b3b674b8ba674b1331ea6bf81e3828921a573204b1e83fb320dd3",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "cycleLengths": 6,
+    "weightsWithoutMonth": 3
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "cycleLengthsDays": {
+     "count": 6,
+     "shortest": 25,
+     "longest": 32
+    },
+    "months": [
+     {
+      "month": "2025-01",
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 58,
+        "highest": 58
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 55,
+        "highest": 72
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 0,
+       "hairLoss": 2
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 2,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       32
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 54,
+        "highest": 54
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 51,
+        "highest": 68
+       }
+      ],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 1,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 1,
+       "skipped": 1,
+       "missed": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       31
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 73
+       }
+      ],
+      "daysRecorded": {
+       "acne": 1,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 2,
+       "skipped": 1,
+       "missed": 0
+      }
+     },
+     {
+      "month": "2025-06",
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [],
+      "daysRecorded": {
+       "acne": 0,
+       "hairGrowth": 0,
+       "hairLoss": 0
+      },
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "pcos-monthly/empty": {
+  "hash": "f59444fc0e692162e71b37db858de4e23b03c14bd5b647878fd3f7fa06c98479",
+  "output": {
+   "dataQuality": {
+    "months": 0,
+    "cycleLengths": 0,
+    "weightsWithoutMonth": 0
+   },
+   "missingInformation": [
+    "PERIODS",
+    "WEIGHT",
+    "LINKED_MEDICINES"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_LONG_CYCLE_MAY_BE_A_PERIOD_NOT_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_PCOS_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "migraine-monthly/seed-1": {
+  "hash": "c6e1686209cd029b374e85dcbcd3d9d24774ce3e54d61daa46eaf6442bb160b3",
+  "output": {
+   "dataQuality": {
+    "episodes": 6,
+    "withoutPainScore": 2,
+    "withoutSeverity": 2,
+    "withoutMonth": 1
+   },
+   "missingInformation": [
+    "PAIN_SCORE",
+    "SEVERITY",
+    "START_MONTH"
+   ],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "notInAnyMonth": 1,
+    "months": [
+     {
+      "month": "2025-02",
+      "episodes": 1,
+      "daysWithAnEpisode": 0,
+      "pain": {
+       "lowest": 5,
+       "median": 5,
+       "highest": 5,
+       "notRecorded": 0
+      },
+      "severity": {
+       "MILD": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "episodes": 1,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": null,
+       "median": null,
+       "highest": null,
+       "notRecorded": 1
+      },
+      "severity": {
+       "SEVERE": 1
+      }
+     },
+     {
+      "month": "2025-04",
+      "episodes": 1,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": 5,
+       "median": 5,
+       "highest": 5,
+       "notRecorded": 0
+      },
+      "severity": {
+       "NOT_RECORDED": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "episodes": 2,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": 2,
+       "median": 2,
+       "highest": 2,
+       "notRecorded": 1
+      },
+      "severity": {
+       "NOT_RECORDED": 1,
+       "MILD": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "migraine-monthly/seed-2": {
+  "hash": "b5c13d138c313ff4884ff58124031c2c2667a012e41cf91ed0edf6d32fba57e9",
+  "output": {
+   "dataQuality": {
+    "episodes": 3,
+    "withoutPainScore": 1,
+    "withoutSeverity": 1,
+    "withoutMonth": 0
+   },
+   "missingInformation": [
+    "PAIN_SCORE",
+    "SEVERITY"
+   ],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "notInAnyMonth": 0,
+    "months": [
+     {
+      "month": "2025-01",
+      "episodes": 2,
+      "daysWithAnEpisode": 2,
+      "pain": {
+       "lowest": 5,
+       "median": 7,
+       "highest": 9,
+       "notRecorded": 0
+      },
+      "severity": {
+       "MILD": 2
+      }
+     },
+     {
+      "month": "2025-05",
+      "episodes": 1,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": null,
+       "median": null,
+       "highest": null,
+       "notRecorded": 1
+      },
+      "severity": {
+       "NOT_RECORDED": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "migraine-monthly/seed-3": {
+  "hash": "4e676f259df11275a2d809f7badb1840eb654ce039a441fa44ad6e24964adcd2",
+  "output": {
+   "dataQuality": {
+    "episodes": 2,
+    "withoutPainScore": 0,
+    "withoutSeverity": 2,
+    "withoutMonth": 1
+   },
+   "missingInformation": [
+    "SEVERITY",
+    "START_MONTH"
+   ],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "notInAnyMonth": 1,
+    "months": [
+     {
+      "month": "2025-03",
+      "episodes": 1,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": 9,
+       "median": 9,
+       "highest": 9,
+       "notRecorded": 0
+      },
+      "severity": {
+       "NOT_RECORDED": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "migraine-monthly/seed-4": {
+  "hash": "5335983df0d03a5c49b8e33c519574faf218afac3eafa85cc00bd67960a84fb2",
+  "output": {
+   "dataQuality": {
+    "episodes": 3,
+    "withoutPainScore": 2,
+    "withoutSeverity": 1,
+    "withoutMonth": 2
+   },
+   "missingInformation": [
+    "PAIN_SCORE",
+    "SEVERITY",
+    "START_MONTH"
+   ],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "notInAnyMonth": 2,
+    "months": [
+     {
+      "month": "2025-04",
+      "episodes": 1,
+      "daysWithAnEpisode": 0,
+      "pain": {
+       "lowest": null,
+       "median": null,
+       "highest": null,
+       "notRecorded": 1
+      },
+      "severity": {
+       "SEVERE": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "migraine-monthly/seed-5": {
+  "hash": "e76434f22eda1c40e8dd719e9c260388dbff99e77dc670a4784afc4a6f734a87",
+  "output": {
+   "dataQuality": {
+    "episodes": 5,
+    "withoutPainScore": 2,
+    "withoutSeverity": 3,
+    "withoutMonth": 1
+   },
+   "missingInformation": [
+    "PAIN_SCORE",
+    "SEVERITY",
+    "START_MONTH"
+   ],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "notInAnyMonth": 1,
+    "months": [
+     {
+      "month": "2025-01",
+      "episodes": 1,
+      "daysWithAnEpisode": 0,
+      "pain": {
+       "lowest": null,
+       "median": null,
+       "highest": null,
+       "notRecorded": 1
+      },
+      "severity": {
+       "NOT_RECORDED": 1
+      }
+     },
+     {
+      "month": "2025-02",
+      "episodes": 1,
+      "daysWithAnEpisode": 0,
+      "pain": {
+       "lowest": 2,
+       "median": 2,
+       "highest": 2,
+       "notRecorded": 0
+      },
+      "severity": {
+       "MILD": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "episodes": 1,
+      "daysWithAnEpisode": 0,
+      "pain": {
+       "lowest": 9,
+       "median": 9,
+       "highest": 9,
+       "notRecorded": 0
+      },
+      "severity": {
+       "NOT_RECORDED": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "episodes": 1,
+      "daysWithAnEpisode": 1,
+      "pain": {
+       "lowest": null,
+       "median": null,
+       "highest": null,
+       "notRecorded": 1
+      },
+      "severity": {
+       "SEVERE": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "migraine-monthly/empty": {
+  "hash": "ea7cac29fbe5a091f0b1a39b76951d3a35be856cf83dd4ee74453c6df5281080",
+  "output": {
+   "dataQuality": {
+    "episodes": 0,
+    "withoutPainScore": 0,
+    "withoutSeverity": 0,
+    "withoutMonth": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_EPISODES_SHE_MARKED",
+    "MONTHS_WITH_NOTHING_RECORDED_ARE_NOT_LISTED",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "thyroid-monthly/seed-1": {
+  "hash": "a822b242f2b2fe6b7d9e3e0ebdd7b08cc06307f0aefb97de1066d6f16b4a88eb",
+  "output": {
+   "dataQuality": {
+    "months": 5
+   },
+   "missingInformation": [
+    "LINKED_MEDICINES"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 60
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "disturbedSleep": 1,
+       "hairLoss": 2
+      }
+     },
+     {
+      "month": "2025-02",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 67
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 73,
+        "highest": 73
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 53,
+        "highest": 65
+       }
+      ],
+      "daysWithSymptom": {}
+     },
+     {
+      "month": "2025-04",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 72
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       }
+      ],
+      "daysWithSymptom": {}
+     },
+     {
+      "month": "2025-05",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 68
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 61,
+        "highest": 61
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 2,
+       "fatigue": 1,
+       "hairLoss": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "thyroid-monthly/seed-2": {
+  "hash": "2e847e321a52a1d9942c0601e51da3083e5123c5f07536a6c0ad2033dfc7dc5a",
+  "output": {
+   "dataQuality": {
+    "months": 5
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "doses": {
+       "taken": 0,
+       "skipped": 1,
+       "missed": 1
+      },
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 69,
+        "highest": 69
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1,
+       "fatigue": 1,
+       "hairLoss": 1
+      }
+     },
+     {
+      "month": "2025-02",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 2
+      },
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 56,
+        "highest": 56
+       }
+      ],
+      "daysWithSymptom": {
+       "fatigue": 2,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 61,
+        "highest": 64
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 53,
+        "highest": 56
+       }
+      ],
+      "daysWithSymptom": {
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-04",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 50,
+        "highest": 58
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 2,
+       "fatigue": 1,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 61,
+        "highest": 76
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 60,
+        "highest": 60
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "disturbedSleep": 2,
+       "lowMood": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "thyroid-monthly/seed-3": {
+  "hash": "9073779b84b23012d6521bd364669b9e6437d9bfad769680042a933ad5a1de83",
+  "output": {
+   "dataQuality": {
+    "months": 5
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 1
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 77,
+        "highest": 78
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "fatigue": 3,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-02",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 58
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "doses": {
+       "taken": 1,
+       "skipped": 1,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 59,
+        "highest": 66
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 64,
+        "highest": 79
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1,
+       "fatigue": 1
+      }
+     },
+     {
+      "month": "2025-04",
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 74,
+        "highest": 74
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 74,
+        "highest": 77
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "fatigue": 1,
+       "lowMood": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "thyroid-monthly/seed-4": {
+  "hash": "0a0b0f64af34cdf48607af02362250b559bd750cffc6ce8de44a7d0e97f22523",
+  "output": {
+   "dataQuality": {
+    "months": 5
+   },
+   "missingInformation": [
+    "LINKED_MEDICINES"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 78
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1,
+       "fatigue": 2,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-02",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 70,
+        "highest": 70
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 67,
+        "highest": 79
+       }
+      ],
+      "daysWithSymptom": {
+       "fatigue": 3,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "fatigue": 2
+      }
+     },
+     {
+      "month": "2025-04",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 55,
+        "highest": 55
+       }
+      ],
+      "daysWithSymptom": {
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 68
+       }
+      ],
+      "daysWithSymptom": {
+       "fatigue": 1,
+       "lowMood": 2
+      }
+     }
+    ]
+   }
+  }
+ },
+ "thyroid-monthly/seed-5": {
+  "hash": "ab412754ad6506a012d72132ce281c59bef342258c0340ba7dd77796b28d34c6",
+  "output": {
+   "dataQuality": {
+    "months": 6
+   },
+   "missingInformation": [],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2024-12",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [],
+      "daysWithSymptom": {
+       "disturbedSleep": 1
+      }
+     },
+     {
+      "month": "2025-01",
+      "doses": {
+       "taken": 2,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 58,
+        "highest": 58
+       }
+      ],
+      "daysWithSymptom": {
+       "lowMood": 2
+      }
+     },
+     {
+      "month": "2025-02",
+      "doses": {
+       "taken": 1,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 55,
+        "highest": 72
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 2,
+       "hairLoss": 2,
+       "lowMood": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "doses": {
+       "taken": 1,
+       "skipped": 1,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 54,
+        "highest": 54
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "fatigue": 2
+      }
+     },
+     {
+      "month": "2025-04",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 1
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 51,
+        "highest": 68
+       }
+      ],
+      "daysWithSymptom": {
+       "anxiety": 1,
+       "disturbedSleep": 1,
+       "fatigue": 1
+      }
+     },
+     {
+      "month": "2025-05",
+      "doses": {
+       "taken": 0,
+       "skipped": 0,
+       "missed": 0
+      },
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 73
+       }
+      ],
+      "daysWithSymptom": {
+       "disturbedSleep": 1
+      }
+     }
+    ]
+   }
+  }
+ },
+ "thyroid-monthly/empty": {
+  "hash": "2a74c7c122b9a5a31a205053a610aec34eb753d8d7078994b4de4c5dfd6db0a4",
+  "output": {
+   "dataQuality": {
+    "months": 0
+   },
+   "missingInformation": [
+    "LINKED_MEDICINES",
+    "WEIGHT"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "DOSES_ARE_OF_MEDICINES_LINKED_TO_HER_THYROID_RECORD",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "LABORATORY_RESULTS_ARE_NOT_SUMMARISED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "endometriosis-monthly/seed-1": {
+  "hash": "fdba3d8505cdebc56d7e7d654af3d855506ca3733e1fc0b1800df9c3525e2991",
+  "output": {
+   "dataQuality": {
+    "painDays": 4,
+    "painRecordsWithoutDay": 7
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "endometriosis-monthly/seed-2": {
+  "hash": "4e2b16152973e421a6e9bb4c2f6d18b08007187ecfa86849ae79411c153c7c8d",
+  "output": {
+   "dataQuality": {
+    "painDays": 3,
+    "painRecordsWithoutDay": 1
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "endometriosis-monthly/seed-3": {
+  "hash": "599872eb043e0f70eb5e20562deb5bcb0c34689883c0a88119168420d5c15ac4",
+  "output": {
+   "dataQuality": {
+    "painDays": 6,
+    "painRecordsWithoutDay": 6
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 0,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "endometriosis-monthly/seed-4": {
+  "hash": "ff7f03be853fec8bd43b59f96dc61e6c259df38ff2d07ab15d5fe5ce6978b18d",
+  "output": {
+   "dataQuality": {
+    "painDays": 11,
+    "painRecordsWithoutDay": 6
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": null,
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 3
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 3
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 1,
+       "outside": 3,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "endometriosis-monthly/seed-5": {
+  "hash": "23f9a3a26f71a321ae55d7399b1aa551189996e739999c689a3ae8138607f02b",
+  "output": {
+   "dataQuality": {
+    "painDays": 5,
+    "painRecordsWithoutDay": 4
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 1,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "endometriosis-monthly/empty": {
+  "hash": "318d8f480bfee0de255efa9b8bba32dd2b15de1a459abd7f2b9f645caae02f2f",
+  "output": {
+   "dataQuality": {
+    "painDays": 0,
+    "painRecordsWithoutDay": 0
+   },
+   "missingInformation": [
+    "PERIODS"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "adenomyosis-monthly/seed-1": {
+  "hash": "15ddeb874cc54fe896adadbfd0f369667ad323746c3d26c37198cfe8456fdf6f",
+  "output": {
+   "dataQuality": {
+    "painDays": 4,
+    "painRecordsWithoutDay": 7
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "adenomyosis-monthly/seed-2": {
+  "hash": "d9a141d72c48ae952a894af1f0e5fe4ad4fe1190d3e35d2830727ce072950117",
+  "output": {
+   "dataQuality": {
+    "painDays": 3,
+    "painRecordsWithoutDay": 1
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "adenomyosis-monthly/seed-3": {
+  "hash": "d89604608a2df7bb6397c76ee1ec52ddf2cd0606d2eeb59c76bffd383561faa8",
+  "output": {
+   "dataQuality": {
+    "painDays": 6,
+    "painRecordsWithoutDay": 6
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 0,
+       "outside": 1,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 1
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 1
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 5
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 0,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "adenomyosis-monthly/seed-4": {
+  "hash": "176fc7f5587080d2735204dc54e376d93c417f854831e8500dccc9f9195a8012",
+  "output": {
+   "dataQuality": {
+    "painDays": 11,
+    "painRecordsWithoutDay": 6
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "painDays": {
+       "during": 1,
+       "outside": 0,
+       "unknown": 0
+      },
+      "painScore": null,
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 3
+      },
+      "painScore": {
+       "lowest": 9,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-03",
+      "painDays": {
+       "during": 0,
+       "outside": 0,
+       "unknown": 3
+      },
+      "painScore": {
+       "lowest": 5,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-04",
+      "painDays": {
+       "during": 1,
+       "outside": 3,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 1,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "adenomyosis-monthly/seed-5": {
+  "hash": "3f42d7bfc99f4af6c78d8fba20c43147fec3ecc64a2e125ca5d17e8d03f536e2",
+  "output": {
+   "dataQuality": {
+    "painDays": 5,
+    "painRecordsWithoutDay": 4
+   },
+   "missingInformation": [
+    "PAIN_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-02",
+      "painDays": {
+       "during": 0,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 9
+      },
+      "daysByImpact": {
+       "NONE": 1,
+       "SOME": 0,
+       "A_LOT": 0,
+       "STOPPED_ME": 0
+      }
+     },
+     {
+      "month": "2025-05",
+      "painDays": {
+       "during": 1,
+       "outside": 2,
+       "unknown": 0
+      },
+      "painScore": {
+       "lowest": 2,
+       "highest": 2
+      },
+      "daysByImpact": {
+       "NONE": 0,
+       "SOME": 0,
+       "A_LOT": 1,
+       "STOPPED_ME": 0
+      }
+     }
+    ]
+   }
+  }
+ },
+ "adenomyosis-monthly/empty": {
+  "hash": "45c4739378432da450d25b49b873a610a9e732f719b4577a9f35360cf8e5ca43",
+  "output": {
+   "dataQuality": {
+    "painDays": 0,
+    "painRecordsWithoutDay": 0
+   },
+   "missingInformation": [
+    "PERIODS"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "OUTSIDE_A_PERIOD_ONLY_BETWEEN_TWO_RECORDED_PERIODS",
+    "NO_COMPARISON_AND_NO_CAUSE"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "menopause-monthly/seed-1": {
+  "hash": "e6144631c0d1822ac90e20f0c2dd18ad1d2ac73b8939ab186dfd5db2e8066e81",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "symptomRecordsWithoutDay": 8
+   },
+   "missingInformation": [
+    "SYMPTOM_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 1,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 60
+       }
+      ]
+     },
+     {
+      "month": "2025-02",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 1,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 1,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       32
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 67
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 73,
+        "highest": 73
+       }
+      ]
+     },
+     {
+      "month": "2025-03",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       27,
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 53,
+        "highest": 65
+       }
+      ]
+     },
+     {
+      "month": "2025-04",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 72
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       }
+      ]
+     },
+     {
+      "month": "2025-05",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 0,
+       "disturbedSleep": 2
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 1
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 3,
+        "lowest": 50,
+        "highest": 68
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 61,
+        "highest": 61
+       }
+      ]
+     },
+     {
+      "month": "2025-06",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": []
+     }
+    ]
+   }
+  }
+ },
+ "menopause-monthly/seed-2": {
+  "hash": "1b5d89a094f76613b406ce9de6be35d8808abd663b0b0f08ad413a97720af0b0",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "symptomRecordsWithoutDay": 5
+   },
+   "missingInformation": [
+    "SYMPTOM_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 1,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 69,
+        "highest": 69
+       }
+      ]
+     },
+     {
+      "month": "2025-02",
+      "daysWith": {
+       "hotFlushes": 2,
+       "nightSweats": 1,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 2
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       29,
+       25
+      ],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 56,
+        "highest": 56
+       }
+      ]
+     },
+     {
+      "month": "2025-03",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       31
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 61,
+        "highest": 64
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 53,
+        "highest": 56
+       }
+      ]
+     },
+     {
+      "month": "2025-04",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 1,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 1,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 50,
+        "highest": 58
+       }
+      ]
+     },
+     {
+      "month": "2025-05",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 2
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 61,
+        "highest": 76
+       },
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 60,
+        "highest": 60
+       }
+      ]
+     },
+     {
+      "month": "2025-06",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": []
+     }
+    ]
+   }
+  }
+ },
+ "menopause-monthly/seed-3": {
+  "hash": "595774f3616c34d9fc71754f83362b43f28ba450578b14e0557a9de35bffcaf8",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "symptomRecordsWithoutDay": 3
+   },
+   "missingInformation": [
+    "SYMPTOM_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 77,
+        "highest": 78
+       }
+      ]
+     },
+     {
+      "month": "2025-02",
+      "daysWith": {
+       "hotFlushes": 2,
+       "nightSweats": 0,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 1,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 1
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 77,
+        "highest": 77
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 58
+       }
+      ]
+     },
+     {
+      "month": "2025-03",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 1,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 1,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 1
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 59,
+        "highest": 66
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 64,
+        "highest": 79
+       }
+      ]
+     },
+     {
+      "month": "2025-04",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 74,
+        "highest": 74
+       }
+      ]
+     },
+     {
+      "month": "2025-05",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 74,
+        "highest": 77
+       }
+      ]
+     },
+     {
+      "month": "2025-06",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": []
+     }
+    ]
+   }
+  }
+ },
+ "menopause-monthly/seed-4": {
+  "hash": "0bab7bb3509475a2e2da21c391e50021c8543b59255f203d6a03d8888ea7e037",
+  "output": {
+   "dataQuality": {
+    "months": 6,
+    "symptomRecordsWithoutDay": 5
+   },
+   "missingInformation": [
+    "SYMPTOM_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2025-01",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 1,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       30
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 54,
+        "highest": 78
+       }
+      ]
+     },
+     {
+      "month": "2025-02",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 2,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 0,
+      "cycleLengthsDays": [],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 70,
+        "highest": 70
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 67,
+        "highest": 79
+       }
+      ]
+     },
+     {
+      "month": "2025-03",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       30,
+       28
+      ],
+      "weight": []
+     },
+     {
+      "month": "2025-04",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 1,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 1,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": [
+       {
+        "unit": "kg",
+        "readings": 1,
+        "lowest": 55,
+        "highest": 55
+       }
+      ]
+     },
+     {
+      "month": "2025-05",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 1,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       27
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 4,
+        "lowest": 52,
+        "highest": 78
+       },
+       {
+        "unit": "kg",
+        "readings": 3,
+        "lowest": 54,
+        "highest": 68
+       }
+      ]
+     },
+     {
+      "month": "2025-06",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       29
+      ],
+      "weight": []
+     }
+    ]
+   }
+  }
+ },
+ "menopause-monthly/seed-5": {
+  "hash": "76d5cb482a73425db92310fbca4f739498f5b07be534871a9fd626ff938efc61",
+  "output": {
+   "dataQuality": {
+    "months": 7,
+    "symptomRecordsWithoutDay": 7
+   },
+   "missingInformation": [
+    "SYMPTOM_DAY"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "RESULT",
+   "result": {
+    "months": [
+     {
+      "month": "2024-12",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 0,
+      "cycleLengthsDays": [],
+      "weight": []
+     },
+     {
+      "month": "2025-01",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 2,
+      "cycleLengthsDays": [
+       28
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 58,
+        "highest": 58
+       }
+      ]
+     },
+     {
+      "month": "2025-02",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 1,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       26
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 2,
+        "lowest": 55,
+        "highest": 72
+       }
+      ]
+     },
+     {
+      "month": "2025-03",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       32
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 54,
+        "highest": 54
+       }
+      ]
+     },
+     {
+      "month": "2025-04",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 51,
+        "highest": 68
+       }
+      ]
+     },
+     {
+      "month": "2025-05",
+      "daysWith": {
+       "hotFlushes": 1,
+       "nightSweats": 0,
+       "disturbedSleep": 1
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 1,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       31
+      ],
+      "weight": [
+       {
+        "unit": "[lb_av]",
+        "readings": 1,
+        "lowest": 59,
+        "highest": 59
+       },
+       {
+        "unit": "kg",
+        "readings": 2,
+        "lowest": 56,
+        "highest": 73
+       }
+      ]
+     },
+     {
+      "month": "2025-06",
+      "daysWith": {
+       "hotFlushes": 0,
+       "nightSweats": 0,
+       "disturbedSleep": 0
+      },
+      "hotFlushRecordsByTime": {
+       "morning": 0,
+       "afternoon": 0,
+       "evening": 0,
+       "night": 0,
+       "noTime": 0
+      },
+      "periodStarts": 1,
+      "cycleLengthsDays": [
+       25
+      ],
+      "weight": []
+     }
+    ]
+   }
+  }
+ },
+ "menopause-monthly/empty": {
+  "hash": "f54341cd041e32746c050d9a28e24611d2731668318b14f3e1e9ea5ea47d31ba",
+  "output": {
+   "dataQuality": {
+    "months": 0,
+    "symptomRecordsWithoutDay": 0
+   },
+   "missingInformation": [
+    "PERIODS"
+   ],
+   "limitations": [
+    "ONLY_WHAT_SHE_RECORDED",
+    "A_MONTH_WITHOUT_A_PERIOD_RECORD_DOES_NOT_MEAN_THERE_WAS_NONE",
+    "TIMES_OF_DAY_ARE_PLAIN_CLOCK_HOURS",
+    "NO_COMPARISON_AND_NO_CAUSE",
+    "NO_STAGE_IS_INFERRED"
+   ],
+   "uncertainty": {
+    "kind": "COUNTS_OF_HER_ENTRIES"
+   },
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ]
+  }
+ },
+ "cycle-prediction/steady-ten-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-11-08",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-11-07",
+      "upper": "2026-11-10"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-11-06",
+      "upper": "2026-11-11"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 7,
+      "forecastIntervalDays": 28,
+      "backtestMeanAbsoluteErrorDays": 1
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006",
+     "c007",
+     "c008",
+     "c009",
+     "c010"
+    ],
+    "contextFlags": [
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 10,
+    "used_interval_count": 10,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 5,
+    "interval_median_days": 28,
+    "interval_mad_days": 1,
+    "interval_range_days": 3,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 7,
+     "interval_hits": 0,
+     "interval_trials": 0,
+     "mean_absolute_error_days": 1,
+     "naive_last_interval_error_days": 1.5714285714285714,
+     "skill_vs_naive": 0.36363636363636365
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/steady-late-period": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-11-10",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-11-10",
+      "upper": "2026-11-11"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-11-10",
+      "upper": "2026-11-11"
+     }
+    ],
+    "calibrationBasis": "LEAVE_ONE_OUT",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 7,
+      "forecastIntervalDays": 28,
+      "backtestMeanAbsoluteErrorDays": 1
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006",
+     "c007",
+     "c008",
+     "c009",
+     "c010"
+    ],
+    "contextFlags": [
+     "PERIOD_OVERDUE"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 10,
+    "used_interval_count": 10,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 29,
+    "interval_median_days": 28,
+    "interval_mad_days": 1,
+    "interval_range_days": 3,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 7,
+     "interval_hits": 0,
+     "interval_trials": 0,
+     "mean_absolute_error_days": 1,
+     "naive_last_interval_error_days": 1.5714285714285714,
+     "skill_vs_naive": 0.36363636363636365
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "The period is later than the central estimate; the estimate was updated for the days already elapsed.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "LEAVE_ONE_OUT",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": false
+   }
+  }
+ },
+ "cycle-prediction/lengthening-fourteen-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2027-04-11",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2027-04-11",
+      "upper": "2027-04-14"
+     },
+     {
+      "level": 0.9,
+      "lower": "2027-04-10",
+      "upper": "2027-04-15"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 0.010555470743462808,
+      "backtestPoints": 11,
+      "forecastIntervalDays": 34.5,
+      "backtestMeanAbsoluteErrorDays": 3.227272727272727
+     },
+     {
+      "modelId": "personal_drift_damped",
+      "modelVersion": "1.0.0",
+      "weight": 0.43975312411401657,
+      "backtestPoints": 8,
+      "forecastIntervalDays": 37.5,
+      "backtestMeanAbsoluteErrorDays": 0.5
+     },
+     {
+      "modelId": "personal_drift_linear",
+      "modelVersion": "1.0.0",
+      "weight": 0.43975312411401657,
+      "backtestPoints": 8,
+      "forecastIntervalDays": 38,
+      "backtestMeanAbsoluteErrorDays": 0
+     },
+     {
+      "modelId": "naive_last_interval",
+      "modelVersion": "1.0.0",
+      "weight": 0.10993828102850414,
+      "backtestPoints": 11,
+      "forecastIntervalDays": 37,
+      "backtestMeanAbsoluteErrorDays": 1
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006",
+     "c007",
+     "c008",
+     "c009",
+     "c010",
+     "c011",
+     "c012",
+     "c013",
+     "c014"
+    ],
+    "contextFlags": [
+     "DRIFT_DETECTED",
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 14,
+    "used_interval_count": 14,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 4,
+    "interval_median_days": 30.5,
+    "interval_mad_days": 3.5,
+    "interval_range_days": 13,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 11,
+     "interval_hits": 0,
+     "interval_trials": 2,
+     "mean_absolute_error_days": 1.7599638923102525,
+     "naive_last_interval_error_days": 1,
+     "skill_vs_naive": -0.7599638923102525
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "Her recent cycles are changing length; the estimate follows the recent trend cautiously.",
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/alternating-sixteen-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2027-06-23",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2027-06-17",
+      "upper": "2027-07-05"
+     },
+     {
+      "level": 0.9,
+      "lower": "2027-06-11",
+      "upper": "2027-07-11"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 0.005188983389112346,
+      "backtestPoints": 13,
+      "forecastIntervalDays": 32,
+      "backtestMeanAbsoluteErrorDays": 6.923076923076923
+     },
+     {
+      "modelId": "personal_alternating_pattern",
+      "modelVersion": "1.0.0",
+      "weight": 0.9948110166108877,
+      "backtestPoints": 10,
+      "forecastIntervalDays": 26,
+      "backtestMeanAbsoluteErrorDays": 0
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006",
+     "c007",
+     "c008",
+     "c009",
+     "c010",
+     "c011",
+     "c012",
+     "c013",
+     "c014",
+     "c015",
+     "c016"
+    ],
+    "contextFlags": [
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 16,
+    "used_interval_count": 16,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 3,
+    "interval_median_days": 32,
+    "interval_mad_days": 6,
+    "interval_range_days": 12,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 13,
+     "interval_hits": 4,
+     "interval_trials": 4,
+     "mean_absolute_error_days": 4.626403852954271,
+     "naive_last_interval_error_days": 12,
+     "skill_vs_naive": 0.6144663455871442
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/unlogged-period": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-09-11",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-09-09",
+      "upper": "2026-09-13"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-09-09",
+      "upper": "2026-09-13"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 3,
+      "forecastIntervalDays": 28,
+      "backtestMeanAbsoluteErrorDays": 0.3333333333333333
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006",
+     "c007"
+    ],
+    "contextFlags": [
+     "PROBABLE_MISSED_LOGS",
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 7,
+    "used_interval_count": 6,
+    "set_aside_interval_count": 1,
+    "days_since_last_period_start": 6,
+    "interval_median_days": 28,
+    "interval_mad_days": 0.5,
+    "interval_range_days": 2,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 3,
+     "interval_hits": 0,
+     "interval_trials": 0,
+     "mean_absolute_error_days": 0.3333333333333333,
+     "naive_last_interval_error_days": 1,
+     "skill_vs_naive": 0.6666666666666667
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "1 interval(s) close to double her usual length were treated as containing an unlogged period and set aside. This is an assumption, not a fact.",
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/three-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-04-24",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-04-23",
+      "upper": "2026-04-26"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-04-23",
+      "upper": "2026-04-26"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 0,
+      "forecastIntervalDays": 28
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003"
+    ],
+    "contextFlags": [
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 3,
+    "used_interval_count": 3,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 2,
+    "interval_median_days": 28,
+    "interval_mad_days": 0,
+    "interval_range_days": 1,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 0,
+     "interval_hits": 0,
+     "interval_trials": 0
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/too-little-history": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "INSUFFICIENT_DATA",
+    "engineAbstentionReasons": [
+     "INSUFFICIENT_INTERVALS"
+    ],
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 2,
+    "used_interval_count": 2,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 2,
+    "interval_median_days": 28,
+    "interval_mad_days": 0,
+    "interval_range_days": 0,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0
+   },
+   "missingInformation": [
+    "Recorded period start dates (at least four)"
+   ],
+   "limitations": [
+    "At least four accepted period start dates, producing three usable intervals, are required for a next-period estimate."
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-prediction/pregnancy": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "RULE_NOT_APPLICABLE"
+   ],
+   "dataQuality": {
+    "engineStatus": "NOT_APPLICABLE",
+    "engineAbstentionReasons": [
+     "PREGNANCY_ONGOING"
+    ],
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "missingInformation": [],
+   "limitations": [
+    "Cycle predictions are paused while a pregnancy is recorded as ongoing."
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-prediction/hormonal-contraception": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-07-20",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-07-17",
+      "upper": "2026-07-23"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-07-17",
+      "upper": "2026-07-23"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 3,
+      "forecastIntervalDays": 28.5,
+      "backtestMeanAbsoluteErrorDays": 1.1666666666666667
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006"
+    ],
+    "contextFlags": [
+     "HORMONAL_CONTRACEPTION_ACTIVE",
+     "SMALL_SAMPLE_WIDENED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 6,
+    "used_interval_count": 6,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 2,
+    "interval_median_days": 28.5,
+    "interval_mad_days": 0.5,
+    "interval_range_days": 3,
+    "unverified_share": 0,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 3,
+     "interval_hits": 0,
+     "interval_trials": 0,
+     "mean_absolute_error_days": 1.1666666666666667,
+     "naive_last_interval_error_days": 2,
+     "skill_vs_naive": 0.41666666666666663
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-prediction/unverified-records": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "predictionType": "NEXT_PERIOD",
+    "predictedDate": "2026-07-20",
+    "intervals": [
+     {
+      "level": 0.8,
+      "lower": "2026-07-17",
+      "upper": "2026-07-23"
+     },
+     {
+      "level": 0.9,
+      "lower": "2026-07-17",
+      "upper": "2026-07-23"
+     }
+    ],
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "observedCoverage": null,
+    "modelContributions": [
+     {
+      "modelId": "personal_median_recent",
+      "modelVersion": "1.0.0",
+      "weight": 1,
+      "backtestPoints": 3,
+      "forecastIntervalDays": 28.5,
+      "backtestMeanAbsoluteErrorDays": 1.1666666666666667
+     }
+    ],
+    "evidenceRecordIds": [
+     "c000",
+     "c001",
+     "c002",
+     "c003",
+     "c004",
+     "c005",
+     "c006"
+    ],
+    "contextFlags": [
+     "SMALL_SAMPLE_WIDENED",
+     "UNVERIFIED_RECORDS_USED"
+    ],
+    "disclaimers": [
+     "ESTIMATE_NOT_GUARANTEE",
+     "NOT_CONTRACEPTION"
+    ],
+    "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+    "engineVersion": "reproductive-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-engine-1.0.0",
+    "accepted_interval_count": 6,
+    "used_interval_count": 6,
+    "set_aside_interval_count": 0,
+    "days_since_last_period_start": 2,
+    "interval_median_days": 28.5,
+    "interval_mad_days": 0.5,
+    "interval_range_days": 3,
+    "unverified_share": 1,
+    "recovered_record_count": 0,
+    "merged_record_count": 0,
+    "backtest": {
+     "points": 3,
+     "interval_hits": 0,
+     "interval_trials": 0,
+     "mean_absolute_error_days": 1.1666666666666667,
+     "naive_last_interval_error_days": 2,
+     "skill_vs_naive": 0.41666666666666663
+    }
+   },
+   "missingInformation": [],
+   "limitations": [
+    "Some of the period records used are unverified.",
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+   ],
+   "uncertainty": {
+    "calibrationBasis": "WIDENED_SMALL_SAMPLE",
+    "intervalLevels": [
+     0.8,
+     0.9
+    ],
+    "observedCoverage": null,
+    "widened": true
+   }
+  }
+ },
+ "cycle-patterns/exclusions-of-every-kind/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 2,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/exclusions-of-every-kind/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 2,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/exclusions-of-every-kind/recurring-spotting-timing": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 3,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/leap-year-lengths/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 5,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/leap-year-lengths/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 5,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/leap-year-lengths/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/lengthening-eight/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 23.5696,
+    "usualRangeHighDays": 35.4304,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/lengthening-eight/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 23.5696,
+    "usualRangeHighDays": 35.4304,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/lengthening-eight/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/long-history-sixty/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/long-history-sixty/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/long-history-sixty/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/no-history/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "INSUFFICIENT_DATA",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 0,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "NO_USABLE_HISTORY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/no-history/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "INSUFFICIENT_DATA",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 0,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "NO_USABLE_HISTORY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/no-history/recurring-spotting-timing": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "INSUFFICIENT_DATA",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 0,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "NO_USABLE_HISTORY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/noisy-no-trend/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 24.0522,
+    "usualRangeHighDays": 32.9478,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/noisy-no-trend/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 24.0522,
+    "usualRangeHighDays": 32.9478,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/noisy-no-trend/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/overlap-and-merge/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 3,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/overlap-and-merge/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 3,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/overlap-and-merge/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 4,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 4,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/period-length-trend/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/period-length-trend/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/period-length-trend/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/pregnancy-context/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/pregnancy-context/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/pregnancy-context/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-long-cycles/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-long-cycles/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": true,
+    "occurrences": 3,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [
+     "c009",
+     "c010",
+     "c011",
+     "c012"
+    ],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 3
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-long-cycles/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-short-cycles/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": true,
+    "occurrences": 3,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [
+     "c009",
+     "c010",
+     "c011",
+     "c012"
+    ],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 3
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-short-cycles/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-short-cycles/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-spotting/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-spotting/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/recurring-spotting/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": true,
+    "occurrences": 4,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": 13,
+    "cycleDayTo": 17,
+    "evidenceRecordIds": [
+     "c001",
+     "c002",
+     "c003",
+     "c004"
+    ],
+    "evidenceObservationIds": [
+     "s001",
+     "s002",
+     "s003",
+     "s004"
+    ],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 4
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/shortening-eight/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 23.5696,
+    "usualRangeHighDays": 35.4304,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/shortening-eight/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 23.5696,
+    "usualRangeHighDays": 35.4304,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/shortening-eight/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/spotting-without-period-end/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PERIOD_END_MISSING"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/spotting-without-period-end/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PERIOD_END_MISSING"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/spotting-without-period-end/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PERIOD_END_MISSING"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/steady-ten-cycles/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/steady-ten-cycles/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/steady-ten-cycles/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/two-cycles/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 1,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/two-cycles/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 1,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/two-cycles/recurring-spotting-timing": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 2,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/unlogged-period/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PROBABLE_UNLOGGED_PERIOD_SET_ASIDE"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/unlogged-period/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25,
+    "usualRangeHighDays": 31,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PROBABLE_UNLOGGED_PERIOD_SET_ASIDE"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/unlogged-period/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 8,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 8,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY",
+    "PROBABLE_UNLOGGED_PERIOD_SET_ASIDE"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/unverified-records/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 5,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/unverified-records/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 5,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/unverified-records/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-exceeded/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25.5,
+    "usualRangeHighDays": 31.5,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-exceeded/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 1,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25.5,
+    "usualRangeHighDays": 31.5,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 1
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-exceeded/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-window-not-full/recurring-short-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 3,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-window-not-full/recurring-long-cycles": {
+  "output": {
+   "outcome": "INSUFFICIENT_DATA",
+   "reasons": [
+    "NOT_ENOUGH_RECORDS"
+   ],
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 3,
+    "occurrences": 0
+   },
+   "missingInformation": [
+    "More recorded cycles"
+   ],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "level": "NOT_ESTIMATED"
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-window-not-full/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 4,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 4,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-within/recurring-short-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SHORT_CYCLES",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25.5,
+    "usualRangeHighDays": 31.5,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-within/recurring-long-cycles": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_LONG_CYCLES",
+    "present": false,
+    "occurrences": 1,
+    "cyclesConsidered": 6,
+    "usualRangeLowDays": 25.5,
+    "usualRangeHighDays": 31.5,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 6,
+    "occurrences": 1
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-patterns/variability-flag-within/recurring-spotting-timing": {
+  "output": {
+   "outcome": "RESULT",
+   "result": {
+    "kind": "RECURRING_SPOTTING_TIMING",
+    "present": false,
+    "occurrences": 0,
+    "cyclesConsidered": 7,
+    "usualRangeLowDays": null,
+    "usualRangeHighDays": null,
+    "cycleDayFrom": null,
+    "cycleDayTo": null,
+    "evidenceRecordIds": [],
+    "evidenceObservationIds": [],
+    "parameters": {
+     "window_cycles": 8,
+     "min_occurrences": 3,
+     "band_mad_multiple": 2,
+     "band_floor_days": 3,
+     "min_intervals": 6,
+     "spotting_window_days": 5,
+     "spotting_min_cycles": 4
+    },
+    "engineVersion": "reproductive-analytics-engine-1.0.0"
+   },
+   "dataQuality": {
+    "engineStatus": "GENERATED",
+    "engineVersion": "reproductive-analytics-engine-1.0.0",
+    "cyclesConsidered": 7,
+    "occurrences": 0
+   },
+   "missingInformation": [],
+   "limitations": [
+    "DESCRIBES_HER_OWN_RECORDED_HISTORY_ONLY"
+   ],
+   "uncertainty": {
+    "basis": "DESCRIPTIVE_PERSONAL_RELATIVE",
+    "coverageClaimed": false
+   }
+  }
+ },
+ "cycle-prediction/sent-1": {
+  "hash": "288aca0aa9a568f973c5edc37419284505c0ce3641bf264c2d31e6ff405b2c5a",
+  "sent": "2322125e6e2d81b140da225ca0daa8c30719887a577a840762d46b943614e70c"
+ },
+ "cycle-patterns/sent-1": {
+  "hash": "6d2e039ebc1df35c6949ac1e75e3f4c50828d1c668574e48351cb5d080e6bbf5",
+  "sent": "2322125e6e2d81b140da225ca0daa8c30719887a577a840762d46b943614e70c"
+ },
+ "cycle-prediction/sent-2": {
+  "hash": "47ee125194b49be23df676d74af295da5a0d8d098ffa10a1dd5ecfe9a335e2a4",
+  "sent": "1f1cdfe8368a0f285e0141d7281f5fa566173b408d60153a24fd89a461042755"
+ },
+ "cycle-patterns/sent-2": {
+  "hash": "5e4d86ce46c949168403f7a727fb9543361e9310f44c9ec5412cbe2df120c9d2",
+  "sent": "1f1cdfe8368a0f285e0141d7281f5fa566173b408d60153a24fd89a461042755"
+ },
+ "cycle-prediction/sent-3": {
+  "hash": "1455302d0dcdae9a809e485bb01e1bd1a3e8f6d60cc83842a35bf517e9ec6a2d",
+  "sent": "cc24d45f4a460ed5c53ada421679e32c10edacb8356322e0f07e65e3a4be8c77"
+ },
+ "cycle-patterns/sent-3": {
+  "hash": "0aebc6df5e2c2effd9e317fb1a17952b096ea6cf94cb216e9dfbbdf3d478f288",
+  "sent": "cc24d45f4a460ed5c53ada421679e32c10edacb8356322e0f07e65e3a4be8c77"
+ },
+ "cycle-prediction/sent-4": {
+  "hash": "2a7eabcdc87bee82ce8205715e043dcaa597f0131e92c3fbf6941bf8bb70ee5f",
+  "sent": "a758bf1b2c701a10a711e0c25b3be960cb662168a479082f87eed493eee6826f"
+ },
+ "cycle-patterns/sent-4": {
+  "hash": "d5d6e9e46261ded4d901608b39ca770baa38feb8275134cff6794dd85ad9bdb0",
+  "sent": "a758bf1b2c701a10a711e0c25b3be960cb662168a479082f87eed493eee6826f"
+ },
+ "cycle-prediction/sent-5": {
+  "hash": "a8d6afb4a641821d19044415a278c8592f9f71ee3fb69f41b3c3827165929598",
+  "sent": "779aab88697190106b323909a547d4c8771925e5f684e971f435f90d116d0489"
+ },
+ "cycle-patterns/sent-5": {
+  "hash": "6fd97852c00e417583497301b9243ecba0dfbd2a8fef734b04a81840e1a38a99",
+  "sent": "779aab88697190106b323909a547d4c8771925e5f684e971f435f90d116d0489"
+ }
+}

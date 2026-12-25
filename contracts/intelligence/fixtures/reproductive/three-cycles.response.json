@@ -1,0 +1,118 @@
+{
+  "abstention_reasons": [],
+  "algorithm_version": "reproductive-engine-1.0.0",
+  "analyzed_on": "2026-03-29",
+  "backtest": {
+    "interval_hits": 0,
+    "interval_trials": 0,
+    "mean_absolute_error_days": null,
+    "naive_last_interval_error_days": null,
+    "points": 0,
+    "skill_vs_naive": null
+  },
+  "context_flags": [
+    "SMALL_SAMPLE_WIDENED"
+  ],
+  "cycle_analysis": {
+    "accepted_cycle_record_ids": [
+      "c000",
+      "c001",
+      "c002",
+      "c003"
+    ],
+    "accepted_observation_ids": [],
+    "excluded_records": [],
+    "limitations": [
+      "One or more accepted cycles have no period end date; their interval overlap could not be fully assessed."
+    ],
+    "maximum_observed_interval_days": 29,
+    "median_observed_interval_days": 28.0,
+    "minimum_observed_interval_days": 28,
+    "observation_association_findings": [],
+    "observation_excluded_records": [],
+    "observed_interval_count": 3,
+    "observed_start_intervals_days": [
+      28,
+      29,
+      28
+    ],
+    "unverified_cycle_record_ids": [],
+    "unverified_observation_ids": []
+  },
+  "data_quality": {
+    "accepted_interval_count": 3,
+    "bbt_reading_count": null,
+    "days_since_last_period_start": 2,
+    "interval_mad_days": 0.0,
+    "interval_median_days": 28.0,
+    "interval_range_days": 1,
+    "lh_positive_count": null,
+    "merged_record_ids": [],
+    "recovered_record_ids": [],
+    "set_aside_interval_count": 0,
+    "unverified_share": 0.0,
+    "used_interval_count": 3
+  },
+  "disclaimers": [
+    "ESTIMATE_NOT_GUARANTEE",
+    "NOT_CONTRACEPTION"
+  ],
+  "limitations": [
+    "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+    "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+    "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+  ],
+  "predictions": [
+    {
+      "algorithm_version": "reproductive-engine-1.0.0",
+      "calibration_basis": "WIDENED_SMALL_SAMPLE",
+      "confidence": null,
+      "context_flags": [
+        "SMALL_SAMPLE_WIDENED"
+      ],
+      "disclaimers": [
+        "ESTIMATE_NOT_GUARANTEE",
+        "NOT_CONTRACEPTION"
+      ],
+      "evidence_record_ids": [
+        "c000",
+        "c001",
+        "c002",
+        "c003"
+      ],
+      "explanation": "Estimated from the latest period start and a forecast of the next start-to-start interval, combining methods by how well each would have predicted her earlier cycles, with intervals calibrated on her own past errors.",
+      "intervals": [
+        {
+          "level": 0.8,
+          "lower": "2026-04-23",
+          "upper": "2026-04-26"
+        },
+        {
+          "level": 0.9,
+          "lower": "2026-04-23",
+          "upper": "2026-04-26"
+        }
+      ],
+      "limitations": [
+        "There is little history to calibrate the uncertainty on, so the intervals are widened.",
+        "The backtest describes how this method would have predicted her earlier cycles, not how it will predict the next one.",
+        "This is a statistical estimate from her own records, not a confirmed event and not clinical advice."
+      ],
+      "model_contributions": [
+        {
+          "backtest_mean_absolute_error_days": null,
+          "backtest_points": 0,
+          "forecast_interval_days": 28.0,
+          "model_id": "personal_median_recent",
+          "model_version": "1.0.0",
+          "weight": 1.0
+        }
+      ],
+      "predicted_date": "2026-04-24",
+      "type": "NEXT_PERIOD"
+    }
+  ],
+  "request_sha256": "1ade4169420b6acf643eac6dca552ad235908082f43428435298c8a013011e52",
+  "schema_version": "1.0",
+  "status": "GENERATED"
+}

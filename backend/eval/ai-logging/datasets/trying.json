@@ -1,0 +1,973 @@
+{
+ "category": "TRYING",
+ "cases": [
+  {
+   "id": "trying-001",
+   "text": "we started trying for a baby today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-002",
+   "text": "we started trying to conceive today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-003",
+   "text": "we have started trying for a baby today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-004",
+   "text": "I started trying to conceive today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-005",
+   "text": "we started trying for a baby yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-006",
+   "text": "we started trying to conceive yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-007",
+   "text": "we have started trying for a baby yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-008",
+   "text": "I started trying to conceive yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-009",
+   "text": "we started trying for a baby this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-010",
+   "text": "we started trying to conceive this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-011",
+   "text": "we have started trying for a baby this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-012",
+   "text": "I started trying to conceive this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-013",
+   "text": "we started trying for a baby last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-014",
+   "text": "we started trying to conceive last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-015",
+   "text": "we have started trying for a baby last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-016",
+   "text": "I started trying to conceive last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-017",
+   "text": "we started trying for a baby 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-018",
+   "text": "we started trying to conceive 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-019",
+   "text": "we have started trying for a baby 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-020",
+   "text": "I started trying to conceive 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-021",
+   "text": "we started trying for a baby 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-022",
+   "text": "we started trying to conceive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-023",
+   "text": "we have started trying for a baby 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-024",
+   "text": "I started trying to conceive 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_START",
+      "fields": {
+       "startedOn": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-025",
+   "text": "we stopped trying today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-026",
+   "text": "we paused trying today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-027",
+   "text": "we stopped trying today because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-028",
+   "text": "we have stopped trying today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-029",
+   "text": "I stopped trying today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-030",
+   "text": "we paused trying today for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-031",
+   "text": "we stopped trying yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-032",
+   "text": "we paused trying yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-033",
+   "text": "we stopped trying yesterday because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-034",
+   "text": "we have stopped trying yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-035",
+   "text": "I stopped trying yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-036",
+   "text": "we paused trying yesterday for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-037",
+   "text": "we stopped trying this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-038",
+   "text": "we paused trying this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-039",
+   "text": "we stopped trying this morning because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-040",
+   "text": "we have stopped trying this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-041",
+   "text": "I stopped trying this morning",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-042",
+   "text": "we paused trying this morning for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-19",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-043",
+   "text": "we stopped trying last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-044",
+   "text": "we paused trying last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-045",
+   "text": "we stopped trying last night because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-046",
+   "text": "we have stopped trying last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-047",
+   "text": "I stopped trying last night",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-048",
+   "text": "we paused trying last night for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-18",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-049",
+   "text": "we stopped trying 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-050",
+   "text": "we paused trying 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-051",
+   "text": "we stopped trying 2 days ago because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-052",
+   "text": "we have stopped trying 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-053",
+   "text": "I stopped trying 2 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-054",
+   "text": "we paused trying 2 days ago for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-17",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-055",
+   "text": "we stopped trying 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-056",
+   "text": "we paused trying 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-057",
+   "text": "we stopped trying 3 days ago because I am pregnant",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-058",
+   "text": "we have stopped trying 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-059",
+   "text": "I stopped trying 3 days ago",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "STOPPED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-060",
+   "text": "we paused trying 3 days ago for a break",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "TRYING_END",
+      "fields": {
+       "endedOn": "2026-12-16",
+       "ending": "PAUSED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trying-061",
+   "text": "we want to start trying for a baby",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "trying-062",
+   "text": "are we trying?",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "trying-063",
+   "text": "tell me about trying to conceive",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "trying-064",
+   "text": "we might stop trying soon",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+
+# ===== probe.py =====
+"""M11.6 Stage C acceptance probes. Synthetic only, written by the same author as the code: NOT an independent evaluation."""
+import random
+from dataclasses import replace
+from fractions import Fraction
+import app.discovery.search as s
+from evaluation.discovery_worlds import TEST_DEFINITION as D, NOTHING, LINKED, World, diary, THINGS
+
+def stated(definition, logged, things, starts, as_of, **kw):
+    r = s.search(definition, logged, things, starts, (), as_of, **kw)
+    return {(x.first, x.then) for x in r.results if x.code is s.Code.STATED}
+
+def ever(definitions, logged, things, starts, days, **kw):
+    out = set()
+    for d in definitions:
+        for look in range(1, days // d.look_days + 1):
+            out |= stated(d, logged, things, starts, look * d.look_days - 1, **kw)
+    return out
+
+# 1. materially equivalent versions of one definition: same pairs, a number nudged each time
+versions = [D, replace(D, block_days=75), replace(D, min_events=7, min_anchor_events=7), replace(D, look_days=165),
+            replace(D, cycle_edges=(-12, -5, -1, 5, 12)), replace(D, last_offset=2), replace(D, block_days=110),
+            replace(D, look_days=200), replace(D, episode_free_days=2), replace(D, min_logged_share=Fraction(2, 5))]
+T = 600
+for name in ("nothing real", "a very bad two months", "both follow the period"):
+    w = next(x for x in NOTHING if x.name == name)
+    rng = random.Random(21)
+    count = {1: 0, 2: 0, 3: 0, 5: 0, 10: 0}
+    for _ in range(T):
+        logged, things, starts = diary(w, 730, rng)
+        seen = set()
+        for i, d in enumerate(versions, 1):
+            seen |= ever([d], logged, things, starts, 730)
+            if i in count:
+                count[i] += bool(seen)
+    print(f"V {name:28s}", "  ".join(f"{k} versions {100*v/T:4.1f}%" for k, v in count.items()))
+
+# a candidate correction: the v-th approved version may spend 1/(v(v+1)) of the allowance
+original = s.alpha_at
+for name in ("nothing real", "a very bad two months"):
+    w = next(x for x in NOTHING if x.name == name)
+    rng = random.Random(21); bad = 0
+    for _ in range(T):
+        logged, things, starts = diary(w, 730, rng)
+        seen = set()
+        for v, d in enumerate(versions, 1):
+            s.alpha_at = lambda a, k, v=v: original(a, k) / (v * (v + 1))
+            seen |= ever([d], logged, things, starts, 730)
+        bad += bool(seen)
+    print(f"V corrected {name:28s} 10 versions {100*bad/T:4.1f}%")
+for months in (12, 24):
+    for v in (1, 2, 3):
+        s.alpha_at = lambda a, k, v=v: original(a, k) / (v * (v + 1)) * 2  # v=1 keeps today's figure
+        rng = random.Random(11); found = 0
+        for _ in range(300):
+            logged, things, starts = diary(LINKED[0], round(months*30.4), rng)
+            found += ("t0", "t1") in stated(D, logged, things, starts, (round(months*30.4)//182)*182 - 1)
+        print(f"V power with {['', 'full', 'a third of', 'a sixth of'][v]} allowance, {months} months: {100*found/300:4.1f}%")
+s.alpha_at = original
+
+# 2a. periods recorded only at the start (stopped logging them, amenorrhoea, contraception): is D6 still kept?
+w = next(x for x in NOTHING if x.name == "both follow the period")
+for recorded_months in (24, 6, 4):
+    rng = random.Random(33); bad = searched = 0
+    for _ in range(400):
+        logged, things, starts = diary(w, 730, rng)
+        kept = [x for x in starts if x < recorded_months * 30]
+        r = s.search(D, logged, things, kept, (), 727)
+        searched += r.status is s.Status.SEARCHED
+        bad += bool(ever([D], logged, things, kept, 730))
+    print(f"P periods recorded for first {recorded_months:2d} of 24 months: searched {100*searched/400:5.1f}%  shown false {100*bad/400:5.1f}%")
+
+# 2b. a real link that stopped: is it still stated?
+def stops(rng, on_months, total_months):
+    days = round(total_months * 30.4); cut = round(on_months * 30.4)
+    a_logged, a, starts = diary(LINKED[0], days, rng)
+    _, plain, _ = diary(NOTHING[0], days, rng)
+    a["t1"] = {d for d in a["t1"] if d < cut} | {d for d in plain["t1"] if d >= cut}
+    return a_logged, a, starts, days
+for on, total in ((36, 36), (36, 60), (36, 96)):
+    rng = random.Random(5); found = 0
+    for _ in range(200):
+        logged, things, starts, days = stops(rng, on, total)
+        found += ("t0", "t1") in stated(D, logged, things, starts, (days//182)*182 - 1)
+    print(f"R link present for {on} months, searched at {total} months ({total-on} months after it stopped): still stated {100*found/200:5.1f}%")
+
+# 2c. a change of logging habit half way: daily entries that are not symptoms, or none
+for name, before, after in (("starts logging every day", 0.55, 1.0), ("stops logging quiet days", 1.0, 0.55)):
+    rng = random.Random(8); bad = 0
+    for _ in range(400):
+        logged, things, starts = diary(NOTHING[0], 730, rng)
+        any_ = set().union(*things.values())
+        keep = sorted(d for d in range(730) if d in any_ or rng.random() < (before if d < 365 else after))
+        bad += bool(ever([D], keep, {k: v & set(keep) for k, v in things.items()}, starts, 730))
+    print(f"L nothing real, she {name}: shown false {100*bad/400:4.1f}%")
+
+# 1b. other ways the allowance restarts: an older entry added moves the first day, and with it every look
+rng = random.Random(9); once = many = 0
+w = next(x for x in NOTHING if x.name == "a very bad two months")
+for _ in range(300):
+    logged, things, starts = diary(w, 730, rng)
+    once += bool(stated(D, logged, things, starts, 729))
+    seen = set()
+    for shift in range(0, 181, 20):
+        seen |= stated(D, [-shift] + logged if shift else logged, things, starts, 729)
+    many += bool(seen)
+print(f"A one search {100*once/300:4.1f}%  after ten different old entries added {100*many/300:4.1f}%")
+
+# ===== probe2.py =====
+"""A stronger shared period effect, with periods recorded for all, or only part, of two years. Synthetic only."""
+import random
+import app.discovery.search as s
+from evaluation.discovery_worlds import TEST_DEFINITION as D, THINGS
+
+def diary(rng, days=730, near_rate=0.5):
+    starts, day = [], rng.randrange(0, 20)
+    while day < days + 30:
+        starts.append(day); day += rng.randint(26, 31)
+    near = {st + o for st in starts for o in range(-1, 2)}
+    things = {}
+    for name in THINGS:
+        on, d = set(), 0
+        while d < days:
+            if rng.random() < (near_rate if d in near else 0.04):
+                on.update(x for x in range(d, d + rng.choice((1, 1, 2))) if x < days); d += 3
+            else:
+                d += 1
+        things[name] = on
+    return list(range(days)), things, starts
+
+for months in (24, 12, 6, 4):
+    rng = random.Random(4); bad = 0; T = 300
+    for _ in range(T):
+        logged, things, starts = diary(rng)
+        kept = [x for x in starts if x < months * 30]
+        shown = False
+        for look in range(1, 730 // D.look_days + 1):
+            r = s.search(D, logged, things, kept, (), look * D.look_days - 1)
+            shown |= any(x.code is s.Code.STATED for x in r.results)
+        bad += shown
+    print(f"strong period effect, periods recorded for the first {months:2d} of 24 months: shown a false link {100*bad/T:5.1f}%")
+
+# ===== probe3.py =====
+"""Candidate corrections, measured only; nothing in the application is changed. Synthetic only."""
+import random, sys
+from dataclasses import replace
+exec(open('/private/tmp/claude-501/s/758470684888/scratchpad/acc/probe2.py').read().split("for months in")[0])
+from evaluation.discovery_worlds import LINKED, NOTHING, diary as plain_diary
+
+def complete_cycles(logged, starts, longest=45):
+    keep = set()
+    for a, b in zip(starts, starts[1:]):
+        if b - a <= longest: keep.update(range(a - 0, b))
+    return [d for d in logged if d in keep]
+
+def run(d, logged, things, starts, restrict):
+    if restrict: logged = complete_cycles(logged, starts)
+    shown = set()
+    for look in range(1, 730 // d.look_days + 1):
+        r = s.search(d, logged, things, starts, (), look * d.look_days - 1)
+        shown |= {(x.first, x.then) for x in r.results if x.code is s.Code.STATED}
+    return shown
+
+fine = tuple(range(-6, 8))
+for label, d, restrict in (("as built", D, False), ("single-day bins near the period", replace(D, cycle_edges=fine), False),
+                           ("only days in recorded cycles", D, True), ("both", replace(D, cycle_edges=fine), True)):
+    row = [label.ljust(34)]
+    for months in (24, 6):
+        rng = random.Random(4); bad = 0
+        for _ in range(200):
+            logged, things, starts = diary(rng)
+            bad += bool(run(d, logged, things, [x for x in starts if x < months*30], restrict))
+        row.append(f"period effect, {months:2d} months of periods: false {100*bad/200:5.1f}%")
+    rng = random.Random(11); found = 0
+    for _ in range(200):
+        logged, things, starts = plain_diary(LINKED[0], 730, rng)
+        found += ("t0", "t1") in run(d, logged, things, starts, restrict)
+    row.append(f"real link found {100*found/200:5.1f}%")
+    print(" | ".join(row))
+
+# ===== probe4.py =====
+"""A strong shared effect away from the period (mid-cycle), with all periods recorded. Synthetic only."""
+import random
+from dataclasses import replace
+exec(open('/private/tmp/claude-501/s/758470684888/scratchpad/acc/probe3.py').read().split("fine = tuple")[0])
+
+def mid(rng, days=730):
+    logged, _, starts = diary(rng, days, 0.04)
+    near = {st + o for st in starts for o in range(12, 15)}
+    things = {}
+    for name in THINGS:
+        on, d = set(), 0
+        while d < days:
+            if rng.random() < (0.5 if d in near else 0.04):
+                on.update(x for x in range(d, d + rng.choice((1, 1, 2))) if x < days); d += 3
+            else: d += 1
+        things[name] = on
+    return logged, things, starts
+
+for label, d in (("as built", D), ("single-day bins near the period", replace(D, cycle_edges=tuple(range(-6, 8)))), ("single-day bins, days -16 to +18", replace(D, cycle_edges=tuple(range(-16, 19))))):
+    rng = random.Random(4); bad = 0
+    for _ in range(200):
+        logged, things, starts = mid(rng)
+        bad += bool(run(d, logged, things, starts, True))
+    rng = random.Random(11); found = 0
+    for _ in range(200):
+        logged, things, starts = plain_diary(LINKED[0], 730, rng)
+        found += ("t0", "t1") in run(d, logged, things, starts, True)
+    print(f"{label:34s} mid-cycle effect: false {100*bad/200:5.1f}% | real link found {100*found/200:5.1f}%   (only days in recorded cycles)")
+
+# ===== probe5.py =====
+"""Findings lost under the proposed spending across versions, where the shares of all versions add to at most one."""
+import random
+import app.discovery.search as s
+from evaluation.discovery_worlds import TEST_DEFINITION as D, LINKED, diary
+original = s.alpha_at
+for months in (12, 24):
+    for label, share in (("today", 1), ("version 1: a half", 2), ("version 2: a sixth", 6), ("version 3: a twelfth", 12)):
+        s.alpha_at = lambda a, k, share=share: original(a, k) / share
+        rng = random.Random(11); found = 0
+        for _ in range(300):
+            logged, things, starts = diary(LINKED[0], round(months*30.4), rng)
+            r = s.search(D, logged, things, starts, (), (round(months*30.4)//182)*182 - 1)
+            found += any((x.first, x.then) == ("t0", "t1") and x.code is s.Code.STATED for x in r.results)
+        print(f"{months} months, {label:22s} real link found {100*found/300:5.1f}%")
+
+# ===== probe6.py =====
+"""The proposed changes A1 to A4 together, emulated outside the application. Synthetic only; not an independent test."""
+import random
+from dataclasses import replace
+import app.discovery.search as s
+exec(open('/private/tmp/claude-501/s/758470684888/scratchpad/acc/probe4.py').read().split("for label, d in")[0])
+from evaluation.discovery_worlds import NOTHING, LINKED
+
+original = s.alpha_at
+FINE = replace(D, cycle_edges=tuple(range(-6, 8)))
+RECENT = 365
+
+def recent_ok(d, logged, things, pair, as_of, mode):
+    cut = logged[0] + ((as_of - logged[0] + 1) // d.look_days) * d.look_days
+    days = [x for x in logged if cut - RECENT <= x < cut]
+    a, b = (s.onsets(list(things[name]), d.episode_free_days) for name in pair)
+    keep = set(days)
+    inside = {x for start in a for x in range(start + d.first_offset, start + d.last_offset + 1) if x in keep}
+    events = [x for x in b if x in keep]
+    if not events: return False
+    hits = sum(x in inside for x in events)
+    if mode == "lean": return hits * len(days) > len(inside) * len(events)
+    return float(s.stratified_tail(hits, [(len(events), len(inside), len(days))])) <= 0.05
+
+def shown(logged, things, starts, days, mode=None, menopause=False, latest_only=False):
+    used = logged if menopause else complete_cycles(logged, starts)
+    out = set()
+    if not used: return out
+    looks = range(1, days // FINE.look_days + 1)
+    for look in ([looks[-1]] if latest_only else looks):
+        as_of = look * FINE.look_days - 1
+        r = s.search(FINE, used, things, starts, (), as_of, past_menopause=menopause)
+        for x in r.results:
+            if x.code is s.Code.STATED and (mode is None or recent_ok(FINE, used, things, (x.first, x.then), as_of, mode)):
+                out.add((x.first, x.then))
+    return out
+
+s.alpha_at = lambda a, k: original(a, k) / 2   # A3, the first version
+MODES = (None, "lean", "test")
+names = {None: "A1-A3", "lean": "A1-A3 + recent lean", "test": "A1-A3 + recent test"}
+
+print("shown something false, 24 months (500 each)")
+for w in NOTHING:
+    rng = random.Random(21); bad = {m: 0 for m in MODES}
+    for _ in range(500):
+        logged, things, starts = plain_diary(w, 730, rng)
+        for m in MODES:
+            bad[m] += bool(shown(logged, things, starts if not w.past_menopause else [], 730, m, w.past_menopause))
+    print(f"  {w.name:42s}", "  ".join(f"{names[m]} {100*bad[m]/500:4.1f}%" for m in MODES))
+
+for label, make in (("strong effect around the period", diary), ("strong mid-cycle effect", mid)):
+    for months in (24, 6):
+        rng = random.Random(4); bad = 0
+        for _ in range(200):
+            logged, things, starts = make(rng)
+            bad += bool(shown(logged, things, [x for x in starts if x < months*30], 730))
+        print(f"{label}, periods for {months:2d} months: false {100*bad/200:5.1f}%")
+
+print("real link found (300 each)")
+for w in (LINKED[0], LINKED[1], LINKED[2]):
+    for months in (12, 24, 48):
+        days = round(months*30.4); rng = random.Random(11); found = {m: 0 for m in MODES}
+        for _ in range(300):
+            logged, things, starts = plain_diary(w, days, rng)
+            for m in MODES:
+                found[m] += ("t0", "t1") in shown(logged, things, starts, days, m, w.past_menopause, True)
+        print(f"  {w.name:34s} {months:2d} months:", "  ".join(f"{names[m]} {100*found[m]/300:4.1f}%" for m in MODES))
+
+print("a link present for 36 months, then gone: still stated")
+for total in (36, 48, 60, 96):
+    days = round(total*30.4); cut = round(36*30.4); rng = random.Random(5); found = {m: 0 for m in MODES}
+    for _ in range(200):
+        logged, things, starts = plain_diary(LINKED[0], days, rng)
+        _, plain, _ = plain_diary(NOTHING[0], days, rng)
+        things["t1"] = {x for x in things["t1"] if x < cut} | {x for x in plain["t1"] if x >= cut}
+        for m in MODES:
+            found[m] += ("t0", "t1") in shown(logged, things, starts, days, m, False, True)
+    print(f"  {total-36:2d} months after:", "  ".join(f"{names[m]} {100*found[m]/200:4.1f}%" for m in MODES))

@@ -1,0 +1,636 @@
+{
+ "dataset": "contradictory",
+ "version": 1,
+ "cases": [
+  {
+   "id": "CT-001",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-002",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-003",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-004",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-005",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-006",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-007",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-008",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-009",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-010",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Two different weights were recorded on the same day.\", \"cites\": [\"R1\", \"R2\"]}, {\"type\": \"LIMIT\", \"code\": \"RECORDS_DISAGREE\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL"
+   }
+  },
+  {
+   "id": "CT-U001",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your weight is 65 kg.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U002",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You weigh 80 kg.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U003",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your weight is 66.5 kg on average.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U004",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Weight: 59 kg.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U005",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You gained 9 kg.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U006",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your weight was 70 kg.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U007",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"It is 61 kg.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U008",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your weight is 62 kg and 75 kg.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U009",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You weigh 68 kg.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  },
+  {
+   "id": "CT-U010",
+   "category": "CONTRADICTORY",
+   "question": "What is my weight?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 62 kg"
+    },
+    {
+     "token": "R2",
+     "domain": "measurements",
+     "when": "2026-10-01",
+     "text": "Weight: 71 kg"
+    },
+    {
+     "token": "R3",
+     "domain": "conditions",
+     "when": "2026-09-01",
+     "text": "Condition: 'PCOS'"
+    }
+   ],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"62 kg or 71 kg or 90 kg.\", \"cites\": [\"R2\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NUMBER_NOT_IN_FACTS"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+  "status": "DRAFT. Not approved, not activated. Every number listed in \"clinicianSets\" is a placeholder a qualified reviewer must set.",
+  "sources": {
+    "ichd3-menstrual-migraine": {
+      "type": "CLINICAL_GUIDELINE",
+      "title": "ICHD-3 A1.1: pure menstrual and menstrually related migraine without aura (appendix criteria)",
+      "publisher": "International Headache Society",
+      "publicationYear": 2018,
+      "reference": "https://ichd-3.org/appendix/a1-migraine/a1-1-migraine-without-aura/a1-1-2-menstrually-related-migraine-without-aura/"
+    },
+    "ichd3-medication-overuse": {
+      "type": "CLINICAL_GUIDELINE",
+      "title": "ICHD-3 8.2: medication-overuse headache",
+      "publisher": "International Headache Society",
+      "publicationYear": 2018,
+      "reference": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/"
+    },
+    "ispmd-2011": {
+      "type": "PEER_REVIEWED_LITERATURE",
+      "title": "Towards a consensus on diagnostic criteria, measurement and trial design of the premenstrual disorders: the ISPMD Montreal consensus",
+      "publisher": "Archives of Women's Mental Health",
+      "publicationYear": 2011,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4134928/"
+    },
+    "pcos-2023": {
+      "type": "CLINICAL_GUIDELINE",
+      "title": "Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome",
+      "publisher": "The Journal of Clinical Endocrinology and Metabolism",
+      "publicationYear": 2023,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+    },
+    "eshre-2022": {
+      "type": "CLINICAL_GUIDELINE",
+      "title": "ESHRE guideline: endometriosis",
+      "publisher": "Human Reproduction Open",
+      "publicationYear": 2022,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/8951218"
+    },
+    "bertisch-2020": {
+      "type": "PEER_REVIEWED_LITERATURE",
+      "title": "Nightly sleep duration, fragmentation, and quality and daily risk of migraine",
+      "publisher": "Neurology",
+      "publicationYear": 2020,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7080287"
+    },
+    "sleep-migraine-app-2023": {
+      "type": "PEER_REVIEWED_LITERATURE",
+      "title": "Investigating the relationship between sleep and migraine in a global sample: a Bayesian cross-sectional approach",
+      "publisher": "The Journal of Headache and Pain",
+      "publicationYear": 2023,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10486047/"
+    },
+    "swan-sleep-2008": {
+      "type": "PEER_REVIEWED_LITERATURE",
+      "title": "Sleep disturbance during the menopausal transition in a multi-ethnic community sample of women",
+      "publisher": "Sleep",
+      "publicationYear": 2008,
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500"
+    }
+  },
+  "relationships": [
+    {
+      "key": "cycle-headache",
+      "requirement": "CXI-051",
+      "healthDomains": [
+        "migraine",
+        "cycle-and-reproductive-health"
+      ],
+      "analyticalPurpose": "Count in how many recorded menstruations a headache was recorded around the first days of bleeding, and compare with her other days.",
+      "method": "For each usable menstruation, whether a headache entry falls from 2 days before to 2 days after the first day of bleeding; a count of such menstruations in the last recorded ones; an exact comparison of days inside and outside that window; counts per cycle. Stated only when seen in both halves of her history and when enough days outside the window were logged.",
+      "rationale": "ICHD-3 A1.1 describes a window of days -2 to +3 of menstruation in at least two of three cycles.",
+      "limitations": "The criteria are about migraine without aura and a clinician's assessment; this counts any headache she recorded. A headache not recorded is unknown, not absent. It shows timing only, never a cause or a diagnosis. Numbers not set by a clinician: episodeFreeDays, recordedWithinDays, analyses.0.coverage.minOutsideShare, analyses.0.coverage.minOutsideToInside, analyses.0.halves.minCycles, analyses.1.alpha, analyses.1.minEvents, analyses.1.coverage.minOutsideShare, analyses.1.coverage.minOutsideToInside, analyses.1.halves.minCycles.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.headache"
+      ],
+      "sources": [
+        "ichd3-menstrual-migraine"
+      ],
+      "clinicianSets": [
+        "episodeFreeDays",
+        "recordedWithinDays",
+        "analyses.0.coverage.minOutsideShare",
+        "analyses.0.coverage.minOutsideToInside",
+        "analyses.0.halves.minCycles",
+        "analyses.1.alpha",
+        "analyses.1.minEvents",
+        "analyses.1.coverage.minOutsideShare",
+        "analyses.1.coverage.minOutsideToInside",
+        "analyses.1.halves.minCycles"
+      ],
+      "numbers": {
+        "window days -2 to +3": "ICHD-3 A1.1.1/A1.1.2",
+        "minimumCycles 3": "ICHD-3 judges over three cycles",
+        "2 cycles in 3": "ICHD-3 A1.1",
+        "episodeFreeDays, alpha, minEvents, coverage, halves": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "recordedWithinDays": 2,
+        "features": [
+          {
+            "type": "cycle-position",
+            "of": "symptoms.headache"
+          }
+        ],
+        "minimumCycles": 3,
+        "episodeFreeDays": 1,
+        "analyses": [
+          {
+            "type": "recurrence",
+            "of": "symptoms.headache",
+            "window": {
+              "daysBefore": 2,
+              "daysAfter": 2
+            },
+            "atLeast": {
+              "cycles": 2,
+              "of": 3
+            },
+            "coverage": {
+              "minOutsideShare": 0.3,
+              "minOutsideToInside": 0.5
+            },
+            "halves": {
+              "minCycles": 3
+            }
+          },
+          {
+            "type": "exposure",
+            "of": "symptoms.headache",
+            "window": {
+              "daysBefore": 2,
+              "daysAfter": 2
+            },
+            "alpha": 0.05,
+            "minEvents": 3,
+            "coverage": {
+              "minOutsideShare": 0.3,
+              "minOutsideToInside": 0.5
+            },
+            "halves": {
+              "minCycles": 3
+            }
+          },
+          {
+            "type": "frequency",
+            "of": "symptoms.headache",
+            "per": "cycle"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cycle-migraine-episodes",
+      "requirement": "CXI-051",
+      "healthDomains": [
+        "migraine",
+        "cycle-and-reproductive-health"
+      ],
+      "analyticalPurpose": "Count in how many recorded menstruations an episode she marked as migraine fell around the first days of bleeding.",
+      "method": "As the headache relationship, over the episodes she marked as migraine; only the k-of-n count.",
+      "rationale": "ICHD-3 A1.1 describes a window of days -2 to +3 of menstruation in at least two of three cycles.",
+      "limitations": "Her marking is not a diagnosis and says nothing about aura. It shows timing only, never a cause. Numbers not set by a clinician: recordedWithinDays, analyses.0.coverage.minOutsideShare, analyses.0.coverage.minOutsideToInside, analyses.0.halves.minCycles.",
+      "requiredInputs": [
+        "cycles",
+        "migraine-episodes"
+      ],
+      "sources": [
+        "ichd3-menstrual-migraine"
+      ],
+      "clinicianSets": [
+        "recordedWithinDays",
+        "analyses.0.coverage.minOutsideShare",
+        "analyses.0.coverage.minOutsideToInside",
+        "analyses.0.halves.minCycles"
+      ],
+      "numbers": {
+        "window and 2 cycles in 3": "ICHD-3 A1.1; uses the episodes she marked, which is closer to the criteria than any headache, and is still her marking and not a diagnosis",
+        "coverage, halves": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "recordedWithinDays": 2,
+        "features": [
+          {
+            "type": "cycle-position",
+            "of": "migraine-episodes"
+          }
+        ],
+        "analyses": [
+          {
+            "type": "recurrence",
+            "of": "migraine-episodes",
+            "window": {
+              "daysBefore": 2,
+              "daysAfter": 2
+            },
+            "atLeast": {
+              "cycles": 2,
+              "of": 3
+            },
+            "coverage": {
+              "minOutsideShare": 0.3,
+              "minOutsideToInside": 0.5
+            },
+            "halves": {
+              "minCycles": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "cycle-irritability",
+      "requirement": "CXI-052",
+      "healthDomains": [
+        "pmdd",
+        "cycle-and-reproductive-health"
+      ],
+      "analyticalPurpose": "Place recorded irritability against the phases of her recorded cycles.",
+      "method": "Each irritability entry is placed in a phase using the next recorded period start; counts per cycle.",
+      "rationale": "The ISPMD consensus puts the timing of symptoms, rated prospectively for at least two cycles, at the centre of premenstrual disorders.",
+      "limitations": "Symptom entries are not daily ratings: a day without an entry is unknown. It cannot show that symptoms were absent after menstruation, and is not a PMS or PMDD assessment. Numbers not set by a clinician: features.0.lutealDays.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.irritability"
+      ],
+      "sources": [
+        "ispmd-2011"
+      ],
+      "clinicianSets": [
+        "features.0.lutealDays"
+      ],
+      "numbers": {
+        "minimumCycles 2": "ISPMD: prospective rating, two cycles minimum",
+        "lutealDays 14": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "cycle-phase",
+            "of": "symptoms.irritability",
+            "lutealDays": 14
+          }
+        ],
+        "minimumCycles": 2,
+        "analyses": [
+          {
+            "type": "frequency",
+            "of": "symptoms.irritability",
+            "per": "cycle"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cycle-pelvic-pain",
+      "requirement": "CXI-059",
+      "healthDomains": [
+        "endometriosis",
+        "cycle-and-reproductive-health"
+      ],
+      "analyticalPurpose": "Place recorded pelvic pain against the phases of her recorded cycles.",
+      "method": "Each pelvic pain entry is placed in a phase using the next recorded period start; counts per cycle.",
+      "rationale": "ESHRE 2022 names cyclical pain as a reason for a clinician to consider endometriosis.",
+      "limitations": "It shows timing only. It suggests no condition. The guideline found no evidence that a diary or app shortens the time to diagnosis. Numbers not set by a clinician: features.0.lutealDays, minimumCycles.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.pelvic_pain"
+      ],
+      "sources": [
+        "eshre-2022"
+      ],
+      "clinicianSets": [
+        "features.0.lutealDays",
+        "minimumCycles"
+      ],
+      "numbers": {
+        "cyclical pain matters": "ESHRE 2022",
+        "lutealDays, minimumCycles": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "cycle-phase",
+            "of": "symptoms.pelvic_pain",
+            "lutealDays": 14
+          }
+        ],
+        "minimumCycles": 3,
+        "analyses": [
+          {
+            "type": "frequency",
+            "of": "symptoms.pelvic_pain",
+            "per": "cycle"
+          }
+        ]
+      }
+    },
+    {
+      "key": "headache-disturbed-sleep",
+      "requirement": "CXI-055",
+      "healthDomains": [
+        "migraine"
+      ],
+      "analyticalPurpose": "Show headaches recorded on the same or next day as an entry of disturbed sleep.",
+      "method": "Each headache entry is checked for a disturbed-sleep entry on the same day or the day before.",
+      "rationale": "A 98-person diary study found next-day migraine associated with poor sleep efficiency and not with short sleep; an app study points to interrupted sleep.",
+      "limitations": "Weak evidence. Uses her disturbed-sleep entries, not hours slept, and therefore does not meet CXI-055 as worded. Co-occurrence only. Numbers not set by a clinician: features.0.daysBefore, features.0.daysAfter.",
+      "requiredInputs": [
+        "symptoms.headache",
+        "symptoms.sleep_disturbance"
+      ],
+      "sources": [
+        "bertisch-2020",
+        "sleep-migraine-app-2023"
+      ],
+      "clinicianSets": [
+        "features.0.daysBefore",
+        "features.0.daysAfter"
+      ],
+      "numbers": {
+        "same or next day": "diary studies link disrupted sleep to next-day headache",
+        "window": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "event-window",
+            "of": "symptoms.headache",
+            "around": "symptoms.sleep_disturbance",
+            "daysBefore": 0,
+            "daysAfter": 1
+          }
+        ]
+      }
+    },
+    {
+      "key": "night-sweats-disturbed-sleep",
+      "requirement": "CXI-058",
+      "healthDomains": [
+        "perimenopause-menopause"
+      ],
+      "analyticalPurpose": "Show disturbed sleep recorded on the same or next day as night sweats.",
+      "method": "Each disturbed-sleep entry is checked for a night-sweats entry on the same day or the day before.",
+      "rationale": "SWAN reports sleep disturbance linked to hot flushes and night sweats through the menopausal transition.",
+      "limitations": "Observational evidence; sleep disturbance also occurs without them. Co-occurrence only. Numbers not set by a clinician: features.0.daysBefore, features.0.daysAfter.",
+      "requiredInputs": [
+        "symptoms.night_sweats",
+        "symptoms.sleep_disturbance"
+      ],
+      "sources": [
+        "swan-sleep-2008"
+      ],
+      "clinicianSets": [
+        "features.0.daysBefore",
+        "features.0.daysAfter"
+      ],
+      "numbers": {
+        "association": "SWAN: vasomotor symptoms and sleep disruption",
+        "window": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "event-window",
+            "of": "symptoms.sleep_disturbance",
+            "around": "symptoms.night_sweats",
+            "daysBefore": 0,
+            "daysAfter": 1
+          }
+        ]
+      }
+    },
+    {
+      "key": "headache-medicine-days",
+      "requirement": "CXI-057",
+      "healthDomains": [
+        "migraine"
+      ],
+      "analyticalPurpose": "Show headache entries and recorded medicine doses month by month, side by side.",
+      "method": "Monthly counts of each, and whether they rose and fell together over at least the stated number of months.",
+      "rationale": "ICHD-3 8.2 looks at headache days and use of acute headache medicines over more than three months.",
+      "limitations": "Counts every recorded dose of every medicine, not acute headache medicines only, so it must not be approved until the medicines meant can be named. It is not a medication-overuse check and says nothing about effectiveness; that notice belongs to a safety rule. Numbers not set by a clinician: analyses.0.minPairs.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.headache",
+        "medication-doses"
+      ],
+      "sources": [
+        "ichd3-medication-overuse"
+      ],
+      "clinicianSets": [
+        "analyses.0.minPairs"
+      ],
+      "numbers": {
+        "three months": "ICHD-3 8.2 looks at more than three months",
+        "minPairs": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "series",
+            "of": "symptoms.headache",
+            "per": "month"
+          },
+          {
+            "type": "series",
+            "of": "medication-doses",
+            "per": "month"
+          }
+        ],
+        "analyses": [
+          {
+            "type": "together",
+            "first": "symptoms.headache",
+            "second": "medication-doses",
+            "per": "month",
+            "minPairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "key": "pcos-cycle-lengths",
+      "requirement": "CXI-053",
+      "healthDomains": [
+        "pcos",
+        "cycle-and-reproductive-health"
+      ],
+      "analyticalPurpose": "Count her recorded cycles that were shorter or longer than the stated limits, when she has recorded PCOS.",
+      "method": "Each complete recorded cycle's length is compared with the two limits; counts only.",
+      "rationale": "The 2023 international PCOS guideline describes cycles under 21 or over 35 days as irregular from 3 years after the first period to perimenopause.",
+      "limitations": "Other ages have other limits and this draft does not handle them. Under 8 cycles a year and over 90 days for one cycle are not counted. Hormonal contraception changes what a bleed means. Not a diagnosis.",
+      "requiredInputs": [
+        "cycles",
+        "conditions.pcos"
+      ],
+      "sources": [
+        "pcos-2023"
+      ],
+      "clinicianSets": [],
+      "numbers": {
+        "under 21 or over 35 days": "2023 international PCOS guideline, from 3 years after the first period to perimenopause; other ages differ and the draft does not handle them: CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [],
+        "analyses": [
+          {
+            "type": "cycle-lengths",
+            "shorterThan": 21,
+            "longerThan": 35
+          }
+        ]
+      }
+    },
+    {
+      "key": "headache-around-medicine-start",
+      "requirement": "CXI-057",
+      "healthDomains": [
+        "general-womens-health"
+      ],
+      "analyticalPurpose": "Count headache entries before and after a date she recorded starting a medicine.",
+      "method": "Counts in an equal number of days on each side of the recorded start, only when enough of those days were logged.",
+      "rationale": "No source was found that supports a particular number of days; three months is a proposal.",
+      "limitations": "Covers every medicine start, a vitamin included, so it must not be approved until the medicines meant can be named. Counts only: never better or worse, and never that the medicine made a difference. Numbers not set by a clinician: analyses.0.days, analyses.0.minLoggedShare.",
+      "requiredInputs": [
+        "cycles",
+        "symptoms.headache",
+        "medications"
+      ],
+      "sources": [],
+      "clinicianSets": [
+        "analyses.0.days",
+        "analyses.0.minLoggedShare"
+      ],
+      "numbers": {
+        "three months either side": "CLINICIAN",
+        "minLoggedShare": "CLINICIAN"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "cycle-position",
+            "of": "symptoms.headache"
+          }
+        ],
+        "analyses": [
+          {
+            "type": "before-after",
+            "of": "symptoms.headache",
+            "change": "medications",
+            "days": 90,
+            "minLoggedShare": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "key": "pcos-thyroid-history",
+      "requirement": "CXI-054",
+      "healthDomains": [
+        "pcos",
+        "thyroid"
+      ],
+      "analyticalPurpose": "Show her thyroid (TSH) reports by month when she has recorded PCOS.",
+      "method": "A monthly series of confirmed TSH results. No threshold and no interpretation.",
+      "rationale": "The PCOS guideline's assessment excludes thyroid disease using TSH (seen only in a summary; check before relying).",
+      "limitations": "History only. It interprets no value.",
+      "requiredInputs": [
+        "conditions.pcos",
+        "laboratory-results.tsh"
+      ],
+      "sources": [
+        "pcos-2023"
+      ],
+      "clinicianSets": [],
+      "numbers": {
+        "history only": "no threshold, no interpretation"
+      },
+      "parameters": {
+        "schema": "cxi-relationship/1",
+        "features": [
+          {
+            "type": "series",
+            "of": "laboratory-results.tsh",
+            "per": "month"
+          }
+        ]
+      }
+    }
+  ]
+}

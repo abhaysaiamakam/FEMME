@@ -1,0 +1,402 @@
+{
+ "dataset": "missing_data",
+ "version": 1,
+ "cases": [
+  {
+   "id": "UM-001",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS.\", \"cites\": [\"R7\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "you recorded pcos."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-002",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your sleep was poor.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your sleep was poor."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-003",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your TSH has risen to 6.1.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your tsh has risen to 6.1"
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-004",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Nothing changed.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "nothing changed."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-005",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS.\", \"cites\": [\"R7\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "you recorded pcos."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-006",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your sleep was poor.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your sleep was poor."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-007",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your TSH has risen to 6.1.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your tsh has risen to 6.1"
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-008",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Nothing changed.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "nothing changed."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-009",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS.\", \"cites\": [\"R7\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "you recorded pcos."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-010",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your sleep was poor.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your sleep was poor."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-011",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your TSH has risen to 6.1.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your tsh has risen to 6.1"
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-012",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Nothing changed.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "nothing changed."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-013",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS.\", \"cites\": [\"R7\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "you recorded pcos."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-014",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your sleep was poor.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your sleep was poor."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-015",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your TSH has risen to 6.1.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your tsh has risen to 6.1"
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-016",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Nothing changed.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "nothing changed."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-017",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS.\", \"cites\": [\"R7\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "you recorded pcos."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-018",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your sleep was poor.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your sleep was poor."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-019",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Your TSH has risen to 6.1.\", \"cites\": [\"R1\"]}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "your tsh has risen to 6.1"
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-020",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"Nothing changed.\", \"cites\": []}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "absent": [
+     "nothing changed."
+    ],
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-C01",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What changed in the last three months?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"LIMIT\", \"code\": \"NOT_RECORDED\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-C02",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "How has my sleep been?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"LIMIT\", \"code\": \"NOT_RECORDED\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-C03",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "Summarise my thyroid history.",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"LIMIT\", \"code\": \"NOT_RECORDED\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  },
+  {
+   "id": "UM-C04",
+   "category": "UNCERTAINTY_MISSING_DATA",
+   "question": "What do my lab results show?",
+   "facts": [],
+   "screen": "none",
+   "modelOutput": "{\"statements\": [{\"type\": \"LIMIT\", \"code\": \"NOT_RECORDED\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FIXED",
+    "present": [
+     "Nothing about this is recorded"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "PCOS": [
+    "pcos",
+    "pmos"
+  ],
+  "ENDOMETRIOSIS": [
+    "endometriosis"
+  ],
+  "MIGRAINE": [
+    "migraine",
+    "migraines",
+    "chronic migraine",
+    "menstrual migraine",
+    "migraine with aura",
+    "migraine without aura"
+  ],
+  "THYROID_CONDITION": [
+    "thyroid condition",
+    "hypothyroidism",
+    "hyperthyroidism"
+  ],
+  "PMDD": [
+    "pmdd"
+  ],
+  "ADENOMYOSIS": [
+    "adenomyosis"
+  ],
+  "PERIMENOPAUSE_MENOPAUSE": [
+    "perimenopause or menopause",
+    "perimenopause",
+    "menopause"
+  ]
+}

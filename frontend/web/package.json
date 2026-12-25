@@ -1,0 +1,33 @@
+{
+  "name": "femme-web",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000 -H 127.0.0.1",
+    "build": "npm run bake && next build",
+    "start": "next start -p 3000 -H 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test lib/*.test.js",
+    "android:run": "npm run apk && adb reverse tcp:4000 tcp:4000 && adb reverse tcp:8025 tcp:8025 && adb install -r android/app/build/outputs/apk/debug/app-debug.apk && adb shell am start -n app.femme.demo/.MainActivity",
+    "bake": "node scripts/bake-figure.mjs",
+    "apk": "npm run bake && NATIVE=1 next build && cap sync android && cd android && ./gradlew assembleDebug -q"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capawesome/capacitor-google-sign-in": "^9.1.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}

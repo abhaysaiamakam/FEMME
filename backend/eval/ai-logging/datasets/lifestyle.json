@@ -1,0 +1,1039 @@
+{
+ "category": "LIFESTYLE",
+ "cases": [
+  {
+   "id": "lifestyle-001",
+   "text": "I don't smoke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "NEVER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-002",
+   "text": "I have never smoked",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "NEVER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-003",
+   "text": "I'm a non-smoker",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "NEVER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-004",
+   "text": "I used to smoke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "FORMER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-005",
+   "text": "I quit smoking",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "FORMER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-006",
+   "text": "I've stopped smoking",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "FORMER"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-007",
+   "text": "I smoke",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "CURRENT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-008",
+   "text": "I'm a smoker",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "CURRENT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-009",
+   "text": "I don't drink",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "NONE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-010",
+   "text": "I don't drink alcohol",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "NONE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-011",
+   "text": "I never drink",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "NONE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-012",
+   "text": "I'm teetotal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "NONE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-013",
+   "text": "I drink every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "DAILY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-014",
+   "text": "I drink alcohol daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "DAILY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-015",
+   "text": "I drink twice a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "WEEKLY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-016",
+   "text": "I drink alcohol once a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "WEEKLY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-017",
+   "text": "I drink occasionally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "OCCASIONAL"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-018",
+   "text": "I only drink socially",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "OCCASIONAL"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-019",
+   "text": "I drink rarely",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "alcoholUse": "OCCASIONAL"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-020",
+   "text": "I'm very active",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "VERY_ACTIVE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-021",
+   "text": "I train every day",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "VERY_ACTIVE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-022",
+   "text": "I'm quite active",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "ACTIVE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-023",
+   "text": "I exercise most days",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "ACTIVE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-024",
+   "text": "I'm moderately active",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "MODERATE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-025",
+   "text": "I exercise a few times a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "MODERATE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-026",
+   "text": "I do light exercise",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-027",
+   "text": "I'm lightly active",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-028",
+   "text": "I'm sedentary",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "SEDENTARY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-029",
+   "text": "I barely exercise",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "SEDENTARY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-030",
+   "text": "I don't exercise",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "activityLevel": "SEDENTARY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-031",
+   "text": "I'm vegetarian",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "VEGETARIAN"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-032",
+   "text": "I'm a vegetarian",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "VEGETARIAN"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-033",
+   "text": "I'm vegan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "VEGAN"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-034",
+   "text": "I'm pescatarian",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "PESCATARIAN"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-035",
+   "text": "I'm an omnivore",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "OMNIVORE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-036",
+   "text": "I eat everything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "OMNIVORE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-037",
+   "text": "I usually sleep well",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "GOOD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-038",
+   "text": "I sleep soundly",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "GOOD"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-039",
+   "text": "I sleep badly",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "POOR"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-040",
+   "text": "I usually sleep poorly",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "POOR"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-041",
+   "text": "my sleep is poor",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "POOR"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-042",
+   "text": "my sleep is okay",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "sleepQuality": "FAIR"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-043",
+   "text": "my job is very stressful",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "occupationStress": "HIGH"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-044",
+   "text": "my work is really stressful",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "occupationStress": "HIGH"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-045",
+   "text": "my job is not very stressful",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "occupationStress": "LOW"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-046",
+   "text": "my work is low stress",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "occupationStress": "LOW"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-047",
+   "text": "my job is moderately stressful",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "occupationStress": "MODERATE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-048",
+   "text": "I usually sleep about 6 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-049",
+   "text": "I sleep 6 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-050",
+   "text": "I typically sleep around 6 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-051",
+   "text": "I usually sleep about 6.5 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-052",
+   "text": "I sleep 6.5 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-053",
+   "text": "I typically sleep around 6.5 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 6.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-054",
+   "text": "I usually sleep about 7 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-055",
+   "text": "I sleep 7 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-056",
+   "text": "I typically sleep around 7 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-057",
+   "text": "I usually sleep about 7.5 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-058",
+   "text": "I sleep 7.5 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-059",
+   "text": "I typically sleep around 7.5 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 7.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-060",
+   "text": "I usually sleep about 8 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-061",
+   "text": "I sleep 8 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-062",
+   "text": "I typically sleep around 8 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-063",
+   "text": "I usually sleep about 9 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-064",
+   "text": "I sleep 9 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-065",
+   "text": "I typically sleep around 9 hours each night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "typicalSleepHours": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-066",
+   "text": "I don't smoke and I don't drink",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "smokingStatus": "NEVER",
+       "alcoholUse": "NONE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-067",
+   "text": "I'm vegetarian and I exercise a few times a week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFESTYLE_PROFILE",
+      "fields": {
+       "dietPattern": "VEGETARIAN",
+       "activityLevel": "MODERATE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-068",
+   "text": "I sleep 6.3 hours a night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-069",
+   "text": "I think I sleep badly",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {}
+     }
+    ]
+   }
+  },
+  {
+   "id": "lifestyle-070",
+   "text": "my first period was at 13 and my sister's at 11",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-071",
+   "text": "I smoked a cigarette today",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-072",
+   "text": "do I smoke too much?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-073",
+   "text": "my sister doesn't smoke",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-074",
+   "text": "I want to quit smoking",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-075",
+   "text": "I think I drink too much",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-076",
+   "text": "should I exercise more?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-077",
+   "text": "I had a drink last night",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-078",
+   "text": "I might be vegetarian soon",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "lifestyle-079",
+   "text": "I'm going to start exercising",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

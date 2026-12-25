@@ -1,0 +1,979 @@
+{
+ "category": "LIFE_STAGE",
+ "cases": [
+  {
+   "id": "life-stage-001",
+   "text": "I'm perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-002",
+   "text": "I am perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-003",
+   "text": "I'm in perimenopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-004",
+   "text": "I'm in menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-005",
+   "text": "I have gone through menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-006",
+   "text": "I am menopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-007",
+   "text": "I am postmenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-008",
+   "text": "I'm pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-009",
+   "text": "I am pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-010",
+   "text": "I'm now pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-011",
+   "text": "we are trying for a baby",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-012",
+   "text": "we're planning to conceive",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-013",
+   "text": "I just gave birth",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-014",
+   "text": "I gave birth last week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-015",
+   "text": "I am postpartum",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-016",
+   "text": "just so you know, I'm perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-017",
+   "text": "just so you know, I am perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-018",
+   "text": "just so you know, I'm in perimenopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-019",
+   "text": "just so you know, I'm in menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-020",
+   "text": "just so you know, I have gone through menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-021",
+   "text": "just so you know, I am menopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-022",
+   "text": "just so you know, I am postmenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-023",
+   "text": "just so you know, I'm pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-024",
+   "text": "just so you know, I am pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-025",
+   "text": "just so you know, I'm now pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-026",
+   "text": "just so you know, we are trying for a baby",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-027",
+   "text": "just so you know, we're planning to conceive",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-028",
+   "text": "just so you know, I just gave birth",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-029",
+   "text": "just so you know, I gave birth last week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-030",
+   "text": "just so you know, I am postpartum",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-031",
+   "text": "FYI I'm perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-032",
+   "text": "FYI I am perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-033",
+   "text": "FYI I'm in perimenopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-034",
+   "text": "FYI I'm in menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-035",
+   "text": "FYI I have gone through menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-036",
+   "text": "FYI I am menopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-037",
+   "text": "FYI I am postmenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-038",
+   "text": "FYI I'm pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-039",
+   "text": "FYI I am pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-040",
+   "text": "FYI I'm now pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-041",
+   "text": "FYI we are trying for a baby",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-042",
+   "text": "FYI we're planning to conceive",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-043",
+   "text": "FYI I just gave birth",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-044",
+   "text": "FYI I gave birth last week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-045",
+   "text": "FYI I am postpartum",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-046",
+   "text": "update: I'm perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-047",
+   "text": "update: I am perimenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-048",
+   "text": "update: I'm in perimenopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PERIMENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-049",
+   "text": "update: I'm in menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-050",
+   "text": "update: I have gone through menopause",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-051",
+   "text": "update: I am menopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-052",
+   "text": "update: I am postmenopausal",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "MENOPAUSE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-053",
+   "text": "update: I'm pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-054",
+   "text": "update: I am pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-055",
+   "text": "update: I'm now pregnant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-056",
+   "text": "update: we are trying for a baby",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-057",
+   "text": "update: we're planning to conceive",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "CONCEIVING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-058",
+   "text": "update: I just gave birth",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-059",
+   "text": "update: I gave birth last week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-060",
+   "text": "update: I am postpartum",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "POSTPARTUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-061",
+   "text": "I am pregnant since 2026-11-01",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "LIFE_STAGE",
+      "fields": {
+       "stage": "PREGNANT",
+       "day": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "life-stage-062",
+   "text": "I'm perimenopausal I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-063",
+   "text": "I am perimenopausal I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-064",
+   "text": "I'm in perimenopause I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-065",
+   "text": "I'm in menopause I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-066",
+   "text": "I have gone through menopause I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-067",
+   "text": "I am menopausal I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-068",
+   "text": "I am postmenopausal I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-069",
+   "text": "I'm pregnant I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-070",
+   "text": "I am pregnant I think",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-071",
+   "text": "am I perimenopausal?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-072",
+   "text": "I'm not pregnant",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-073",
+   "text": "I might be pregnant",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-074",
+   "text": "I think I'm in menopause",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-075",
+   "text": "what is perimenopause?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-076",
+   "text": "I'm no longer pregnant",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-077",
+   "text": "maybe I'm perimenopausal",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "life-stage-078",
+   "text": "I'm not in menopause yet",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

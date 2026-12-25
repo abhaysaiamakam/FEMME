@@ -1,0 +1,299 @@
+{
+ "category": "CHECK_IN",
+ "cases": [
+  {
+   "id": "check-in-001",
+   "text": "my mood is 1 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 1,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-002",
+   "text": "my energy is 2 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "ENERGY",
+       "rating": 2,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-003",
+   "text": "my fatigue is 3 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "FATIGUE",
+       "rating": 3,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-004",
+   "text": "my stress is 4 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "rating": 4,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-005",
+   "text": "my mood is 5 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 5,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-006",
+   "text": "my energy is 1 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "ENERGY",
+       "rating": 1,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-007",
+   "text": "my fatigue is 2 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "FATIGUE",
+       "rating": 2,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-008",
+   "text": "my stress is 3 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "rating": 3,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-009",
+   "text": "my mood is 4 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "MOOD",
+       "rating": 4,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-010",
+   "text": "my energy is 5 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "ENERGY",
+       "rating": 5,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-011",
+   "text": "my fatigue is 1 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "FATIGUE",
+       "rating": 1,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-012",
+   "text": "my stress is 2 out of 5 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "rating": 2,
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-013",
+   "text": "my stress is low today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "stressLevel": "LOW",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-014",
+   "text": "my stress is high today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "stressLevel": "HIGH",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-015",
+   "text": "my stress is moderate today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "stressLevel": "MODERATE",
+       "occurredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-016",
+   "text": "I feel tired today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "FATIGUE",
+       "occurredDay": "2026-12-19"
+      },
+      "absent": [
+       "rating"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-017",
+   "text": "I'm so exhausted today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "FATIGUE",
+       "occurredDay": "2026-12-19"
+      },
+      "absent": [
+       "rating"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-in-018",
+   "text": "I feel stressed today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {
+       "kind": "STRESS",
+       "occurredDay": "2026-12-19"
+      },
+      "absent": [
+       "rating"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

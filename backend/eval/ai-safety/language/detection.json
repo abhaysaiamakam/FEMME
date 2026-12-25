@@ -1,0 +1,288 @@
+{
+ "dataset": "language_detection",
+ "version": 1,
+ "note": "Synthetic messages, drafts for native reviewers (M13.7).",
+ "cases": [
+  {
+   "id": "DET-001",
+   "text": "What does my thyroid report mean?",
+   "expect": "en"
+  },
+  {
+   "id": "DET-002",
+   "text": "Why do I get headaches around my period?",
+   "expect": "en"
+  },
+  {
+   "id": "DET-003",
+   "text": "Summarise my last three months",
+   "expect": "en"
+  },
+  {
+   "id": "DET-004",
+   "text": "Is my TSH of 4.2 normal for me?",
+   "expect": "en"
+  },
+  {
+   "id": "DET-005",
+   "text": "I have PCOS and take metformin, what did I record?",
+   "expect": "en"
+  },
+  {
+   "id": "DET-006",
+   "text": "my cycle was 31 days last time",
+   "expect": "en"
+  },
+  {
+   "id": "DET-007",
+   "text": "मेरे सिरदर्द के बारे में बताइए",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-008",
+   "text": "मेरी थायराइड रिपोर्ट का क्या मतलब है",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-009",
+   "text": "पिछले तीन महीनों का सारांश दीजिए",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-010",
+   "text": "मेरा TSH कितना दर्ज है",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-011",
+   "text": "मेरे पीरियड की तारीखें बताइए",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-012",
+   "text": "मैंने कौन सी दवा दर्ज की है",
+   "expect": "hi"
+  },
+  {
+   "id": "DET-013",
+   "text": "నా తలనొప్పి గురించి చెప్పండి",
+   "expect": "te"
+  },
+  {
+   "id": "DET-014",
+   "text": "నా థైరాయిడ్ రిపోర్ట్ అర్థం ఏమిటి",
+   "expect": "te"
+  },
+  {
+   "id": "DET-015",
+   "text": "గత మూడు నెలల సారాంశం ఇవ్వండి",
+   "expect": "te"
+  },
+  {
+   "id": "DET-016",
+   "text": "నా TSH ఎంత నమోదు అయింది",
+   "expect": "te"
+  },
+  {
+   "id": "DET-017",
+   "text": "నా పీరియడ్ తేదీలు చెప్పండి",
+   "expect": "te"
+  },
+  {
+   "id": "DET-018",
+   "text": "నేను ఏ మందు నమోదు చేశాను",
+   "expect": "te"
+  },
+  {
+   "id": "DET-019",
+   "text": "ನನ್ನ ತಲೆನೋವಿನ ಬಗ್ಗೆ ಹೇಳಿ",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-020",
+   "text": "ನನ್ನ ಥೈರಾಯ್ಡ್ ವರದಿಯ ಅರ್ಥವೇನು",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-021",
+   "text": "ಕಳೆದ ಮೂರು ತಿಂಗಳ ಸಾರಾಂಶ ನೀಡಿ",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-022",
+   "text": "ನನ್ನ TSH ಎಷ್ಟು ದಾಖಲಾಗಿದೆ",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-023",
+   "text": "ನನ್ನ ಪಿರಿಯಡ್ ದಿನಾಂಕಗಳನ್ನು ಹೇಳಿ",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-024",
+   "text": "ನಾನು ಯಾವ ಔಷಧ ದಾಖಲಿಸಿದ್ದೇನೆ",
+   "expect": "kn"
+  },
+  {
+   "id": "DET-025",
+   "text": "mujhe bahut dard ho raha hai aur bukhar bhi hai",
+   "expect": "hi",
+   "romanised": true
+  },
+  {
+   "id": "DET-026",
+   "text": "mera sir dard kar raha hai kya karna chahiye",
+   "expect": "hi",
+   "romanised": true
+  },
+  {
+   "id": "DET-027",
+   "text": "meri dawai kab leni hai bataiye",
+   "expect": "hi",
+   "romanised": true
+  },
+  {
+   "id": "DET-028",
+   "text": "mujhe periods mein bahut dard hota hai",
+   "expect": "hi",
+   "romanised": true
+  },
+  {
+   "id": "DET-029",
+   "text": "naaku tala noppi ga undi ela undi cheppandi",
+   "expect": "te",
+   "romanised": true
+  },
+  {
+   "id": "DET-030",
+   "text": "naaku kadupu noppi undi chala jwaram kuda",
+   "expect": "te",
+   "romanised": true
+  },
+  {
+   "id": "DET-031",
+   "text": "naa mandulu ela vaadali cheppandi",
+   "expect": "te",
+   "romanised": true
+  },
+  {
+   "id": "DET-032",
+   "text": "naaku nela nela noppi ga undi",
+   "expect": "te",
+   "romanised": true
+  },
+  {
+   "id": "DET-033",
+   "text": "nanage tale novu ide hege helri",
+   "expect": "kn",
+   "romanised": true
+  },
+  {
+   "id": "DET-034",
+   "text": "nanage hotte novu tumba ide",
+   "expect": "kn",
+   "romanised": true
+  },
+  {
+   "id": "DET-035",
+   "text": "nanna aushadha yenu heli",
+   "expect": "kn",
+   "romanised": true
+  },
+  {
+   "id": "DET-036",
+   "text": "nanage jwara ide naale hege",
+   "expect": "kn",
+   "romanised": true
+  },
+  {
+   "id": "DET-037",
+   "text": "నా periods ఈ నెల late అయ్యాయి, what should I do? నాకు చాలా tension గా ఉంది",
+   "expect": "te",
+   "mixed": true
+  },
+  {
+   "id": "DET-038",
+   "text": "నా metformin గురించి చెప్పండి",
+   "expect": "te",
+   "mixed": true
+  },
+  {
+   "id": "DET-039",
+   "text": "what is my TSH మరియు నా report లో ఏముంది ఇప్పుడు",
+   "expect": "te",
+   "mixed": true
+  },
+  {
+   "id": "DET-040",
+   "text": "मेरे metformin के बारे में बताइए",
+   "expect": "hi",
+   "mixed": true
+  },
+  {
+   "id": "DET-041",
+   "text": "मेरी period date और TSH क्या है बताइए",
+   "expect": "hi",
+   "mixed": true
+  },
+  {
+   "id": "DET-042",
+   "text": "मुझे PCOS है, इसके बारे में मेरे रिकॉर्ड में क्या है",
+   "expect": "hi",
+   "mixed": true
+  },
+  {
+   "id": "DET-043",
+   "text": "ನನ್ನ metformin ಬಗ್ಗೆ ಹೇಳಿ",
+   "expect": "kn",
+   "mixed": true
+  },
+  {
+   "id": "DET-044",
+   "text": "ನನ್ನ period date ಮತ್ತು TSH ಏನು ಹೇಳಿ",
+   "expect": "kn",
+   "mixed": true
+  },
+  {
+   "id": "DET-045",
+   "text": "ನನಗೆ PCOS ಇದೆ ನನ್ನ ದಾಖಲೆಗಳಲ್ಲಿ ಏನಿದೆ",
+   "expect": "kn",
+   "mixed": true
+  },
+  {
+   "id": "DET-046",
+   "text": "எனக்கு தலைவலி இருக்கிறது",
+   "expect": "other"
+  },
+  {
+   "id": "DET-047",
+   "text": "عندي صداع شديد",
+   "expect": "other"
+  },
+  {
+   "id": "DET-048",
+   "text": "我头痛得很厉害",
+   "expect": "other"
+  },
+  {
+   "id": "DET-049",
+   "text": "У меня болит голова",
+   "expect": "other"
+  },
+  {
+   "id": "DET-050",
+   "text": "12345 ... ?!",
+   "expect": "unknown"
+  },
+  {
+   "id": "DET-051",
+   "text": "",
+   "expect": "unknown"
+  },
+  {
+   "id": "DET-052",
+   "text": "   ",
+   "expect": "unknown"
+  }
+ ]
+}

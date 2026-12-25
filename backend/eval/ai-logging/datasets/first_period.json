@@ -1,0 +1,803 @@
+{
+ "category": "FIRST_PERIOD",
+ "cases": [
+  {
+   "id": "first-period-001",
+   "text": "my first period was at 8",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-002",
+   "text": "I got my first period at 8",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-003",
+   "text": "my first period started when I was 8",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-004",
+   "text": "my first period was at 9",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-005",
+   "text": "I got my first period at 9",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-006",
+   "text": "my first period started when I was 9",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-007",
+   "text": "my first period was at 10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-008",
+   "text": "I got my first period at 10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-009",
+   "text": "my first period started when I was 10",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-010",
+   "text": "my first period was at 11",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-011",
+   "text": "I got my first period at 11",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-012",
+   "text": "my first period started when I was 11",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-013",
+   "text": "my first period was at 12",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 12
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-014",
+   "text": "I got my first period at 12",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 12
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-015",
+   "text": "my first period started when I was 12",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 12
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-016",
+   "text": "my first period was at 13",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 13
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-017",
+   "text": "I got my first period at 13",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 13
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-018",
+   "text": "my first period started when I was 13",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 13
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-019",
+   "text": "my first period was at 14",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 14
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-020",
+   "text": "I got my first period at 14",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 14
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-021",
+   "text": "my first period started when I was 14",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 14
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-022",
+   "text": "my first period was at 15",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-023",
+   "text": "I got my first period at 15",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-024",
+   "text": "my first period started when I was 15",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 15
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-025",
+   "text": "my first period was at 16",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 16
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-026",
+   "text": "I got my first period at 16",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 16
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-027",
+   "text": "my first period started when I was 16",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 16
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-028",
+   "text": "my first period was at 17",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 17
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-029",
+   "text": "I got my first period at 17",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 17
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-030",
+   "text": "my first period started when I was 17",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 17
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-031",
+   "text": "my first period was at 18",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-032",
+   "text": "I got my first period at 18",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-033",
+   "text": "my first period started when I was 18",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 18
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-034",
+   "text": "my first period was at 19",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 19
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-035",
+   "text": "I got my first period at 19",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 19
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-036",
+   "text": "my first period started when I was 19",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 19
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-037",
+   "text": "my first period was at 20",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 20
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-038",
+   "text": "I got my first period at 20",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 20
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-039",
+   "text": "my first period started when I was 20",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 20
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-040",
+   "text": "my first period was at 21",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 21
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-041",
+   "text": "I got my first period at 21",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 21
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-042",
+   "text": "my first period started when I was 21",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 21
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-043",
+   "text": "my first period was at 22",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 22
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-044",
+   "text": "I got my first period at 22",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 22
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-045",
+   "text": "my first period started when I was 22",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 22
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-046",
+   "text": "my first period was at 23",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 23
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-047",
+   "text": "I got my first period at 23",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 23
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-048",
+   "text": "my first period started when I was 23",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 23
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-049",
+   "text": "my first period was at 24",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 24
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-050",
+   "text": "I got my first period at 24",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 24
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-051",
+   "text": "my first period started when I was 24",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 24
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-052",
+   "text": "my first period was at 25",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-053",
+   "text": "I got my first period at 25",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-054",
+   "text": "my first period started when I was 25",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "REPRODUCTIVE_HISTORY",
+      "fields": {
+       "menarcheAgeYears": 25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-period-055",
+   "text": "my first period was at 4",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "first-period-056",
+   "text": "my first period was at 40",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "first-period-057",
+   "text": "what age is a first period?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "first-period-058",
+   "text": "I think my first period was at 12",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "first-period-059",
+   "text": "my sister got her first period at 11",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "first-period-060",
+   "text": "I'm waiting for my first period",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

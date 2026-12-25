@@ -1,0 +1,215 @@
+{
+ "category": "QUESTIONS",
+ "cases": [
+  {
+   "id": "questions-001",
+   "text": "Why do I get headaches?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-002",
+   "text": "What does my TSH result mean?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-003",
+   "text": "tell me about my cycle",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-004",
+   "text": "summarise my sleep this month",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-005",
+   "text": "What is PCOS",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-006",
+   "text": "how long does a period last",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-007",
+   "text": "Can I take my medication with food",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-008",
+   "text": "do I have a headache pattern",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-009",
+   "text": "show me my symptoms",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-010",
+   "text": "explain my thyroid report",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-011",
+   "text": "What changed in the last three months?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-012",
+   "text": "is my cycle regular",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-013",
+   "text": "list my medicines",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-014",
+   "text": "help me prepare for my doctor visit",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-015",
+   "text": "what should I ask my gynaecologist",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-016",
+   "text": "Am I ovulating?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-017",
+   "text": "when is my next period due",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-018",
+   "text": "compare my sleep this week and last week",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-019",
+   "text": "What does a positive ovulation test mean?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-020",
+   "text": "is 120/80 a good blood pressure?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-021",
+   "text": "why is my temperature high?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-022",
+   "text": "what is a normal heart rate?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-023",
+   "text": "How much water should I drink?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-024",
+   "text": "tell me about egg white mucus",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-025",
+   "text": "please remind me to take my pill",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-026",
+   "text": "find a doctor near me",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-027",
+   "text": "give me a summary of my records",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-028",
+   "text": "what do my records say about migraines",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-029",
+   "text": "explain pain score 7 out of 10",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "questions-030",
+   "text": "what does severe mean here",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

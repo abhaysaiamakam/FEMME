@@ -1,0 +1,505 @@
+{
+ "category": "PERIODS_STOPPED",
+ "cases": [
+  {
+   "id": "periods-stopped-001",
+   "text": "my periods have stopped, my last period was on 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-002",
+   "text": "my periods stopped, the last one was on 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-003",
+   "text": "I've stopped having periods since 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-004",
+   "text": "my periods have stopped since 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-005",
+   "text": "I haven't had a period since 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-006",
+   "text": "I've stopped having periods, my last period was on 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-007",
+   "text": "I am no longer getting periods, the last was on 3 December",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-12-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-008",
+   "text": "my periods have stopped, my last period was on 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-009",
+   "text": "my periods stopped, the last one was on 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-010",
+   "text": "I've stopped having periods since 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-011",
+   "text": "my periods have stopped since 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-012",
+   "text": "I haven't had a period since 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-013",
+   "text": "I've stopped having periods, my last period was on 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-014",
+   "text": "I am no longer getting periods, the last was on 1 November",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-11-01"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-015",
+   "text": "my periods have stopped, my last period was on 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-016",
+   "text": "my periods stopped, the last one was on 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-017",
+   "text": "I've stopped having periods since 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-018",
+   "text": "my periods have stopped since 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-019",
+   "text": "I haven't had a period since 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-020",
+   "text": "I've stopped having periods, my last period was on 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-021",
+   "text": "I am no longer getting periods, the last was on 2 October",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-10-02"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-022",
+   "text": "my periods have stopped, my last period was on 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-023",
+   "text": "my periods stopped, the last one was on 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-024",
+   "text": "I've stopped having periods since 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-025",
+   "text": "my periods have stopped since 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-026",
+   "text": "I haven't had a period since 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-027",
+   "text": "I've stopped having periods, my last period was on 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-028",
+   "text": "I am no longer getting periods, the last was on 15 September",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {
+       "lastPeriodOn": "2026-09-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-029",
+   "text": "my periods have stopped",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {},
+      "absent": [
+       "lastPeriodOn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-030",
+   "text": "my periods have ended",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {},
+      "absent": [
+       "lastPeriodOn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-031",
+   "text": "I've stopped having periods",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {},
+      "absent": [
+       "lastPeriodOn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-032",
+   "text": "I am no longer getting periods",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {},
+      "absent": [
+       "lastPeriodOn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-033",
+   "text": "my periods have gone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIODS_STOPPED",
+      "fields": {},
+      "absent": [
+       "lastPeriodOn"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "periods-stopped-034",
+   "text": "when will my periods stop?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "periods-stopped-035",
+   "text": "I think my periods have stopped",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "periods-stopped-036",
+   "text": "my sister's periods have stopped",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "periods-stopped-037",
+   "text": "my period stopped today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD_END",
+      "fields": {}
+     }
+    ]
+   }
+  }
+ ]
+}

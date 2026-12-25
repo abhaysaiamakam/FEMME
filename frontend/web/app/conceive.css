@@ -1,0 +1,20 @@
+/* Trying to conceive: what it adds to the Fertility signs styles it shares. */
+.fm.tc{
+ol{list-style:none;padding:0;margin:0}
+.in{gap:34px}h3{font-size:21px;font-weight:600;line-height:1.2}
+.pts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:20px 0 0;max-width:560px}.pts.few{grid-auto-columns:minmax(0,72px);justify-content:center}
+.pt{display:block;text-align:center;line-height:1.15;position:relative}.pt svg{display:block;width:100%;height:112px;overflow:visible}.pt span{display:block;font-size:14px;color:var(--soft);margin-top:7px}.pt b{display:block;font-size:20px;font-weight:600}
+.pt .bd{fill:var(--p2);stroke:none}.pt .rib{fill:none;stroke:var(--p3);stroke-width:1.3;opacity:.55;stroke-linecap:round}.pt.gone .bd{fill:none;stroke:var(--p3);stroke-width:1.4}.pt.gone .rib{opacity:.35}.pt.now .bd{fill:var(--p4)}.pt.now .rib{stroke:#fff;opacity:.5}.pt .egg{fill:var(--egg);stroke:var(--eggl);stroke-width:1.6}.pt.now span,.pt.now b{color:var(--ink)}.pt.now span{font-weight:600}
+.pt.red .bd{fill:var(--pd);opacity:.86}.pt.red .rib{stroke:#fff;opacity:.4}
+&{--p2:#f6b48c;--p3:#b4552f;--p4:#8c1737;--egg:#fff3cf;--eggl:#a85f12}&.night{--p2:#a85a4e;--p3:#f0b08e;--p4:#ff9a86;--egg:#ffe9b0;--eggl:#5a2a10}&.night .pt.now .rib{stroke:#4a1020}
+.key{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-size:16px;color:var(--soft)}.key i{width:14px;height:14px;border-radius:50%;flex:none;background:var(--egg);box-shadow:0 0 0 1.6px var(--eggl)}
+.way{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:30px;border-top:2px solid var(--line)}.way li{padding:12px 8px 0 0;position:relative;line-height:1.25;color:var(--soft);font-size:15px}.way b{display:block;font-weight:500;font-size:16px}.way li.on,.way li.on b{color:var(--ink);font-weight:600}.way li:before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--topbar);box-shadow:inset 0 0 0 2px var(--soft)}.way li.on:before{background:var(--sel);box-shadow:0 0 0 5px var(--col)}
+.hd2{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tip{border-top:1px solid var(--line);padding:14px 0;line-height:1.35}.tip b{display:block;font-weight:600;font-size:18px}.tips{margin-top:10px}.tip:last-child{border-bottom:1px solid var(--line)}
+.two{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.two .go{flex:1 1 180px}.ln{min-height:48px;padding:0 20px;border-radius:24px;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--ink);flex:1 1 140px}
+.wk7{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:14px}.wk7 button{min-height:64px;border-radius:16px;background:var(--field);box-shadow:inset 0 0 0 1.3px var(--line);line-height:1.2;font-size:14px;text-align:center}.wk7 b{display:block;font-size:19px;font-weight:600}  .wk7 button[aria-pressed=true]{background:var(--sel);color:var(--onsel)}
+.dt{width:100%;min-height:52px;border-radius:16px;border:0;background:var(--field);box-shadow:inset 0 0 0 1.3px var(--line);font:inherit;color:var(--ink);padding:0 14px;margin-top:10px;color-scheme:light}&.night .dt{color-scheme:dark}
+@container (max-width:359px){.pt svg{height:92px}.pt b{font-size:18px}.way b{font-size:15px}}
+@container (min-width:960px){.pt svg{height:150px}.pts{gap:8px}.way{max-width:560px}.in{gap:34px 64px}}
+.hear{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.op1.bare1{grid-template-columns:minmax(0,1fr)}.wk7 button:disabled{opacity:1}
+}

@@ -1,0 +1,443 @@
+{
+ "category": "PERIOD_BLEEDING",
+ "cases": [
+  {
+   "id": "period-bleeding-001",
+   "text": "my period started today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-002",
+   "text": "I got my period yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-003",
+   "text": "my period came 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-004",
+   "text": "my period started 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-005",
+   "text": "I got my period today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-006",
+   "text": "my period came yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-007",
+   "text": "my period started 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-008",
+   "text": "I got my period 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-009",
+   "text": "my period came today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-010",
+   "text": "my period started yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-011",
+   "text": "I got my period 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-012",
+   "text": "my period came 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-013",
+   "text": "my period started today and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-014",
+   "text": "my period started yesterday and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-015",
+   "text": "my period started 2 days ago and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-17",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-016",
+   "text": "my period started today and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-017",
+   "text": "my period started yesterday and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-018",
+   "text": "my period started 2 days ago and it is heavy",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-17",
+       "bleedingIntensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-019",
+   "text": "I have heavy bleeding today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "intensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-020",
+   "text": "I have light bleeding yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "intensity": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-021",
+   "text": "I have medium bleeding 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "intensity": "MEDIUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-022",
+   "text": "I have heavy bleeding today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "intensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-023",
+   "text": "I have light bleeding yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "intensity": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-024",
+   "text": "I have medium bleeding 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "intensity": "MEDIUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-025",
+   "text": "I have heavy bleeding today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "intensity": "HEAVY"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-026",
+   "text": "I have light bleeding yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "intensity": "LIGHT"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-027",
+   "text": "I have medium bleeding 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "intensity": "MEDIUM"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-028",
+   "text": "I had spotting yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-18",
+       "intensity": "SPOTTING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-029",
+   "text": "I had spotting today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-19",
+       "intensity": "SPOTTING"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "period-bleeding-030",
+   "text": "I had spotting 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "day": "2026-12-17",
+       "intensity": "SPOTTING"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

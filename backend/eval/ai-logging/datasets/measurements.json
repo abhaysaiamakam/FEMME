@@ -1,0 +1,494 @@
+{
+ "category": "MEASUREMENTS",
+ "cases": [
+  {
+   "id": "measurements-001",
+   "text": "my BP was 120/80 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 120,
+       "diastolic": 80,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-002",
+   "text": "blood pressure this morning 128 over 84",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 128,
+       "diastolic": 84,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-003",
+   "text": "BP yesterday: 118/76",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 118,
+       "diastolic": 76,
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-004",
+   "text": "my BP was 135/90 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 135,
+       "diastolic": 90,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-005",
+   "text": "blood pressure 2 days ago 110 over 70",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 110,
+       "diastolic": 70,
+       "measuredDay": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-006",
+   "text": "BP yesterday: 142/92",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 142,
+       "diastolic": 92,
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-007",
+   "text": "my BP was 120/80 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 120,
+       "diastolic": 80,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-008",
+   "text": "blood pressure this morning 128 over 84",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 128,
+       "diastolic": 84,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-009",
+   "text": "BP yesterday: 118/76",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 118,
+       "diastolic": 76,
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-010",
+   "text": "my BP was 135/90 today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 135,
+       "diastolic": 90,
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-011",
+   "text": "blood pressure 2 days ago 110 over 70",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 110,
+       "diastolic": 70,
+       "measuredDay": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-012",
+   "text": "BP yesterday: 142/92",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 142,
+       "diastolic": 92,
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-013",
+   "text": "my temperature is 38.2 C today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BODY_TEMPERATURE",
+       "value": 38.2,
+       "bodyUnit": "°C",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-014",
+   "text": "my temperature is 37.4 C yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BODY_TEMPERATURE",
+       "value": 37.4,
+       "bodyUnit": "°C",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-015",
+   "text": "my temperature is 100.4 F today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BODY_TEMPERATURE",
+       "value": 100.4,
+       "bodyUnit": "°F",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-016",
+   "text": "my temperature is 99.1 F yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BODY_TEMPERATURE",
+       "value": 99.1,
+       "bodyUnit": "°F",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-017",
+   "text": "my temperature is 36.9 C today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BODY_TEMPERATURE",
+       "value": 36.9,
+       "bodyUnit": "°C",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-018",
+   "text": "my blood sugar was 96 mg/dL today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BLOOD_GLUCOSE",
+       "value": 96,
+       "bodyUnit": "mg/dL",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-019",
+   "text": "my blood sugar was 5.6 mmol/L today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BLOOD_GLUCOSE",
+       "value": 5.6,
+       "bodyUnit": "mmol/L",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-020",
+   "text": "my blood sugar was 110 mg/dL yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BLOOD_GLUCOSE",
+       "value": 110,
+       "bodyUnit": "mg/dL",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-021",
+   "text": "my blood sugar was 7.2 mmol/L yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "BLOOD_GLUCOSE",
+       "value": 7.2,
+       "bodyUnit": "mmol/L",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-022",
+   "text": "my heart rate was 74 bpm today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 74,
+       "bodyUnit": "bpm",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-023",
+   "text": "my heart rate was 88 bpm yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 88,
+       "bodyUnit": "bpm",
+       "measuredDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-024",
+   "text": "my heart rate was 65 bpm today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 65,
+       "bodyUnit": "bpm",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-025",
+   "text": "my heart rate was 92 bpm this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEART_RATE",
+       "value": 92,
+       "bodyUnit": "bpm",
+       "measuredDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-026",
+   "text": "I am 165 cm tall",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEIGHT",
+       "value": 165,
+       "bodyUnit": "cm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-027",
+   "text": "I am 158 cm tall",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEIGHT",
+       "value": 158,
+       "bodyUnit": "cm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-028",
+   "text": "I am 172 cm tall",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "measureType": "HEIGHT",
+       "value": 172,
+       "bodyUnit": "cm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "measurements-029",
+   "text": "my temperature is 38.2",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "measurements-030",
+   "text": "my blood sugar was 96 today",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "measurements-031",
+   "text": "my BP was good today",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "measurements-032",
+   "text": "my blood pressure is high",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

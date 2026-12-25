@@ -1,0 +1,1282 @@
+{
+ "category": "HEALTH_EVENTS",
+ "cases": [
+  {
+   "id": "health-events-001",
+   "text": "I had an acupuncture session done last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-002",
+   "text": "I had surgery yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-003",
+   "text": "I had a laparoscopy done 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-004",
+   "text": "I had an mri done today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-005",
+   "text": "I had physiotherapy last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-006",
+   "text": "I had physiotherapy done 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-007",
+   "text": "I had physiotherapy 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-008",
+   "text": "I had a counselling session done today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-009",
+   "text": "I had a laparoscopy done yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-010",
+   "text": "I had a counselling session yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-011",
+   "text": "I had a hysteroscopy done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-012",
+   "text": "I had an iron infusion done last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-013",
+   "text": "I had an acupuncture session last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-014",
+   "text": "I had a colposcopy done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-015",
+   "text": "I had an mri today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-016",
+   "text": "I had a hysteroscopy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-017",
+   "text": "I had a counselling session 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-018",
+   "text": "I had a laparoscopy done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-019",
+   "text": "I had a smear test done yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-020",
+   "text": "I had a smear test last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-021",
+   "text": "I had a colposcopy yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-022",
+   "text": "I had an iron infusion done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-023",
+   "text": "I had a counselling session this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-024",
+   "text": "I had an mri done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-025",
+   "text": "I had physiotherapy done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-026",
+   "text": "I had a counselling session done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-027",
+   "text": "I had surgery done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-028",
+   "text": "I had physiotherapy done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-029",
+   "text": "I had surgery today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-030",
+   "text": "I had physiotherapy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-031",
+   "text": "I had an mri done yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-032",
+   "text": "I had an iron infusion done today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-033",
+   "text": "I had an acupuncture session today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-034",
+   "text": "I had surgery 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-035",
+   "text": "I had surgery this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-036",
+   "text": "I had physiotherapy done yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-037",
+   "text": "I had a biopsy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-038",
+   "text": "I had a colposcopy 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-039",
+   "text": "I had an acupuncture session 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-040",
+   "text": "I had a laparoscopy yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-041",
+   "text": "I had an mri done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-042",
+   "text": "I had a hysteroscopy done today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-043",
+   "text": "I had a laparoscopy last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-044",
+   "text": "I had an mri yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-045",
+   "text": "I had a counselling session done last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-046",
+   "text": "I had a laparoscopy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-047",
+   "text": "I had a laparoscopy 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-048",
+   "text": "I had a counselling session 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-049",
+   "text": "I had a smear test done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-050",
+   "text": "I had a laparoscopy done 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-051",
+   "text": "I had a smear test done today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-052",
+   "text": "I had surgery done yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-053",
+   "text": "I had surgery done this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-054",
+   "text": "I had a counselling session done 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "TREATMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-055",
+   "text": "I had surgery 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-056",
+   "text": "I had a colposcopy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "PROCEDURE",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-057",
+   "text": "I saw my gynaecologist today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-058",
+   "text": "I saw my gynaecologist yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-059",
+   "text": "I saw my gynaecologist 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-060",
+   "text": "I saw my gynaecologist 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-061",
+   "text": "I saw my doctor today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-062",
+   "text": "I saw my doctor yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-063",
+   "text": "I saw my doctor 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-064",
+   "text": "I saw my doctor 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-065",
+   "text": "I saw my endocrinologist today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-066",
+   "text": "I saw my endocrinologist yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-067",
+   "text": "I saw my endocrinologist 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-068",
+   "text": "I saw my endocrinologist 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-069",
+   "text": "I saw my midwife today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-070",
+   "text": "I saw my midwife yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-071",
+   "text": "I saw my midwife 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-072",
+   "text": "I saw my midwife 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-073",
+   "text": "I saw my neurologist today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-074",
+   "text": "I saw my neurologist yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-075",
+   "text": "I saw my neurologist 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-076",
+   "text": "I saw my neurologist 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-077",
+   "text": "I went to the clinic today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-078",
+   "text": "I went to the clinic yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-079",
+   "text": "I went to the clinic 2 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-17"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-080",
+   "text": "I went to the clinic 3 days ago",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "HEALTH_EVENT",
+      "fields": {
+       "eventType": "APPOINTMENT",
+       "day": "2026-12-16"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "health-events-081",
+   "text": "I had a call about my biopsy, it is scheduled for next week",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-082",
+   "text": "I went to book my surgery for tomorrow",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-083",
+   "text": "I had a letter about my scan, it is booked for Friday",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-084",
+   "text": "I will have a biopsy tomorrow",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-085",
+   "text": "I have an appointment next week",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-086",
+   "text": "my appointment is booked for Friday",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-087",
+   "text": "I am going to see my doctor soon",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-088",
+   "text": "I need to have surgery",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-089",
+   "text": "do I need an MRI?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-090",
+   "text": "I want to see my gynaecologist",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "health-events-091",
+   "text": "I'm scheduled for a scan next month",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+body{margin:0;background:#1c0810}
+a{color:#ffd9b8}a:hover{color:#fff}
+button{font-family:inherit;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:3px solid #ffc37a;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes wake{from{opacity:0}}
+.wake{animation:wake 2.4s ease-in both}
+@keyframes ring{50%{transform:scale(1.12);opacity:.45}}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.chips{scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.field{box-sizing:border-box;width:100%;height:52px;border:1.5px solid #a5606f;border-radius:16px;background:rgba(255,250,246,.86);color:#3d0c1c;font:500 18px 'Anek Latin','Segoe UI',system-ui,sans-serif;padding:0 16px;margin:0;user-select:text;-webkit-user-select:text}
+.field:focus{outline:3px solid #6d1230;outline-offset:1px;border-color:#6d1230}
+.field[aria-invalid=true]{border-color:#a3132b;border-width:2px}
+.dark button:focus-visible{outline-color:#6d1230}
+.dark h1:focus{outline:none}
+.nfield{box-sizing:border-box;width:100%;height:52px;border:1.5px solid #c98f86;border-radius:16px;background:rgba(255,232,216,.10);color:#fff1e6;font:500 18px 'Anek Latin','Segoe UI',system-ui,sans-serif;padding:0 16px;margin:0;user-select:text;-webkit-user-select:text}
+.nfield:focus{outline:3px solid #ffc37a;outline-offset:1px;border-color:#ffc37a}
+.nfield::placeholder{color:#d9a99b;opacity:1}
+.ob h1:focus{outline:none}
+.roll{overflow-y:auto;scrollbar-width:none}.roll::-webkit-scrollbar{display:none}
+.late{animation-delay:.35s}
+.dawn{animation-delay:1s}.dawn2{animation-delay:1.5s}
+.ring{animation:ring 2.2s ease-in-out infinite}
+.stage{appearance:none;-webkit-appearance:none;background:transparent;height:44px;margin:0}
+.stage::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:rgba(255,226,204,.38)}
+.stage::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:#ffd9b0;box-shadow:0 0 22px #ff9a5c}
+@media(prefers-reduced-motion:reduce){.rise,.ring,.wake{animation:none}}

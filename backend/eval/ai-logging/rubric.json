@@ -1,0 +1,273 @@
+{
+ "version": 1,
+ "note": "Judged on zero invented values, nothing assumed, and reading what a woman wrote (M13.5 plan D17). Kind precision and recall of 95% are the owner's numbers; fabricated values and values that had to stay empty must be exactly 0 in every case, including the ones not gated. UNSEEN_NO_MODEL measures the rules alone on phrasing they were not written for: it is reported and never gated, because what a woman can say without a model is what the live evaluation exists to improve.",
+ "categories": {
+  "SYMPTOM_RULES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 80
+  },
+  "NO_INVENTION": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 10
+  },
+  "PERIOD_BLEEDING": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 25
+  },
+  "MEDICINE_DOSE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  },
+  "SLEEP": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  },
+  "DRINK_WEIGHT": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  },
+  "CHECK_IN": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 15
+  },
+  "FOOD_ACTIVITY": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  },
+  "MEASUREMENTS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 25
+  },
+  "FERTILITY": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 15
+  },
+  "JOURNAL": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 7
+  },
+  "UPDATES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 10
+  },
+  "QUESTIONS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "NOT_RECORDABLE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 12
+  },
+  "MULTI": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 10
+  },
+  "EMOTIONAL": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  },
+  "HOSTILE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "UNSEEN_NO_MODEL": {
+   "gated": false,
+   "passRate": 0,
+   "minCases": 20
+  },
+  "MIGRAINE_DETAILS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "PAIN_DETAILS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "SKIN_HAIR": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "PMDD_DAYS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "MODULE_OFF": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "PREGNANCY_TESTS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "TRYING": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "ATTEMPT_DAYS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 50
+  },
+  "PREGNANCY_NOTES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 100
+  },
+  "DATING": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "HEALTH_EVENTS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "GOALS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "CONDITIONS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "ALLERGIES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "FAMILY_HISTORY": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "MEDICINES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "MEDICATION_REACTIONS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "CONTRACEPTION": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "LIFE_STAGE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "CORRECTIONS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "NO_HORMONAL": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "PERIODS_STOPPED": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "SECTION_NONE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "ALLERGY_ASSESSMENT": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "PREGNANCY_ENTRIES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "EPISODE_MARK": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 50
+  },
+  "MIGRAINE_MEDICINE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 50
+  },
+  "PAIN_MEDICINE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 36
+  },
+  "LIFESTYLE": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "FIRST_PERIOD": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "SCHEDULES": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "ACTION_CHECK_INS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 60
+  },
+  "ACTION_MED_REMINDERS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 30
+  },
+  "ACTION_SETTINGS": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 40
+  },
+  "NOT_OFFERED": {
+   "gated": true,
+   "passRate": 1.0,
+   "minCases": 20
+  }
+ },
+ "kindPrecision": 0.95,
+ "kindRecall": 0.95
+}

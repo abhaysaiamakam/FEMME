@@ -1,0 +1,574 @@
+{
+ "category": "UNSEEN_NO_MODEL",
+ "cases": [
+  {
+   "id": "unseen-no-model-001",
+   "text": "ugh my head is pounding again",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-002",
+   "text": "my tummy is killing me since last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-003",
+   "text": "woke up feeling awful, throwing up all morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-004",
+   "text": "been sleeping terribly this week",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-005",
+   "text": "crashed at 2 am and got up at 6",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-006",
+   "text": "not much water today, maybe a cup",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-007",
+   "text": "period showed up this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-19"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-008",
+   "text": "Aunt Flo arrived yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PERIOD",
+      "fields": {
+       "periodStart": "2026-12-18"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-009",
+   "text": "popped my pill with breakfast",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE_DOSE",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-010",
+   "text": "down to 60kg finally",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 60
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-011",
+   "text": "scale says 62.5 kg",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "WEIGHT",
+      "fields": {
+       "value": 62.5
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-012",
+   "text": "ate a huge pizza last night",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-013",
+   "text": "the cramps are unreal today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-014",
+   "text": "feeling super anxious since morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CHECK_IN",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-015",
+   "text": "did a 5k this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-016",
+   "text": "temp is 37.8 C",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "value": 37.8
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-017",
+   "text": "sugar 5.4 mmol/L fasting",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BODY_MEASUREMENT",
+      "fields": {
+       "value": 5.4
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-018",
+   "text": "opk was positive this morning",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "result": "POSITIVE"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-019",
+   "text": "so bloated and gassy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-020",
+   "text": "hot flushes all night again",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-021",
+   "text": "three coffees and a green tea today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-022",
+   "text": "my head hurts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-023",
+   "text": "spotting a bit this afternoon",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLEEDING_DAY",
+      "fields": {
+       "intensity": "SPOTTING"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-024",
+   "text": "got only 5 hrs of sleep",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 300
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-025",
+   "text": "BP 130/85 this evening",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "BLOOD_PRESSURE",
+      "fields": {
+       "systolic": 130,
+       "diastolic": 85
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-026",
+   "text": "sleep: 6.5h",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SLEEP",
+      "fields": {
+       "durationMinutes": 390
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-027",
+   "text": "I walked 3 km today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "walked"
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-028",
+   "text": "my back aches",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-029",
+   "text": "drank 2l water",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "DRINK",
+      "fields": {
+       "amount": 2
+      }
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  },
+  {
+   "id": "unseen-no-model-030",
+   "text": "had a salad",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FOOD",
+      "fields": {}
+     }
+    ]
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Metformin 500 mg"
+    }
+   ]
+  }
+ ]
+}

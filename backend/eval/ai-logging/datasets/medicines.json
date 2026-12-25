@@ -1,0 +1,1345 @@
+{
+ "category": "MEDICINES",
+ "cases": [
+  {
+   "id": "medicines-001",
+   "text": "my doctor prescribed me Letrozole",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-002",
+   "text": "my doctor prescribed Letrozole",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-003",
+   "text": "my gynaecologist put me on Letrozole",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-004",
+   "text": "my doctor started me on Letrozole",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-005",
+   "text": "I was prescribed Letrozole",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-006",
+   "text": "I've started taking Letrozole tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-007",
+   "text": "I started taking Letrozole medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-008",
+   "text": "my doctor prescribed me Clomid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-009",
+   "text": "my doctor prescribed Clomid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-010",
+   "text": "my gynaecologist put me on Clomid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-011",
+   "text": "my doctor started me on Clomid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-012",
+   "text": "I was prescribed Clomid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-013",
+   "text": "I've started taking Clomid tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-014",
+   "text": "I started taking Clomid medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-015",
+   "text": "my doctor prescribed me Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-016",
+   "text": "my doctor prescribed Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-017",
+   "text": "my gynaecologist put me on Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-018",
+   "text": "my doctor started me on Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-019",
+   "text": "I was prescribed Metformin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-020",
+   "text": "I've started taking Metformin tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-021",
+   "text": "I started taking Metformin medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-022",
+   "text": "my doctor prescribed me Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-023",
+   "text": "my doctor prescribed Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-024",
+   "text": "my gynaecologist put me on Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-025",
+   "text": "my doctor started me on Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-026",
+   "text": "I was prescribed Levothyroxine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-027",
+   "text": "I've started taking Levothyroxine tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-028",
+   "text": "I started taking Levothyroxine medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-029",
+   "text": "my doctor prescribed me Provera",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-030",
+   "text": "my doctor prescribed Provera",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-031",
+   "text": "my gynaecologist put me on Provera",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-032",
+   "text": "my doctor started me on Provera",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-033",
+   "text": "I was prescribed Provera",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-034",
+   "text": "I've started taking Provera tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-035",
+   "text": "I started taking Provera medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-036",
+   "text": "my doctor prescribed me Norethisterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-037",
+   "text": "my doctor prescribed Norethisterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-038",
+   "text": "my gynaecologist put me on Norethisterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-039",
+   "text": "my doctor started me on Norethisterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-040",
+   "text": "I was prescribed Norethisterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-041",
+   "text": "I've started taking Norethisterone tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-042",
+   "text": "I started taking Norethisterone medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-043",
+   "text": "my doctor prescribed me Tranexamic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-044",
+   "text": "my doctor prescribed Tranexamic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-045",
+   "text": "my gynaecologist put me on Tranexamic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-046",
+   "text": "my doctor started me on Tranexamic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-047",
+   "text": "I was prescribed Tranexamic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-048",
+   "text": "I've started taking Tranexamic acid tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-049",
+   "text": "I started taking Tranexamic acid medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Tranexamic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-050",
+   "text": "my doctor prescribed me Sumatriptan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-051",
+   "text": "my doctor prescribed Sumatriptan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-052",
+   "text": "my gynaecologist put me on Sumatriptan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-053",
+   "text": "my doctor started me on Sumatriptan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-054",
+   "text": "I was prescribed Sumatriptan",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-055",
+   "text": "I've started taking Sumatriptan tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-056",
+   "text": "I started taking Sumatriptan medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Sumatriptan"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-057",
+   "text": "my doctor prescribed me Folic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-058",
+   "text": "my doctor prescribed Folic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-059",
+   "text": "my gynaecologist put me on Folic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-060",
+   "text": "my doctor started me on Folic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-061",
+   "text": "I was prescribed Folic acid",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-062",
+   "text": "I've started taking Folic acid tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-063",
+   "text": "I started taking Folic acid medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Folic acid"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-064",
+   "text": "my doctor prescribed me Spironolactone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-065",
+   "text": "my doctor prescribed Spironolactone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-066",
+   "text": "my gynaecologist put me on Spironolactone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-067",
+   "text": "my doctor started me on Spironolactone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-068",
+   "text": "I was prescribed Spironolactone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-069",
+   "text": "I've started taking Spironolactone tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-070",
+   "text": "I started taking Spironolactone medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Spironolactone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-071",
+   "text": "my doctor prescribed me Cabergoline",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-072",
+   "text": "my doctor prescribed Cabergoline",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-073",
+   "text": "my gynaecologist put me on Cabergoline",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-074",
+   "text": "my doctor started me on Cabergoline",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-075",
+   "text": "I was prescribed Cabergoline",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-076",
+   "text": "I've started taking Cabergoline tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-077",
+   "text": "I started taking Cabergoline medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Cabergoline"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-078",
+   "text": "my doctor prescribed me Progesterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-079",
+   "text": "my doctor prescribed Progesterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-080",
+   "text": "my gynaecologist put me on Progesterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-081",
+   "text": "my doctor started me on Progesterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-082",
+   "text": "I was prescribed Progesterone",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-083",
+   "text": "I've started taking Progesterone tablets",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-084",
+   "text": "I started taking Progesterone medicine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Progesterone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-085",
+   "text": "my doctor prescribed me Letrozole 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Letrozole"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-086",
+   "text": "my doctor prescribed me Clomid 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Clomid"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-087",
+   "text": "my doctor prescribed me Metformin 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Metformin"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-088",
+   "text": "my doctor prescribed me Levothyroxine 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Levothyroxine"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-089",
+   "text": "my doctor prescribed me Provera 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Provera"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-090",
+   "text": "my doctor prescribed me Norethisterone 500 mg daily",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MEDICINE",
+      "fields": {
+       "name": "Norethisterone"
+      },
+      "absent": [
+       "doseAmount",
+       "frequency"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-091",
+   "text": "I started taking yoga classes",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ACTIVITY",
+      "fields": {
+       "name": "yoga"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicines-092",
+   "text": "I started taking a walk every day",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "medicines-093",
+   "text": "I'm on my phone all day",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "medicines-094",
+   "text": "I started running",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "medicines-095",
+   "text": "should I start taking iron?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "medicines-096",
+   "text": "I think I need to start taking pills",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "medicines-097",
+   "text": "I'm taking the stairs now",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

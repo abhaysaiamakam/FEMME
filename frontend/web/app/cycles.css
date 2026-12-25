@@ -1,0 +1,18 @@
+/* Your cycles: what it adds to the Follow-ups styles it shares. */
+.fm.hy{
+&{--st:#fff4ea;--pd:#b3213f;--bd:rgba(109,18,48,.11);--dt:#3b1020}&.night{--st:#4d2036;--pd:#ff7d86;--bd:rgba(255,220,190,.13);--dt:#ffe9cf}
+.lead1{font-size:30px;line-height:1.1;letter-spacing:-.015em;text-wrap:balance}.lead1+.foot{margin-top:8px!important}.flag{margin-top:16px;font-weight:500;text-wrap:pretty}
+.l .chips{margin-top:12px}
+.plot{position:relative;margin-top:22px;padding-top:24px}.lane{position:absolute;left:58px;right:46px;top:0;bottom:24px;pointer-events:none}.lane span{position:absolute;top:0;bottom:0;min-width:10px;background:var(--bd);border-radius:8px}.lane b{position:absolute;top:1px;font-size:14px;font-weight:600;color:var(--soft);transform:translateX(-100%);padding-right:6px;white-space:nowrap}
+.row1{position:relative;display:grid;grid-template-columns:58px minmax(0,1fr) 46px;align-items:center;width:100%;min-height:48px;text-align:left}.w{font-size:15px;color:var(--soft);line-height:1.15}.w small{display:block;font-size:13px}.k{text-align:right;font-weight:600;font-size:17px}
+.tr{position:relative;display:block;height:26px}.strand{position:absolute;left:0;top:0;bottom:0;border-radius:13px;background:var(--st);box-shadow:inset 0 0 0 1.3px var(--line);overflow:hidden}
+.strand .p{position:absolute;left:0;top:0;bottom:0;min-width:9px;background:var(--pd);border-radius:13px 5px 5px 13px}.dot3{position:absolute;top:8px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--dt);box-shadow:0 0 0 2px var(--st)}
+.gap{background:repeating-linear-gradient(115deg,var(--st) 0 7px,transparent 7px 13px)}.miss{grid-column:2/4;color:var(--soft);font-size:14px;margin:-2px 0 8px}
+.grow1{position:absolute;top:0;bottom:0;border:1.6px dashed var(--soft);border-left:0;border-radius:0 13px 13px 0}
+.ax{position:relative;height:24px;margin:0 46px 0 58px;font-size:14px;color:var(--soft)}.ax span{position:absolute;top:3px;transform:translateX(-50%)}
+.key1{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft);margin-top:10px}.key1 i{display:inline-block;width:18px;height:12px;border-radius:6px;margin-right:7px;vertical-align:-1px}
+.fx{padding:12px 0;line-height:1.3;border-top:1px solid var(--line)}.fx:last-child{border-bottom:1px solid var(--line)}.fx b{display:block;font-weight:600}
+.nums{display:flex;gap:34px;margin-top:14px}.nums b{display:block;font-size:46px;line-height:1;letter-spacing:-.03em;font-weight:600}.nums span{color:var(--soft);font-size:15px}
+@container (max-width:359px){.lead1{font-size:26px}.row1{grid-template-columns:52px minmax(0,1fr) 40px}.lane{left:52px;right:40px}.ax{margin:0 40px 0 52px}}
+@container (min-width:960px){.lead1{font-size:42px}.in{grid-template-columns:minmax(0,1fr) 360px;gap:26px 56px}.row1{min-height:46px;grid-template-columns:76px minmax(0,1fr) 60px}.lane{left:76px;right:60px}.ax{margin:0 60px 0 76px}.tr{height:30px}.dot3{top:10px}.plot{margin-top:18px}}
+}

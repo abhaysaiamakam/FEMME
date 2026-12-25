@@ -1,0 +1,25 @@
+{
+  "description": "How the backend calls the cycle analytics routes (M7.3, NFR-005). Checked by both test suites; change only with both sides.",
+  "errors": {
+    "401": "wrong or missing token",
+    "413": "body too large",
+    "415": "not application/json",
+    "422": "invalid request or a repeated JSON key: only locations and error types, never values"
+  },
+  "integrity": "response.request_sha256 is the SHA-256 (hex) of the exact request bytes the service received",
+  "limits": {
+    "contraceptionMethods": 16,
+    "cycleRecords": 500,
+    "observations": 5000
+  },
+  "maxBodyBytes": 4194304,
+  "mediaType": "application/json",
+  "method": "POST",
+  "request": "the reproductive request without fertility parameters, plus an optional variability_rule (window_cycles and max_range_days from an approved registry rule; absent means the variability flag is inactive and nothing is guessed)",
+  "routes": {
+    "analytics": "/internal/v1/reproductive/cycle-analytics",
+    "patterns": "/internal/v1/reproductive/cycle-patterns"
+  },
+  "stateless": "nothing is stored; the answer depends only on the request bytes",
+  "tokenHeader": "X-Femme-Service-Token"
+}

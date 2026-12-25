@@ -1,0 +1,27 @@
+HELD-OUT SET, 100 diaries per line, shown something false in 24 months
+  both follow the last days before the period (4 days)             0.0%   searched 400 of 400 looks
+  both follow days 5 and 6 of the cycle                            0.0%   searched 400 of 400 looks
+  one day only, the day after the period starts                    3.0%   searched 400 of 400 looks
+  a long effect, ten days before the period                        0.0%   searched 400 of 400 looks
+  irregular cycles, 21 to 45 days, with a shared effect            1.0%   searched 397 of 400 looks
+  cycles that lengthen from 28 to 34 days, shared effect           0.0%   searched 400 of 400 looks
+  a quarter of periods not recorded, shared effect                 0.0%   searched 329 of 400 looks
+  the shared effect in only a third of cycles                      2.0%   searched 400 of 400 looks
+  everything slowly getting commoner, shared effect                0.0%   searched 400 of 400 looks
+  logging 60% of quiet days, shared effect                         0.0%   searched 379 of 400 looks
+  no periods recorded for 6 months, everything commoner then       0.0%   searched 400 of 400 looks
+  everything three times as common after month 12, shared effect   0.0%   searched 400 of 400 looks
+  nothing at all                                                   0.0%   searched 400 of 400 looks
+  ten versions one after another
+  both follow the last days before the period (4 days)             0.0%
+  the shared effect in only a third of cycles                      3.0%
+  no periods recorded for 6 months, everything commoner then       0.0%
+a real link (half the time) found at 12 / 24 / 36 months
+  a real link, nothing shared                                     39.0% /  74.0% /  96.0%
+  a real link beside a strong shared effect                       31.0% /  80.0% /  95.0%
+  a real link, irregular cycles and a shared effect               32.0% /  79.0% /  96.0%
+a link that stopped at 36 months: still stated when searched at 48 / 60 months
+  a link that stopped at 36 months, shared effect                 97.0% /  99.0%
+
+CORRECTION to the last line above: it counted a pair stated at ANY earlier search. Judging only the latest search:
+  searched at 36 months: 96%   at 48 months: 5%   at 60 months: 6%   (100 diaries each)

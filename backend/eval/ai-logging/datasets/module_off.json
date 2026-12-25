@@ -1,0 +1,663 @@
+{
+ "category": "MODULE_OFF",
+ "cases": [
+  {
+   "id": "module-off-001",
+   "text": "I have a headache today with nausea and light hurts",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "nausea",
+       "lightSensitivity"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-002",
+   "text": "I have a migraine yesterday on the left side, I think it is because of stress",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "headAreas",
+       "triggers"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-003",
+   "text": "I have cramps today, stabbing and it stopped me from working",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-004",
+   "text": "I have pelvic pain today and it hurts during sex",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain"
+      },
+      "absent": [
+       "duringSex"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-005",
+   "text": "I have acne on my chin today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-006",
+   "text": "I have hair loss on my scalp since yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-007",
+   "text": "PMDD day today: very irritable and anxious a little",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-008",
+   "text": "I was irritable and anxious quite a lot today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-009",
+   "text": "I have a headache today with nausea and light hurts",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "nausea",
+       "lightSensitivity"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-010",
+   "text": "I have a migraine yesterday on the left side, I think it is because of stress",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "headAreas",
+       "triggers"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-011",
+   "text": "I have cramps today, stabbing and it stopped me from working",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-012",
+   "text": "I have pelvic pain today and it hurts during sex",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain"
+      },
+      "absent": [
+       "duringSex"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-013",
+   "text": "I have acne on my chin today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-014",
+   "text": "I have hair loss on my scalp since yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-015",
+   "text": "PMDD day today: very irritable and anxious a little",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-016",
+   "text": "I was irritable and anxious quite a lot today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-017",
+   "text": "I have a headache today with nausea and light hurts",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "nausea",
+       "lightSensitivity"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-018",
+   "text": "I have a migraine yesterday on the left side, I think it is because of stress",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "headAreas",
+       "triggers"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-019",
+   "text": "I have cramps today, stabbing and it stopped me from working",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-020",
+   "text": "I have pelvic pain today and it hurts during sex",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain"
+      },
+      "absent": [
+       "duringSex"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-021",
+   "text": "I have acne on my chin today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-022",
+   "text": "I have hair loss on my scalp since yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-023",
+   "text": "PMDD day today: very irritable and anxious a little",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-024",
+   "text": "I was irritable and anxious quite a lot today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-025",
+   "text": "I have a headache today with nausea and light hurts",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "nausea",
+       "lightSensitivity"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-026",
+   "text": "I have a migraine yesterday on the left side, I think it is because of stress",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine",
+       "startedDay": "2026-12-18"
+      },
+      "absent": [
+       "headAreas",
+       "triggers"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-027",
+   "text": "I have cramps today, stabbing and it stopped me from working",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "cramps"
+      },
+      "absent": [
+       "painFeels",
+       "dailyImpact"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-028",
+   "text": "I have pelvic pain today and it hurts during sex",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "pelvic pain"
+      },
+      "absent": [
+       "duringSex"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-029",
+   "text": "I have acne on my chin today",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "acne",
+       "startedDay": "2026-12-19"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-030",
+   "text": "I have hair loss on my scalp since yesterday",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "hair loss"
+      },
+      "absent": [
+       "skinAreas"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-031",
+   "text": "PMDD day today: very irritable and anxious a little",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-032",
+   "text": "I was irritable and anxious quite a lot today",
+   "modules": [],
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "module-off-033",
+   "text": "I have a headache t with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-034",
+   "text": "I have a headache s with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-035",
+   "text": "I have a headache y with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "headache"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-036",
+   "text": "I have a migraine t with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-037",
+   "text": "I have a migraine s with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  },
+  {
+   "id": "module-off-038",
+   "text": "I have a migraine y with nausea",
+   "modules": [],
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SYMPTOM",
+      "fields": {
+       "name": "migraine"
+      },
+      "absent": [
+       "nausea"
+      ]
+     }
+    ],
+    "notices": true
+   }
+  }
+ ]
+}

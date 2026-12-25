@@ -1,0 +1,17 @@
+
+# NestJS Observe key pair and environment secrets
+.env
+.env.*
+!.env.example
+!.env.e2e.example
+!.env.demo.example
+
+# Generated Prisma Client
+/src/generated/prisma/
+/generated/prisma/
+# TypeScript incremental build artifacts
+*.tsbuildinfo
+
+# AI spending ledger (a running total, no content)
+.ai-budget.json
+.ai-budget.json.tmp

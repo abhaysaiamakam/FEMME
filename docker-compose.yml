@@ -1,0 +1,212 @@
+# The whole of FEMME with one command, for trying it out:
+#
+#   docker compose up --build        then open http://localhost:3000
+#   docker compose down              stop it; what you entered is kept
+#   docker compose down -v           stop it and forget everything
+#
+# Nothing to fill in: the first start makes its own random secrets, the database and five made-up women to sign in as.
+# Everything here is made-up data on this computer only. Not for real health information.
+# For working on the code, use docker-compose.dev.yml (README.md, "Local development").
+#
+# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (8025), GOOGLE_CLIENT_ID, FEMME_AI_PROVIDER, FEMME_AI_API_KEY, FEMME_AI_MODEL.
+
+name: femme
+
+services:
+  # Makes the secrets once and keeps them in a private volume. They are never printed.
+  secrets:
+    image: redis:7-alpine
+    attach: false
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -eu
+        [ -f /run/femme/app.env ] && exit 0
+        hex() { head -c "$$1" /dev/urandom | od -An -tx1 | tr -d ' \n'; }
+        b64() { head -c "$$1" /dev/urandom | base64 | tr -d '\n'; }
+        db=$$(hex 24); redis=$$(hex 24)
+        printf %s "$$db" > /run/femme/postgres
+        printf %s "$$redis" > /run/femme/redis
+        printf 'FEMME_INTELLIGENCE_TOKEN=%s\n' "$$(hex 24)" > /run/femme/intelligence.env
+        {
+          cat /run/femme/intelligence.env
+          echo "DATABASE_URL='postgresql://femme_app:$$db@postgres:5432/femme_demo?schema=public'"
+          echo "REDIS_PASSWORD=$$redis"
+          echo "JWT_ACCESS_SECRET=$$(b64 48)"
+          echo "STAFF_JWT_SECRET=$$(b64 48)"
+          echo "MFA_ENCRYPTION_KEY=$$(b64 32)"
+          echo "FEMME_STORAGE_MASTER_KEYS=demo:$$(b64 32)"
+        } > /run/femme/app.env.new
+        mv /run/femme/app.env.new /run/femme/app.env
+    volumes:
+      - secrets:/run/femme
+
+  postgres:
+    image: postgres:17
+    attach: false
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: femme_app
+      POSTGRES_PASSWORD_FILE: /run/femme/postgres
+    volumes:
+      - postgres:/var/lib/postgresql/data
+      - secrets:/run/femme:ro
+    healthcheck:
+      # Over TCP: the temporary server used during first start listens on the socket only.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U femme_app -d postgres"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+    depends_on:
+      secrets: { condition: service_completed_successfully }
+
+  redis:
+    image: redis:7-alpine
+    attach: false
+    restart: unless-stopped
+    command: ["/bin/sh", "-c", "exec redis-server --appendonly yes --requirepass \"$$(cat /run/femme/redis)\""]
+    volumes:
+      - redis:/data
+      - secrets:/run/femme:ro
+    healthcheck:
+      test: ["CMD-SHELL", "REDISCLI_AUTH=\"$$(cat /run/femme/redis)\" redis-cli ping | grep -q PONG"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+    depends_on:
+      secrets: { condition: service_completed_successfully }
+
+  # A pretend inbox: the emails of a new account arrive at http://localhost:8025 and nowhere else.
+  mailpit:
+    image: axllent/mailpit:latest
+    attach: false
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FEMME_MAIL_PORT:-8025}:8025"
+
+  # Reads documents and does the calculations.
+  intelligence:
+    build: ./intelligence
+    attach: false
+    restart: unless-stopped
+    command: ["/bin/sh", "-c", "set -a; . /run/femme/intelligence.env; set +a; exec uvicorn app.main:app --host 0.0.0.0 --port 8010 --log-level warning"]
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - secrets:/run/femme:ro
+    depends_on:
+      secrets: { condition: service_completed_successfully }
+
+  # Makes the database and the made-up women. After the first time it only adds what is missing, then stops.
+  prepare:
+    build: &backend
+      context: ./backend
+      target: demo
+      additional_contexts:
+        docs: ./docs
+    image: femme-demo-backend:local
+    environment: &settings
+      FEMME_DEMO: "on"
+      NODE_ENV: development
+      LISTEN_HOST: 0.0.0.0
+      PORT: "4000"
+      AUTH_ISSUER: femme-api
+      AUTH_AUDIENCE: femme-platform
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      REDIS_DB: "0"
+      FEMME_INTELLIGENCE_URL: http://intelligence:8010
+      FEMME_PRIVATE_STORAGE_ROOT: /data/files
+      FEMME_UPLOAD_SCANNING: "off"
+      FEMME_CONTENT_PUBLISHING: enabled
+      FEMME_CONTENT_SERVING: enabled
+      FEMME_CONDITION_MODULES: preview
+      FEMME_PROACTIVE_SCHEDULER: "on"
+      FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-disabled}
+      FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:-}
+      FEMME_AI_MODEL: ${FEMME_AI_MODEL:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_SECURE: "false"
+      SMTP_FROM: FEMME <no-reply@femme.local>
+      EMAIL_VERIFICATION_TTL_MINUTES: "30"
+      APP_BASE_URL: http://localhost:${FEMME_PORT:-3000}
+      RATE_LIMIT_IP_REGISTER_LIMIT: "200"
+      RATE_LIMIT_IP_VERIFY_EMAIL_LIMIT: "200"
+      RATE_LIMIT_IP_LOGIN_LIMIT: "200"
+    attach: false
+    command:
+      - /bin/sh
+      - -c
+      - |
+        set -eu
+        set -a; . /run/femme/app.env; set +a
+        node dist/cli/demo-db.js create
+        FEMME_PRISMA_APPROVED_DATABASE=femme_demo node node_modules/prisma/build/index.js migrate deploy --config prisma7.config.ts
+        node dist/cli/demo-load.js
+        node dist/cli/demo-women-run.js
+    volumes: &files
+      - files:/data
+      - secrets:/run/femme:ro
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      intelligence: { condition: service_healthy }
+      mailpit: { condition: service_healthy }
+
+  api:
+    image: femme-demo-backend:local
+    build: *backend
+    attach: false
+    restart: unless-stopped
+    environment: *settings
+    command: ["/bin/sh", "-c", "set -a; . /run/femme/app.env; set +a; exec node dist/main.js"]
+    volumes: *files
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/auth/google/client').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+    depends_on:
+      prepare: { condition: service_completed_successfully }
+
+  web:
+    build:
+      context: ./frontend/web
+      args:
+        MAIL_URL: http://localhost:${FEMME_MAIL_PORT:-8025}
+    attach: false
+    restart: unless-stopped
+    environment:
+      FEMME_API_URL: http://api:4000
+    ports:
+      - "127.0.0.1:${FEMME_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+    depends_on:
+      api: { condition: service_healthy }
+
+  # Says when everything is up, and how to sign in as the made-up women.
+  ready:
+    image: femme-demo-backend:local
+    build: *backend
+    environment:
+      SITE: http://localhost:${FEMME_PORT:-3000}
+      INBOX: http://localhost:${FEMME_MAIL_PORT:-8025}
+    command: ["node", "scripts/demo-ready.mjs"]
+    volumes:
+      - files:/data:ro
+    depends_on:
+      web: { condition: service_healthy }
+
+volumes:
+  secrets:
+  postgres:
+  redis:
+  files:

@@ -1,0 +1,2 @@
+# The same files on Windows as everywhere else: a changed line ending breaks scripts inside the containers.
+* text=auto eol=lf

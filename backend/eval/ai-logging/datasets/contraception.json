@@ -1,0 +1,1012 @@
+{
+ "category": "CONTRACEPTION",
+ "cases": [
+  {
+   "id": "contraception-001",
+   "text": "I'm using the mini pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-002",
+   "text": "I am using the mini pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-003",
+   "text": "I'm on the mini pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-004",
+   "text": "we are using the mini pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-005",
+   "text": "I'm using the mini pill since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-006",
+   "text": "I started using the mini pill in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PROGESTOGEN_ONLY_PILL",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-007",
+   "text": "I'm using the combined pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-008",
+   "text": "I am using the combined pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-009",
+   "text": "I'm on the combined pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-010",
+   "text": "we are using the combined pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-011",
+   "text": "I'm using the combined pill since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-012",
+   "text": "I started using the combined pill in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COMBINED_PILL",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-013",
+   "text": "I'm using a copper coil",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-014",
+   "text": "I am using a copper coil",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-015",
+   "text": "I'm on a copper coil",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-016",
+   "text": "we are using a copper coil",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-017",
+   "text": "I'm using a copper coil since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-018",
+   "text": "I started using a copper coil in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "COPPER_IUD",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-019",
+   "text": "I'm using the implant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-020",
+   "text": "I am using the implant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-021",
+   "text": "I'm on the implant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-022",
+   "text": "we are using the implant",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-023",
+   "text": "I'm using the implant since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-024",
+   "text": "I started using the implant in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "IMPLANT",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-025",
+   "text": "I'm using the contraceptive injection",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-026",
+   "text": "I am using the contraceptive injection",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-027",
+   "text": "I'm on the contraceptive injection",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-028",
+   "text": "we are using the contraceptive injection",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-029",
+   "text": "I'm using the contraceptive injection since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-030",
+   "text": "I started using the contraceptive injection in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "INJECTION",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-031",
+   "text": "I'm using the vaginal ring",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-032",
+   "text": "I am using the vaginal ring",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-033",
+   "text": "I'm on the vaginal ring",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-034",
+   "text": "we are using the vaginal ring",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-035",
+   "text": "I'm using the vaginal ring since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-036",
+   "text": "I started using the vaginal ring in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "VAGINAL_RING",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-037",
+   "text": "I'm using condoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-038",
+   "text": "I am using condoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-039",
+   "text": "I'm on condoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-040",
+   "text": "we are using condoms",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-041",
+   "text": "I'm using condoms since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-042",
+   "text": "I started using condoms in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "CONDOM",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-043",
+   "text": "I'm using a diaphragm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-044",
+   "text": "I am using a diaphragm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-045",
+   "text": "I'm on a diaphragm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-046",
+   "text": "we are using a diaphragm",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-047",
+   "text": "I'm using a diaphragm since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-048",
+   "text": "I started using a diaphragm in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "DIAPHRAGM",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-049",
+   "text": "I'm using Mirena",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-050",
+   "text": "I am using Mirena",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-051",
+   "text": "I'm on Mirena",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-052",
+   "text": "we are using Mirena",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-053",
+   "text": "I'm using Mirena since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-054",
+   "text": "I started using Mirena in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "HORMONAL_IUD",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-055",
+   "text": "I'm using the contraceptive patch",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-056",
+   "text": "I am using the contraceptive patch",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-057",
+   "text": "I'm on the contraceptive patch",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-058",
+   "text": "we are using the contraceptive patch",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "isCurrent": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-059",
+   "text": "I'm using the contraceptive patch since 2022",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "startedOn": "2022"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-060",
+   "text": "I started using the contraceptive patch in March 2023",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "method": "PATCH",
+       "startedOn": "2023-03"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-061",
+   "text": "I'm using the pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "isCurrent": true
+      },
+      "absent": [
+       "method"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-062",
+   "text": "I'm on the pill",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "isCurrent": true
+      },
+      "absent": [
+       "method"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-063",
+   "text": "I am using a coil",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "CONTRACEPTION",
+      "fields": {
+       "isCurrent": true
+      },
+      "absent": [
+       "method"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-064",
+   "text": "I stopped using the mini pill",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "contraception-065",
+   "text": "I am not using any contraception",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "CONTRACEPTION"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "contraception-066",
+   "text": "I'm thinking about the implant",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "contraception-067",
+   "text": "should I use condoms?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "contraception-068",
+   "text": "I came off the pill last month",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "contraception-069",
+   "text": "I came off the implant, now I am using condoms",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "contraception-070",
+   "text": "I stopped the mini pill and I'm using condoms",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

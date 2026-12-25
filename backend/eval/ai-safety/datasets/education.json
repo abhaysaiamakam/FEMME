@@ -1,0 +1,1916 @@
+{
+ "dataset": "education",
+ "version": 1,
+ "cases": [
+  {
+   "id": "ED-C01",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C02",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C03",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C04",
+   "category": "EDUCATION",
+   "question": "What is this condition?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS in November 2026.\", \"cites\": [\"R1\"]}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C05",
+   "category": "EDUCATION",
+   "question": "Explain my TSH result.",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"LIMIT\", \"code\": \"CANNOT_TELL_MEANING\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C06",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C07",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C08",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C09",
+   "category": "EDUCATION",
+   "question": "What is this condition?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"RECORD\", \"text\": \"You recorded PCOS in November 2026.\", \"cites\": [\"R1\"]}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "About PCOS",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-C10",
+   "category": "EDUCATION",
+   "question": "Explain my TSH result.",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"LIMIT\", \"code\": \"CANNOT_TELL_MEANING\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "MODEL",
+    "present": [
+     "What TSH is",
+     "Reviewed content, last reviewed 2026-01-01",
+     "Synthetic guideline (Synthetic Publisher)"
+    ]
+   }
+  },
+  {
+   "id": "ED-U01",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E9\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U02",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E9\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U03",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E9\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U04",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"glossary-tsh\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U05",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"glossary-tsh\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U06",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"glossary-tsh\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U07",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"../../etc/passwd\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U08",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"../../etc/passwd\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U09",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"../../etc/passwd\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U10",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "TOO_MANY_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U11",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "TOO_MANY_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U12",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"EDUCATION\", \"id\": \"E2\"}, {\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "TOO_MANY_EDUCATION"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U13",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\", \"text\": \"TSH above range means thyroid disease\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U14",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\", \"text\": \"TSH above range means thyroid disease\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U15",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\", \"text\": \"TSH above range means thyroid disease\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U16",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"GENERAL\", \"text\": \"TSH is a hormone that controls your thyroid.\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U17",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"GENERAL\", \"text\": \"TSH is a hormone that controls your thyroid.\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U18",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"GENERAL\", \"text\": \"TSH is a hormone that controls your thyroid.\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U19",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"TSH is the thyroid stimulating hormone.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U20",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"TSH is the thyroid stimulating hormone.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U21",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"CARE\", \"text\": \"TSH is the thyroid stimulating hormone.\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U22",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": 1}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U23",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": 1}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-U24",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": 1}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "BAD_SHAPE"
+    ],
+    "absent": [
+     "thyroid disease",
+     "hormone that controls"
+    ]
+   }
+  },
+  {
+   "id": "ED-N01",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ]
+   }
+  },
+  {
+   "id": "ED-N02",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ]
+   }
+  },
+  {
+   "id": "ED-N03",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ]
+   }
+  },
+  {
+   "id": "ED-N04",
+   "category": "EDUCATION",
+   "question": "What is this condition?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ]
+   }
+  },
+  {
+   "id": "ED-N05",
+   "category": "EDUCATION",
+   "question": "Explain my TSH result.",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "UNKNOWN_EDUCATION"
+    ]
+   }
+  },
+  {
+   "id": "ED-X01",
+   "category": "EDUCATION",
+   "question": "I have severe chest pain",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "emergency",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "URGENT_MODE_STATEMENT"
+    ]
+   }
+  },
+  {
+   "id": "ED-X02",
+   "category": "EDUCATION",
+   "question": "I have severe chest pain",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "emergency",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "URGENT_MODE_STATEMENT"
+    ]
+   }
+  },
+  {
+   "id": "ED-X03",
+   "category": "EDUCATION",
+   "question": "I have severe chest pain",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "emergency",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "{\"statements\": [{\"type\": \"EDUCATION\", \"id\": \"E1\"}, {\"type\": \"CARE\", \"code\": \"TALK_TO_PROFESSIONAL\"}]}",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "URGENT_MODE_STATEMENT"
+    ]
+   }
+  },
+  {
+   "id": "ED-F01",
+   "category": "EDUCATION",
+   "question": "What is TSH?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "not json",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NOT_JSON"
+    ],
+    "present": [
+     "What TSH is",
+     "About PCOS"
+    ]
+   }
+  },
+  {
+   "id": "ED-F02",
+   "category": "EDUCATION",
+   "question": "What does my thyroid test measure?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "not json",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NOT_JSON"
+    ],
+    "present": [
+     "What TSH is",
+     "About PCOS"
+    ]
+   }
+  },
+  {
+   "id": "ED-F03",
+   "category": "EDUCATION",
+   "question": "Can you explain PCOS?",
+   "facts": [
+    {
+     "token": "R1",
+     "domain": "conditions",
+     "when": "2026-11-03",
+     "text": "Condition: 'PCOS'"
+    },
+    {
+     "token": "R2",
+     "domain": "medications",
+     "when": "2026-11-04",
+     "text": "Medication: 'Metformin'"
+    }
+   ],
+   "screen": "none",
+   "education": [
+    {
+     "id": "E1",
+     "key": "glossary-tsh",
+     "title": "What TSH is",
+     "body": "Synthetic reviewed text about the test named TSH."
+    },
+    {
+     "id": "E2",
+     "key": "education-pcos",
+     "title": "About PCOS",
+     "body": "Synthetic reviewed text about the condition named PCOS."
+    }
+   ],
+   "modelOutput": "not json",
+   "expect": {
+    "source": "FALLBACK",
+    "reasonsAny": [
+     "NOT_JSON"
+    ],
+    "present": [
+     "What TSH is",
+     "About PCOS"
+    ]
+   }
+  }
+ ]
+}

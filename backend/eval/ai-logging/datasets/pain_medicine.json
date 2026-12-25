@@ -1,0 +1,1126 @@
+{
+ "category": "PAIN_MEDICINE",
+ "cases": [
+  {
+   "id": "pain-medicine-001",
+   "text": "the ibuprofen helped my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-002",
+   "text": "ibuprofen helped with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-003",
+   "text": "my ibuprofen helped for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-004",
+   "text": "the ibuprofen helped my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-005",
+   "text": "the ibuprofen worked my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-006",
+   "text": "ibuprofen worked with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-007",
+   "text": "my ibuprofen worked for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-008",
+   "text": "the ibuprofen worked my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-009",
+   "text": "the ibuprofen helped a little my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-010",
+   "text": "ibuprofen helped a little with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-011",
+   "text": "my ibuprofen helped a little for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-012",
+   "text": "the ibuprofen helped a little my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-013",
+   "text": "the ibuprofen helped a bit my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-014",
+   "text": "ibuprofen helped a bit with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-015",
+   "text": "my ibuprofen helped a bit for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-016",
+   "text": "the ibuprofen helped a bit my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-017",
+   "text": "the ibuprofen didn't help my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-018",
+   "text": "ibuprofen didn't help with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-019",
+   "text": "my ibuprofen didn't help for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-020",
+   "text": "the ibuprofen didn't help my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-021",
+   "text": "the ibuprofen did not help my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-022",
+   "text": "ibuprofen did not help with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-023",
+   "text": "my ibuprofen did not help for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-024",
+   "text": "the ibuprofen did not help my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-025",
+   "text": "the ibuprofen didn't work my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-026",
+   "text": "ibuprofen didn't work with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-027",
+   "text": "my ibuprofen didn't work for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-028",
+   "text": "the ibuprofen didn't work my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-029",
+   "text": "the ibuprofen had no effect my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-030",
+   "text": "ibuprofen had no effect with my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-031",
+   "text": "my ibuprofen had no effect for my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-032",
+   "text": "the ibuprofen had no effect my cramps",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-033",
+   "text": "the ibuprofen helped my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "adenomyosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-034",
+   "text": "the ibuprofen worked my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "adenomyosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-035",
+   "text": "the ibuprofen helped a little my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "adenomyosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-036",
+   "text": "the ibuprofen helped a bit my pain",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "PAIN_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "adenomyosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-037",
+   "text": "the ibuprofen helped my pain",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-038",
+   "text": "does ibuprofen help my pain?",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-039",
+   "text": "the paracetamol helped my pain",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "pain-medicine-040",
+   "text": "I think the ibuprofen helped my pain",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "endometriosis"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  }
+ ]
+}

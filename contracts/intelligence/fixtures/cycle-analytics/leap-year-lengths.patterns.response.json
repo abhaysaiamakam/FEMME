@@ -1,0 +1,240 @@
+{
+  "algorithm_version": "reproductive-analytics-engine-1.0.0",
+  "analyzed_on": "2026-12-31",
+  "excluded_records": [],
+  "limitations": [],
+  "parameters": {
+    "band_floor_days": 3,
+    "band_mad_multiple": 2.0,
+    "min_intervals": 6,
+    "min_occurrences": 3,
+    "spotting_min_cycles": 4,
+    "spotting_window_days": 5,
+    "window_cycles": 8
+  },
+  "request_sha256": "4d71093fc2e3fad54559470408febc9a8b4d662c084b2025360417f4c90b08d8",
+  "results": [
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 5,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_SHORT_CYCLES",
+      "occurrences": 0,
+      "status": "INSUFFICIENT_DATA",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    },
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 5,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_LONG_CYCLES",
+      "occurrences": 0,
+      "status": "INSUFFICIENT_DATA",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    },
+    {
+      "cycle_day_from": null,
+      "cycle_day_to": null,
+      "cycles_considered": 6,
+      "evidence_observation_ids": [],
+      "evidence_record_ids": [],
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "occurrences": 0,
+      "status": "NOT_PRESENT",
+      "usual_range_high_days": null,
+      "usual_range_low_days": null
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "GENERATED",
+  "trace": [
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c0",
+      "record_type": "CYCLE",
+      "unit": 1
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c1",
+      "record_type": "CYCLE",
+      "unit": 1
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c1",
+      "record_type": "CYCLE",
+      "unit": 2
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c2",
+      "record_type": "CYCLE",
+      "unit": 2
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c2",
+      "record_type": "CYCLE",
+      "unit": 3
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c3",
+      "record_type": "CYCLE",
+      "unit": 3
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c3",
+      "record_type": "CYCLE",
+      "unit": 4
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c4",
+      "record_type": "CYCLE",
+      "unit": 4
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c4",
+      "record_type": "CYCLE",
+      "unit": 5
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SHORT_CYCLES",
+      "record_id": "c5",
+      "record_type": "CYCLE",
+      "unit": 5
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c0",
+      "record_type": "CYCLE",
+      "unit": 1
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c1",
+      "record_type": "CYCLE",
+      "unit": 1
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c1",
+      "record_type": "CYCLE",
+      "unit": 2
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c2",
+      "record_type": "CYCLE",
+      "unit": 2
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c2",
+      "record_type": "CYCLE",
+      "unit": 3
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c3",
+      "record_type": "CYCLE",
+      "unit": 3
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c3",
+      "record_type": "CYCLE",
+      "unit": 4
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c4",
+      "record_type": "CYCLE",
+      "unit": 4
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c4",
+      "record_type": "CYCLE",
+      "unit": 5
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_LONG_CYCLES",
+      "record_id": "c5",
+      "record_type": "CYCLE",
+      "unit": 5
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c0",
+      "record_type": "CYCLE",
+      "unit": 1
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c1",
+      "record_type": "CYCLE",
+      "unit": 2
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c2",
+      "record_type": "CYCLE",
+      "unit": 3
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c3",
+      "record_type": "CYCLE",
+      "unit": 4
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c4",
+      "record_type": "CYCLE",
+      "unit": 5
+    },
+    {
+      "count": "cyclesConsidered",
+      "kind": "RECURRING_SPOTTING_TIMING",
+      "record_id": "c5",
+      "record_type": "CYCLE",
+      "unit": 6
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Pinned for the Indian-language speech command (S1c). No model files live in the repository: see models.sha256.json.
+onnx-asr[cpu,hub]==0.13.0

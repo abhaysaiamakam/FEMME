@@ -1,0 +1,1428 @@
+{
+ "category": "ALLERGIES",
+ "cases": [
+  {
+   "id": "allergies-001",
+   "text": "I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-002",
+   "text": "I am allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-003",
+   "text": "I am very allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-004",
+   "text": "I have an allergy to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-005",
+   "text": "I've always been allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-006",
+   "text": "I'm allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-007",
+   "text": "I am allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-008",
+   "text": "I am very allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-009",
+   "text": "I have an allergy to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-010",
+   "text": "I've always been allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-011",
+   "text": "I'm allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-012",
+   "text": "I am allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-013",
+   "text": "I am very allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-014",
+   "text": "I have an allergy to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-015",
+   "text": "I've always been allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-016",
+   "text": "I'm allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-017",
+   "text": "I am allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-018",
+   "text": "I am very allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-019",
+   "text": "I have an allergy to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-020",
+   "text": "I've always been allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-021",
+   "text": "I'm allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-022",
+   "text": "I am allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-023",
+   "text": "I am very allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-024",
+   "text": "I have an allergy to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-025",
+   "text": "I've always been allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-026",
+   "text": "I'm allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-027",
+   "text": "I am allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-028",
+   "text": "I am very allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-029",
+   "text": "I have an allergy to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-030",
+   "text": "I've always been allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-031",
+   "text": "I'm allergic to eggs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "eggs",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-032",
+   "text": "I am allergic to eggs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "eggs",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-033",
+   "text": "I am very allergic to eggs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "eggs",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-034",
+   "text": "I have an allergy to eggs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "eggs",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-035",
+   "text": "I've always been allergic to eggs",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "eggs",
+       "category": "FOOD"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-036",
+   "text": "I'm allergic to pollen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "pollen",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-037",
+   "text": "I am allergic to pollen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "pollen",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-038",
+   "text": "I am very allergic to pollen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "pollen",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-039",
+   "text": "I have an allergy to pollen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "pollen",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-040",
+   "text": "I've always been allergic to pollen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "pollen",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-041",
+   "text": "I'm allergic to dust mites",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "dust mites",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-042",
+   "text": "I am allergic to dust mites",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "dust mites",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-043",
+   "text": "I am very allergic to dust mites",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "dust mites",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-044",
+   "text": "I have an allergy to dust mites",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "dust mites",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-045",
+   "text": "I've always been allergic to dust mites",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "dust mites",
+       "category": "ENVIRONMENTAL"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-046",
+   "text": "I'm allergic to bee stings",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "bee stings",
+       "category": "INSECT"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-047",
+   "text": "I am allergic to bee stings",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "bee stings",
+       "category": "INSECT"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-048",
+   "text": "I am very allergic to bee stings",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "bee stings",
+       "category": "INSECT"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-049",
+   "text": "I have an allergy to bee stings",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "bee stings",
+       "category": "INSECT"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-050",
+   "text": "I've always been allergic to bee stings",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "bee stings",
+       "category": "INSECT"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-051",
+   "text": "I'm allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "latex",
+       "category": "LATEX"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-052",
+   "text": "I am allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "latex",
+       "category": "LATEX"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-053",
+   "text": "I am very allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "latex",
+       "category": "LATEX"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-054",
+   "text": "I have an allergy to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "latex",
+       "category": "LATEX"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-055",
+   "text": "I've always been allergic to latex",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "latex",
+       "category": "LATEX"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-056",
+   "text": "I'm allergic to sulfa",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "sulfa",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-057",
+   "text": "I am allergic to sulfa",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "sulfa",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-058",
+   "text": "I am very allergic to sulfa",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "sulfa",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-059",
+   "text": "I have an allergy to sulfa",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "sulfa",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-060",
+   "text": "I've always been allergic to sulfa",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "sulfa",
+       "category": "DRUG"
+      },
+      "absent": [
+       "assertion"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-061",
+   "text": "I'm allergic to penicillin, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-062",
+   "text": "I'm severely allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-063",
+   "text": "I think I'm allergic to penicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "penicillin",
+       "category": "DRUG",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-064",
+   "text": "I'm allergic to amoxicillin, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-065",
+   "text": "I'm severely allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-066",
+   "text": "I think I'm allergic to amoxicillin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "amoxicillin",
+       "category": "DRUG",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-067",
+   "text": "I'm allergic to aspirin, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-068",
+   "text": "I'm severely allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-069",
+   "text": "I think I'm allergic to aspirin",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "aspirin",
+       "category": "DRUG",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-070",
+   "text": "I'm allergic to ibuprofen, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-071",
+   "text": "I'm severely allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-072",
+   "text": "I think I'm allergic to ibuprofen",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "ibuprofen",
+       "category": "DRUG",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-073",
+   "text": "I'm allergic to peanuts, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-074",
+   "text": "I'm severely allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-075",
+   "text": "I think I'm allergic to peanuts",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "peanuts",
+       "category": "FOOD",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-076",
+   "text": "I'm allergic to shellfish, I get hives",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD",
+       "reaction": "hives",
+       "assertion": "REACTION_REPORTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-077",
+   "text": "I'm severely allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD",
+       "severity": "SEVERE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-078",
+   "text": "I think I'm allergic to shellfish",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "ALLERGY",
+      "fields": {
+       "substance": "shellfish",
+       "category": "FOOD",
+       "assertion": "SUSPECTED"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-079",
+   "text": "I'm not allergic to anything",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-080",
+   "text": "I have no allergies",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "SECTION_NONE",
+      "fields": {
+       "section": "ALLERGIES"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "allergies-081",
+   "text": "am I allergic to penicillin?",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "allergies-082",
+   "text": "I used to be allergic to eggs",
+   "expect": {
+    "drafts": []
+   }
+  },
+  {
+   "id": "allergies-083",
+   "text": "my sister is allergic to peanuts",
+   "expect": {
+    "drafts": []
+   }
+  }
+ ]
+}

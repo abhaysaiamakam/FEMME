@@ -1,0 +1,8 @@
+{
+  "description": "How the backend calls the intelligence service (M2.6, NFR-005). Checked by both test suites; change only with both sides.",
+  "method": "POST",
+  "pathTemplate": "/internal/v1/document-extractions/{extraction_id}",
+  "tokenHeader": "X-Femme-Service-Token",
+  "findConditionsHeader": "X-Femme-Find-Conditions",
+  "mediaTypes": ["application/pdf", "image/jpeg", "image/png", "image/webp"]
+}

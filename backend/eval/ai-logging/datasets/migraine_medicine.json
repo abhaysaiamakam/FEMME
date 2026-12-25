@@ -1,0 +1,1563 @@
+{
+ "category": "MIGRAINE_MEDICINE",
+ "cases": [
+  {
+   "id": "migraine-medicine-001",
+   "text": "the ibuprofen helped my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-002",
+   "text": "ibuprofen helped with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-003",
+   "text": "my ibuprofen helped for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-004",
+   "text": "the ibuprofen worked my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-005",
+   "text": "ibuprofen worked with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-006",
+   "text": "my ibuprofen worked for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-007",
+   "text": "the ibuprofen helped a little my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-008",
+   "text": "ibuprofen helped a little with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-009",
+   "text": "my ibuprofen helped a little for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-010",
+   "text": "the ibuprofen helped a bit my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-011",
+   "text": "ibuprofen helped a bit with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-012",
+   "text": "my ibuprofen helped a bit for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-013",
+   "text": "the ibuprofen didn't help my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-014",
+   "text": "ibuprofen didn't help with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-015",
+   "text": "my ibuprofen didn't help for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-016",
+   "text": "the ibuprofen did not help my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-017",
+   "text": "ibuprofen did not help with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-018",
+   "text": "my ibuprofen did not help for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-019",
+   "text": "the ibuprofen didn't work my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-020",
+   "text": "ibuprofen didn't work with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-021",
+   "text": "my ibuprofen didn't work for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-022",
+   "text": "the ibuprofen had no effect my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-023",
+   "text": "ibuprofen had no effect with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-024",
+   "text": "my ibuprofen had no effect for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-025",
+   "text": "the sumatriptan helped my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-026",
+   "text": "sumatriptan helped with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-027",
+   "text": "my sumatriptan helped for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-028",
+   "text": "the sumatriptan worked my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-029",
+   "text": "sumatriptan worked with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-030",
+   "text": "my sumatriptan worked for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-031",
+   "text": "the sumatriptan helped a little my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-032",
+   "text": "sumatriptan helped a little with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-033",
+   "text": "my sumatriptan helped a little for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-034",
+   "text": "the sumatriptan helped a bit my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-035",
+   "text": "sumatriptan helped a bit with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-036",
+   "text": "my sumatriptan helped a bit for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "HELPED_A_LITTLE"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-037",
+   "text": "the sumatriptan didn't help my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-038",
+   "text": "sumatriptan didn't help with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-039",
+   "text": "my sumatriptan didn't help for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-040",
+   "text": "the sumatriptan did not help my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-041",
+   "text": "sumatriptan did not help with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-042",
+   "text": "my sumatriptan did not help for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-043",
+   "text": "the sumatriptan didn't work my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-044",
+   "text": "sumatriptan didn't work with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-045",
+   "text": "my sumatriptan didn't work for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-046",
+   "text": "the sumatriptan had no effect my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-047",
+   "text": "sumatriptan had no effect with my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-048",
+   "text": "my sumatriptan had no effect for my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m2",
+       "medicationName": "Sumatriptan 50 mg",
+       "response": "DID_NOT_HELP"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-049",
+   "text": "the paracetamol helped my migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-050",
+   "text": "does ibuprofen help my migraine?",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-051",
+   "text": "I think the ibuprofen helped my migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-052",
+   "text": "the ibuprofen helped my headache",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-053",
+   "text": "the ibuprofen and the sumatriptan helped my migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-054",
+   "text": "the ibuprofen helped my sister's migraine",
+   "expect": {
+    "drafts": []
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-055",
+   "text": "the ibuprofen helped my migraine",
+   "expect": {
+    "drafts": []
+   },
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  },
+  {
+   "id": "migraine-medicine-056",
+   "text": "the ibuprofen helped my migraine",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "MIGRAINE_MEDICINE",
+      "fields": {
+       "medicationId": "m1",
+       "medicationName": "Ibuprofen 200 mg",
+       "response": "HELPED"
+      }
+     }
+    ]
+   },
+   "modules": [
+    "migraine"
+   ],
+   "medications": [
+    {
+     "id": "m1",
+     "name": "Ibuprofen 200 mg"
+    },
+    {
+     "id": "m2",
+     "name": "Sumatriptan 50 mg"
+    }
+   ]
+  }
+ ]
+}

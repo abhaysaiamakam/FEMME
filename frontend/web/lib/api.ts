@@ -1,0 +1,112 @@
+/** Calls to FEMME's backend. The access token lives in memory only; nothing health-related is kept in the browser. */
+import { Capacitor, CapacitorHttp, registerPlugin } from '@capacitor/core';
+
+type Reply = { status: number; demonstration: boolean; data: any };
+const UNREACHABLE = 'FEMME can’t be reached right now. Try again in a moment.';
+const parse = (text: string) => { try { return JSON.parse(text); } catch { return null; } };
+
+export class ApiError extends Error {
+  constructor(readonly status: number, message: string, readonly code?: string) {
+    super(message);
+  }
+}
+
+let accessToken: string | null = null;
+let demonstration = false;
+
+export const setAccessToken = (token: string | null) => { accessToken = token; };
+export const isDemonstration = () => demonstration;
+/** Whose session this is, read from the token itself; only used to tell two people's unsaved answers apart. */
+export const whoIsIn = (): string | null => { try { return JSON.parse(atob(accessToken!.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).sub ?? null; } catch { return null; } };
+
+/**
+ * In a browser, calls go to this app's own /api doorway. In the phone app there
+ * is no such server: Android makes the request itself and keeps the cookie.
+ */
+const SERVER = process.env.NEXT_PUBLIC_FEMME_SERVER || 'http://127.0.0.1:4000';
+
+/** A file as plain text, which is how the phone app carries one. */
+export const base64Of = (file: Blob): Promise<string> => new Promise((done, fail) => { const reader = new FileReader(); reader.onload = () => done(String(reader.result).split(',')[1] ?? ''); reader.onerror = () => fail(reader.error); reader.readAsDataURL(file); });
+/** Android writes a file's name one byte per letter, so each byte is given as its own letter. */
+const plainName = (name: string) => String.fromCharCode(...new TextEncoder().encode(name.replace(/["\r\n\\]/g, '_')));
+const formParts = (form: FormData) => Promise.all([...form.entries()].map(async ([key, value]) => (typeof value === 'string' ? { key, value, type: 'string' } : { key, value: await base64Of(value), type: 'base64File', contentType: value.type, fileName: plainName(value.name) })));
+
+async function send(method: string, path: string, body?: unknown, key?: string): Promise<Reply> {
+  const headers: Record<string, string> = {}, form = body instanceof FormData ? body : null;
+  if (body !== undefined && !form) headers['content-type'] = 'application/json';
+  if (accessToken) headers.authorization = `Bearer ${accessToken}`;
+  if (key) headers['idempotency-key'] = key;
+  if (Capacitor.isNativePlatform()) {
+    try {
+      if (form) headers['content-type'] = `multipart/form-data; boundary=femme${crypto.randomUUID().replaceAll('-', '')}`;
+      const response = await CapacitorHttp.request({ method, url: `${SERVER}${path}`, headers, data: form ? await formParts(form) : body, ...(form ? { dataType: 'formData' as const } : {}), connectTimeout: 10000, readTimeout: form ? 90000 : 20000 });
+      const found = Object.keys(response.headers).some((name) => name.toLowerCase() === 'x-femme-demonstration');
+      const data = typeof response.data === 'string' ? (response.data ? parse(response.data) : null) : response.data;
+      return { status: response.status, demonstration: found, data };
+    } catch {
+      return { status: 502, demonstration: false, data: { message: UNREACHABLE } };
+    }
+  }
+  const response = await fetch(`/api${path}`, { method, headers, body: body === undefined ? undefined : form ?? JSON.stringify(body) });
+  const text = await response.text();
+  return { status: response.status, demonstration: !!response.headers.get('x-femme-demonstration'), data: text ? parse(text) : null };
+}
+
+let renewing: Promise<boolean> | null = null;
+let lost = false;
+/** The last renewal failed because FEMME could not be reached, which says nothing about whether she is signed in. */
+export const unreachable = () => lost;
+
+/** One renewal at a time: each refresh token works once, so two calls renewing together would end her session. */
+export function renewSession(): Promise<boolean> {
+  renewing ??= send('POST', '/auth/refresh')
+    .then((reply) => {
+      if (reply.demonstration) demonstration = true;
+      lost = reply.status >= 500;
+      if (reply.status < 300) accessToken = reply.data.accessToken;
+      return reply.status < 300;
+    }, () => { lost = true; return false; })
+    .finally(() => { renewing = null; });
+  return renewing;
+}
+
+export async function api<T = any>(method: string, path: string, body?: unknown, key?: string): Promise<T> {
+  let reply = await send(method, path, body, key);
+  if (reply.status === 401 && accessToken && !path.startsWith('/auth/')) {
+    if (await renewSession()) reply = await send(method, path, body, key);
+    else if (lost) throw new ApiError(502, UNREACHABLE);
+  }
+  if (reply.demonstration) demonstration = true;
+  const { status, data } = reply;
+  if (status >= 400) {
+    const message = status === 429
+      ? 'Too many tries. Wait a little, then try again.'
+      : status >= 500 && status !== 502
+        ? 'Something went wrong on our side. Try again.'
+        : [data?.message].flat().filter(Boolean)[0] ?? 'That didn’t work. Try again.';
+    throw new ApiError(status, message, data?.code);
+  }
+  return data as T;
+}
+
+/** One of her files, opened only while she looks at it: never kept on the device by FEMME. */
+async function fetchFile(path: string): Promise<{ status: number; file: Blob | null }> {
+  const headers: Record<string, string> = accessToken ? { authorization: `Bearer ${accessToken}` } : {};
+  try {
+    if (!Capacitor.isNativePlatform()) { const got = await fetch(`/api${path}`, { headers }); return { status: got.status, file: got.ok ? await got.blob() : null }; }
+    const got = await CapacitorHttp.request({ method: 'GET', url: `${SERVER}${path}`, headers, responseType: 'blob', connectTimeout: 10000, readTimeout: 60000 });
+    if (got.status >= 300) return { status: got.status, file: null };
+    const type = Object.entries(got.headers).find(([name]) => name.toLowerCase() === 'content-type')?.[1] ?? '';
+    return { status: got.status, file: new Blob([Uint8Array.from(atob(String(got.data).replace(/\s/g, '')), (c) => c.charCodeAt(0))], { type: type.split(';')[0] }) };
+  } catch { return { status: 502, file: null }; }
+}
+export async function openFile(path: string): Promise<Blob> {
+  let got = await fetchFile(path);
+  if (got.status === 401 && accessToken) { if (await renewSession()) got = await fetchFile(path); else if (lost) throw new ApiError(502, UNREACHABLE); }
+  if (!got.file) throw new ApiError(got.status, got.status === 404 ? 'This file is no longer here.' : got.status === 502 ? UNREACHABLE : got.status === 429 ? 'Too many tries. Wait a little, then try again.' : 'The file could not be opened. Try again.');
+  return got.file;
+}
+
+/** Android's web view cannot show a PDF, so the phone draws one page at a time as a picture. The file it draws from is removed at once. */
+const pages = registerPlugin<{ draw(options: { data: string; page: number; width: number }): Promise<{ pages: number; image: string }> }>('PdfPages');
+export const drawPage = (data: string, page: number) => pages.draw({ data, page, width: 1400 });

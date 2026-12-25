@@ -1,0 +1,81 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "adenomyosis",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for a woman who herself records adenomyosis. It does not diagnose.",
+      "source": {
+        "title": "Adenomyosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/adenomyosis/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "The womb lining growing into the muscle of the womb wall.",
+      "source": {
+        "title": "Adenomyosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/adenomyosis/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Painful periods that may stop usual activities, heavy bleeding, pelvic pain, bloating or heaviness, and pain during or after sex.",
+      "source": {
+        "title": "Adenomyosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/adenomyosis/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Take account of the nature of bleeding, related symptoms and the impact on quality of life.",
+      "source": {
+        "title": "NG88 Heavy menstrual bleeding: assessment and management (updated 7 July 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "Urgent: pelvic or period pain that is severe or worse than usual and painkillers have not helped. For a clinician to turn into a rule.",
+      "source": {
+        "title": "Adenomyosis",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/adenomyosis/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Heavy menstrual bleeding has a major impact on quality of life; a full blood count is advised for all with it.",
+      "source": {
+        "title": "NG88 Heavy menstrual bleeding: assessment and management (updated 7 July 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "FEMME counts days by bleeding intensity she recorded and pain days. It measures no blood loss and counts no pads or tampons.",
+      "source": {
+        "title": "NG88 Heavy menstrual bleeding: assessment and management (updated 7 July 2026)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/ng88/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

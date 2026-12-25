@@ -1,0 +1,189 @@
+{
+  "format": "condition-pack/1",
+  "moduleKey": "migraine",
+  "version": 1,
+  "status": "DRAFT",
+  "signOff": null,
+  "scope": [
+    {
+      "text": "A record-keeping module for headaches she herself marks as migraine episodes. It does not diagnose.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "A headache diary should record frequency, duration and severity, associated symptoms, all medicines taken for relief, possible precipitants and the relationship to menstruation, for at least 8 weeks.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "terminology": [
+    {
+      "text": "Migraine attack: typically a throbbing headache, often on one side, worse with movement, with nausea or vomiting and sensitivity to light and sound.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Aura: warning symptoms such as sight changes, pins and needles, dizziness or difficulty speaking, lasting no longer than an hour.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Adult migraine usually lasts 4 to 72 hours; chronic migraine is headache on 15 or more days a month, at least 8 with migraine features, for over 3 months.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Menstrual-related migraine: predominantly from 2 days before to 3 days after menstruation starts, in at least 2 of 3 cycles. FEMME does not assess this in M10.3.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "trackingCategories": [
+    {
+      "text": "Head pain on one or both sides; head, face or neck.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Nausea, vomiting, sensitivity to light and to sound.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Possible triggers people report: having a period, anxiety and depression, stress and tiredness, skipped or irregular meals, too much caffeine, not enough exercise.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Sleep, caffeine, alcohol, hydration and regular meals are named as things a person may manage.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "education": [
+    {
+      "text": "Warning sign, emergency: a headache that came on suddenly and is extremely painful.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Warning sign, emergency: problems speaking or remembering, lost, blurred or double vision, drowsiness or confusion, a seizure, a very high temperature with symptoms of meningitis, weakness or inability to move on one side, or a recent head injury.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Warning sign, urgent appointment: an attack lasting longer than 72 hours, aura longer than 1 hour, or an attack while pregnant or just after a baby.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Red flags needing referral include: first or worst headache of life, sudden onset within seconds to minutes, focal neurological signs, fever with neck stiffness, change in personality or consciousness, onset with strenuous exercise, severe headache waking from sleep, and new severe headache in pregnancy, after birth or on hormone treatment.",
+      "source": {
+        "title": "Standard Treatment Workflow for the Management of Headache (October 2019)",
+        "publisher": "ICMR, Ministry of Health and Family Welfare, Government of India",
+        "url": "https://icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Further investigation is considered for new neurological deficit, recent head trauma, headache triggered by cough, sneeze or exercise, headache changing with posture, or a substantial change in headache character.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Taking painkillers for more than 2 days a week can cause more headaches.",
+      "source": {
+        "title": "Migraine (page reviewed 10 March 2026)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/migraine/",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Medication overuse headache: consider it with triptans, opioids, ergots or combination painkillers on 10 or more days a month, or paracetamol, aspirin or an NSAID on 15 or more, for 3 months or more. A threshold for a clinician; FEMME applies none.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    },
+    {
+      "text": "Combined hormonal contraceptives are not routinely offered to people who have migraine with aura.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "text": "Frequency, duration and severity are the diary measures. FEMME M10.3 shows monthly counts of marked episodes, days with one, pain range and median, and severity counts, with no comparison.",
+      "source": {
+        "title": "CG150 Headaches in over 12s: recommendations (updated 3 June 2025)",
+        "publisher": "NICE",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations",
+        "accessedOn": "2026-12-13"
+      }
+    }
+  ],
+  "safetyRules": []
+}

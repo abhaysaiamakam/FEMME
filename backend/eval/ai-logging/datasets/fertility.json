@@ -1,0 +1,292 @@
+{
+ "category": "FERTILITY",
+ "cases": [
+  {
+   "id": "fertility-001",
+   "text": "my cervical mucus was creamy today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "CREAMY",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-002",
+   "text": "my cervical mucus was sticky today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "STICKY",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-003",
+   "text": "my cervical mucus was watery today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "WATERY",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-004",
+   "text": "my cervical mucus was dry today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "DRY",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-005",
+   "text": "my cervical mucus was egg white today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "EGG_WHITE",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-006",
+   "text": "my cervical mucus was creamy yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "CREAMY",
+       "observedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-007",
+   "text": "my cervical mucus was sticky yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "STICKY",
+       "observedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-008",
+   "text": "my cervical mucus was watery yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "WATERY",
+       "observedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-009",
+   "text": "my cervical mucus was dry yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "DRY",
+       "observedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-010",
+   "text": "my cervical mucus was egg white yesterday",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "CERVICAL_MUCUS",
+       "result": "EGG_WHITE",
+       "observedDay": "2026-12-18"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-011",
+   "text": "my ovulation test was positive today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "OVULATION_TEST",
+       "result": "POSITIVE",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-012",
+   "text": "my ovulation test was negative today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "OVULATION_TEST",
+       "result": "NEGATIVE",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-013",
+   "text": "my ovulation test was invalid today",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "OVULATION_TEST",
+       "result": "INVALID",
+       "observedDay": "2026-12-19"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-014",
+   "text": "BBT today 36.55 C",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "BASAL_BODY_TEMPERATURE",
+       "temperature": 36.55,
+       "temperatureUnit": "CELSIUS",
+       "observedDay": "2026-12-19"
+      },
+      "absent": [
+       "measurementMethod"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-015",
+   "text": "BBT today 97.8 F",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "BASAL_BODY_TEMPERATURE",
+       "temperature": 97.8,
+       "temperatureUnit": "FAHRENHEIT",
+       "observedDay": "2026-12-19"
+      },
+      "absent": [
+       "measurementMethod"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-016",
+   "text": "BBT today 36.4 C",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "BASAL_BODY_TEMPERATURE",
+       "temperature": 36.4,
+       "temperatureUnit": "CELSIUS",
+       "observedDay": "2026-12-19"
+      },
+      "absent": [
+       "measurementMethod"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "fertility-017",
+   "text": "my BBT is 36.5",
+   "expect": {
+    "drafts": [
+     {
+      "kind": "FERTILITY_OBSERVATION",
+      "fields": {
+       "obsType": "BASAL_BODY_TEMPERATURE",
+       "temperature": 36.5
+      },
+      "absent": [
+       "temperatureUnit",
+       "measurementMethod"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

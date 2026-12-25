@@ -1,0 +1,10 @@
+/* Perimenopause and menopause: flushes, nights and periods on the same months. It wears the thyroid sheet. */
+.fm.mn1{
+.mnl{margin-bottom:22px}
+.mnf{width:100%;min-height:88px;padding:14px 20px;border-radius:28px;background:linear-gradient(100deg,#8f1539,#c2183a);color:#fff;display:flex;align-items:center;gap:16px;text-align:left;line-height:1.2}.mnf b{display:block;font-size:22px;font-weight:600}.mnf b+span{display:block;font-size:16px;margin-top:3px}.mni{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);flex:none}
+.mns{margin-top:16px}.mns .chips{margin-top:8px}.mnf~.foot b{font-weight:600;color:var(--ink)}
+.mnp{position:relative;height:22px;border-bottom:1.5px solid var(--line)}.mnp i{position:absolute;bottom:0;width:10px;height:18px;margin-left:-5px;border-radius:5px 5px 0 0;background:var(--pcr)}
+.mnw,.mng{list-style:none;margin:14px 0 0;padding:0}.mnw li,.mng li{display:grid;grid-template-columns:124px minmax(0,1fr) 28px;gap:12px;align-items:center;border-top:1px solid var(--line);padding:9px 0;line-height:1.2}.mnw b,.mng b{font-weight:600}.mnw li>b,.mng li>b{text-align:right}.mnw .s{display:block;color:var(--soft);font-size:15px;margin-top:1px}
+.mnw i,.mng i{display:block;height:14px;border-radius:7px;background:var(--pcc);overflow:hidden}.mnw u,.mng u{display:block;height:100%;border-radius:7px;background:var(--sd)}.mng u{background:var(--pcr)}
+@container (max-width:359px){.mnw li,.mng li{grid-template-columns:108px minmax(0,1fr) 26px;gap:9px}}
+}

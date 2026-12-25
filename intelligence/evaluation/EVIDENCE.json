@@ -1,0 +1,21 @@
+{
+  "note": "Immutable regression evidence (owner instruction 2026-12-09). Change nothing here, in cases.py or in reports/baseline-0.1.0.md. A new dataset or baseline is a new file with a new version, never an edit.",
+  "dataset": {
+    "documents": 109,
+    "seed": 20261209,
+    "casesPy": "ec45be615b1066d2753a0c9da0b4f5095287af84199a18a27e68c9e58425d735",
+    "truthFingerprint": "29d3630f7dcd7b74b8af32a9d5d7eb347863b510a0dbf9b2fb2fc833080a8eec",
+    "contentFingerprintServiceImage": "43e3ff44d384495ccd40853241d5a7187485472250109bd34345898c728d7f09",
+    "contentFingerprintNote": "Document bytes depend on the PDF library version, so the byte fingerprint is pinned for the service image only; the truth fingerprint holds everywhere."
+  },
+  "baseline": {
+    "file": "reports/baseline-0.1.0.md",
+    "sha256": "b820f8db1a36babec227708c302e3b203fc8546b4ceb910ecce020089c965211",
+    "pipeline": "femme-local-doc-intelligence/0.1.0",
+    "tesseract": "5.5.0"
+  },
+  "thresholdsD3": {
+    "text_pdf": {"rows_found": [">=", 0.95], "wrong_values": ["<=", 0.0], "invented_rows": ["<=", 0.0], "units_right": [">=", 0.95], "ranges_right": [">=", 0.95], "dates_found": [">=", 0.90], "wrong_dates": ["<=", 0.0]},
+    "clean_image": {"rows_found": [">=", 0.85], "wrong_values": ["<=", 0.01], "invented_rows": ["<=", 0.02], "units_right": [">=", 0.90], "ranges_right": [">=", 0.90], "dates_found": [">=", 0.80], "wrong_dates": ["<=", 0.0]}
+  }
+}

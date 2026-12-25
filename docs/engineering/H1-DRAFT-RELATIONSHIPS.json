@@ -1,0 +1,692 @@
+{
+ "status": "DRAFT. Not approved, not activated. Every number listed in \"clinicianSets\" is a placeholder a qualified reviewer must set. Where a draft cites no source, it says so; none is invented.",
+ "sources": {
+  "bertisch-2020": {
+   "type": "PEER_REVIEWED_LITERATURE",
+   "title": "Nightly sleep duration, fragmentation, and quality and daily risk of migraine",
+   "publisher": "Neurology",
+   "publicationYear": 2020,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7080287"
+  },
+  "sleep-migraine-app-2023": {
+   "type": "PEER_REVIEWED_LITERATURE",
+   "title": "Investigating the relationship between sleep and migraine in a global sample: a Bayesian cross-sectional approach",
+   "publisher": "The Journal of Headache and Pain",
+   "publicationYear": 2023,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10486047/"
+  },
+  "swan-sleep-2008": {
+   "type": "PEER_REVIEWED_LITERATURE",
+   "title": "Sleep disturbance during the menopausal transition in a multi-ethnic community sample of women",
+   "publisher": "Sleep",
+   "publicationYear": 2008,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491500"
+  },
+  "ispmd-2011": {
+   "type": "PEER_REVIEWED_LITERATURE",
+   "title": "Towards a consensus on diagnostic criteria, measurement and trial design of the premenstrual disorders: the ISPMD Montreal consensus",
+   "publisher": "Archives of Women's Mental Health",
+   "publicationYear": 2011,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4134928/"
+  },
+  "eshre-2022": {
+   "type": "CLINICAL_GUIDELINE",
+   "title": "ESHRE guideline: endometriosis",
+   "publisher": "Human Reproduction Open",
+   "publicationYear": 2022,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/8951218"
+  },
+  "pcos-2023": {
+   "type": "CLINICAL_GUIDELINE",
+   "title": "Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome",
+   "publisher": "The Journal of Clinical Endocrinology and Metabolism",
+   "publicationYear": 2023,
+   "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+  }
+ },
+ "relationships": [
+  {
+   "key": "headache-short-sleep",
+   "requirement": "CXI-055",
+   "healthDomains": [
+    "migraine"
+   ],
+   "analyticalPurpose": "Show headaches recorded on the same or the next day as a night of less than the stated hours of sleep.",
+   "method": "Each headache entry is checked for a recorded night of sleep shorter than the stated number of minutes on the same day or the day before; monthly counts of both beside each other.",
+   "rationale": "A 98-person diary study found next-day migraine associated with sleep quality and fragmentation; the evidence for short sleep alone is mixed, which is why this only counts and does not conclude.",
+   "limitations": "Weak and mixed evidence. Co-occurrence only: a night she did not record is unknown, not a night of normal sleep. Any headache counts, not only migraine. Numbers not set by a clinician: requiredInputs.1 (360 minutes), features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.headache",
+    "sleep__lt360"
+   ],
+   "sources": [
+    "bertisch-2020",
+    "sleep-migraine-app-2023"
+   ],
+   "clinicianSets": [
+    "requiredInputs.1 (360 minutes)",
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "360 minutes": "CLINICIAN",
+    "same or next day": "diary studies link sleep to next-day headache"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "symptoms.headache",
+      "around": "sleep__lt360",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.headache",
+      "second": "sleep__lt360",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "headache-poor-sleep-quality",
+   "requirement": "CXI-055",
+   "healthDomains": [
+    "migraine"
+   ],
+   "analyticalPurpose": "Show headaches recorded on the same or the next day as a night she rated her sleep poor.",
+   "method": "Each headache entry is checked for a night she rated poor on the same day or the day before; monthly counts of both beside each other.",
+   "rationale": "A 98-person diary study found next-day migraine associated with poor sleep efficiency and quality.",
+   "limitations": "Her own rating of a night, not a measurement. Co-occurrence only. A night she did not rate is unknown. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.headache",
+    "sleep.poor"
+   ],
+   "sources": [
+    "bertisch-2020",
+    "sleep-migraine-app-2023"
+   ],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "diary studies link sleep to next-day headache"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "symptoms.headache",
+      "around": "sleep.poor",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.headache",
+      "second": "sleep.poor",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "headache-high-stress",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "migraine"
+   ],
+   "analyticalPurpose": "Show headaches recorded on the same or the next day as an entry of high stress.",
+   "method": "Each headache entry is checked for a high-stress check-in on the same day or the day before; monthly counts of both beside each other.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Stress is widely reported by people with migraine as a trigger; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. Stress is her own rating. Co-occurrence only, never a cause. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.headache",
+    "wellbeing-check-ins.stress-high"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "symptoms.headache",
+      "around": "wellbeing-check-ins.stress-high",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.headache",
+      "second": "wellbeing-check-ins.stress-high",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "low-mood-late-luteal",
+   "requirement": "CXI-052",
+   "healthDomains": [
+    "pmdd",
+    "cycle-and-reproductive-health"
+   ],
+   "analyticalPurpose": "Place recorded low mood against the phases of her recorded cycles.",
+   "method": "Each low-mood symptom entry is placed in a phase using the next recorded period start; counts per cycle.",
+   "rationale": "The ISPMD consensus puts the timing of symptoms, rated prospectively for at least two cycles, at the centre of premenstrual disorders.",
+   "limitations": "Symptom entries are not daily ratings: a day without an entry is unknown. It cannot show that mood was fine at other times, and is not a PMS or PMDD assessment. Numbers not set by a clinician: features.0.lutealDays.",
+   "requiredInputs": [
+    "cycles",
+    "symptoms.low_mood"
+   ],
+   "sources": [
+    "ispmd-2011"
+   ],
+   "clinicianSets": [
+    "features.0.lutealDays"
+   ],
+   "numbers": {
+    "minimumCycles 2": "ISPMD: prospective rating, two cycles minimum",
+    "lutealDays 14": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "cycle-phase",
+      "of": "symptoms.low_mood",
+      "lutealDays": 14
+     }
+    ],
+    "minimumCycles": 2,
+    "analyses": [
+     {
+      "type": "frequency",
+      "of": "symptoms.low_mood",
+      "per": "cycle"
+     }
+    ]
+   }
+  },
+  {
+   "key": "fatigue-and-tsh-history",
+   "requirement": "CXI-054",
+   "healthDomains": [
+    "thyroid"
+   ],
+   "analyticalPurpose": "Show, side by side, the months she recorded fatigue and her confirmed TSH results.",
+   "method": "A monthly count of fatigue entries and a monthly series of confirmed TSH results. No threshold and no interpretation.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Fatigue and thyroid function are discussed together in clinical practice; this draft only shows her own two histories beside each other.",
+   "limitations": "No published source is attached. It does not say whether a TSH value is normal and cannot show that fatigue came from thyroid function.",
+   "requiredInputs": [
+    "symptoms.fatigue",
+    "laboratory-results.tsh"
+   ],
+   "sources": [],
+   "clinicianSets": [],
+   "numbers": {
+    "history only": "no threshold, no interpretation"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "series",
+      "of": "symptoms.fatigue",
+      "per": "month"
+     },
+     {
+      "type": "series",
+      "of": "laboratory-results.tsh",
+      "per": "month"
+     }
+    ],
+    "analyses": [
+     {
+      "type": "over-time",
+      "of": "symptoms.fatigue",
+      "per": "month",
+      "measure": "count"
+     },
+     {
+      "type": "over-time",
+      "of": "laboratory-results.tsh",
+      "per": "month",
+      "measure": "value"
+     }
+    ]
+   }
+  },
+  {
+   "key": "low-mood-after-poor-sleep",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "pmdd",
+    "general-womens-health"
+   ],
+   "analyticalPurpose": "Show low mood recorded on the same or the next day as a night she rated her sleep poor.",
+   "method": "Each low-mood check-in (a rating at or below the stated number) is checked for a poor night on the same day or the day before; monthly counts of both.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Sleep and mood are linked in the general literature; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. Her own ratings. Co-occurrence only, in either direction. Numbers not set by a clinician: requiredInputs.0 (rating of 2 or less), features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "wellbeing-check-ins.mood__lte2",
+    "sleep.poor"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "requiredInputs.0 (rating of 2 or less)",
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "rating 2 or less": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "wellbeing-check-ins.mood__lte2",
+      "around": "sleep.poor",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "wellbeing-check-ins.mood__lte2",
+      "second": "sleep.poor",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "stress-and-cycle-lengths",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "cycle-and-reproductive-health"
+   ],
+   "analyticalPurpose": "Show how many high-stress entries she recorded in each cycle, beside her recorded cycle lengths.",
+   "method": "High-stress check-ins placed in her cycles, counts per cycle; each complete cycle length compared with the two stated limits; counts only.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Stress is discussed as a possible influence on cycle regularity; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. A cycle without any stress entry is unknown, not stress-free. Counts only. Numbers not set by a clinician: analyses.1.shorterThan, analyses.1.longerThan, minimumCycles.",
+   "requiredInputs": [
+    "cycles",
+    "wellbeing-check-ins.stress-high"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "analyses.1.shorterThan",
+    "analyses.1.longerThan",
+    "minimumCycles"
+   ],
+   "numbers": {
+    "minimumCycles 3": "CLINICIAN",
+    "under 21 or over 35 days": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "cycle-position",
+      "of": "wellbeing-check-ins.stress-high"
+     }
+    ],
+    "minimumCycles": 3,
+    "analyses": [
+     {
+      "type": "frequency",
+      "of": "wellbeing-check-ins.stress-high",
+      "per": "cycle"
+     },
+     {
+      "type": "cycle-lengths",
+      "shorterThan": 21,
+      "longerThan": 35
+     }
+    ]
+   }
+  },
+  {
+   "key": "heavy-bleeding-and-pelvic-pain",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "adenomyosis",
+    "endometriosis"
+   ],
+   "analyticalPurpose": "Show pelvic pain recorded within a few days of heavy bleeding.",
+   "method": "Each pelvic-pain entry is checked for heavy bleeding within the stated days either side; monthly counts of both.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Heavy bleeding and pelvic pain are described together for adenomyosis; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. Not a diagnosis of adenomyosis or any condition. A day without an entry is unknown. Numbers not set by a clinician: features.0.daysBefore, features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.pelvic_pain",
+    "symptoms.heavy_bleeding"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "features.0.daysBefore",
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "2 days either side": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "symptoms.pelvic_pain",
+      "around": "symptoms.heavy_bleeding",
+      "daysBefore": 2,
+      "daysAfter": 2
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.pelvic_pain",
+      "second": "symptoms.heavy_bleeding",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "activity-and-sleep",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "general-womens-health"
+   ],
+   "analyticalPurpose": "Show poor nights recorded on the same or the next day as an entry of activity.",
+   "method": "Each night she rated poor is checked for an activity entry on the same day or the day before; monthly counts of both.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Activity and sleep are discussed together in wellbeing guidance; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. An activity or night she did not record is unknown. Co-occurrence only, in either direction. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "activity",
+    "sleep.poor"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "sleep.poor",
+      "around": "activity",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "activity",
+      "second": "sleep.poor",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "activity-and-low-mood",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "general-womens-health",
+    "pmdd"
+   ],
+   "analyticalPurpose": "Show low mood recorded on the same or the next day as an entry of activity.",
+   "method": "Each low-mood check-in is checked for an activity entry on the same day or the day before; monthly counts of both.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Activity and mood are discussed together in wellbeing guidance; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. Her own ratings. Co-occurrence only, in either direction. Numbers not set by a clinician: requiredInputs.1 (rating of 2 or less), features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "activity",
+    "wellbeing-check-ins.mood__lte2"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "requiredInputs.1 (rating of 2 or less)",
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "rating 2 or less": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "wellbeing-check-ins.mood__lte2",
+      "around": "activity",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "activity",
+      "second": "wellbeing-check-ins.mood__lte2",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "hot-flushes-and-poor-sleep",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "perimenopause-menopause"
+   ],
+   "analyticalPurpose": "Show poor nights recorded on the same or the next day as hot flushes.",
+   "method": "Each night she rated poor is checked for hot flushes on the same day or the day before; monthly counts of both.",
+   "rationale": "A multi-ethnic community cohort describes sleep disturbance alongside vasomotor symptoms in the menopausal transition.",
+   "limitations": "Co-occurrence only. A night she did not rate is unknown. Not a menopause assessment. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.hot_flushes",
+    "sleep.poor"
+   ],
+   "sources": [
+    "swan-sleep-2008"
+   ],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "sleep.poor",
+      "around": "symptoms.hot_flushes",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.hot_flushes",
+      "second": "sleep.poor",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "pelvic-pain-and-activity",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "endometriosis"
+   ],
+   "analyticalPurpose": "Show activity entries recorded on the same or the next day as pelvic pain.",
+   "method": "Each pelvic-pain entry is checked for an activity entry on the same day or the day after; monthly counts of both.",
+   "rationale": "The ESHRE guideline describes pain and its effect on daily life as central to endometriosis; this draft only counts what she recorded.",
+   "limitations": "An activity she did not record is unknown, so fewer entries after pain cannot be read as lower activity. Not a diagnosis of endometriosis. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.pelvic_pain",
+    "activity"
+   ],
+   "sources": [
+    "eshre-2022"
+   ],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "activity",
+      "around": "symptoms.pelvic_pain",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.pelvic_pain",
+      "second": "activity",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "pelvic-pain-and-high-stress",
+   "requirement": "CXI-050",
+   "healthDomains": [
+    "endometriosis",
+    "adenomyosis"
+   ],
+   "analyticalPurpose": "Show pelvic pain recorded on the same or the next day as an entry of high stress.",
+   "method": "Each pelvic-pain entry is checked for a high-stress check-in on the same day or the day before; monthly counts of both.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Pain and stress are discussed together in chronic pelvic pain care; this draft only counts what she recorded.",
+   "limitations": "No published source is attached. Co-occurrence only, in either direction. Not a diagnosis. Numbers not set by a clinician: features.0.daysAfter, analyses.0.minPairs.",
+   "requiredInputs": [
+    "symptoms.pelvic_pain",
+    "wellbeing-check-ins.stress-high"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "features.0.daysAfter",
+    "analyses.0.minPairs"
+   ],
+   "numbers": {
+    "same or next day": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "event-window",
+      "of": "symptoms.pelvic_pain",
+      "around": "wellbeing-check-ins.stress-high",
+      "daysBefore": 0,
+      "daysAfter": 1
+     }
+    ],
+    "analyses": [
+     {
+      "type": "together",
+      "first": "symptoms.pelvic_pain",
+      "second": "wellbeing-check-ins.stress-high",
+      "per": "month",
+      "minPairs": 3
+     }
+    ]
+   }
+  },
+  {
+   "key": "low-energy-by-cycle-phase",
+   "requirement": "CXI-052",
+   "healthDomains": [
+    "cycle-and-reproductive-health",
+    "thyroid"
+   ],
+   "analyticalPurpose": "Place recorded low-energy check-ins against the phases of her recorded cycles.",
+   "method": "Each energy check-in with a rating at or below the stated number is placed in a phase using the next recorded period start; counts per cycle.",
+   "rationale": "No published source is attached to this draft; a reviewer must add one before it can be anything more than a demonstration. Energy changing across the cycle is commonly described; this draft only places what she recorded.",
+   "limitations": "No published source is attached. A day without a check-in is unknown. Not an assessment of any condition. Numbers not set by a clinician: features.0.lutealDays, requiredInputs.1 (rating of 2 or less).",
+   "requiredInputs": [
+    "cycles",
+    "wellbeing-check-ins.energy__lte2"
+   ],
+   "sources": [],
+   "clinicianSets": [
+    "features.0.lutealDays",
+    "requiredInputs.1 (rating of 2 or less)"
+   ],
+   "numbers": {
+    "minimumCycles 2": "CLINICIAN",
+    "lutealDays 14": "CLINICIAN",
+    "rating 2 or less": "CLINICIAN"
+   },
+   "parameters": {
+    "schema": "cxi-relationship/1",
+    "features": [
+     {
+      "type": "cycle-phase",
+      "of": "wellbeing-check-ins.energy__lte2",
+      "lutealDays": 14
+     }
+    ],
+    "minimumCycles": 2,
+    "analyses": [
+     {
+      "type": "frequency",
+      "of": "wellbeing-check-ins.energy__lte2",
+      "per": "cycle"
+     }
+    ]
+   }
+  }
+ ]
+}

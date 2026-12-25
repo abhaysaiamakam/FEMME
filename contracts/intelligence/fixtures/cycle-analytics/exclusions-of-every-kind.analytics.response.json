@@ -1,0 +1,221 @@
+{
+  "algorithm_version": "reproductive-analytics-engine-1.0.0",
+  "analyzed_on": "2026-04-10",
+  "data_quality": {
+    "accepted_cycle_count": 3,
+    "excluded_record_count": 5,
+    "interval_count": 2,
+    "merged_record_count": 0,
+    "period_length_recorded_count": 3,
+    "set_aside_interval_count": 0,
+    "span_days": 56,
+    "unverified_share": 0.0,
+    "used_interval_count": 2
+  },
+  "history": [
+    {
+      "exclusion_reason": null,
+      "interval_set_aside": false,
+      "interval_to_next_days": 28,
+      "linked_observation_count": 0,
+      "period_end": "2026-01-05",
+      "period_length_days": 5,
+      "period_start": "2026-01-01",
+      "record_id": "ok1",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "INCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": "INVALID_PERIOD_ORDER",
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2026-01-15",
+      "period_length_days": null,
+      "period_start": "2026-01-20",
+      "record_id": "inverted",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "EXCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": null,
+      "interval_set_aside": false,
+      "interval_to_next_days": 28,
+      "linked_observation_count": 0,
+      "period_end": "2026-02-02",
+      "period_length_days": 5,
+      "period_start": "2026-01-29",
+      "record_id": "ok2",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "INCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": "REJECTED_RECORD",
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2026-02-12",
+      "period_length_days": 3,
+      "period_start": "2026-02-10",
+      "record_id": "rejected",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "EXCLUDED",
+      "verification": "REJECTED"
+    },
+    {
+      "exclusion_reason": null,
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2026-03-02",
+      "period_length_days": 5,
+      "period_start": "2026-02-26",
+      "record_id": "ok3",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "INCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": "DUPLICATE_RECORD",
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2026-03-24",
+      "period_length_days": 5,
+      "period_start": "2026-03-20",
+      "record_id": "dup",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "EXCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": "DUPLICATE_RECORD",
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2026-03-25",
+      "period_length_days": 5,
+      "period_start": "2026-03-21",
+      "record_id": "dup",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "EXCLUDED",
+      "verification": "USER_CONFIRMED"
+    },
+    {
+      "exclusion_reason": "FUTURE_DATED_RECORD",
+      "interval_set_aside": false,
+      "interval_to_next_days": null,
+      "linked_observation_count": 0,
+      "period_end": "2027-06-05",
+      "period_length_days": 5,
+      "period_start": "2027-06-01",
+      "record_id": "future",
+      "recovered_from_overlap": false,
+      "source": "USER_ENTERED",
+      "state": "EXCLUDED",
+      "verification": "USER_CONFIRMED"
+    }
+  ],
+  "limitations": [
+    "TOO_FEW_INTERVALS_FOR_TREND",
+    "TOO_FEW_PERIOD_LENGTHS_FOR_TREND"
+  ],
+  "request_sha256": "60bef87b60d0114be531e3ddc9cdc11ecd0fecf22314d8e8e743c815cbb9b35f",
+  "schema_version": "1.0",
+  "status": "GENERATED",
+  "trends": [
+    {
+      "alpha": 0.05,
+      "change_over_window_days": null,
+      "direction": null,
+      "earlier_median_days": null,
+      "later_median_days": null,
+      "method": "THEIL_SEN_MANN_KENDALL_EXACT",
+      "p_value": null,
+      "sample_size": 2,
+      "series": "CYCLE_LENGTH",
+      "slope_days_per_cycle": null,
+      "status": "INSUFFICIENT_DATA"
+    },
+    {
+      "alpha": 0.05,
+      "change_over_window_days": null,
+      "direction": null,
+      "earlier_median_days": null,
+      "later_median_days": null,
+      "method": "THEIL_SEN_MANN_KENDALL_EXACT",
+      "p_value": null,
+      "sample_size": 3,
+      "series": "PERIOD_LENGTH",
+      "slope_days_per_cycle": null,
+      "status": "INSUFFICIENT_DATA"
+    }
+  ],
+  "variability": [
+    {
+      "coefficient_of_variation": 0.0,
+      "interval_count": 2,
+      "label": "LAST_6",
+      "mad_days": 0.0,
+      "maximum_days": 28,
+      "mean_days": 28.0,
+      "median_days": 28.0,
+      "minimum_days": 28,
+      "range_days": 0,
+      "standard_deviation_days": 0.0
+    },
+    {
+      "coefficient_of_variation": 0.0,
+      "interval_count": 2,
+      "label": "LAST_12",
+      "mad_days": 0.0,
+      "maximum_days": 28,
+      "mean_days": 28.0,
+      "median_days": 28.0,
+      "minimum_days": 28,
+      "range_days": 0,
+      "standard_deviation_days": 0.0
+    },
+    {
+      "coefficient_of_variation": 0.0,
+      "interval_count": 2,
+      "label": "LAST_24",
+      "mad_days": 0.0,
+      "maximum_days": 28,
+      "mean_days": 28.0,
+      "median_days": 28.0,
+      "minimum_days": 28,
+      "range_days": 0,
+      "standard_deviation_days": 0.0
+    },
+    {
+      "coefficient_of_variation": 0.0,
+      "interval_count": 2,
+      "label": "ALL",
+      "mad_days": 0.0,
+      "maximum_days": 28,
+      "mean_days": 28.0,
+      "median_days": 28.0,
+      "minimum_days": 28,
+      "range_days": 0,
+      "standard_deviation_days": 0.0
+    }
+  ],
+  "variability_flag": {
+    "exceeds_threshold": null,
+    "max_range_days": null,
+    "observed_range_days": null,
+    "status": "FLAG_INACTIVE",
+    "window_cycles": null
+  }
+}
