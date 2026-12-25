@@ -7,6 +7,6 @@ fastapi==0.165.0
 uvicorn[standard]==0.54.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
-PyMuPDF==2.1
+PyMuPDF==2.3
 Pillow==13.0.0
 pytesseract==0.3.13
