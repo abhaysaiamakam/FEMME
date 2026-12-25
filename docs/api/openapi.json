@@ -13788,6 +13788,843 @@
         ]
       }
     },
+    "/health/pregnancy/{pregnancyId}/dating": {
+      "get": {
+        "operationId": "PregnancyDatingController_list",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyDating"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "PregnancyDatingController_create",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Operation",
+            "in": "header",
+            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Queued-At",
+            "in": "header",
+            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePregnancyDatingDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
+          },
+          "422": {
+            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
+          }
+        },
+        "tags": [
+          "PregnancyDating"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/dating/{id}": {
+      "patch": {
+        "operationId": "PregnancyDatingController_update",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePregnancyDatingDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyDating"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "PregnancyDatingController_remove",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyDating"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/summary": {
+      "get": {
+        "operationId": "PregnancySummaryController_summary",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancySummary"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/milestones": {
+      "get": {
+        "operationId": "PregnancyMilestonesController_list",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyMilestones"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "PregnancyMilestonesController_create",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Operation",
+            "in": "header",
+            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Queued-At",
+            "in": "header",
+            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePregnancyMilestoneDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
+          },
+          "422": {
+            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
+          }
+        },
+        "tags": [
+          "PregnancyMilestones"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/milestones/{id}": {
+      "patch": {
+        "operationId": "PregnancyMilestonesController_update",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePregnancyMilestoneDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyMilestones"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "PregnancyMilestonesController_remove",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyMilestones"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/body-changes": {
+      "get": {
+        "operationId": "PregnancyBodyChangesController_list",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyBodyChanges"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "PregnancyBodyChangesController_create",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Operation",
+            "in": "header",
+            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Offline-Queued-At",
+            "in": "header",
+            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePregnancyBodyChangeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
+          },
+          "422": {
+            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
+          }
+        },
+        "tags": [
+          "PregnancyBodyChanges"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/body-changes/{id}": {
+      "patch": {
+        "operationId": "PregnancyBodyChangesController_update",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePregnancyBodyChangeDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyBodyChanges"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "PregnancyBodyChangesController_remove",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyBodyChanges"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/journal": {
+      "get": {
+        "operationId": "PregnancyJournalController_view",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyJournal"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/photos": {
+      "get": {
+        "operationId": "PregnancyPhotosController_list",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyPhotos"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "PregnancyPhotosController_create",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreatePregnancyPhotoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyPhotos"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/photos/{id}/file": {
+      "get": {
+        "operationId": "PregnancyPhotosController_file",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyPhotos"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
+    "/health/pregnancy/{pregnancyId}/photos/{id}": {
+      "patch": {
+        "operationId": "PregnancyPhotosController_update",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdatePregnancyPhotoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "PregnancyPhotos"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "PregnancyPhotosController_remove",
+        "parameters": [
+          {
+            "name": "pregnancyId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "tags": [
+          "PregnancyPhotos"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
     "/health/behaviour/signals": {
       "get": {
         "operationId": "BehaviourController_settings",
@@ -16665,843 +17502,6 @@
         "summary": "A yes adds the condition and, as for one she types, may carry `moduleOffer`; the module is never switched on here.",
         "tags": [
           "ConditionMentions"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/dating": {
-      "get": {
-        "operationId": "PregnancyDatingController_list",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyDating"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "post": {
-        "operationId": "PregnancyDatingController_create",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Idempotency-Key",
-            "in": "header",
-            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Operation",
-            "in": "header",
-            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Queued-At",
-            "in": "header",
-            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreatePregnancyDatingDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
-          },
-          "422": {
-            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
-          }
-        },
-        "tags": [
-          "PregnancyDating"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/dating/{id}": {
-      "patch": {
-        "operationId": "PregnancyDatingController_update",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdatePregnancyDatingDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyDating"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "delete": {
-        "operationId": "PregnancyDatingController_remove",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyDating"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/summary": {
-      "get": {
-        "operationId": "PregnancySummaryController_summary",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancySummary"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/milestones": {
-      "get": {
-        "operationId": "PregnancyMilestonesController_list",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyMilestones"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "post": {
-        "operationId": "PregnancyMilestonesController_create",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Idempotency-Key",
-            "in": "header",
-            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Operation",
-            "in": "header",
-            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Queued-At",
-            "in": "header",
-            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreatePregnancyMilestoneDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
-          },
-          "422": {
-            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
-          }
-        },
-        "tags": [
-          "PregnancyMilestones"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/milestones/{id}": {
-      "patch": {
-        "operationId": "PregnancyMilestonesController_update",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdatePregnancyMilestoneDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyMilestones"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "delete": {
-        "operationId": "PregnancyMilestonesController_remove",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyMilestones"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/body-changes": {
-      "get": {
-        "operationId": "PregnancyBodyChangesController_list",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyBodyChanges"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "post": {
-        "operationId": "PregnancyBodyChangesController_create",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Idempotency-Key",
-            "in": "header",
-            "description": "Optional (ADR-054): 16–128 of [A-Za-z0-9_-], a new random value per create. A retry with the same key and request returns the current resource with Idempotent-Replayed: true instead of creating another; keys expire after 24 hours.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Operation",
-            "in": "header",
-            "description": "For a create replayed from an offline queue (day-to-day entries only, otherwise OFFLINE_NOT_SUPPORTED), instead of Idempotency-Key: 16–128 of [A-Za-z0-9_-], one per queued operation. Remembered for 30 days.",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "Offline-Queued-At",
-            "in": "header",
-            "description": "With Offline-Operation: when the operation was queued, ISO 8601 with a zone. Older than 30 days is refused (SYNC_TOO_OLD).",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreatePregnancyBodyChangeDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "IDEMPOTENCY_RESOURCE_GONE: the record created with this key has since been deleted."
-          },
-          "422": {
-            "description": "IDEMPOTENCY_KEY_REUSED: the key was used for a different request."
-          }
-        },
-        "tags": [
-          "PregnancyBodyChanges"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/body-changes/{id}": {
-      "patch": {
-        "operationId": "PregnancyBodyChangesController_update",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdatePregnancyBodyChangeDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyBodyChanges"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "delete": {
-        "operationId": "PregnancyBodyChangesController_remove",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyBodyChanges"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/journal": {
-      "get": {
-        "operationId": "PregnancyJournalController_view",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyJournal"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/photos": {
-      "get": {
-        "operationId": "PregnancyPhotosController_list",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyPhotos"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "post": {
-        "operationId": "PregnancyPhotosController_create",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CreatePregnancyPhotoDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "201": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyPhotos"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/photos/{id}/file": {
-      "get": {
-        "operationId": "PregnancyPhotosController_file",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyPhotos"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      }
-    },
-    "/health/pregnancy/{pregnancyId}/photos/{id}": {
-      "patch": {
-        "operationId": "PregnancyPhotosController_update",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/UpdatePregnancyPhotoDto"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object"
-                }
-              }
-            }
-          }
-        },
-        "tags": [
-          "PregnancyPhotos"
-        ],
-        "security": [
-          {
-            "patient": []
-          }
-        ]
-      },
-      "delete": {
-        "operationId": "PregnancyPhotosController_remove",
-        "parameters": [
-          {
-            "name": "pregnancyId",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
-            "name": "id",
-            "required": true,
-            "in": "path",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": ""
-          }
-        },
-        "tags": [
-          "PregnancyPhotos"
         ],
         "security": [
           {
