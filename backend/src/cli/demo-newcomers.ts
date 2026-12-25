@@ -13,7 +13,7 @@ export const newcomerEmail = (n: number) => `new${n}@example.com`;
 type Call = (path: string, body: unknown) => Promise<{ ok: boolean; status: number }>;
 
 /** Makes sure three are unused and gives their emails. */
-export async function ensureNewcomers(prisma: Pick<PrismaService, 'user' | 'onboardingState'>, call: Call, password: string, databaseUrl = process.env.DATABASE_URL): Promise<string[]> {
+export async function ensureNewcomers(prisma: Pick<PrismaService, 'user'>, setupOf: (userId: string) => Promise<{ status: string }>, call: Call, password: string, databaseUrl = process.env.DATABASE_URL): Promise<string[]> {
   assertDemoDatabase(databaseUrl);
   const unused: string[] = [];
   for (let n = 1; n <= MOST && unused.length < NEWCOMERS; n += 1) {
@@ -25,8 +25,7 @@ export async function ensureNewcomers(prisma: Pick<PrismaService, 'user' | 'onbo
       unused.push(email);
       continue;
     }
-    const setup = await prisma.onboardingState.findUnique({ where: { userId: user.id }, select: { status: true } });
-    if (user.status === 'ACTIVE' && (!setup || setup.status === 'NOT_STARTED')) unused.push(email);
+    if (user.status === 'ACTIVE' && (await setupOf(user.id)).status === 'NOT_STARTED') unused.push(email);
   }
   return unused;
 }

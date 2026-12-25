@@ -19,6 +19,7 @@ import { completeAsha } from './demo-asha.js';
 import { completeLakshmi } from './demo-lakshmi.js';
 import { completeMeera } from './demo-meera.js';
 import { completePriya } from './demo-priya.js';
+import { OnboardingService } from '../modules/onboarding/onboarding.service.js';
 import { ensureNewcomers } from './demo-newcomers.js';
 import { DEMO_LOGINS_FILE, DEMO_LOGIN_EMAILS, demoPasswords, sharePassword } from './demo-logins.js';
 import { seedDemoWomen, seedPostpartumWoman } from './demo-women.js';
@@ -54,7 +55,7 @@ async function main(): Promise<void> {
     // the evaluators' copy (docker-compose.yml) also gets accounts nobody has used, to begin from the first page
     const newcomerPassword = process.env.FEMME_DEMO_NEW_PASSWORD;
     if (newcomerPassword) {
-      const emails = await ensureNewcomers(app.get(PrismaService), (path, body) => fetch(`${baseUrl}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }), newcomerPassword);
+      const emails = await ensureNewcomers(app.get(PrismaService), (id) => app.get(OnboardingService).getMine(id), (path, body) => fetch(`${baseUrl}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }), newcomerPassword);
       writeFileSync(`${DEMO_LOGINS_FILE}.new`, `${emails.join('\n')}\n`, { mode: 0o600 });
       process.stdout.write(`${emails.length} new accounts are waiting\n`);
     }

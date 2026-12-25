@@ -19046,6 +19046,26 @@
         ]
       }
     },
+    "/ai/voice/status": {
+      "get": {
+        "operationId": "VoiceController_status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "summary": "Whether a speech engine is connected, so that the app never lets her speak into nothing. Says nothing about her.",
+        "tags": [
+          "Voice"
+        ],
+        "security": [
+          {
+            "patient": []
+          }
+        ]
+      }
+    },
     "/ai/voice/transcriptions": {
       "post": {
         "operationId": "VoiceController_transcribe",
