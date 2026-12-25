@@ -7,7 +7,8 @@ import { fromGoogle, isFromGoogle, toGoogle } from '../lib/google.js';
 import { LIKELY, LIVING, S, WHERE, from, iso, plus, say } from '../lib/scene.js';
 
 // The design's screens, with the simulated answers replaced by FEMME's backend.
-const MAIL = process.env.NEXT_PUBLIC_MAIL_URL || '';
+/** A copy that sends no email (docker-compose.yml): a new account goes straight in, and there is no link to wait for. */
+const NO_EMAIL = process.env.NEXT_PUBLIC_NO_EMAIL === 'on';
 const STAGE = { tracking: 'TRACKING', trying: 'CONCEIVING', pregnant: 'PREGNANT', birth: 'POSTPARTUM', mother: 'MOTHERHOOD', ended: 'PREGNANCY_ENDED', peri: 'PERIMENOPAUSE', meno: 'MENOPAUSE' };
 const GOAL_KEYS = ['UNDERSTAND_MY_CYCLE', 'TRACK_SYMPTOMS', 'ORGANISE_RECORDS', 'PREPARE_FOR_APPOINTMENTS', 'MEDICATION_ROUTINE', 'PLAN_PREGNANCY', 'NOTICE_SLEEP', 'STAY_ACTIVE'];
 const PURPOSES = { predict: ['CYCLE_PREDICTION'], links: ['CYCLE_INSIGHTS', 'CROSS_CONDITION_INTELLIGENCE'], ai: ['AI_HEALTH_ASSISTANCE'], docs: ['DOCUMENT_REVIEW'] };
@@ -55,7 +56,11 @@ export default class LiveFlow extends FemmeFlow {
     this.setState({ busy: true, err: '', bad: '' });
     const factor = s.spare ? { recoveryCode: s.code.trim() } : { code: s.code };
     const run = async () => {
-      if (b === S.create) { await api('POST', '/auth/register', { email, password: s.pw }); return this.open(S.sent, { resends: 0 }); }
+      if (b === S.create) {
+        await api('POST', '/auth/register', { email, password: s.pw });
+        if (!NO_EMAIL) return this.open(S.sent, { resends: 0 });
+        try { return await this.signedIn(await api('POST', '/auth/login', { email, password: s.pw })); } catch (error) { if (error.status !== 401) throw error; return this.fail('That email can’t be used with this password. If the account is yours, sign in instead.', 'email'); }
+      }
       if (b === S.forgot) { await api('POST', '/auth/password-reset/request', { email }); return this.open(S.resetSent, { resends: 0 }); }
       if (b === S.signin) {
         const result = await api('POST', '/auth/login', { email, password: s.pw });
@@ -81,8 +86,7 @@ export default class LiveFlow extends FemmeFlow {
 
   screen() {
     const v = super.screen(), s = this.state, b = s.beat;
-    const inbox = () => { window.open(MAIL, '_blank', 'noopener'); };
-    if (b === S.sent || b === S.resetSent) Object.assign(v, MAIL ? { go: 'Open my email', act: inbox } : { go: 'Back to sign in', act: () => this.open(S.signin) });
+    if (b === S.sent || b === S.resetSent) Object.assign(v, { go: 'Back to sign in', act: () => this.open(S.signin) });
     if (b === S.expired) Object.assign(v, { act: () => { if (!s.email.trim()) return this.open(s.reset ? S.forgot : S.signin); this.resend(s.reset); this.open(s.reset ? S.resetSent : S.sent, { resends: s.resends + 1 }); } });
     if (b === S.inside) Object.assign(v, { second: 'Do this later', on: () => this.ask('home') });
     return v;
@@ -97,6 +101,7 @@ export default class LiveFlow extends FemmeFlow {
     const v = super.renderVals(), s = this.state, b = s.beat;
     return {
       ...v,
+      ...(NO_EMAIL ? { hasForgot: false } : {}),
       google: () => this.google(),
       resend: () => { if (s.wait > 0 || s.resends >= 3) return; this.resend(b === S.resetSent); this.setState({ resends: s.resends + 1, said: 'Sent. Look in spam too.' }); this.cool(); if (this.lotus) this.lotus.burstAt = this.lotus.t; },
       // "Skip" passes over one question; only "Play again" goes back to the start and signs her out (before the token is dropped, or the server would refuse it)

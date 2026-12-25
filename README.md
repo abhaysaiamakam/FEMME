@@ -30,7 +30,6 @@ The first start takes several minutes. It is ready when it prints **FEMME is rea
 |---|---|
 | **http://localhost:3000** | FEMME. It changes to fit a phone, a tablet or a computer |
 | http://localhost:3000/phone | The same website at phone size, to see the mobile design on a computer |
-| http://localhost:18025 | A pretend inbox. If you make your own account, its email arrives here |
 
 ### 3. Sign in
 
@@ -52,6 +51,8 @@ Hello-FEMME-2026
 | `kavya.pillai@example.com` | Six weeks after a birth | Feeding log and recovery |
 
 The password of every account in this copy is Hello-FEMME-2026
+
+You can also choose **Create my account** with any made-up email and a password of 12 characters or more. It opens at once; nothing is sent.
 
 These people are made up, and the accounts exist only on your own computer. The setup questions of a new account can be answered once; run the start command again for more new accounts.
 
@@ -95,7 +96,7 @@ Then what she asks and the records chosen for it are sent to Anthropic. FEMME st
 - **Stop:** `docker compose down`. FEMME keeps running after the start command ends, until you stop it. What you entered is kept.
 - **Start over:** `docker compose down -v`, then the start command.
 - **Get the latest version:** `git pull`, then the start command.
-- **"port is already allocated":** another program uses port 3000 or 18025. Stop it and run the start command again, or set `FEMME_PORT` or `FEMME_MAIL_PORT` first, for example `FEMME_PORT=3100 docker compose up --build`. In Windows PowerShell: `$env:FEMME_PORT=3100; docker compose up --build`.
+- **"port is already allocated":** another program uses port 3000. Stop it and run the start command again, or set `FEMME_PORT` first, for example `FEMME_PORT=3100 docker compose up --build`. In Windows PowerShell: `$env:FEMME_PORT=3100; docker compose up --build`.
 
 **Please use made-up data only.** This is a demonstration under development. Its health content is not clinically reviewed, and it must not hold real health information. Without a key of your own, everything stays on your computer. Google sign-in also needs a key and is off without it; some screens say "coming soon". More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/deployment/DEMO-RUNBOOK.md).
 

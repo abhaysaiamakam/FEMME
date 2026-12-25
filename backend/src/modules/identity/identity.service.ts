@@ -4,6 +4,7 @@ import { Injectable, Logger } from '@nestjs/common';
 import * as argon2 from 'argon2';
 
 import { Prisma } from '../../generated/prisma/client.js';
+import { demoWithoutEmail } from '../demo/demo-mode.js';
 import { PrismaService } from '../../database/prisma/prisma.service.js';
 import { RegisterDto } from './dto/register.dto.js';
 import { EmailVerificationService } from './email-verification.service.js';
@@ -30,6 +31,8 @@ export class IdentityService {
    * email failure all return the same 201 response, after the same argon2
    * work. The verification email is dispatched without awaiting SMTP so that
    * delivery latency does not distinguish new accounts either.
+   *
+   * In a demonstration copy that sends no email the new account is ready at once; the response is the same.
    */
   async register(dto: RegisterDto) {
     const email = dto.email.trim().toLowerCase();
@@ -43,6 +46,7 @@ export class IdentityService {
     });
 
     if (!existingUser) {
+      const noEmail = demoWithoutEmail();
       let created: { id: string; email: string } | null = null;
 
       try {
@@ -50,7 +54,7 @@ export class IdentityService {
           data: {
             email,
             passwordHash,
-            status: 'PENDING_VERIFICATION',
+            ...(noEmail ? { status: 'ACTIVE' as const, emailVerifiedAt: new Date() } : { status: 'PENDING_VERIFICATION' as const }),
           },
           select: { id: true, email: true },
         });
@@ -65,7 +69,7 @@ export class IdentityService {
         }
       }
 
-      if (created) {
+      if (created && !noEmail) {
         const { id, email: address } = created;
 
         void this.emailVerificationService.issue(id, address).catch((error) => {

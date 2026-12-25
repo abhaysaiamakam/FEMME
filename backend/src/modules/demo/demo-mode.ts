@@ -22,6 +22,15 @@ export function demoEnabled(env: Record<string, string | undefined> = process.en
   return env[DEMO_SETTING] === 'on';
 }
 
+/**
+ * A demonstration copy that sends no email at all: a new account is ready at once and nothing is delivered. It counts only together with
+ * demonstration mode, which refuses to start on any database that is not made for made-up data; anywhere else the setting does nothing.
+ */
+export const DEMO_NO_EMAIL_SETTING = 'FEMME_DEMO_NO_EMAIL';
+export function demoWithoutEmail(env: Record<string, string | undefined> = process.env): boolean {
+  return demoEnabled(env) && env[DEMO_NO_EMAIL_SETTING] === 'on';
+}
+
 /** Throws when demonstration mode is on and the environment is not one where it may run; does nothing when it is off. */
 export function assertDemoRuntime(env: Record<string, string | undefined> = process.env): void {
   if (!demoEnabled(env)) return;

@@ -35,6 +35,7 @@ describe('IdentityService.register (enumeration-safe)', () => {
   });
 
   afterEach(() => {
+    vi.unstubAllEnvs();
     Logger.overrideLogger(true);
   });
 
@@ -90,5 +91,29 @@ describe('IdentityService.register (enumeration-safe)', () => {
 
     await expect(service.register(dto)).resolves.toEqual(REGISTRATION_ACCEPTED);
     release();
+  });
+
+  describe('in a demonstration copy that sends no email', () => {
+    it('makes the account ready at once, sends nothing and answers the same', async () => {
+      vi.stubEnv('FEMME_DEMO', 'on'); vi.stubEnv('FEMME_DEMO_NO_EMAIL', 'on');
+      await expect(service.register(dto)).resolves.toEqual(REGISTRATION_ACCEPTED);
+      expect(prisma.user.create.mock.calls[0][0].data).toMatchObject({ status: 'ACTIVE', emailVerifiedAt: expect.any(Date) });
+      expect(verification.issue).not.toHaveBeenCalled();
+    });
+
+    it.each([['', 'on'], ['off', 'on'], ['on', ''], ['on', 'yes']])('asks for the email everywhere else (demo %j, no email %j)', async (demo, noEmail) => {
+      vi.stubEnv('FEMME_DEMO', demo); vi.stubEnv('FEMME_DEMO_NO_EMAIL', noEmail);
+      await service.register(dto);
+      const data = prisma.user.create.mock.calls[0][0].data;
+      expect(data.status).toBe('PENDING_VERIFICATION'); expect(data).not.toHaveProperty('emailVerifiedAt');
+      expect(verification.issue).toHaveBeenCalledTimes(1);
+    });
+
+    it('never changes an account that is already there', async () => {
+      vi.stubEnv('FEMME_DEMO', 'on'); vi.stubEnv('FEMME_DEMO_NO_EMAIL', 'on');
+      prisma.user.findUnique.mockResolvedValue({ id: 'user-0' });
+      await expect(service.register(dto)).resolves.toEqual(REGISTRATION_ACCEPTED);
+      expect(prisma.user.create).not.toHaveBeenCalled();
+    });
   });
 });

@@ -3,12 +3,20 @@ import { Injectable, Logger, ServiceUnavailableException } from '@nestjs/common'
 import { ConfigService } from '@nestjs/config';
 import nodemailer, { type Transporter } from 'nodemailer';
 
+import { demoWithoutEmail } from '../demo/demo-mode.js';
+
 @Injectable()
 export class EmailService {
   private readonly logger = new Logger(EmailService.name);
   private readonly transporter: Transporter;
 
   constructor(private readonly configService: ConfigService) {
+    // a demonstration copy without email: messages are made and dropped, and nothing leaves this computer
+    if (demoWithoutEmail()) {
+      this.transporter = nodemailer.createTransport({ jsonTransport: true });
+      return;
+    }
+
     const host = this.configService.getOrThrow<string>('SMTP_HOST');
     const port = Number(
       this.configService.getOrThrow<string>('SMTP_PORT'),

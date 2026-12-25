@@ -21,7 +21,7 @@ There are three accounts so that you can answer differently: say you are trackin
 
 An account's setup can be done once. Run the start command again to get new ones; `docker compose logs ready` lists those that are unused.
 
-To see the very first step too, choose **Create my account** with any made-up email. Its confirmation email arrives in the pretend inbox at http://localhost:18025, never at a real address.
+To see the very first step too, choose **Create my account** with any made-up email and a password of 12 characters or more. It opens at once; nothing is sent.
 
 ## 2. See what a full year looks like (10 minutes)
 

@@ -8,7 +8,7 @@
 # Everything here is made-up data on this computer only. Not for real health information.
 # For working on the code, use docker-compose.dev.yml (README.md, "Local development").
 #
-# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (18025), GOOGLE_CLIENT_ID, FEMME_AI_API_KEY (Claude), FEMME_AI_MODEL.
+# Optional, before the command: FEMME_PORT (3000), GOOGLE_CLIENT_ID, FEMME_AI_API_KEY (Claude), FEMME_AI_MODEL.
 
 name: femme
 
@@ -77,14 +77,6 @@ services:
     depends_on:
       secrets: { condition: service_completed_successfully }
 
-  # A pretend inbox: the emails of a new account arrive at http://localhost:18025 and nowhere else.
-  mailpit:
-    image: axllent/mailpit:latest
-    attach: false
-    restart: unless-stopped
-    ports:
-      - "127.0.0.1:${FEMME_MAIL_PORT:-18025}:8025"
-
   # Reads documents and does the calculations.
   intelligence:
     build: ./intelligence
@@ -135,9 +127,8 @@ services:
       FEMME_AI_QUESTIONS_PER_DAY: "1000"
       FEMME_AI_BUDGET_FILE: /data/ai-budget.json
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
-      SMTP_HOST: mailpit
-      SMTP_PORT: "1025"
-      SMTP_SECURE: "false"
+      # No email here: a new account is ready at once, and nothing is ever sent.
+      FEMME_DEMO_NO_EMAIL: "on"
       SMTP_FROM: FEMME <no-reply@femme.local>
       EMAIL_VERIFICATION_TTL_MINUTES: "30"
       APP_BASE_URL: http://localhost:${FEMME_PORT:-3000}
@@ -162,7 +153,6 @@ services:
       postgres: { condition: service_healthy }
       redis: { condition: service_healthy }
       intelligence: { condition: service_healthy }
-      mailpit: { condition: service_healthy }
 
   api:
     image: femme-demo-backend:local
@@ -184,7 +174,7 @@ services:
     build:
       context: ./frontend/web
       args:
-        MAIL_URL: http://localhost:${FEMME_MAIL_PORT:-18025}
+        NO_EMAIL: "on"
     attach: false
     restart: unless-stopped
     environment:
@@ -205,7 +195,6 @@ services:
     build: *backend
     environment:
       SITE: http://localhost:${FEMME_PORT:-3000}
-      INBOX: http://localhost:${FEMME_MAIL_PORT:-18025}
       PASSWORD: *everyone
       FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-${FEMME_AI_API_KEY:+claude}}
       FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:+given}

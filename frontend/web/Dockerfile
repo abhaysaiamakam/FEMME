@@ -5,8 +5,8 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
-ARG MAIL_URL=
-ENV NEXT_PUBLIC_MAIL_URL=$MAIL_URL
+ARG NO_EMAIL=
+ENV NEXT_PUBLIC_NO_EMAIL=$NO_EMAIL
 RUN npm run build && npm prune --omit=dev
 
 FROM node:26-slim

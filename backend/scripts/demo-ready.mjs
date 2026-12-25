@@ -30,7 +30,7 @@ ${women.join('\n')}
   FEMME AI ${process.env.FEMME_AI_PROVIDER === 'claude' && process.env.FEMME_AI_API_KEY ? 'writes its own answers with the key you gave.' : 'answers from her records. Without an LLM API key it does not write its own answers (README.md).'}
 
   What to look at, step by step:  docs/EVALUATOR-GUIDE.md
-  Or make your own account. Its email arrives at ${process.env.INBOX}
+  Or choose "Create my account" with any made-up email. It opens at once.
   To see this again:  docker compose logs ready
 
   A demonstration with made-up data. Not clinically reviewed. Please do not enter real health information.
