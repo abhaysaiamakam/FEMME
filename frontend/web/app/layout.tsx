@@ -8,8 +8,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
-        {/* before the first picture, so a dark theme never flashes light */}
-        <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('femme-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}" }} />
+        {/* before the first picture, so a dark theme never flashes light, nor the dark welcome */}
+        <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('femme-theme')==='dark'||localStorage.getItem('femme-inside')!=='1')document.documentElement.dataset.theme='dark'}catch(e){}" }} />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600&display=swap" />
       </head>
       <body>{children}</body>

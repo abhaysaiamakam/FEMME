@@ -1,7 +1,6 @@
 'use client';
 import { Fragment } from 'react';
 
-import { ThemeButton } from './parts.jsx';
 
 // The approved screens, ported from the design canvas.
 export default function FlowView({ v }) {
@@ -38,7 +37,6 @@ export default function FlowView({ v }) {
             <button type={"button"} onClick={v.skip} style={{ minHeight: "44px", padding: "0 12px", border: "0", background: "transparent", color: "inherit", fontSize: "16px", fontWeight: "500", cursor: "pointer", display: v.skipShow }}>
               {v.skipLabel}
             </button>
-            <ThemeButton />
           </span>
         </div>
         {v.b2 ? (<>

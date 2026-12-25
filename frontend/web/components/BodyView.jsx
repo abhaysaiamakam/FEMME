@@ -32,7 +32,7 @@ export default class BodyView extends Component {
   stop() { clearTimeout(this.land); cancelAnimationFrame(this.frame); this.eye?.disconnect(); this.body?.close(); this.body = null; }
   componentWillUnmount() { this.alive = false; this.stop(); }
   componentDidUpdate(was) {
-    if ((was.bump ?? 0) !== (this.props.bump ?? 0)) { this.stop(); this.start(); }
+    if ((was.bump ?? 0) !== (this.props.bump ?? 0)) { try { this.body?.grow(this.props.bump ?? 0); } catch { this.stop(); this.start(); } }
     if (was.part !== this.props.part || was.near !== this.props.near || was.cam !== this.props.cam) this.fly(this.goal()); else this.paint();
   }
 

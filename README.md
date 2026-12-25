@@ -56,7 +56,7 @@ You can also choose **Create my account** with any made-up email and a password 
 
 These people are made up, and the accounts exist only on your own computer. The setup questions of a new account can be answered once; run the start command again for more new accounts.
 
-**[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step. The button at the top right of each screen changes between the light and the dark look.
+**[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step. The welcome is always dark. Inside, FEMME starts light, and the button at the top right changes the look.
 
 ### FEMME AI
 
@@ -110,7 +110,7 @@ Then what she asks and the records chosen for it are sent to Anthropic. FEMME st
 | `docker-compose.yml` | All of FEMME with one command, for trying it out | see above |
 | `docker-compose.dev.yml` | For working on the code: PostgreSQL 17 (development and test servers), Redis 7, Mailpit and the intelligence service | — |
 | `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | runs on every push |
-| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 37 of 65 planned screens |
+| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 43 of 65 planned screens |
 
 ## Local development
 

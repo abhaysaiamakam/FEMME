@@ -5,6 +5,7 @@ import '../app/today.css';
 import '../app/log.css';
 import { api, isDemonstration } from '../lib/api';
 import { ICON as I } from '../lib/icons.js';
+import { counting } from '../lib/kicks.js';
 import { back, clock, cycleDay, dayOf, doseLines, firstSymptoms, localDay, localTime, nightOf, nightTime, periodQuestion, quarter, readWords, stamp, usualFoods, usualSleep } from '../lib/log.js';
 import { MOODS } from '../lib/moods.js';
 import { Face, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
@@ -35,7 +36,7 @@ export default function QuickLog({ body: canMap = true, mind: canMind = false, e
   const [day, setDay] = useState(() => startDay ?? localDay(Date.now())), [exact, setExact] = useState(() => !startDay || startDay === localDay(Date.now()));
   const [busy, setBusy] = useState({}), [last, setLast] = useState(null), [sheet, setSheet] = useState(''), [toast, setToast] = useState(''), [alert, setAlert] = useState(null), [help, setHelp] = useState([]);
   const [text, setText] = useState(''), [heard, setHeard] = useState(null), [find, setFind] = useState(''), [food, setFood] = useState(''), [meal, setMeal] = useState(() => { const h = new Date().getHours(); return h < 11 ? 'BREAKFAST' : h < 16 ? 'LUNCH' : h < 19 ? 'SNACK' : 'DINNER'; });
-  const [drag, setDrag] = useState(null), [asked, setAsked] = useState({}), [kick, setKick] = useState(null);
+  const [drag, setDrag] = useState(null), [asked, setAsked] = useState({}), going = pregnancy ? counting(pregnancy.pregnancyId) : null;
   const put = useRef({}), box = useRef(null), from = useRef(null), chain = useRef(Promise.resolve()), live = useRef(true), timer = useRef(0), visit = useRef(new Set()), latest = useRef(null), saved = useRef(0), nightTimer = useRef(0), nightSaving = useRef(null);
   latest.current = data;
   const today = localDay(Date.now()), isToday = day === today, dayWord = isToday ? 'today' : day === back(today, 1) ? 'yesterday' : new Date(`${day}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
@@ -72,11 +73,10 @@ export default function QuickLog({ body: canMap = true, mind: canMind = false, e
   }, []);
   const leave = useRef(null);
   const onto = useRef(null); // where she goes when this closes
-  leave.current = () => { if (sheet || kick) { if (!sheet) say('Finish counting first, or stop without saving.'); window.history.pushState({ log: true }, ''); if (sheet) shut(); } else finish(true); };
+  leave.current = () => { if (sheet) { window.history.pushState({ log: true }, ''); shut(); } else finish(true); };
   const leadTo = (tab) => { onto.current = { tab }; finish(); };
   const toBody = () => { onto.current = { day, body: true }; finish(); };
   const finish = async (popped) => {
-    if (kick?.n && !popped) return say('Finish counting first, or stop without saving.');
     flushNight();
     if (!popped) window.history.back(); else { await chain.current; onClose(saved.current, onto.current); }
   };
@@ -315,9 +315,7 @@ export default function QuickLog({ body: canMap = true, mind: canMind = false, e
       <section key="feed" {...at('feed')} aria-label="Feed"><div className="pair"><h2>Baby’s feed</h2><span className="val">{v.feed.length ? `${v.feed.length} ${dayWord}` : `None logged ${dayWord}`}</span></div><div className="chips">{FEEDS.map((f) => <button key={f[0]} className="chip" onClick={() => feedNow(f)}>{f[0]}</button>)}</div></section>
     ),
     kick: () => (
-      <section key="kick" {...at('kick')} aria-label="Movements"><h2>Your baby’s movements</h2><div className="big"><button className="tapme" aria-label={kick ? 'Add a movement' : 'Start counting movements'} onClick={() => setKick((k) => (k ? { ...k, n: k.n + 1 } : { from: new Date(), n: 1 }))}>{kick ? kick.n : <Icon d={HEART} size={38} />}</button><div><strong style={{ fontWeight: 600 }}>{kick ? 'Tap for each movement' : 'Tap at the first movement'}</strong><div style={{ color: 'var(--soft)', fontSize: 16 }}>{kick ? `Counting since ${clock(kick.from)}` : 'If your baby is moving less than usual, call your care team now. Do not wait to count.'}</div></div></div>
-        {kick ? <div className="ask"><button className="chip more" disabled={!!busy.kick} onClick={async () => { const k = kick, path = `/health/pregnancy/${pregnancy.pregnancyId}/movement-sessions`; const rec = await run('kick', () => api('POST', path, { startedAt: k.from.toISOString(), endedAt: new Date().toISOString(), movements: k.n }, crypto.randomUUID())); if (rec) { setKick(null); tell(`${many(k.n, 'movement')} saved`, () => run('kick', async () => { await api('DELETE', `${path}/${rec.id}`); tell('Undone', null); })); } }}>Finish and save</button><button className="chip" onClick={() => setKick(null)}>Stop without saving</button><p className="hint" style={{ marginTop: 0 }}>A count is never a reason to wait. If your baby is moving less than usual, call your care team now.</p></div> : null}
-      </section>
+      <section key="kick" {...at('kick')} aria-label="Movements"><h2>Your baby’s movements</h2><button className="big" onClick={() => { onto.current = { kicks: true }; finish(); }}><span className="tapme" aria-hidden="true">{going ? going.at.length : <Icon d={HEART} size={38} />}</span><span><strong style={{ fontWeight: 600 }}>{going ? 'Go on counting' : 'Count movements'}</strong><span style={{ display: 'block', color: 'var(--soft)', fontSize: 16 }}>{going ? `Counting since ${clock(new Date(going.from))}` : 'Opens the kick counter'}</span></span></button><p className="hint">If your baby is moving less than usual, call your care team now. Do not wait to count.</p></section>
     ),
     water: () => {
       const total = v.water.reduce((n, w) => n + (w.unitCode === 'mL' || w.unit === 'mL' ? Number(w.amount) : 0), 0), shown = v.glasses.length + (busy.water ?? 0);

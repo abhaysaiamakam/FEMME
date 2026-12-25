@@ -188,18 +188,19 @@ export default class Pregnancy extends Component {
   }
 
   rest() {
-    const s = this.state, P = this.props, mine = this.total(), day = this.day(), week = readingWeek(day), here = weekOf(mine), same = week === readingWeek(mine), item = s.texts[this.weekKey(week)], text = reading(item);
+    const s = this.state, P = this.props, mine = this.total(), day = this.day(), week = readingWeek(day), here = weekOf(mine), same = week === here, item = s.texts[this.weekKey(week)], text = reading(item);
     const alarm = { early: 'Heavy bleeding or severe pain?', middle: 'Bleeding, severe pain or a severe headache?', late: 'Less movement, bleeding or severe pain?' }[stageOf(here)];
     const none = week < 5 ? 'The weekly reading begins at 5 weeks.' : item === undefined ? (s.unread ? 'This could not load.' : 'Opening the reading for this week…') : 'FEMME has no reviewed reading for this week yet.';
     return (
       <div className="rest">
-        <div className="tools">{toolsFor(here, P.own).map((t) => <button key={t.name} className="tool" onClick={() => (t.key ? P.onAct(t.key) : P.onSoon(t.soon))}><span className="ball"><Icon d={t.icon} size={26} /></span>{t.name}</button>)}</div>
+        <div className="tools">{toolsFor(here, P.own).map((t) => <button key={t.name} className="tool" onClick={() => (t.key ? P.onAct(t.key) : P.onSoon(t.soon))}><span className="ball"><Icon d={t.icon} size={26} /></span>{t.key === 'movements' && P.counting ? 'Counting' : t.key === 'contractions' && P.timing ? 'Timing' : t.name}</button>)}</div>
         <button className="alarm" onClick={() => this.toWarnings()}><span style={{ flex: 1, minWidth: 0 }}>{alarm} <b style={{ fontWeight: 600 }}>See when to call now</b></span><Icon d="M5 9l7 7 7-7" size={22} width={2} /></button>
         <div className="side">
           {P.missing}
           <section aria-label="Growing">
             <h2>{same ? 'Growing this week' : `Growing in week ${week}`}</h2>
             <div className={`hush${!text && item === undefined ? ' old' : ''}`} aria-live="polite">{text ? <><p className="lede">{text.growing}</p><p className="quiet">{text.notice}</p></> : <p className="quiet">{none}{s.unread && item === undefined ? <> <button className="txt" onClick={() => this.read(day)}>Try again</button></> : null}</p>}</div>
+            <button className="wbw" onClick={P.onWeeks}><Icon d={ICON.kick} size={26} width={1.7} /><span><b>Week by week</b>Your body, your notes and your due date</span><Icon d={AHEAD} size={22} width={2} /></button>
           </section>
           {P.mood}
           {P.noticed}

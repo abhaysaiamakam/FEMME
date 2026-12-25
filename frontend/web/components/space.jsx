@@ -46,7 +46,7 @@ export function useSpace({ covered, stamp, load, up = UP, onChanged, onLog, onCl
       if (!sheet || covered) return;
       if (ev.key === 'Escape') return shut();
       if (ev.key !== 'Tab' || !box.current) return;
-      const all = [...box.current.querySelectorAll('button:not(:disabled), a[href], input')], a = all[0], z = all.at(-1);
+      const all = [...box.current.querySelectorAll('button:not(:disabled), a[href], input, textarea')], a = all[0], z = all.at(-1);
       if (ev.shiftKey && document.activeElement === a) { ev.preventDefault(); z.focus(); } else if (!ev.shiftKey && document.activeElement === z) { ev.preventDefault(); a.focus(); }
     };
     window.addEventListener('keydown', press);

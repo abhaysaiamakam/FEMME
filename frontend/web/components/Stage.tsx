@@ -1,9 +1,10 @@
 'use client';
 import dynamic from 'next/dynamic';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 
 import '../app/today.css';
 import { isFromGoogle } from '../lib/google.js';
+import { onWelcome } from '../lib/theme.js';
 import { isDemonstration, api, renewSession, setAccessToken, unreachable } from '../lib/api';
 
 const LiveFlow = dynamic(() => import('./LiveFlow.jsx'), { ssr: false });
@@ -27,6 +28,7 @@ let checked: Promise<At> | null = null;
 export default function Stage() {
   const [at, setAt] = useState<At>('checking');
   useEffect(() => { (checked ??= signedInBefore()).then(setAt); }, []);
+  useLayoutEffect(() => { if (at !== 'checking') onWelcome(at === 'flow' || at === 'setup'); }, [at]);
   const again = () => { setAt('checking'); (checked = signedInBefore()).then(setAt); };
   const toDay = useCallback(() => setAt('today'), []);
   const signedOut = useCallback(() => { setAccessToken(null); setAt('flow'); }, []);

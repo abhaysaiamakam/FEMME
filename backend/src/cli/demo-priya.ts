@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from 'node:fs';
+
 import { addDays } from './demo-data/life-generator.js';
 
 /**
@@ -6,7 +8,7 @@ import { addDays } from './demo-data/life-generator.js';
  * and written through the application's own routes. Each part is added only when it is missing, so running it again changes nothing.
  */
 type Row = Record<string, any>;
-export interface PriyaOptions { baseUrl: string; token: string; /** The last whole day, yesterday. */ lastDay: string }
+export interface PriyaOptions { baseUrl: string; token: string; /** The last whole day, yesterday. */ lastDay: string; picturesDir?: string }
 
 const on = (value: string) => ({ value, precision: 'DAY' });
 /** Earlier demonstration databases gave these visits titles that do not belong to their week. */
@@ -14,7 +16,7 @@ const RETITLE: ReadonlyArray<readonly [number, string, string]> = [
   [1, 'Anomaly scan', 'First scan'], [2, 'Routine antenatal check', 'Anomaly scan'], [3, 'Routine antenatal check', 'Glucose test and check'], [4, 'Glucose test visit', 'Routine antenatal check'], [5, 'Routine antenatal check', 'Growth scan'],
 ];
 
-export async function completePriya({ baseUrl, token, lastDay }: PriyaOptions): Promise<string[]> {
+export async function completePriya({ baseUrl, token, lastDay, picturesDir = 'src/cli/demo-data/reports' }: PriyaOptions): Promise<string[]> {
   const did: string[] = [];
   const send = async (method: string, path: string, body?: unknown): Promise<any> => {
     const response = await fetch(`${baseUrl}${path}`, { method, headers: { authorization: `Bearer ${token}`, ...(body !== undefined ? { 'content-type': 'application/json' } : {}) }, body: body === undefined ? undefined : JSON.stringify(body) });
@@ -72,7 +74,26 @@ export async function completePriya({ baseUrl, token, lastDay }: PriyaOptions): 
 
   const listed = async (path: string) => { const got = await get(path); return (got.data ?? got.items ?? got) as Row[]; };
   if (!(await listed(`${HERS}/milestones`)).some((m) => m.title === 'Felt the first kicks')) { await send('POST', `${HERS}/milestones`, { title: 'Felt the first kicks', day: week(19, 4) }); did.push('a milestone'); }
-  if (!(await listed(`${HERS}/body-changes`)).length) for (const [day, category, note] of [[week(22), 'BELLY', 'My usual clothes stopped fitting'], [week(28, 2), 'BACK_AND_HIPS', 'Lower back aches when I stand for long']] as const) await send('POST', `${HERS}/body-changes`, { day, category, note });
+  // what she noticed about her own body, some weeks apart, so week by week has a story
+  const noticed = (await listed(`${HERS}/body-changes`)).map((n) => n.note as string), changes = [
+    [week(9, 2), 'BREASTS', 'Sore, and my bra feels tight'], [week(17, 5), 'SKIN', 'A thin dark line down my belly'], [week(22), 'BELLY', 'My usual clothes stopped fitting'], [week(25, 3), 'HAIR', 'My hair feels thicker'], [week(28, 2), 'BACK_AND_HIPS', 'Lower back aches when I stand for long'], [week(29, 6), 'ENERGY', 'Need a nap after lunch most days'],
+  ] as const, missing = changes.filter(([day, , note]) => day <= lastDay && !noticed.includes(note));
+  for (const [day, category, note] of missing) await send('POST', `${HERS}/body-changes`, { day, category, note });
+  if (missing.length) did.push('notes about her body');
+
+  // her pregnancy book: a few moments, and three pictures drawn from FEMME's own figure (nobody's photograph)
+  const moments = (await listed(`${HERS}/milestones`)).map((m) => m.title as string);
+  for (const [day, title] of [[week(12, 1), 'Heard the heartbeat'], [week(14), 'Told my family']] as const) if (!moments.includes(title)) { await send('POST', `${HERS}/milestones`, { title, day }); if (!did.includes('moments')) did.push('moments'); }
+  if (!(await listed(`${HERS}/photos`)).length) {
+    for (const [w, caption] of [[14, 'Just starting to show'], [22, 'Halfway, and a bit'], [29, 'Hello, seven months']] as const) {
+      const path = `${picturesDir}/priya-week-${w}.jpg`;
+      if (!existsSync(path)) { did.push(`priya-week-${w}.jpg not found`); continue; }
+      const form = new FormData(); form.set('day', week(w, 1)); form.set('caption', caption); form.set('file', new Blob([readFileSync(path)], { type: 'image/jpeg' }), 'picture.jpg');
+      const answer = await fetch(`${baseUrl}${HERS}/photos`, { method: 'POST', headers: { authorization: `Bearer ${token}` }, body: form });
+      if (!answer.ok) throw new Error(`DEMO_STEP_FAILED: a picture answered ${answer.status}`);
+    }
+    did.push('pictures');
+  }
 
   // the last days, so nothing stops short of yesterday
   if (!(await get('/health/journal')).data.length) { for (const [ago, content] of [[15, 'Clinic visit today. Wrote down my questions before going, and it helped.'], [6, 'So many kicks after dinner. We sat and counted them together.'], [1, 'Slept with a pillow under my side. Better night than last week.']] as const) await send('POST', '/health/journal', { content, occurredOn: on(back(ago)) }); did.push('journal'); }

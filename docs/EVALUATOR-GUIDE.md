@@ -51,7 +51,7 @@ To change person: tap the round letter at the top of Today, then sign out.
 FEMME AI has no LLM API key in this copy, so it shows her records instead of writing its own answers. [How it works](../README.md#femme-ai).
 
 ### The others
-- **Priya, pregnant:** a 3D baby for each week, a movement counter, food for this week.
+- **Priya, pregnant:** a 3D baby for each week, Week by week (a body that grows, and what she noticed), a kick counter, a contraction timer, a hospital bag and birth plan, a book of words and pictures, food for this week.
 - **Meera, endometriosis, trying to conceive:** Conditions, Endometriosis: where it hurts, on a 3D body.
 - **Lakshmi, perimenopause and thyroid:** Conditions, Thyroid: each result beside the range on its own report.
 - **Kavya, six weeks after a birth:** a short record.
@@ -62,10 +62,10 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **It never diagnoses**, and never tells her to change a medicine.
 - **She decides.** Permissions are asked one by one and can be taken back.
 - **It works without an AI service.** The findings are calculations on her own records.
-- **Light or dark:** the button at the top right of each screen.
+- **Light or dark:** the welcome is always dark. Inside, FEMME starts light at every hour; the button at the top right changes it.
 
 ## Not there yet
-- 37 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions, the contraction timer, the birth bag, adding a visit and preparing for one.
+- 43 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions, adding a visit and preparing for one.
 - FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.

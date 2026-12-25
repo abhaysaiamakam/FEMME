@@ -152,7 +152,7 @@ export async function seedDemoWomen(app: INestApplication, baseUrl: string, opti
       await visit(26, 'Growth scan', false, '11:15');
       // baby-movement counting: a few evenings of the last three weeks (a count is hers; nothing here calls it normal or low)
       for (const [daysBack, minutes, movements] of [[20, 40, 10], [17, 55, 10], [14, 35, 11], [11, 50, 10], [8, 45, 12], [5, 40, 10], [2, 50, 11]] as const) {
-        const start = new Date(`${addDays(lastDay, -daysBack)}T20:00:00.000Z`);
+        const start = new Date(`${addDays(lastDay, -daysBack)}T14:30:00.000Z`); // eight in the evening in India
         await call('POST', `/health/pregnancy/${pregnancyId}/movement-sessions`, { startedAt: start.toISOString(), endedAt: new Date(start.getTime() + minutes * 60_000).toISOString(), movements }, token, 201);
         bump('movement sessions');
       }

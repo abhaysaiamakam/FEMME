@@ -61,7 +61,13 @@ export class Body {
     const p = g.createProgram(); [[V3, g.VERTEX_SHADER], [F3, g.FRAGMENT_SHADER]].forEach(([s, t]) => { const h = g.createShader(t); g.shaderSource(h, s); g.compileShader(h); if (!g.getShaderParameter(h, g.COMPILE_STATUS)) throw new Error(g.getShaderInfoLog(h)); g.attachShader(p, h); }); g.linkProgram(p); g.useProgram(p); const L = {}; this.u = (n) => (L[n] ??= g.getUniformLocation(p, n));
     [[this.s.V, 3], [this.s.n, 3], [this.m.A, 4]].forEach(([d, k], i) => { g.bindBuffer(g.ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ARRAY_BUFFER, d, g.STATIC_DRAW); g.enableVertexAttribArray(i); g.vertexAttribPointer(i, k, g.FLOAT, false, 0, 0); }); g.bindBuffer(g.ELEMENT_ARRAY_BUFFER, g.createBuffer()); g.bufferData(g.ELEMENT_ARRAY_BUFFER, this.m.I, g.STATIC_DRAW);
   }
-  close() { clearTimeout(this.idle); this.g?.getExtension('WEBGL_lose_context')?.loseContext(); this.g = this.c = null; }
+  /** Another belly on the same surface, so that sliding through the weeks stays smooth. */
+  grow(bump) {
+    this.s = Body.kept[bump] ?? shape(this.m, bump);
+    if (!this.g || this.g.isContextLost()) return;
+    const { g } = this; [this.s.V, this.s.n].forEach((d, i) => { const b = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, b); g.bufferData(g.ARRAY_BUFFER, d, g.STATIC_DRAW); g.vertexAttribPointer(i, 3, g.FLOAT, false, 0, 0); g.deleteBuffer(this.old?.[i]); (this.old ??= [])[i] = b; });
+  }
+  close() { clearTimeout(this.idle); this.old = null; this.g?.getExtension('WEBGL_lose_context')?.loseContext(); this.g = this.c = null; }
   /** o: rot, tilt, zoom, at [x,y,z], zones [[key,x,y,z,reach]], glow {key: 0..1}, lines, night, bun */
   draw(o) {
     this.open(); const { g, el, c, u } = this, d = Math.min(window.devicePixelRatio || 1, 2.5), w = Math.max(2, Math.round(el.clientWidth * d)), h = Math.max(2, Math.round(el.clientHeight * d)); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } if (el.width !== w || el.height !== h) { el.width = w; el.height = h; }
