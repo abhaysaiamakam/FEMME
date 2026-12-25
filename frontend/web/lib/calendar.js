@@ -203,5 +203,6 @@ export function noteFor({ stage, cycle, due, est, waiting, withdrawn }) {
   if (est.first) return `The dashed days${est.next.size ? ` (${say.date([...est.next].sort()[0])} to ${say.date([...est.next].sort().at(-1))})` : ''} are a guess from what you told FEMME, not from your own history. Please do not rely on them, and ${care}`;
   const dash = [...est.next].sort(), when = dash.length ? ` (${dash.length === 1 ? say.date(dash[0]) : `${say.date(dash[0])} to ${say.date(dash.at(-1))}`})` : '';
   if (est.next.size) return `Dashed days${when}${est.fertile.size ? ' and tinted days' : ''} are estimates from what you logged. They can be wrong, so ${care}${off}`;
+  if (cycle.firstEstimate?.status === 'CONSENT_NEEDED') return 'To see an estimate, open Today and tap “Estimate my next period”.';
   return cycle.firstEstimate?.message ?? 'FEMME has no period estimate for you right now.';
 }

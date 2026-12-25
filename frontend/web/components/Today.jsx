@@ -41,7 +41,7 @@ import { Face, HelpNow, Icon, LIFEBUOY, Nav, helpResources, quiet } from './part
 
 const STALE_AFTER = 10 * 60_000, STALE_PREGNANT = 30_000; // while pregnant, checked almost every time she comes back, so an ended pregnancy never lingers here
 const SLOW = 45; // milliseconds a picture; above it the lotus is drawn smaller
-const TITLES = { why: 'Why Today looks like this', help: 'Get help now', you: 'You', note: 'What’s behind it?', view: 'What this view shows', diet: 'How do you eat?' };
+const TITLES = { estimate: 'Estimate your next period?', why: 'Why Today looks like this', help: 'Get help now', you: 'You', note: 'What’s behind it?', view: 'What this view shows', diet: 'How do you eat?' };
 const localDay = (value) => { const d = new Date(value); return iso(d.getTime() - d.getTimezoneOffset() * 6e4); };
 
 /** Today: one screen from her own records, in the order that fits her stage and her choices. */
@@ -268,6 +268,21 @@ export default class Today extends Component {
     this.moodBox?.scrollIntoView({ behavior: this.mq.matches ? 'auto' : 'smooth', block: 'center' });
     this.close();
   }
+  /** She has a period written down, but has not allowed an estimate: asked here, as nothing else in the app does yet. */
+  mayEstimate() { return this.today?.cards.find((c) => c.key === 'cycle')?.data?.firstEstimate?.status === 'CONSENT_NEEDED'; }
+  allowEstimate = async () => {
+    if (this.asking) return;
+    this.asking = true; this.set({ noteErr: '' });
+    try {
+      const permit = (await api('GET', '/consent/centre')).purposes.find((p) => p.key === 'CYCLE_PREDICTION'), policyId = permit?.actions?.grantPolicyId ?? permit?.policy?.id;
+      if (!permit?.decision?.authorised) await api('POST', '/consent/grant', { policyId, accepted: true });
+      if (!this.live) return;
+      this.close(); await this.load(true); this.say('Thank you. It is an estimate, never certain.');
+    } catch (error) {
+      if (error.status === 401) return this.props.onSignedOut?.();
+      this.set({ noteErr: error.status && error.status !== 502 ? error.message : 'That didn’t save. FEMME can’t be reached right now.' });
+    } finally { this.asking = false; }
+  };
   open(sheet) {
     if (!this.state.sheet) this.from = document.activeElement;
     this.set({ sheet, toast: '', sure: false, noteErr: '' });
@@ -426,7 +441,7 @@ export default class Today extends Component {
           <div className="read" aria-live="polite"><div style={{ fontWeight: 600, fontSize: 18 }}>{petal.top}</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>{petal.sub}</div></div>
           <button className="icon" aria-label={`Next ${d.unit}`} onClick={() => this.step(1)}><Icon d="M9 5l7 7-7 7" width={2} /></button>
         </div>
-        <div className="say"><h1>{d.title}</h1><p className="sub">{d.sub}</p></div>
+        <div className="say"><h1>{d.title}</h1>{home && this.mayEstimate() ? <button className="txt" onClick={() => this.open('estimate')}>Estimate my next period</button> : <p className="sub">{d.sub}</p>}</div>
         {this.attack()}
         <div className="acts">
           {d.go ? <button className="go" onClick={() => this.act(d.go)}>{ACTIONS[d.go][0]}</button> : null}
@@ -524,6 +539,14 @@ export default class Today extends Component {
             </>
           ) : null}
           {['part', 'view', 'diet'].includes(k) ? this.baby?.sheet(k) : null}
+          {k === 'estimate' ? (
+            <>
+              <p style={{ marginTop: 8, lineHeight: 1.45 }}>From the period dates you add, FEMME can estimate your phase and when the next one may start. It is never certain, and not for birth control.</p>
+              <p style={{ marginTop: 8, color: 'var(--soft)', fontSize: 16 }}>Nobody else sees your dates because of this.</p>
+              {s.noteErr ? <p role="alert" style={{ marginTop: 12 }}>{s.noteErr}</p> : null}
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 18 }}><button className="go" onClick={this.allowEstimate}>Yes, estimate</button><button className="go2" onClick={() => this.close()}>Not now</button></div>
+            </>
+          ) : null}
           {k === 'help' ? (
             <HelpNow resources={s.help} />
           ) : null}

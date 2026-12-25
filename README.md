@@ -20,7 +20,11 @@ cd FEMME
 docker compose up --build
 ```
 
-The first start downloads and builds everything, makes its own secrets, and fills the database with five made-up women, so it takes several minutes. It is ready when it prints **FEMME is ready**, with the email and password of each woman.
+The first start downloads and builds everything, makes its own secrets, and fills the database with three new accounts and five made-up women, so it takes several minutes. It is ready when it prints **FEMME is ready**.
+
+**Begin as a new woman**, from the opening through the setup: choose "I already have an account" and sign in with `new1@example.com` and `Hello-FEMME-2026` (`new2` and `new3` are waiting too). Then sign in as one of the five made-up women, whose passwords are printed on your screen, to see a full year.
+
+**[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step.
 
 | Open | What it is |
 |---|---|
@@ -28,7 +32,7 @@ The first start downloads and builds everything, makes its own secrets, and fill
 | http://localhost:3000/phone | The same website at phone size, to see the mobile design on a computer |
 | http://localhost:8025 | A pretend inbox. If you make your own account, its email arrives here |
 
-Good places to start: Asha (PCOS and migraines) for Conditions, Insights and Documents; Priya for pregnancy; Meera for endometriosis and trying to conceive; Lakshmi for menopause and thyroid. The full walk-through is in [docs/deployment/DEMO-RUNBOOK.md](docs/deployment/DEMO-RUNBOOK.md).
+More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/deployment/DEMO-RUNBOOK.md).
 
 - **See the sign-ins again:** `docker compose logs ready`
 - **Stop:** `docker compose down`. FEMME keeps running after the start command ends, until you stop it. What you entered is kept.
@@ -47,7 +51,7 @@ Good places to start: Asha (PCOS and migraines) for Conditions, Insights and Doc
 | `docs/` | Product requirements, architecture, roadmap, engineering records | see [docs/README.md](docs/README.md) |
 | `docker-compose.yml` | All of FEMME with one command, for trying it out | see above |
 | `docker-compose.dev.yml` | For working on the code: PostgreSQL 17 (development and test servers), Redis 7, Mailpit and the intelligence service | — |
-| `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | defined; runs once the repo has a GitHub remote |
+| `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | runs on every push |
 | `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 34 of 65 planned screens |
 
 ## Local development

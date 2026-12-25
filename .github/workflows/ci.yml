@@ -73,8 +73,8 @@ jobs:
           set -euo pipefail
           pg=$(openssl rand -hex 24); redis=$(openssl rand -hex 24)
           jwt=$(openssl rand -hex 48); token=$(openssl rand -hex 32)
-          storage=$(openssl rand -base64 32)
-          for s in "$pg" "$redis" "$jwt" "$token" "$storage"; do echo "::add-mask::$s"; done
+          storage=$(openssl rand -base64 32); mfa=$(openssl rand -base64 32); staff=$(openssl rand -hex 48)
+          for s in "$pg" "$redis" "$jwt" "$token" "$storage" "$mfa" "$staff"; do echo "::add-mask::$s"; done
           printf 'POSTGRES_PASSWORD=%s\nREDIS_PASSWORD=%s\nFEMME_INTELLIGENCE_URL=http://127.0.0.1:8010\nFEMME_INTELLIGENCE_TOKEN=%s\n' \
             "$pg" "$redis" "$token" > .env
           sed -e "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=$pg/" \
@@ -82,6 +82,8 @@ jobs:
               -e "s#femme_app:change-me@#femme_app:$pg@#" \
               -e "s/^JWT_ACCESS_SECRET=.*/JWT_ACCESS_SECRET=$jwt/" \
               -e "s/^FEMME_INTELLIGENCE_TOKEN=.*/FEMME_INTELLIGENCE_TOKEN=$token/" \
+              -e "s#^MFA_ENCRYPTION_KEY=.*#MFA_ENCRYPTION_KEY=$mfa#" \
+              -e "s/^STAFF_JWT_SECRET=.*/STAFF_JWT_SECRET=$staff/" \
               -e "s#^FEMME_STORAGE_MASTER_KEYS=.*#FEMME_STORAGE_MASTER_KEYS=ci:$storage#" \
               backend/.env.e2e.example > backend/.env.e2e
           if grep -q 'change-me' backend/.env.e2e; then echo "placeholder left in .env.e2e"; exit 1; fi

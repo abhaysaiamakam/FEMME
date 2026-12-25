@@ -30,7 +30,7 @@ FROM build AS demo
 # The demonstration's drafts live with the records: the build is given that folder as `docs`.
 COPY --from=docs engineering/*DRAFT*.json /docs/engineering/
 COPY --from=docs clinical-governance/*draft*.json /docs/clinical-governance/
-RUN mkdir /data && chown node:node /data && ln -s /data/logins.env .env.demo-logins
+RUN mkdir /data && chown node:node /data && ln -s /data/logins.env .env.demo-logins && ln -s /data/new-accounts .env.demo-logins.new
 USER node
 EXPOSE 4000
 CMD ["node", "dist/main.js"]

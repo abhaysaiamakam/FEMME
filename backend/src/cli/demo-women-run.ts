@@ -7,15 +7,19 @@
  * first run, ignored by git) and are not printed. Women who already exist are left alone, except that Asha, Meera,
  * Priya and Lakshmi get whatever their screens still miss (`demo-asha.ts`, `demo-meera.ts`, `demo-priya.ts`, `demo-lakshmi.ts`).
  */
+import { writeFileSync } from 'node:fs';
+
 import { NestFactory } from '@nestjs/core';
 
 import { AppModule } from '../app.module.js';
 import { configureApp } from '../configure-app.js';
+import { PrismaService } from '../database/prisma/prisma.service.js';
 import { assertDemoDatabase } from '../modules/demo/demo-mode.js';
 import { completeAsha } from './demo-asha.js';
 import { completeLakshmi } from './demo-lakshmi.js';
 import { completeMeera } from './demo-meera.js';
 import { completePriya } from './demo-priya.js';
+import { ensureNewcomers } from './demo-newcomers.js';
 import { DEMO_LOGINS_FILE, DEMO_LOGIN_EMAILS, demoPasswords } from './demo-logins.js';
 import { seedDemoWomen, seedPostpartumWoman } from './demo-women.js';
 
@@ -44,6 +48,13 @@ async function main(): Promise<void> {
       if (!login.ok) { process.stdout.write(`${key}: her sign-in did not work, run demo:logins first\n`); continue; }
       const added = await complete({ baseUrl, token: ((await login.json()) as { accessToken: string }).accessToken, lastDay: new Date(Date.now() - 86_400_000).toISOString().slice(0, 10) });
       process.stdout.write(`${key}: ${added.length ? `added ${added.join('; ')}` : 'nothing was missing'}\n`);
+    }
+    // the evaluators' copy (docker-compose.yml) also gets accounts nobody has used, to begin from the first page
+    const newcomerPassword = process.env.FEMME_DEMO_NEW_PASSWORD;
+    if (newcomerPassword) {
+      const emails = await ensureNewcomers(app.get(PrismaService), (path, body) => fetch(`${baseUrl}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }), newcomerPassword);
+      writeFileSync(`${DEMO_LOGINS_FILE}.new`, `${emails.join('\n')}\n`, { mode: 0o600 });
+      process.stdout.write(`${emails.length} new accounts are waiting\n`);
     }
     if (women.length === 0) process.stdout.write(`The demonstration women already exist in ${name}.\n`);
     for (const woman of women) process.stdout.write(`${woman.key}: ${woman.email}  (${ABOUT[woman.key]}; ${Object.entries(woman.records).map(([kind, n]) => `${n} ${kind}`).join(', ')})\n`);

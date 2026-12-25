@@ -1,0 +1,66 @@
+# See FEMME in 15 minutes
+
+FEMME is one health companion for every stage of a woman's life: cycles, conditions such as PCOS, endometriosis and migraine, trying to conceive, pregnancy, after birth, and menopause. She keeps one health record, and every part of FEMME uses it.
+
+Start it first ([README, "Try it"](../README.md#try-it)). When **FEMME is ready** appears, open http://localhost:3000, or http://localhost:3000/phone to see it at phone size.
+
+Everything here is made up and stays on your computer. Please don't enter real health information.
+
+<img src="images/opening.jpg" width="160" alt="The opening: a closed lotus and Press and hold"> <img src="images/setup.jpg" width="160" alt="The setup begins: Good to see you"> <img src="images/pregnant.jpg" width="160" alt="Today for a pregnant woman, with a 3D baby at 23 weeks"> <img src="images/patterns.jpg" width="160" alt="Find my patterns: headaches that came with night sweats"> <img src="images/rhythms.jpg" width="160" alt="My daily rhythms: late-night phone use beside her usual">
+
+## 1. Begin as a new woman (5 minutes)
+
+| Email | Password |
+|---|---|
+| `new1@example.com` | `Hello-FEMME-2026` |
+| `new2@example.com` | `Hello-FEMME-2026` |
+| `new3@example.com` | `Hello-FEMME-2026` |
+
+1. Watch the opening. "Skip" is always there.
+2. Choose **I already have an account** and sign in with the first email.
+3. Answer the setup. Every question can be skipped. At **What may FEMME do?** everything is off: switch on what you want to see, such as the estimate of the next period.
+4. You arrive on **Today**, shaped by your answers. Log a mood, a symptom or a period, and see it in the Calendar.
+
+There are three accounts so that you can answer differently: say you are tracking your cycle in one, **pregnant** in the next (choose a due date) and in **menopause** in the third (offered when no date of birth is given, or one that makes her 30 or older). Today changes each time.
+
+An account's setup can be done once. Run the start command again to get new ones; `docker compose logs ready` lists those that are unused.
+
+To see the very first step too, choose **Create my account** with any made-up email. Its confirmation email arrives in the pretend inbox at http://localhost:8025, never at a real address.
+
+## 2. See what a full year looks like (10 minutes)
+
+A new account is empty, so FEMME has little to say yet. These five made-up women have months of records. Their passwords are different on every computer: they are printed when FEMME is ready, and `docker compose logs ready` shows them again.
+
+To change person: tap the round letter at the top of Today, then sign out.
+
+### Asha: PCOS and migraines. Start with her
+1. **Insights:** headaches came around 13 of 14 periods. Tap **How does FEMME know?** for every period behind that number, and a comparison with luck.
+2. **Insights, Find my patterns:** answer "Yes, or now and then" and "No", then Start looking. FEMME searches her days for things that keep coming together.
+3. **Insights, My daily rhythms:** her late-night phone use this week, beside her own usual.
+4. **Today, Documents:** FEMME has read her lab report. Nothing counts until she checks each value.
+5. **Today, Lab results:** tap HbA1c for two reports on one line.
+6. **Today, Timeline:** her whole history in one place, with where each thing came from.
+7. **Today, Conditions, PCOS** and **Migraine**.
+
+### The others
+- **Priya, pregnant:** a 3D baby for each week, a movement counter, food for this week.
+- **Meera, endometriosis, trying to conceive:** Conditions, Endometriosis: where it hurts, on a 3D body.
+- **Lakshmi, perimenopause and thyroid:** Conditions, Thyroid: each result beside the range on its own report.
+- **Kavya, six weeks after a birth:** a short record.
+
+## What to notice
+- **It says how it knows.** Findings open to the days behind them, and say what they do not prove.
+- **It says when it doesn't know.** Look for patterns as Meera ("Nothing stood out") or Lakshmi ("needs more cycles").
+- **It never diagnoses**, and never tells her to change a medicine.
+- **She decides.** Permissions are asked one by one and can be taken back.
+- **It works without an AI service.** The findings are calculations on her own records.
+
+## Not there yet
+- 34 of 65 planned screens are built. The others say "coming soon", among them the **FEMME AI** tab, Your profile, Privacy and permissions, the contraction timer, the birth bag, adding a visit and preparing for one.
+- Google sign-in needs a key of your own.
+- The health content is not clinically reviewed.
+
+## If something goes wrong
+- **It stops while building:** check that Docker Desktop is running and has about 6 GB of free disk, then run the start command again.
+- **"Too many attempts" when signing in:** wait 15 minutes, or use another account.
+- **Start over:** `docker compose down -v`, then the start command. This makes new passwords for the five women.

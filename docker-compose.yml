@@ -4,7 +4,7 @@
 #   docker compose down              stop it; what you entered is kept
 #   docker compose down -v           stop it and forget everything
 #
-# Nothing to fill in: the first start makes its own random secrets, the database and five made-up women to sign in as.
+# Nothing to fill in: the first start makes its own random secrets, the database, three new accounts to begin with and five made-up women to sign in as.
 # Everything here is made-up data on this computer only. Not for real health information.
 # For working on the code, use docker-compose.dev.yml (README.md, "Local development").
 #
@@ -124,6 +124,8 @@ services:
       FEMME_CONTENT_SERVING: enabled
       FEMME_CONDITION_MODULES: preview
       FEMME_PROACTIVE_SCHEDULER: "on"
+      # For accounts nobody has used yet (README.md). Not a secret: they are empty, made up, and on this computer only.
+      FEMME_DEMO_NEW_PASSWORD: &newcomer Hello-FEMME-2026
       FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-disabled}
       FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:-}
       FEMME_AI_MODEL: ${FEMME_AI_MODEL:-}
@@ -199,6 +201,7 @@ services:
     environment:
       SITE: http://localhost:${FEMME_PORT:-3000}
       INBOX: http://localhost:${FEMME_MAIL_PORT:-8025}
+      NEW_PASSWORD: *newcomer
     command: ["node", "scripts/demo-ready.mjs"]
     volumes:
       - files:/data:ro

@@ -115,7 +115,7 @@ function flushHero({ today, days }) {
   const T = today.date, counts = Array.from({ length: 28 }, (_, i) => (days.get(shift(T, i - 27))?.recorded ?? []).filter((r) => r.termCode === 'HOT_FLUSHES').length);
   const total = (from, to) => counts.slice(from, to).reduce((a, b) => a + b, 0), week = total(21, 28);
   const petals = counts.map((n, i) => ({ k: i === 27 ? 'now' : ['next', 'past', 'maybe', 'period'][Math.min(n, 3)], open: 0.8 + Math.min(n, 3) * 0.06, len: 0.84 + Math.min(n, 3) * 0.06, top: n ? many(n, 'hot flush', 'hot flushes') : 'No hot flushes logged', sub: i === 27 ? 'Today' : mid(shift(T, i - 27)) }));
-  return { petals, at: 27, unit: 'day', title: week ? `${many(week, 'hot flush', 'hot flushes')} logged in 7 days` : 'No hot flushes logged in 7 days', sub: `You logged ${total(14, 21)} in the 7 days before that.`, alt: 'A lotus with one petal for each of the last 28 days. Deeper petals had more hot flushes.', main: ['flush', 'log-sleep'], order: ['noticed', 'mood', 'list'], any: total(0, 28) > 0 };
+  return { petals, at: 27, unit: 'day', title: week ? `${many(week, 'hot flush', 'hot flushes')} logged in 7 days` : 'No hot flushes logged in 7 days', sub: total(0, 28) ? `You logged ${total(14, 21)} in the 7 days before that.` : 'Tap here when one comes. After some weeks you can see how they change.', alt: 'A lotus with one petal for each of the last 28 days. Deeper petals had more hot flushes.', main: ['flush', 'log-sleep'], order: ['noticed', 'mood', 'list'], any: total(0, 28) > 0 };
 }
 
 /** For a woman whose stage has no picture of its own yet: the last two weeks of what she logged. */
