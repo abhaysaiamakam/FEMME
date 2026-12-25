@@ -33,6 +33,8 @@ Their emails and fixed passwords are in `backend/.env.demo-logins` (git ignores 
 12. Back in Documents: open the ultrasound report or the prescription photo with See the file.
 13. Lab results, from Today: tap HbA1c. March was above the range on that report, September inside it. If "Fasting Blood Glucose" asks to be chosen, choose Fasting glucose and its two results join into a line. Lakshmi's TSH shows four results.
 14. Timeline, from Today: the big moments of her history. Tap "8 test results", then "Choose a time or condition" and Migraine.
+15. Insights, then "Find my patterns": answer "Yes, or now and then" and "No", tap Start looking. 20 of 29 headaches came with night sweats; tap a month for its dates. Say that the data is made up. To show it again, tap "Stop looking for patterns" first.
+16. Insights, then "My daily rhythms": her late-night phone use is above her own usual this week. Tap a bar. Run `npm run demo:women` on the day, so the last days are there.
 
 Once the six values are answered they stay answered. To show it again, remove `asha-december.pdf` in Documents and run `npm run demo:women`; results she kept stay in her records unless removed first.
 

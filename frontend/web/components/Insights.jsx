@@ -19,7 +19,7 @@ const Luck = ({ n, of, title, words, plain }) => <div className={`luk${plain ? '
 const Drop = ({ on }) => <svg viewBox="0 0 40 50" aria-hidden="true"><path d="M20 4C27 15 35 23 35 32a15 15 0 0 1-30 0C5 23 13 15 20 4Z" fill={on ? 'var(--pd)' : 'none'} stroke={on ? 'var(--pd)' : 'var(--soft)'} strokeWidth="2" strokeDasharray={on ? undefined : '3 4'} /></svg>;
 
 /** Insights: what keeps coming back across her records, what was only put side by side, and the days behind it. */
-export default function Insights({ today, stage, due, night, covered, stamp, leaving, onLog, onDay, onPeriods, onBody, onClose, onSignedOut }) {
+export default function Insights({ today, stage, due, night, covered, stamp, leaving, onFind, onRhythms, onLog, onDay, onPeriods, onBody, onClose, onSignedOut }) {
   const [got, setGot] = useState(null), [failed, setFailed] = useState(''), [counting, setCounting] = useState(false), [view, setView] = useState('in'), [topic, setTopic] = useState(''), [thread, setThread] = useState(null), [period, setPeriod] = useState(null);
   const [lists, setLists] = useState({}), [noList, setNoList] = useState(''), [proof, setProof] = useState(null), [noProof, setNoProof] = useState('');
   const [sheet, setSheet] = useState(''), [busy, setBusy] = useState(false), [err, setErr] = useState(''), [toast, setToast] = useState(''), [help, setHelp] = useState([]);
@@ -199,6 +199,7 @@ export default function Insights({ today, stage, due, night, covered, stamp, lea
             {missingLife ? <p className="foot">Your sleep, water, mood and activity are not looked at. <button className="txt" onClick={() => open('allow')}>Include them</button></p> : null}
           </div>
         ) : null}
+        <div className="ixs"><h2 className="m">Look further</h2><ul className="ixm"><li><button onClick={onFind}><span><b>Find my patterns</b><span className="s">Does one thing keep coming with another?</span></span><Icon d={RIGHT} size={20} width={2} /></button></li><li><button onClick={onRhythms}><span><b>My daily rhythms</b><span className="s">Your phone days and what you log, beside your usual</span></span><Icon d={RIGHT} size={20} width={2} /></button></li></ul></div>
         {state === 'full' ? doctor : null}
         {state !== 'off' && latest ? <p className="foot">{when} <button className="txt" disabled={counting} onClick={() => count(relations)}>{counting ? 'Counting…' : 'Count again'}</button></p> : null}
         {T ? <p className="foot">Things that happen together. FEMME does not say one causes the other.</p> : null}

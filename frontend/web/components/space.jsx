@@ -105,7 +105,7 @@ export function useDoctor(sp, { home, name, today, paperFrom, own }) {
 }
 
 /** The page around it: header, what is on it, the tabs, one sheet and one message. `ready` is off, failed, wait or open. */
-export function Space({ sp, root, name, night, ready, failed, onRetry, off, opening, children, titles, inside }) {
+export function Space({ sp, root, name, night, ready, failed, onRetry, off, opening, children, titles, inside, at = 0 }) {
   const { sheet, covered, warn } = sp, title = { help: 'When to get help', warn: warn?.title ?? 'Please get advice about this', ...titles }[sheet], hidden = sheet || covered ? { inert: true } : {};
   return (
     <div className={`fm fu sg mj ev1 cd1 pc1 en1 ${root}${night ? ' night' : ''}`}>
@@ -116,7 +116,7 @@ export function Space({ sp, root, name, night, ready, failed, onRetry, off, open
             : ready === 'wait' ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>{opening ?? `Opening your ${/^[A-Z]{2}/.test(name) ? name : name.toLowerCase()} space`}</p></section> : ready === 'off' ? off : children}
         </div>
       </main>
-      <Nav hidden={hidden} at={0} onTab={sp.tab} />
+      <Nav hidden={hidden} at={at} onTab={sp.tab} />
       {sheet && title ? (
         <>
           <button className="shade" aria-label="Close" tabIndex={-1} onClick={() => sp.shut()} />

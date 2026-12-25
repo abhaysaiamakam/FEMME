@@ -1,5 +1,6 @@
 import { ASHA_DOCUMENTS, addDocuments } from './demo-documents.js';
 import { addDays } from './demo-data/life-generator.js';
+import { ashaPatterns } from './demo-patterns.js';
 import { readReports, sender } from './demo-reports.js';
 
 /**
@@ -137,6 +138,9 @@ export async function completeAsha({ baseUrl, token, lastDay, reportsDir = 'src/
     if (!has(moods, day, (m) => m.kind === 'MOOD')) await send('POST', '/health/check-ins', { kind: 'MOOD', rating, occurredOn: on(day) });
     if (!has(water, day)) for (let i = 0; i < glasses; i += 1) await send('POST', '/health/hydration', { amount: 250, unit: 'mL', drink: 'Water', occurredOn: on(day) });
   }
+
+  // night sweats before many headaches, and what her phone counted
+  did.push(...(await ashaPatterns(send, lastDay)));
 
   // two blood test reports: uploaded, read by FEMME, and each value confirmed and dated, as she would do it
   await readReports({ send, reports: ASHA_REPORTS, reportsDir, waitSeconds, did });

@@ -110,3 +110,7 @@ export async function openFile(path: string): Promise<Blob> {
 /** Android's web view cannot show a PDF, so the phone draws one page at a time as a picture. The file it draws from is removed at once. */
 const pages = registerPlugin<{ draw(options: { data: string; page: number; width: number }): Promise<{ pages: number; image: string }> }>('PdfPages');
 export const drawPage = (data: string, page: number) => pages.draw({ data, page, width: 1400 });
+
+/** What the phone counted about its own use, one number a day. Only the Android app can read it, and only after she allows it in the phone's settings. */
+export type PhoneDay = { day: string; signal: string; category?: string; value: number };
+export const phoneDays = registerPlugin<{ state(): Promise<{ supported: boolean; allowed: boolean }>; ask(): Promise<void>; read(): Promise<{ days: PhoneDay[] }> }>('PhoneDays');
