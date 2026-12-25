@@ -51,6 +51,8 @@ Hello-FEMME-2026
 | `lakshmi.rao@example.com` | Perimenopause and thyroid | Four thyroid reports, hot flushes |
 | `kavya.pillai@example.com` | Six weeks after a birth | Feeding log and recovery |
 
+The password of every account in this copy is Hello-FEMME-2026
+
 These people are made up, and the accounts exist only on your own computer. The setup questions of a new account can be answered once; run the start command again for more new accounts.
 
 **[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step. The button at the top right of each screen changes between the light and the dark look.
