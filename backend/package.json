@@ -93,7 +93,7 @@
     "@vitest/coverage-v8": "^4.1.2",
     "dotenv": "^18.0.10",
     "oxlint": "^1.58.0",
-    "oxlint-tsgolint": "^7.0.2001",
+    "oxlint-tsgolint": "^7.1.2000",
     "pdfjs-dist": "^6.5.438",
     "prettier": "^3.4.2",
     "prisma": "7.10.1",
