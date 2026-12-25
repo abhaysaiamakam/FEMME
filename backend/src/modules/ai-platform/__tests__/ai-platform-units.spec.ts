@@ -107,6 +107,15 @@ describe('the Claude adapter', () => {
     expect(init.redirect).toBe('error');
     expect(JSON.parse(sentBody)).toMatchObject({ model: 'm-1', max_tokens: 100, system: 'Be kind.' });
   });
+  it('gives a model that thinks first the room for it, beyond the answer itself', async () => {
+    for (const [model, room] of [['claude-haiku-5-5', 4000], ['claude-opus-5-6', 4000], ['claude-haiku-4-5', 0]] as const) {
+      const fetcher = reply({ content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Hello' }] });
+      const provider = new ClaudeProvider(planted, model, fetcher);
+      expect((await provider.generate(request('hi'), new AbortController().signal)).text).toBe('Hello');
+      expect(provider.thinkingTokens).toBe(room);
+      expect(JSON.parse(((fetcher as unknown as ReturnType<typeof vi.fn>).mock.calls[0] as [string, { body: string }])[1].body).max_tokens).toBe(100 + room);
+    }
+  });
   it('turns every failure into the same stable error that holds no key and no detail', async () => {
     for (const fetcher of [reply({}, false), reply({ content: [] }), vi.fn().mockRejectedValue(new Error(`boom ${planted}`)) as unknown as typeof fetch]) {
       const error = await new ClaudeProvider(planted, 'm', fetcher).generate(request('hi'), new AbortController().signal).catch((e: unknown) => e);

@@ -1,11 +1,13 @@
 'use client';
 import { Fragment } from 'react';
 
+import { ThemeButton } from './parts.jsx';
+
 // The approved screens, ported from the design canvas.
 export default function FlowView({ v }) {
   return (
     <>
-      <div style={{ position: "relative", width: "390px", height: "844px", overflow: "hidden", background: "#1c0810", color: v.ink, fontFamily: "'Anek Latin', 'Segoe UI', system-ui, sans-serif", transition: "color 1.6s", userSelect: "none", WebkitUserSelect: "none" }}>
+      <div style={{ position: "relative", width: "390px", height: "844px", overflow: "hidden", background: "var(--o-back)", color: v.ink, fontFamily: "'Anek Latin', 'Segoe UI', system-ui, sans-serif", transition: "color 1.6s", userSelect: "none", WebkitUserSelect: "none" }}>
         <canvas className={"wake"} ref={v.canvasRef} aria-hidden={"true"} onPointerDown={v.down} onPointerMove={v.move} onPointerUp={v.up} onPointerCancel={v.up} style={{ position: "absolute", inset: "0", width: "390px", height: "844px", touchAction: "none", display: "block" }} />
         <div style={{ position: "absolute", left: "24px", right: "12px", top: "52px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
           <span style={{ display: "flex", alignItems: "center", minHeight: "44px" }}>
@@ -36,6 +38,7 @@ export default function FlowView({ v }) {
             <button type={"button"} onClick={v.skip} style={{ minHeight: "44px", padding: "0 12px", border: "0", background: "transparent", color: "inherit", fontSize: "16px", fontWeight: "500", cursor: "pointer", display: v.skipShow }}>
               {v.skipLabel}
             </button>
+            <ThemeButton />
           </span>
         </div>
         {v.b2 ? (<>
@@ -48,12 +51,12 @@ export default function FlowView({ v }) {
           </div>
         </>) : null}
         {v.isForm ? (<>
-          <form className={"dark"} noValidate onSubmit={v.submit} ref={v.formRef} style={{ position: "absolute", left: "24px", right: "24px", top: "256px", bottom: "34px", margin: "0", display: "flex", flexDirection: "column", color: "#3d0c1c" }}>
+          <form className={"dark"} noValidate onSubmit={v.submit} ref={v.formRef} style={{ position: "absolute", left: "24px", right: "24px", top: "256px", bottom: "34px", margin: "0", display: "flex", flexDirection: "column", color: "var(--o-ink)" }}>
             <h1 ref={v.titleRef} tabIndex={-1} style={{ margin: "0 0 14px", fontSize: "34px", lineHeight: "1.1", fontWeight: "500" }}>
               {v.title}
             </h1>
             {v.hasBody ? (<>
-              <p style={{ margin: "-6px 0 16px", fontSize: "17px", lineHeight: "1.4", color: "#5a2231" }}>
+              <p style={{ margin: "-6px 0 16px", fontSize: "17px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {v.body}
               </p>
             </>) : null}
@@ -72,7 +75,7 @@ export default function FlowView({ v }) {
                 </label>
                 <div style={{ position: "relative" }}>
                   <input id={"acct-password"} className={"field"} type={v.pwType} autoComplete={v.pwAuto} autoCapitalize={"none"} spellCheck={"false"} maxLength={128} value={v.pw} aria-invalid={v.pwBad} aria-describedby={"acct-hint acct-error"} onChange={v.setPw} style={{ paddingRight: "76px" }} />
-                  <button type={"button"} onClick={v.toggleShow} aria-pressed={v.show} aria-label={v.showName} style={{ position: "absolute", right: "4px", top: "4px", minWidth: "60px", height: "44px", border: "0", borderRadius: "12px", background: "transparent", color: "#6d1230", fontSize: "16px", fontWeight: "600", cursor: "pointer" }}>
+                  <button type={"button"} onClick={v.toggleShow} aria-pressed={v.show} aria-label={v.showName} style={{ position: "absolute", right: "4px", top: "4px", minWidth: "60px", height: "44px", border: "0", borderRadius: "12px", background: "transparent", color: "var(--o-strong)", fontSize: "16px", fontWeight: "600", cursor: "pointer" }}>
                     {v.showLabel}
                   </button>
                 </div>
@@ -86,28 +89,28 @@ export default function FlowView({ v }) {
                 <input id={"acct-code"} className={"field"} type={"text"} inputMode={v.codeMode} autoComplete={"one-time-code"} autoCapitalize={"none"} spellCheck={"false"} maxLength={v.codeMax} value={v.code} aria-invalid={v.codeBad} aria-describedby={"acct-error"} onChange={v.setCode} style={{ height: "64px", textAlign: "center", fontSize: "30px", letterSpacing: v.codeGap, fontVariantNumeric: "tabular-nums" }} />
               </div>
             </>) : null}
-            <p id={"acct-error"} role={"alert"} style={{ margin: "8px 0 0", fontSize: "16px", lineHeight: "1.35", fontWeight: "500", color: "#8f0f26" }}>
+            <p id={"acct-error"} role={"alert"} style={{ margin: "8px 0 0", fontSize: "16px", lineHeight: "1.35", fontWeight: "500", color: "var(--o-err)" }}>
               {v.err}
             </p>
             {v.hasHint ? (<>
-              <p id={"acct-hint"} style={{ margin: "0", fontSize: "16px", lineHeight: "1.4", color: "#5a2231" }}>
+              <p id={"acct-hint"} style={{ margin: "0", fontSize: "16px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {v.hint}
               </p>
             </>) : null}
             {v.hasForgot ? (<>
-              <button type={"button"} onClick={v.toForgot} style={{ alignSelf: "flex-start", minHeight: "44px", marginLeft: "-8px", padding: "0 8px", border: "0", background: "transparent", color: "#6d1230", fontSize: "16px", fontWeight: "600", cursor: "pointer" }}>
+              <button type={"button"} onClick={v.toForgot} style={{ alignSelf: "flex-start", minHeight: "44px", marginLeft: "-8px", padding: "0 8px", border: "0", background: "transparent", color: "var(--o-strong)", fontSize: "16px", fontWeight: "600", cursor: "pointer" }}>
                 {"Forgot your password?"}
               </button>
             </>) : null}
             <div style={{ flex: "1" }} />
-            <button type={"submit"} aria-disabled={v.busy} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "#6d1230", color: "#fff3ea", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
+            <button type={"submit"} aria-disabled={v.busy} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "var(--o-btn)", color: "var(--o-onbtn)", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
               {v.primary}
             </button>
             {v.hasGoogle ? (<>
-              <div style={{ display: "flex", alignItems: "center", gap: "12px", margin: "10px 0", fontSize: "16px", lineHeight: "20px", color: "#5a2231" }}>
-                <span style={{ flex: "1", height: "1px", background: "rgba(109,18,48,.28)" }} />
+              <div style={{ display: "flex", alignItems: "center", gap: "12px", margin: "10px 0", fontSize: "16px", lineHeight: "20px", color: "var(--o-soft)" }}>
+                <span style={{ flex: "1", height: "1px", background: "var(--o-rule)" }} />
                 {"or"}
-                <span style={{ flex: "1", height: "1px", background: "rgba(109,18,48,.28)" }} />
+                <span style={{ flex: "1", height: "1px", background: "var(--o-rule)" }} />
               </div>
               <button type={"button"} onClick={v.google} aria-disabled={v.busy} style={{ minHeight: "56px", border: "1px solid #747775", borderRadius: "28px", background: "#ffffff", color: "#1f1f1f", fontSize: "18px", fontWeight: "500", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: "12px" }}>
                 <svg aria-hidden={"true"} width={"20"} height={"20"} viewBox={"0 0 48 48"}>
@@ -119,7 +122,7 @@ export default function FlowView({ v }) {
                 {v.googleLabel}
               </button>
             </>) : null}
-            <button type={"button"} onClick={v.second} style={{ minHeight: "48px", marginTop: "6px", border: "0", background: "transparent", color: "#4a1022", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
+            <button type={"button"} onClick={v.second} style={{ minHeight: "48px", marginTop: "6px", border: "0", background: "transparent", color: "var(--o-ink)", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
               {v.secondLabel}
             </button>
           </form>
@@ -206,7 +209,7 @@ export default function FlowView({ v }) {
             </>) : null}
             {v.o_length ? (<>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", margin: "4px 0 8px" }}>
-                <button type={"button"} onClick={v.lenDown} aria-label={"One day less"} style={{ width: "60px", height: "60px", border: "0", borderRadius: "30px", background: "rgba(255,217,184,.16)", color: "inherit", fontSize: "30px", lineHeight: "1", cursor: "pointer" }}>
+                <button type={"button"} onClick={v.lenDown} aria-label={"One day less"} style={{ width: "60px", height: "60px", border: "0", borderRadius: "30px", background: "var(--o-fill)", color: "inherit", fontSize: "30px", lineHeight: "1", cursor: "pointer" }}>
                   {"−"}
                 </button>
                 <output htmlFor={"ob-len"} style={{ textAlign: "center", fontSize: "76px", lineHeight: "1", fontWeight: "500", fontVariantNumeric: "tabular-nums" }}>
@@ -215,7 +218,7 @@ export default function FlowView({ v }) {
                     {"days"}
                   </span>
                 </output>
-                <button type={"button"} onClick={v.lenUp} aria-label={"One day more"} style={{ width: "60px", height: "60px", border: "0", borderRadius: "30px", background: "rgba(255,217,184,.16)", color: "inherit", fontSize: "30px", lineHeight: "1", cursor: "pointer" }}>
+                <button type={"button"} onClick={v.lenUp} aria-label={"One day more"} style={{ width: "60px", height: "60px", border: "0", borderRadius: "30px", background: "var(--o-fill)", color: "inherit", fontSize: "30px", lineHeight: "1", cursor: "pointer" }}>
                   {"+"}
                 </button>
               </div>
@@ -242,7 +245,7 @@ export default function FlowView({ v }) {
             {v.o_allow ? (<>
               <div>
                 {(v.gates || []).map((g, g_i) => (<Fragment key={g_i}>
-                  <button type={"button"} role={"switch"} aria-checked={g.on} onClick={g.pick} style={{ display: "flex", alignItems: "center", gap: "14px", width: "100%", minHeight: "70px", padding: "8px 0", border: "0", borderTop: "1px solid rgba(255,217,184,.20)", background: "transparent", color: "inherit", textAlign: "left", cursor: "pointer" }}>
+                  <button type={"button"} role={"switch"} aria-checked={g.on} onClick={g.pick} style={{ display: "flex", alignItems: "center", gap: "14px", width: "100%", minHeight: "70px", padding: "8px 0", border: "0", borderTop: "1px solid var(--o-rule)", background: "transparent", color: "inherit", textAlign: "left", cursor: "pointer" }}>
                     <span style={{ flex: "1", display: "flex", flexDirection: "column", gap: "2px" }}>
                       <span style={{ fontSize: "18px", lineHeight: "1.25", fontWeight: "600" }}>
                         {g.name}
@@ -261,11 +264,11 @@ export default function FlowView({ v }) {
             {v.o_home ? (<>
               <div className={"roll"} style={{ minHeight: "0", display: "flex", flexDirection: "column", gap: "10px", margin: "4px -4px 0", padding: "0 4px" }}>
                 {(v.cards || []).map((c, c_i) => (<Fragment key={c_i}>
-                  <div style={{ padding: "10px 16px", borderRadius: "18px", background: "rgba(255,250,246,.80)" }}>
+                  <div style={{ padding: "10px 16px", borderRadius: "18px", background: "var(--o-card)" }}>
                     <div style={{ fontSize: "20px", lineHeight: "1.25", fontWeight: "600" }}>
                       {c.name}
                     </div>
-                    <div style={{ marginTop: "2px", fontSize: "16px", lineHeight: "1.35", color: "#5a2231" }}>
+                    <div style={{ marginTop: "2px", fontSize: "16px", lineHeight: "1.35", color: "var(--o-soft)" }}>
                       {c.why}
                     </div>
                   </div>
@@ -277,7 +280,7 @@ export default function FlowView({ v }) {
                 </div>
                 <div style={{ display: "flex", gap: "8px" }}>
                   {(v.bring || []).map((c, c_i) => (<Fragment key={c_i}>
-                    <button type={"button"} onClick={c.pick} aria-pressed={c.on} style={{ flex: "1 1 auto", minHeight: "46px", padding: "0 8px", border: "1.5px solid #a5606f", borderRadius: "23px", background: c.bg, color: c.fg, fontSize: "16px", fontWeight: "500", cursor: "pointer" }}>
+                    <button type={"button"} onClick={c.pick} aria-pressed={c.on} style={{ flex: "1 1 auto", minHeight: "46px", padding: "0 8px", border: "1.5px solid var(--o-edge)", borderRadius: "23px", background: c.bg, color: c.fg, fontSize: "16px", fontWeight: "500", cursor: "pointer" }}>
                       {c.name}
                     </button>
                   </Fragment>))}
@@ -314,18 +317,18 @@ export default function FlowView({ v }) {
           </div>
         </>) : null}
         {v.isNote ? (<>
-          <div className={"dark"} ref={v.noteRef} style={{ position: "absolute", left: "24px", right: "24px", bottom: "34px", display: "flex", flexDirection: "column", color: "#3d0c1c" }}>
+          <div className={"dark"} ref={v.noteRef} style={{ position: "absolute", left: "24px", right: "24px", bottom: "34px", display: "flex", flexDirection: "column", color: "var(--o-ink)" }}>
             <h1 ref={v.titleRef} tabIndex={-1} style={{ margin: "0 0 10px", textWrap: "balance", fontSize: "40px", lineHeight: "1.05", fontWeight: "500" }}>
               {v.title}
             </h1>
-            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#5a2231", overflowWrap: "anywhere" }}>
+            <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)", overflowWrap: "anywhere" }}>
               {v.body}
             </p>
-            <p aria-live={"polite"} style={{ margin: "6px 0 14px", minHeight: "22px", fontSize: "16px", lineHeight: "1.4", fontWeight: "500", color: "#6d1230" }}>
+            <p aria-live={"polite"} style={{ margin: "6px 0 14px", minHeight: "22px", fontSize: "16px", lineHeight: "1.4", fontWeight: "500", color: "var(--o-strong)" }}>
               {v.said}
             </p>
             {v.hasPrimary ? (<>
-              <button type={"button"} onClick={v.act} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "#6d1230", color: "#fff3ea", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
+              <button type={"button"} onClick={v.act} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "var(--o-btn)", color: "var(--o-onbtn)", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
                 {v.primary}
               </button>
             </>) : null}
@@ -335,7 +338,7 @@ export default function FlowView({ v }) {
               </button>
             </>) : null}
             {v.hasSecond ? (<>
-              <button type={"button"} onClick={v.second} style={{ minHeight: "48px", border: "0", background: "transparent", color: "#4a1022", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
+              <button type={"button"} onClick={v.second} style={{ minHeight: "48px", border: "0", background: "transparent", color: "var(--o-ink)", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
                 {v.secondLabel}
               </button>
             </>) : null}
@@ -348,28 +351,28 @@ export default function FlowView({ v }) {
                 <h1 style={{ margin: "0", textWrap: "balance", fontSize: "42px", lineHeight: "1.05", fontWeight: "500" }}>
                   {"Press and hold"}
                 </h1>
-                <p aria-live={"polite"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#f3cdbb" }}>
+                <p aria-live={"polite"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                   {v.holdHint}
                 </p>
               </div>
               <button type={"button"} aria-label={"Press and hold to open the flower"} onPointerDown={v.holdStart} onPointerUp={v.holdEnd} onPointerLeave={v.holdEnd} onPointerCancel={v.holdEnd} onClick={v.holdClick} onContextMenu={v.noMenu} style={{ position: "relative", width: "104px", height: "104px", padding: "0", border: "0", borderRadius: "50%", background: "transparent", touchAction: "none", cursor: "pointer" }}>
-                <span className={"ring"} style={{ position: "absolute", inset: "8px", borderRadius: "50%", border: "1.5px solid rgba(255,200,160,.6)" }} />
-                <span style={{ position: "absolute", inset: "26px", borderRadius: "50%", background: "rgba(255,190,140,.28)" }} />
+                <span className={"ring"} style={{ position: "absolute", inset: "8px", borderRadius: "50%", border: "1.5px solid var(--o-acc)" }} />
+                <span style={{ position: "absolute", inset: "26px", borderRadius: "50%", background: "var(--o-hold)" }} />
                 <svg aria-hidden={"true"} viewBox={"0 0 104 104"} style={{ position: "absolute", inset: "0", transform: "rotate(-90deg)" }}>
-                  <circle ref={v.arcRef} cx={"52"} cy={"52"} r={"49"} fill={"none"} stroke={"#ffc98f"} strokeWidth={"4"} strokeLinecap={"round"} strokeDasharray={"308"} strokeDashoffset={"308"} />
+                  <circle ref={v.arcRef} cx={"52"} cy={"52"} r={"49"} fill={"none"} stroke={"var(--o-acc)"} strokeWidth={"4"} strokeLinecap={"round"} strokeDasharray={"308"} strokeDashoffset={"308"} />
                 </svg>
               </button>
             </div>
           </>) : null}
           {v.b1 ? (<>
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-              <p className={"rise"} ref={v.dayRef} aria-hidden={"true"} style={{ margin: "0", fontSize: "18px", fontWeight: "600", color: "#ffc98f" }}>
+              <p className={"rise"} ref={v.dayRef} aria-hidden={"true"} style={{ margin: "0", fontSize: "18px", fontWeight: "600", color: "var(--o-acc)" }}>
                 {"Day 1"}
               </p>
               <h1 className={"rise"} style={{ margin: "0", textWrap: "balance", fontSize: "37px", lineHeight: "1.06", fontWeight: "500" }}>
                 {"Twenty-eight petals, one for each day."}
               </h1>
-              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#f3cdbb" }}>
+              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {"Your cycle may be 24 days, or 35, or never the same twice. FEMME learns yours."}
               </p>
             </div>
@@ -386,7 +389,7 @@ export default function FlowView({ v }) {
               <h1 className={"rise"} style={{ margin: "0", textWrap: "balance", fontSize: "35px", lineHeight: "1.06", fontWeight: "500" }}>
                 {"Your body doesn’t keep things separate."}
               </h1>
-              <p className={"rise late"} aria-live={"polite"} style={{ margin: "0", minHeight: "50px", fontSize: "18px", lineHeight: "1.4", color: "#f3cdbb" }}>
+              <p className={"rise late"} aria-live={"polite"} style={{ margin: "0", minHeight: "50px", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {v.ask}
               </p>
             </div>
@@ -396,10 +399,10 @@ export default function FlowView({ v }) {
               <h1 className={"rise"} style={{ margin: "0", textWrap: "balance", fontSize: "37px", lineHeight: "1.06", fontWeight: "500" }}>
                 {"It changes as you change."}
               </h1>
-              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#f3cdbb" }}>
+              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {"Every stage, or only the ones you live."}
               </p>
-              <label htmlFor={"life-stage"} style={{ marginTop: "8px", fontSize: "22px", fontWeight: "600", color: "#ffc98f" }}>
+              <label htmlFor={"life-stage"} style={{ marginTop: "8px", fontSize: "22px", fontWeight: "600", color: "var(--o-acc)" }}>
                 {v.stageName}
               </label>
               <input id={"life-stage"} className={"stage"} type={"range"} min={"0"} max={"5"} step={"0.01"} value={v.stageValue} aria-valuetext={v.stageName} onChange={v.setStage} onInput={v.setStage} style={{ width: "100%" }} />
@@ -410,7 +413,7 @@ export default function FlowView({ v }) {
               <h1 className={"rise"} style={{ margin: "0", textWrap: "balance", fontSize: "37px", lineHeight: "1.06", fontWeight: "500" }}>
                 {"It only opens for you."}
               </h1>
-              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#f3cdbb" }}>
+              <p className={"rise late"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {"Nobody sees your records unless you let them in. You choose what they see, and you can close it again."}
               </p>
             </div>
@@ -420,14 +423,14 @@ export default function FlowView({ v }) {
               <h1 className={"rise dawn"} style={{ margin: "0", textWrap: "balance", fontSize: "44px", lineHeight: "1.04", fontWeight: "500" }}>
                 {"This one is yours."}
               </h1>
-              <p className={"rise dawn2"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "#5a2231" }}>
+              <p className={"rise dawn2"} style={{ margin: "0", fontSize: "18px", lineHeight: "1.4", color: "var(--o-soft)" }}>
                 {"Look after yourself and it grows. By the end of the year, it’s a garden."}
               </p>
               <div className={"rise dawn2"} style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "14px" }}>
-                <button type={"button"} onClick={v.toCreate} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "#6d1230", color: "#fff3ea", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
+                <button type={"button"} onClick={v.toCreate} style={{ minHeight: "58px", border: "0", borderRadius: "29px", background: "var(--o-btn)", color: "var(--o-onbtn)", fontSize: "19px", fontWeight: "600", cursor: "pointer" }}>
                   {"Create my account"}
                 </button>
-                <button type={"button"} onClick={v.toSignin} style={{ minHeight: "48px", border: "0", background: "transparent", color: "#4a1022", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
+                <button type={"button"} onClick={v.toSignin} style={{ minHeight: "48px", border: "0", background: "transparent", color: "var(--o-ink)", fontSize: "17px", fontWeight: "500", cursor: "pointer" }}>
                   {"I already have an account"}
                 </button>
               </div>
@@ -440,7 +443,7 @@ export default function FlowView({ v }) {
                   <span style={{ width: d.w, height: "8px", borderRadius: "4px", background: d.c, transition: "width .5s, background .5s" }} />
                 </Fragment>))}
               </span>
-              <button type={"button"} onClick={v.next} style={{ minHeight: "54px", padding: "0 30px", border: "0", borderRadius: "27px", background: "#ffd9b8", color: "#4a0f22", fontSize: "18px", fontWeight: "600", cursor: "pointer" }}>
+              <button type={"button"} onClick={v.next} style={{ minHeight: "54px", padding: "0 30px", border: "0", borderRadius: "27px", background: "var(--o-btn)", color: "var(--o-onbtn)", fontSize: "18px", fontWeight: "600", cursor: "pointer" }}>
                 {"Next"}
               </button>
             </div>

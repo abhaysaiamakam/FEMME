@@ -7,7 +7,7 @@ import { api } from '../lib/api';
 import { say } from '../lib/calendar.js';
 import { FIRST, basisOf, besideOf, changesOf, daysWords, leadOf, overlaysOf, piecesOf, rangeOf, repeatsOf, scaleOf, strandsOf } from '../lib/cycles.js';
 import { shift } from '../lib/day.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18';
 const SIGN = { up: 'M4 17l5-5 4 3 7-8M15 7h5v5', down: 'M4 7l5 5 4-3 7 8M15 17h5v-5', same: 'M4 9h16M4 15h16', loop: 'M20 12a8 8 0 1 1-2.500-5.800M20 4v4h-4', wait: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M12 8v4.500l3 2' };
@@ -121,7 +121,7 @@ export default function Cycles({ today, stage, due, birth, night, covered, stamp
     } catch (error) { if (!lost(error)) setErr(reach(error, 'That didn’t save.')); } finally { if (live.current) setBusy(false); }
   };
   const addOld = () => go({ edit: every.length ? shift(every.at(-1).start, -(range?.low ?? 28)) : today });
-  const tab = (i, label) => { if (i === 0 || i === 3) go({ home: i ? 'insights' : 'home' }); else if (i === 1) go(); else if (i === 2) onLog(''); else soon(label); };
+  const tab = (i, label) => { if (i === 0 || i === 3 || i === 4) go({ home: ['home', '', '', 'insights', 'ai'][i] }); else if (i === 1) go(); else onLog(''); };
 
   // ---- the screen
   const inert = covered || sheet ? { inert: true } : {};
@@ -149,7 +149,7 @@ export default function Cycles({ today, stage, due, birth, night, covered, stamp
   return (
     <div className={`fm fu hy${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back to the Calendar" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Your cycles</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back to the Calendar" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Your cycles</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>Your cycles didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !got ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your cycles</p></section> : (

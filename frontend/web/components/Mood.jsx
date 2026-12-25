@@ -9,7 +9,7 @@ import { monthOf, say, turn } from '../lib/calendar.js';
 import { shift } from '../lib/day.js';
 import { ASKS, FACTS, KINDS, LONGEST, STRESS, WALL, before, byDay, earlier, enough, monthHead, monthView, pagesOf, valueOf, wordOf } from '../lib/mood.js';
 import { MOODS } from '../lib/moods.js';
-import { HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7';
 const LOCK = 'M6.500 11h11a1.500 1.500 0 0 1 1.500 1.500v7a1.500 1.500 0 0 1-1.500 1.500h-11A1.500 1.500 0 0 1 5 19.500v-7A1.500 1.500 0 0 1 6.500 11zM8 11V7.500a4 4 0 0 1 8 0V11';
@@ -120,8 +120,7 @@ export default function Mood({ today, stage, night, covered, stamp, day: from, s
   const tell = (what) => { if (!live.current) return; clearTimeout(timer.current); setToast(what); timer.current = setTimeout(() => live.current && setToast(''), 5000); };
   const show = (k) => { if (!sheet) last.current = document.activeElement; setErr(''); setToast(''); setSure(false); if (['help', 'talk', 'warn'].includes(k)) helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   const shut = () => { setSheet(''); setErr(''); back(last); };
-  const soon = (what) => tell(`${what} is not built yet. It is coming soon.`);
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(view === 'day' ? day : null); else if (i === 3) go('insights'); else soon(name); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(view === 'day' ? day : null); else if (i === 3) go('insights'); else go('ai'); };
   const move = (to) => { setDay(to); setFresh(false); setPicked(false); setToast(''); setMore(''); };
   const turnTo = (to) => { setMonth(to); setSel(null); setMore(''); };
   const put = (list, row) => { changed.current = true; setGot((g) => ({ ...g, [list]: [row, ...g[list].filter((r) => r.id !== row.id)] })); };
@@ -300,7 +299,7 @@ export default function Mood({ today, stage, night, covered, stamp, day: from, s
   return (
     <div className={`fm fu sg mj${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Mood and journal</h1><button className="help" onClick={() => show('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Mood and journal</h1><button className="help" onClick={() => show('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !got ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your days</p></section> : (

@@ -1,5 +1,6 @@
 /* eslint-disable */
 // The 3D lotus, the woman and the onboarding wording, ported from the design canvas.
+import { theme } from './theme.js';
 const NOISE = `
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 `;
@@ -798,11 +799,14 @@ class Lotus {
     // as she gathers, come close to her face for a moment, then draw back
     const since = this.burstAt < 0 ? 99 : this.t - this.burstAt; if (this.beat === 1 && since > 1.5 && since < 5.6 && !this.calm) { g.dist = 4.1; g.ty = 1.52 * g.fs + .16; g.pitch = .07; g.off = .22; }
     if (this.beat === 3) { const i = Math.min(4, Math.floor(this.stage)), f = this.stage - i, s = f * f * (3 - 2 * f), a = { ...BASE, ...BEATS[3], ...LIFE[i] }, b = { ...BASE, ...BEATS[3], ...LIFE[i + 1] }; for (const k in g) g[k] = a[k] + (b[k] - a[k]) * s; }
+    // the theme decides the light: by day the sun is up behind her, by night only the flowers glow
+    if (theme() === 'dark') { g.dawn = 0; g.sun = -.08; g.glow = Math.max(g.glow, .5); } else { g.dawn = 1; g.sun = .048; g.voi = 0; }
     return g;
   }
   step(dt, calm) {
     this.calm = calm; const p0 = this.p;
     this.t += dt; const g = this.aim();
+    if (this.sunlit !== g.dawn) { this.sunlit = g.dawn; this.p.dawn = g.dawn; this.p.sun = g.sun; } // a new theme is there at once, so the words stay readable
     this.hold = Math.max(0, Math.min(1, this.hold + (this.holding ? dt / 1.7 : -dt / .7)));
     const rate = { open: this.beat === 1 ? 1.5 : 2.3, scat: 1.5, draw: 1.1, dawn: 1.15, sun: .8, garden: .9, pitch: 1.5, dist: 1.6, off: 1.8, ty: 1.8, voi: 2.2, wave: 1, kid: 2, glow: 3, fig: this.beat === 1 ? .95 : this.beat === 4 ? 1.9 : 1.3, byaw: 1.1 };
     for (const k in this.p) this.p[k] += (g[k] - this.p[k]) * (calm ? 1 : 1 - Math.exp(-dt * (rate[k] || 2.2)));

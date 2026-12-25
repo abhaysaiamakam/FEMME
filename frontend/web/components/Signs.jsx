@@ -7,7 +7,7 @@ import { api, isDemonstration } from '../lib/api';
 import { gap, range, say } from '../lib/calendar.js';
 import { shift } from '../lib/day.js';
 import { CERVIX, MUCUS, NOTICED, TESTS, WAYS, dayNumber, daysOf, degrees, factsOf, fertileDays, habitOf, headOf, planMore, plotOf, readTemp, unitName, viewsOf, wordsOf } from '../lib/signs.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', INFO = 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5.500M12 7.500v.2', TICK = 'M5 12.500l4.500 4.500L19 7.500';
 const PADS = 'M0 9h11a11 11 0 0 1 0 22H0zM64 9H53a11 11 0 0 0 0 22h11z', STRIP = 'M7 10h50a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z', TWO = 'M27 15v10M29 15v10';
@@ -122,9 +122,8 @@ export default function Signs({ today, stage, cycle, due, at: startDay, night, c
     setSheet(k);
   };
   const shut = () => { setSheet(''); setTimeout(() => (from.current?.isConnected ? from.current : head.current)?.focus?.({ preventScroll: true }), 0); };
-  const soon = (what) => tell(`${what} is not built yet. It is coming soon.`);
   const turnTo = (i) => { const v = views[i]; setN(i); setSel(v.last === today ? today : shift(v.from, Math.min(13, gap(v.from, v.last)))); };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(day); else if (i === 3) go('insights'); else soon(name); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(day); else if (i === 3) go('insights'); else go('ai'); };
 
   // ---- saving: each change goes to the server first, and only then to the picture
   const put = (record) => setGot((g) => ({ ...g, all: { ...g.all, [record.id]: record } }));
@@ -160,7 +159,7 @@ export default function Signs({ today, stage, cycle, due, at: startDay, night, c
   return (
     <div className={`fm fu sg${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Fertility signs</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Fertility signs</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>Your signs didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !view ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your signs</p></section> : (

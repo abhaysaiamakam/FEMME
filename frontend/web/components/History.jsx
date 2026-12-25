@@ -10,7 +10,7 @@ import '../app/history.css';
 import { api } from '../lib/api';
 import { BAD, BIRTH, ENDED, FRESH, KIND, OFTEN, OTHERS, PARTS, SAID, STAY, TREE, WAYS, WHO, allergyWords, answerPath, backBody, byGravity, changeBody, formOf, grave, has, label, low, methodName, methodWords, nameOf, newBody, newest, pregnancyName, pregnancyWords, shared, small, tellOf, withReason, wrong, yearOf } from '../lib/history.js';
 import { ICON as I } from '../lib/icons.js';
-import { HelpNow, Icon, Nav, helpResources } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', RIGHT = 'M9 5l7 7-7 7', LISTS = ['al', 'fa', 'pr', 'bc'];
 const NONE = { al: 'None I know of', op: 'No, and no conditions either', fa: 'Nothing I know of', pr: 'Never pregnant', bc: 'Never used any' };
@@ -75,7 +75,7 @@ export default function History({ today, night, covered, at = 0, onLog, onClose,
   const tell = (what, undo = null) => { if (!live.current) return; clearTimeout(timer.current); setToast({ what, undo }); timer.current = setTimeout(() => live.current && setToast(null), undo ? 8000 : 5000); };
   const open = (step, start = null) => { if (!path.length) last.current = document.activeElement; setErr(''); setToast(null); if (step.sheet === 'help') helpResources().then((r) => live.current && setHelp(r), lost); if (start) setForm(start); setPath((p) => [...p, step]); };
   const shut = (saved) => { if (working.current && saved !== true) return; setPath([]); setErr(''); goBack.current = true; };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   const set = (o) => { setErr(''); setForm((f) => ({ ...f, ...o })); };
   const rows = data?.rows ?? { al: [], op: [], fa: [], pr: [], bc: [] }, x = here?.id ? (rows[k] ?? []).find((y) => y.id === here.id) ?? null : null;
   const put = (part, change) => setData((d) => ({ ...d, rows: { ...d.rows, [part]: change(d.rows[part]) } })), setSaid = (part, kind) => setData((d) => ({ ...d, said: { ...d.said, [part]: kind } }));
@@ -207,7 +207,7 @@ export default function History({ today, night, covered, at = 0, onLog, onClose,
   return (
     <div className={`fm fu sg mj ev1 cd1 hh1${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Health history</h1><button className="help" onClick={() => open({ sheet: 'help' })}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Health history</h1><button className="help" onClick={() => open({ sheet: 'help' })}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !data ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your history</p></section> : main()}

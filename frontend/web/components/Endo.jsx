@@ -17,7 +17,7 @@ import { ICON as I } from '../lib/icons.js';
 import { dayOf } from '../lib/log.js';
 import { SPANS, cyclesOf, dayWord, paperOf, rangeOf, scaleOf, sinceOf, tagOf } from '../lib/pcos.js';
 import BodyView from './BodyView.jsx';
-import { HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', RIGHT = 'M9 5l7 7-7 7', LOCK = 'M7 11V8a5 5 0 0 1 10 0v3M5.500 11h13v9h-13z', SPACE = '/health/profile/me/modules/endometriosis', HOME = '/health/modules/endometriosis', SYM = '/health/symptoms', MED = '/health/medications', TOLD = '/health/modules/pain';
 const CLOSE = { at: [0, 0.54, 0.5], zoom: 3.3, rot: 0.16, tilt: 0 }; // the lower half of her tummy
@@ -117,7 +117,7 @@ export default function Endo({ today, stage, night, covered, stamp, at = 0, onBo
   const tell = (what, undo = null) => { if (!live.current) return; clearTimeout(timer.current); setToast({ what, undo }); timer.current = setTimeout(() => live.current && setToast(null), undo ? 8000 : 5000); };
   const open = (k, what = null) => { if (!sheet) last.current = document.activeElement; setErr(''); setToast(null); setOne(what); if (k === 'help') helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   const shut = (saved) => { if (working.current && saved !== true) return; setSheet(''); setErr(''); goBack.current = true; const next = after.current; after.current = null; next?.(); };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   /** Another screen opens on top; coming back lands on the button that led there. */
   const lead = (work) => { shut(); setTimeout(work, 0); };
   /** One thing at a time, so that two quick taps never save twice. In a sheet, what went wrong is said there. */
@@ -261,7 +261,7 @@ export default function Endo({ today, stage, night, covered, stamp, at = 0, onBo
   return (
     <div className={`fm fu sg mj ev1 cd1 pc1 en1${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Endometriosis</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Endometriosis</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : off ? <section className="c1" aria-label="Your endometriosis space"><div className="pcs"><h2>One place for your endometriosis</h2><p className="foot">Where it hurts, when, what it stops you doing and what you said after a medicine. It uses what you have already logged, so there is nothing to type again.</p>{picture({}, 'A woman’s body, tummy and hips')}<div className="pca"><button className="add1" disabled={wait} onClick={start}>{busy === 'open' ? 'Opening…' : 'Open my space'}</button></div><p className="foot">You can turn it off any time in Conditions. Your records stay.</p></div></section>

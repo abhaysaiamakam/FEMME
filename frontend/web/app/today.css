@@ -69,7 +69,8 @@ background:linear-gradient(180deg,#14060d 0%,#2a0c19 30%,#481526 62%,#33101d 100
 .wait .bud{width:26px;height:44px;border-radius:80% 10% 80% 10%;background:#e8606a;animation:breathe 1.6s ease-in-out infinite}
 @keyframes breathe{50%{transform:scale(1.18);opacity:.6}}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
-@container (max-width:359px){.fm .help{padding:0 14px}.help svg{display:none}.acts{flex-direction:column}.fm h1{font-size:26px}}
+@container (max-width:429px){.fm .help{padding:0 12px}.help svg{display:none}}
+@container (max-width:359px){.acts{flex-direction:column}.fm h1{font-size:26px}}
 @container (min-width:960px){
 .scroll{padding:28px 40px 28px 264px;display:grid;grid-template-columns:minmax(0,1fr) 396px;grid-template-rows:auto 1fr;column-gap:44px;align-content:start}
 .top{grid-column:1/3;max-width:none;width:100%;margin:0;padding:0}

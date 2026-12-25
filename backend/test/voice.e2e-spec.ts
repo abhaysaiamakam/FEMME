@@ -54,6 +54,12 @@ describe('Voice routes (e2e, S1)', () => {
     await app?.close();
   });
 
+  it('says whether a voice engine is connected, to a signed-in woman only', async () => {
+    await http().get('/ai/voice/status').expect(401);
+    const her = await woman([]);
+    expect((await http().get('/ai/voice/status').set(her.auth).expect(200)).body).toEqual({ available: true, maxSeconds: 60 });
+  });
+
   it('needs a login, and answers a signed-in woman with a transcript she can check, saving nothing', async () => {
     await http().post('/ai/voice/transcriptions').attach('file', wav(1), 'a.wav').expect(401);
     const her = await woman();

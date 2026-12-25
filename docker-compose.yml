@@ -8,7 +8,7 @@
 # Everything here is made-up data on this computer only. Not for real health information.
 # For working on the code, use docker-compose.dev.yml (README.md, "Local development").
 #
-# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (8025), GOOGLE_CLIENT_ID, FEMME_AI_PROVIDER, FEMME_AI_API_KEY, FEMME_AI_MODEL.
+# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (8025), GOOGLE_CLIENT_ID, FEMME_AI_API_KEY (Claude), FEMME_AI_MODEL.
 
 name: femme
 
@@ -124,11 +124,16 @@ services:
       FEMME_CONTENT_SERVING: enabled
       FEMME_CONDITION_MODULES: preview
       FEMME_PROACTIVE_SCHEDULER: "on"
-      # For accounts nobody has used yet (README.md). Not a secret: they are empty, made up, and on this computer only.
-      FEMME_DEMO_NEW_PASSWORD: &newcomer Hello-FEMME-2026
-      FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-disabled}
+      # The one password of every account (README.md). Not a secret: the accounts are made up, and on this computer only.
+      FEMME_DEMO_NEW_PASSWORD: &everyone Hello-FEMME-2026
+      FEMME_DEMO_WOMEN_PASSWORD: *everyone
+      FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-${FEMME_AI_API_KEY:+claude}}
       FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:-}
-      FEMME_AI_MODEL: ${FEMME_AI_MODEL:-}
+      FEMME_AI_MODEL: ${FEMME_AI_MODEL:-claude-haiku-5-5}
+      FEMME_AI_TIMEOUT_MS: "60000"
+      FEMME_AI_QUESTIONS_PER_HOUR: "300"
+      FEMME_AI_QUESTIONS_PER_DAY: "1000"
+      FEMME_AI_BUDGET_FILE: /data/ai-budget.json
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       SMTP_HOST: mailpit
       SMTP_PORT: "1025"
@@ -201,7 +206,9 @@ services:
     environment:
       SITE: http://localhost:${FEMME_PORT:-3000}
       INBOX: http://localhost:${FEMME_MAIL_PORT:-8025}
-      NEW_PASSWORD: *newcomer
+      PASSWORD: *everyone
+      FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-${FEMME_AI_API_KEY:+claude}}
+      FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:+given}
     command: ["node", "scripts/demo-ready.mjs"]
     volumes:
       - files:/data:ro

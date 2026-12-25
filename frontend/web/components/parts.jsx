@@ -1,11 +1,16 @@
 'use client';
+import { useSyncExternalStore } from 'react';
 import { ApiError, api, isDemonstration } from '../lib/api';
 import { ICON } from '../lib/icons.js';
+import { flipTheme, onTheme, theme } from '../lib/theme.js';
 
 export const quiet = (promise) => promise.catch((error) => { if (error instanceof ApiError && error.status === 401) throw error; return null; });
 
 export const Icon = ({ d, size = 24, width = 1.8 }) => <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flex: 'none' }}><path d={d} /></svg>;
 export const LIFEBUOY = 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8.4a3.6 3.6 0 1 0 0 7.200 3.6 3.6 0 0 0 0-7.200M5.600 5.600l3.800 3.800M14.600 14.600l3.800 3.800M18.400 5.600l-3.800 3.800M9.400 14.600l-3.800 3.800';
+const SUN = 'M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400', MOON = 'M20 14.200A8.200 8.200 0 0 1 9.800 4a8.200 8.200 0 1 0 10.200 10.200z';
+/** Light or dark, in the right corner of every screen. The picture is what a tap brings. */
+export const ThemeButton = () => { const dark = useSyncExternalStore(onTheme, theme, () => 'light') === 'dark'; return <button type="button" className="icon thswitch" aria-label={dark ? 'Use the light theme' : 'Use the dark theme'} onClick={flipTheme}><Icon d={dark ? SUN : MOON} size={23} width={1.9} /></button>; };
 const TABS = [['Today', ICON.today], ['Calendar', ICON.visit], ['Log', ICON.plus], ['Insights', ICON.chart], ['FEMME AI', ICON.chat]];
 
 export const Face = ({ mood }) => (

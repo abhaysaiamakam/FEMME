@@ -32,7 +32,7 @@ export default function Stage() {
   const signedOut = useCallback(() => { setAccessToken(null); setAt('flow'); }, []);
   if (at === 'today') return <Today onSignedOut={signedOut} />;
   if (at === 'lost') return <div className="fm"><main className="wait" role="alert"><h1>FEMME can’t be reached</h1><p>Check your internet, then try again.</p><button className="go" onClick={again}>Try again</button><button className="txt" onClick={() => setAt('flow')}>Go to the welcome screens</button></main></div>;
-  return <main style={{ position: 'fixed', inset: 0, overflow: 'hidden', background: '#1c0810' }}>{at === 'flow' || at === 'setup' ? <Welcome onDay={toDay} setup={at === 'setup'} /> : null}</main>;
+  return <main style={{ position: 'fixed', inset: 0, overflow: 'hidden', background: 'var(--o-back)' }}>{at === 'flow' || at === 'setup' ? <Welcome onDay={toDay} setup={at === 'setup'} /> : null}</main>;
 }
 
 /** The first screens are drawn at phone size and scaled to whatever window they are in. */
@@ -49,7 +49,7 @@ function Welcome({ onDay, setup }: { onDay: () => void; setup: boolean }) {
   return (
     <div style={{ position: 'absolute', left: '50%', top: '50%', width: 390, height: 844, transform: `translate(-50%, -50%) scale(${scale})` }}>
       <LiveFlow onDay={onDay} setup={setup} />
-      {demo ? <div role="note" style={{ position: 'absolute', left: 0, right: 0, bottom: 4, textAlign: 'center', fontSize: 11, fontFamily: "'Anek Latin', system-ui, sans-serif", color: '#c98f86', pointerEvents: 'none' }}>Demonstration. Not clinically reviewed.</div> : null}
+      {demo ? <div role="note" style={{ position: 'absolute', left: 0, right: 0, bottom: 4, textAlign: 'center', fontSize: 11, fontFamily: "'Anek Latin', system-ui, sans-serif", color: 'var(--o-soft)', pointerEvents: 'none' }}>Demonstration. Not clinically reviewed.</div> : null}
     </div>
   );
 }

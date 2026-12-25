@@ -23,7 +23,7 @@ const TOPICS: readonly Topic[] = [
   { words: /\b(endometrios\w*|adenomyos\w*|pelvic pain|cramp\w*)\b/i, categories: ['CONDITIONS', 'REPRODUCTIVE', 'MEDICATIONS'] },
   { words: /\b(migraine\w*|headache\w*|aura)\b/i, categories: ['CONDITIONS', 'REPRODUCTIVE', 'MEDICATIONS'] },
   { words: /\b(pmdd|premenstrual)\b/i, categories: ['CONDITIONS', 'REPRODUCTIVE'] },
-  { words: /\b(symptom\w*|pain|nausea|fatigue|tired|dizz\w*|fever|rash|condition\w*|diagnos\w*)\b/i, categories: ['CONDITIONS'] },
+  { words: /\b(symptom\w*|hot flash\w*|hot flush\w*|night sweats?|bloat\w*|acne|skin|hair (?:loss|growth)|pain|nausea|fatigue|tired|dizz\w*|fever|rash|condition\w*|diagnos\w*)\b/i, categories: ['CONDITIONS'] },
   { words: /\b(medicine\w*|medication\w*|tablet\w*|pill|pills|dose|doses|dosage|prescri\w*|metformin|supplement\w*|vitamin\w*|side effect\w*|i take|i am taking|i'm taking|i am on|i'm on|taking)\b/i, categories: ['MEDICATIONS', 'PROFILE'] },
   { words: /\b(lab|labs|test|tests|result|results|report|reports|blood test|hormone\w*|hba1c|ferritin|vitamin d|cholesterol|glucose test)\b/i, categories: ['LABS_AND_DOCUMENTS', 'CONDITIONS'] },
   { words: /\b(weight|bmi|blood pressure|bp|glucose|sugar|heart rate|pulse|temperature|height|measurement\w*)\b/i, categories: ['MEASUREMENTS'] },
@@ -33,7 +33,7 @@ const TOPICS: readonly Topic[] = [
   // a report she uploaded (M13.4 D23): the values read from it, beside her confirmed results
   { words: /\b(report|reports|scan|scans|document|documents|uploaded|upload|blood test|lab report|printout|paperwork|result sheet)\b/i, categories: ['DOCUMENT_EXTRACTS', 'LABS_AND_DOCUMENTS', 'CONDITIONS'] },
   // wellness (M14.5 D5): read when she turned the kind on; the words are the ones that used to be withheld, plus the mood and energy ones
-  { words: /\b(sleep|slept|insomnia|nap\w*|diet|food|ate|eating|meal\w*|exercis\w*|workout\w*|steps|activity|active|fitness|consisten\w*|water|hydrat\w*|mood|stress\w*|anxi\w*|feeling|wellbeing)\b/i, categories: ['LIFESTYLE'] },
+  { words: /\b(sleep|sleeping|slept|insomnia|nap\w*|diet|food|ate|eat|eating|eaten|drink|drinks|drinking|drank|drunk|meal\w*|exercis\w*|workout\w*|steps|activity|active|fitness|consisten\w*|water|hydrat\w*|mood|stress\w*|anxi\w*|feeling|wellbeing)\b/i, categories: ['LIFESTYLE'] },
   // Hindi, Telugu and Kannada (M14.5 D18): a draft lexicon of common words in their own script, and the usual romanised spellings, so a question about
   // each part of the platform reaches the same categories as its English one. Engineering draft, not clinical; to be reviewed by a native speaker.
   { words: /नींद|నిద్ర|ನಿದ್ರೆ|\b(neend|nidra|nidre)\b|खाना|आहार|पानी|व्यायाम|तनाव|मूड|ఆహారం|నీరు|వ్యాయామం|ఒత్తిడి|ಆಹಾರ|ನೀರು|ವ್ಯಾಯಾಮ|ಒತ್ತಡ|\b(khana|paani|vyayam|tanav|aaharam|neeru|vyayamam|ottidi|ahara|vyayama|ottada)\b/i, categories: ['LIFESTYLE'] },
@@ -184,4 +184,15 @@ export function carryOver(current: IdentifiedNeeds, question: string, earlierQue
     return { categories: [...categories], overview: false, withheld: current.withheld, intent, subjects: before.subjects, timeScope: current.timeScope ?? before.timeScope, carried: true };
   }
   return current;
+}
+
+/** Words a question is made of that say nothing about which record is meant. */
+const PLAIN_WORDS = new Set(['what', 'when', 'where', 'which', 'does', 'mean', 'means', 'come', 'comes', 'have', 'about', 'around', 'before', 'after', 'during', 'last', 'latest', 'tell', 'show', 'explain', 'summarise', 'summarize', 'history', 'record', 'records', 'recorded', 'this', 'that', 'these', 'those', 'with', 'from', 'your', 'mine', 'experience', 'month', 'months', 'week', 'weeks', 'year', 'should', 'could', 'would', 'health', 'help', 'understand', 'going', 'today', 'page', 'often', 'take', 'taking', 'much', 'many']);
+/** The same thing under two names in her records. Naming only, never a clinical link. */
+const SAME_NAME: ReadonlyArray<readonly string[]> = [['migraine', 'headache'], ['period', 'menstrual', 'cycle'], ['medicine', 'medication', 'tablet'], ['sugar', 'glucose'], ['thyroid', 'tsh'], ['sleeping', 'slept', 'sleep'], ['eat', 'eaten', 'ate', 'eating', 'food', 'meal'], ['drink', 'drunk', 'drank', 'drinking', 'water'], ['active', 'activity', 'exercise'], ['move', 'movement', 'kick'], ['flashe', 'flushe', 'flush', 'flash']];
+
+/** The words of a question that can name a record, each with its other names. */
+export function wordsOf(question: string): string[] {
+  const found = (question.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []).filter((word) => word.length > 2 && !PLAIN_WORDS.has(word)).map((word) => (word.length > 4 ? word.replace(/ies$/, 'y').replace(/s$/, '') : word));
+  return [...new Set(found.flatMap((word) => SAME_NAME.find((names) => names.includes(word)) ?? [word]))].filter((word) => word.length > 3 || /\d/.test(word) || word === 'tsh');
 }

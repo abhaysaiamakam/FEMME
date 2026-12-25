@@ -5,7 +5,7 @@ import { Capacitor } from '@capacitor/core';
 import { api } from '../lib/api';
 import { say } from '../lib/calendar.js';
 import { SPANS, rangeOf } from '../lib/pcos.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 /** What every condition space shares: it lies over another screen, opens small sheets, saves one thing at a time, offers Undo and makes a summary. */
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18';
@@ -72,7 +72,7 @@ export function useSpace({ covered, stamp, load, up = UP, onChanged, onLog, onCl
   /** Undo stays on offer when our side answered that nothing was saved. */
   const undone = (work) => { const undo = () => run('undo', async () => { await work(); changed(); tell('Undone'); }, false, undo); return undo; };
   const urgent = (found) => { setWarn(found); helped(); setSheet('warn'); };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   /** Another screen opens on top; coming back lands on the button that led there. */
   const lead = (work) => { shut(); setTimeout(work, 0); };
   return { sheet, setSheet, one, setOne, err, setErr, busy, wait: !!busy, toast, setToast, help, warn, live, box, head, covered, lost, words, tell, changed, open, shut, go, run, once, undone, urgent, tab, lead };
@@ -110,7 +110,7 @@ export function Space({ sp, root, name, night, ready, failed, onRetry, off, open
   return (
     <div className={`fm fu sg mj ev1 cd1 pc1 en1 ${root}${night ? ' night' : ''}`}>
       <main className="scroll" {...hidden}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => sp.go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={sp.head}>{name}</h1><button className="help" onClick={() => sp.open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => sp.go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={sp.head}>{name}</h1><button className="help" onClick={() => sp.open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {ready === 'failed' ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={onRetry}>Try again</button></section>
             : ready === 'wait' ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>{opening ?? `Opening your ${/^[A-Z]{2}/.test(name) ? name : name.toLowerCase()} space`}</p></section> : ready === 'off' ? off : children}

@@ -20,7 +20,7 @@ import { dayOf } from '../lib/log.js';
 import { AREAS, GUESS, MOST, PAPER, ROWS, SKY, SOON, URGENT, WITH, answersOf, aroundOf, attackMore, attacksOf, clockOf, guessesOf, headOf, leadOf, lineOf, longWords, monthsOf, pad, placeWords, plainLine, sinceOf, tabletsOf, unmarkedOf, whenWords, withOf, wrongTimes } from '../lib/migraine.js';
 import { SPANS, dayWord, paperOf, rangeOf } from '../lib/pcos.js';
 import BodyView from './BodyView.jsx';
-import { HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', RIGHT = 'M9 5l7 7-7 7', TICK = 'M6 12.5l4 4 8-9', MOON = 'M19 14.500A8 8 0 0 1 9.500 5a8 8 0 1 0 9.500 9.500z', SPACE = '/health/profile/me/modules/migraine', HOME = '/health/modules/migraine', SYM = '/health/symptoms', MED = '/health/medications';
 const up = (t) => t.replace(/^./, (x) => x.toUpperCase()), low = (t) => t[0].toLowerCase() + t.slice(1), onDay = (d, today) => dayWord(d, today).replace(/^(?=\d)/, 'on ');
@@ -115,7 +115,7 @@ export default function Migraine({ today, stage, night: dark, covered, stamp, at
   const open = (k, what = null) => { if (!sheet) { last.current = document.activeElement; inner.current = false; } setErr(''); setToast(null); setOne(what); if (k === 'help') helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   /** A small question opened from one migraine goes back to it. */
   const shut = (saved) => { if (working.current && saved !== true) return; setErr(''); if (inner.current) { inner.current = false; setSheet('one'); return; } setSheet(''); goBack.current = true; };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   const lead = (work) => { inner.current = false; shut(); setTimeout(work, 0); };
   /** One thing at a time, so that two quick taps never save twice. In a sheet, what went wrong is said there. */
   const run = async (what, work, inSheet) => {
@@ -316,7 +316,7 @@ export default function Migraine({ today, stage, night: dark, covered, stamp, at
   return (
     <div className={`fm fu sg mj ev1 cd1 pc1 en1 mi1${night ? ' night' : ''}${calm ? ' calm' : ''}`}>
       <main className="scroll" {...under}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Migraine</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Migraine</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : off ? <section className="c1" aria-label="Your migraine space"><div className="pcs"><h2>One place for your migraines</h2><p className="foot">One tap when it starts and one when it stops. FEMME keeps the time, and your screen goes dim while it lasts.</p>{picture}<div className="pca"><button className="add1" disabled={wait} onClick={start}>{busy === 'open' ? 'Opening…' : 'Open my space'}</button></div><p className="foot">You can turn it off any time in Conditions. Your records stay.</p></div></section>

@@ -2,6 +2,9 @@ import { AiFailure, type AiCompletion, type AiProvider, type AiRequest, type Pro
 
 const ENDPOINT = 'https://api.anthropic.com/v1/messages';
 const VERSION = '2023-06-01';
+/** Models that think before they answer unless told otherwise; what they think counts toward `max_tokens`, so an answer's own limit would cut it off. */
+const THINKS = /^claude-(?:fable|mythos|(?:opus|sonnet|haiku)-5)/;
+const THINKING_TOKENS = 4000;
 
 /**
  * The Claude API through its public HTTP interface, no SDK. The key and model come from configuration (never from code, never logged,
@@ -12,6 +15,8 @@ export class ClaudeProvider implements AiProvider {
   readonly key = 'claude' as const;
   readonly terms: ProviderTerms = { retention: 'ZERO', training: 'NEVER', region: 'UNSPECIFIED', realData: false };
 
+  readonly thinkingTokens: number;
+
   // ES private fields: the key never appears if this object is logged or serialised
   readonly #apiKey: string;
   readonly #model: string;
@@ -20,6 +25,7 @@ export class ClaudeProvider implements AiProvider {
   constructor(apiKey: string, model: string, fetcher: typeof fetch = fetch) {
     this.#apiKey = apiKey;
     this.#model = model;
+    this.thinkingTokens = THINKS.test(model) ? THINKING_TOKENS : 0;
     this.#fetcher = fetcher;
   }
 
@@ -31,7 +37,7 @@ export class ClaudeProvider implements AiProvider {
         redirect: 'error',
         signal,
         headers: { 'content-type': 'application/json', 'x-api-key': this.#apiKey, 'anthropic-version': VERSION },
-        body: JSON.stringify({ model: this.#model, max_tokens: request.maxOutputTokens, system: request.system, messages: request.messages }),
+        body: JSON.stringify({ model: this.#model, max_tokens: request.maxOutputTokens + this.thinkingTokens, system: request.system, messages: request.messages }),
       });
     } catch (error) {
       if (signal.aborted) throw new AiFailure('AI_TIMEOUT', 504);

@@ -145,27 +145,39 @@ export function factOf(category: AiCategory, item: Observation | Span): Omit<AiF
   };
 }
 
+/** How many records named by the question's own words are brought forward, so that they never crowd out the rest. */
+export const MAX_ASKED_FOR = 12;
+
 /**
  * Orders and caps a request's facts. What describes her, what she asked about by name and what is still going on come first, then
  * everything else by date, newest first; what does not fit is counted (and counted by kind), never silently dropped. Tokens are
- * given in the final order. A fact about a record she named in her question (`focus`) is ranked with what describes her.
+ * given in the final order. A fact about a record she named in her question (`focus`) is ranked with what describes her. The newest
+ * {@link MAX_ASKED_FOR} records whose name is one of the question's own words (`asked`) come next, before other dated records: a question
+ * about headaches brings her headaches.
  */
-export function arrange(facts: ReadonlyArray<Omit<AiFact, 'token'>>, focus: readonly string[] = []): { facts: AiFact[]; dropped: number; droppedByCategory: Record<string, number> } {
+export function arrange(facts: ReadonlyArray<Omit<AiFact, 'token'>>, focus: readonly string[] = [], asked: readonly string[] = []): { facts: AiFact[]; dropped: number; droppedByCategory: Record<string, number> } {
   const named = focus.map((label) => label.toLowerCase()).filter((label) => label.length >= 3);
-  const rank = (fact: Omit<AiFact, 'token'>) => (fact.subject && named.some((label) => fact.subject!.toLowerCase().includes(label)) ? 0 : fact.rank ?? (fact.when === null ? 0 : fact.flags.includes('OPEN_ENDED') ? 1 : 2));
+  const askedFor = new Set(asked.length === 0 ? [] : [...facts]
+    .filter((fact) => fact.subject && asked.some((word) => fact.subject!.toLowerCase().includes(word)))
+    .sort((a, b) => (b.when ?? '').localeCompare(a.when ?? '') || a.ref.id.localeCompare(b.ref.id))
+    .slice(0, MAX_ASKED_FOR));
+  const rank = (fact: Omit<AiFact, 'token'>) => {
+    if (fact.subject && named.some((label) => fact.subject!.toLowerCase().includes(label))) return 0;
+    const own = fact.rank ?? (fact.when === null ? 0 : fact.flags.includes('OPEN_ENDED') ? 1 : 2);
+    return askedFor.has(fact) ? Math.min(own, 1.5) : own;
+  };
   const ordered = [...facts].sort((a, b) => rank(a) - rank(b) || (b.when ?? '').localeCompare(a.when ?? '') || a.ref.id.localeCompare(b.ref.id));
-  const kept: Array<Omit<AiFact, 'token'>> = [];
-  const droppedByCategory: Record<string, number> = {};
+  // the records she asked about get their room first; long calculation notes must not push them out. The order itself stays the one above.
+  const room = new Set<Omit<AiFact, 'token'>>();
   let characters = 0;
-  for (const fact of ordered) {
-    if (kept.length >= MAX_FACTS || characters + fact.text.length > MAX_FACT_CHARACTERS) {
-      const key = fact.category ?? 'MEMORY';
-      droppedByCategory[key] = (droppedByCategory[key] ?? 0) + 1;
-      continue;
-    }
-    kept.push(fact);
+  for (const fact of [...ordered.filter((entry) => askedFor.has(entry)), ...ordered.filter((entry) => !askedFor.has(entry))]) {
+    if (room.size >= MAX_FACTS || characters + fact.text.length > MAX_FACT_CHARACTERS) continue;
+    room.add(fact);
     characters += fact.text.length;
   }
+  const kept = ordered.filter((fact) => room.has(fact));
+  const droppedByCategory: Record<string, number> = {};
+  for (const fact of ordered) if (!room.has(fact)) droppedByCategory[fact.category ?? 'MEMORY'] = (droppedByCategory[fact.category ?? 'MEMORY'] ?? 0) + 1;
   return { facts: kept.map((fact, index) => ({ ...fact, token: `R${index + 1}` })), dropped: ordered.length - kept.length, droppedByCategory };
 }
 

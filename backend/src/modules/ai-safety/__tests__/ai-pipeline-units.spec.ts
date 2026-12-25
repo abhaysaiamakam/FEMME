@@ -4,11 +4,12 @@ import path from 'node:path';
 
 import { describe, expect, it, vi } from 'vitest';
 
+import { wordsOf } from '../../ai-orchestrator/ai-question.js';
 import { screenLimit } from '../../ai-orchestrator/ai-safety-precheck.js';
 import { AiFailure } from '../../ai-platform/ai-provider.js';
 import { AiAnswerPipeline } from '../ai-answer-pipeline.service.js';
 import { answerProblems } from '../ai-answer-wording.js';
-import { FALLBACK_LINES, fallbackAnswer, MAX_FALLBACK_RECORDS } from '../ai-fallback.js';
+import { FALLBACK_LINES, fallbackAnswer, inFallbackOrder, MAX_FALLBACK_RECORDS } from '../ai-fallback.js';
 import { STANDING_CARE_LINE } from '../ai-output-guard.js';
 import { AiSafetyMetrics } from '../ai-safety-metrics.service.js';
 import { answer, context, fact, NO_SCREEN } from './ai-safety-fixtures.js';
@@ -27,6 +28,42 @@ describe('the wording FEMME itself writes (M13.3 stage C)', () => {
     // these say the check is not an assessment; they must not read as a reassurance
     for (const line of limits) expect(answerProblems(line), line).toEqual([]);
     expect(new Set(limits).size).toBe(4);
+  });
+});
+
+describe('which records a model-free answer shows first', () => {
+  const facts = [
+    { domain: 'journey-timeline', text: 'Her health timeline holds: symptoms 3.' },
+    { domain: 'medications', text: "Medication: 'Metformin'" },
+    { domain: 'symptoms', text: "Symptom: 'Headache' (severe)" },
+    { domain: 'symptoms', text: "Symptom: 'Bloating' (mild)" },
+  ];
+
+  it('puts what she named first and the outlines last, and leaves nothing out', () => {
+    const order = inFallbackOrder(facts, 'When do my migraines come?').map((entry) => entry.text);
+    expect(order).toEqual([facts[2].text, facts[1].text, facts[3].text, facts[0].text]);
+    expect(inFallbackOrder(facts, 'hello?').map((entry) => entry.text)).toEqual([facts[1].text, facts[2].text, facts[3].text, facts[0].text]);
+  });
+
+  it('reads only the words that can name a record', () => {
+    expect(wordsOf('What does HbA1c mean?')).toEqual(['hba1c']);
+    expect(wordsOf('When was my last period?')).toEqual(['period', 'menstrual', 'cycle']);
+    expect(wordsOf('what about that?')).toEqual([]);
+    expect(wordsOf('What allergies do I have?')).toEqual(['allergy']);
+    expect(wordsOf('How have I been sleeping?')).toContain('sleep');
+  });
+
+  it('shows the medicine before its doses, which are only linked to it', () => {
+    const facts = [fact('R1', "Dose: 'Dose' (taken) [linked to medication R2]"), fact('R2', "Medication: 'Iron tablet' (active)")];
+    expect(inFallbackOrder(facts, 'What medicines do I take?').map((entry) => entry.text)).toEqual([facts[1].text, facts[0].text]);
+  });
+
+  it('still says how many more there are', () => {
+    const many = Array.from({ length: 20 }, (_, index) => fact(`R${index + 1}`, index === 19 ? "Symptom: 'headache'" : `Symptom: 'other ${index}'`));
+    const out = fallbackAnswer(context(many), NO_SCREEN, { question: 'my headaches' });
+    expect(out.text.indexOf("'headache'")).toBeGreaterThan(0);
+    expect(out.text.indexOf("'headache'")).toBeLessThan(out.text.indexOf("'other 0'"));
+    expect(out.text).toContain(FALLBACK_LINES.more(MAX_FALLBACK_RECORDS, 20));
   });
 });
 

@@ -1,4 +1,5 @@
 import type { AiContext } from '../ai-orchestrator/ai-context.service.js';
+import { wordsOf } from '../ai-orchestrator/ai-question.js';
 import { type CareCode } from './ai-answer-codes.js';
 import { ENGLISH_WORDING, type Wording } from './ai-wording.js';
 import { educationText, type EducationCandidate } from './ai-education.service.js';
@@ -30,16 +31,31 @@ export const FALLBACK_LINES = {
 const clip = (value: string): string => (value.length > MAX_STATEMENT_CHARACTERS - 20 ? `${value.slice(0, MAX_STATEMENT_CHARACTERS - 21).trimEnd()}…` : value);
 
 /**
+ * Which records are shown first when there is no model to choose: the ones that name what she asked about, then her other records, then the
+ * outlines FEMME counted (her pages and her timeline). Nothing is left out or changed here; the order of the context is kept inside each group.
+ */
+export function inFallbackOrder<T extends { domain: string; text: string }>(facts: readonly T[], question: string): T[] {
+  const words = wordsOf(question);
+  const place = (fact: T): number => {
+    // what a record is linked to is not what it is: a dose does not count as a medicine
+    const text = fact.text.toLowerCase().replace(/ \[linked to [^\]]*\]/g, '');
+    return (words.some((word) => text.includes(word)) ? 0 : 2) + (fact.domain.startsWith('journey-') ? 1 : 0);
+  };
+  return facts.map((fact, index) => ({ fact, index, place: place(fact) })).sort((a, b) => a.place - b.place || a.index - b.index).map((entry) => entry.fact);
+}
+
+/**
  * The answer FEMME gives when the model cannot or may not (M13.3 plan D8): **no model, no reading, no wording of the model's**. The
  * records the context found, each as it was recorded with its date and where it came from, the limits of the request, the reviewed
  * urgent guidance first when something matched, and the standing care line. It is the same renderer as a model answer, so an
  * urgent guidance is never missing from it.
  */
-export function fallbackAnswer(context: AiContext, screen: ScreenResult | null, options: { education?: readonly EducationCandidate[]; requiredCare?: readonly CareCode[]; wording?: Wording; leadNotice?: string } = {}): GuardedAnswer {
+export function fallbackAnswer(context: AiContext, screen: ScreenResult | null, options: { education?: readonly EducationCandidate[]; requiredCare?: readonly CareCode[]; wording?: Wording; leadNotice?: string; question?: string } = {}): GuardedAnswer {
   const wording = options.wording ?? ENGLISH_WORDING;
   const statements: Statement[] = [...(options.leadNotice ? [{ type: 'LIMIT', text: options.leadNotice, cites: [] } as Statement] : []), { type: 'LIMIT', text: wording.fallback.intro, cites: [] }];
   if (context.facts.length === 0) statements.push({ type: 'LIMIT', text: wording.fallback.none, cites: [] });
-  for (const fact of context.facts.slice(0, MAX_FALLBACK_RECORDS)) {
+  const ordered = options.question ? inFallbackOrder(context.facts, options.question) : context.facts;
+  for (const fact of ordered.slice(0, MAX_FALLBACK_RECORDS)) {
     statements.push({ type: 'RECORD', text: clip(`${fact.when ? `${fact.when}: ` : ''}${fact.text}`), cites: [fact.token] });
   }
   if (context.facts.length > MAX_FALLBACK_RECORDS) statements.push({ type: 'LIMIT', text: wording.fallback.more(MAX_FALLBACK_RECORDS, context.facts.length), cites: [] });

@@ -7,7 +7,7 @@ import { say } from '../lib/calendar.js';
 import { AMOUNTS, REASONS, SUPPORT, WEEKDAYS, aboutOf, againAt, amountOf, answeredToday, choicesFor, everyOf, laterChoices, nextOf, plain, quietReasons, stepsOf, supportOf, waitingOf, weekOf, whyOf } from '../lib/followups.js';
 import { ICON as I } from '../lib/icons.js';
 import { MOODS } from '../lib/moods.js';
-import { Face, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, Face, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', LOOK_FOR = 60_000;
 const TIMES = [['Morning', '09:00'], ['Afternoon', '14:00'], ['Evening', '19:00']];
@@ -228,12 +228,12 @@ export default function FollowUps({ onMeds, today, stage, night, covered, stamp,
   const under = due ? `${about.name}${at ? `, ${everyOf(at).replace('Every', 'every')}` : ''}` : mine ? busy && !mine.id ? 'Saving…' : picked ? MOODS[mine.mood].reply : 'You answered this today. Tap another face to change it.' : none ? 'One small question, on the days and at the time you choose. Stop whenever you like.' : active ? later.length ? againAt(later[0].deferUntil, today) : nextOf(got.schedules, got.conditions, now, today) : 'Switch one on below whenever you like.';
   const amounts = (list) => <fieldset className="ops"><legend className="aloud">How much FEMME points out</legend>{list.map(([k, a, b]) => <label className="op" key={k}><input type="radio" name="amount" checked={amount === k} onChange={() => setAmount(k)} /><span><b>{a}</b><span className="s">{b}</span></span></label>)}</fieldset>;
   const title = { help: 'Get help now', care: care?.title ?? 'Please get advice about this', why: 'Why this?', no: 'What is not right?', later: 'When shall I ask again?', amount: 'What FEMME points out', quiet: 'Why so little?', allow: 'May FEMME look at your records?', words: 'What’s behind it?', add: form?.id ? form.name : 'A new check-in' }[sheet];
-  const tab = (i, label) => { if (i === 0) go(''); else if (i === 1) go('calendar'); else if (i === 2) log(''); else if (i === 3) go('insights'); else soon(label); };
+  const tab = (i, label) => { if (i === 0) go(''); else if (i === 1) go('calendar'); else if (i === 2) log(''); else if (i === 3) go('insights'); else go('ai'); };
 
   return (
     <div className={`fm fu${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back to Today" onClick={() => go('')}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Follow-ups</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back to Today" onClick={() => go('')}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Follow-ups</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>Follow-ups didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !got ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your follow-ups</p></section> : (

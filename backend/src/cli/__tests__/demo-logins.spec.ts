@@ -2,9 +2,10 @@ import { mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
+import * as argon2 from 'argon2';
 import { describe, expect, it } from 'vitest';
 
-import { DEMO_LOGIN_EMAILS, demoPasswords } from '../demo-logins.js';
+import { DEMO_LOGIN_EMAILS, demoPasswords, sharePassword } from '../demo-logins.js';
 
 describe('demo sign-ins', () => {
   const file = () => join(mkdtempSync(join(tmpdir(), 'femme-logins-')), 'logins');
@@ -24,5 +25,19 @@ describe('demo sign-ins', () => {
     const got = demoPasswords(path);
     expect(got.asha).toBe('chosen-by-the-owner');
     expect(readFileSync(path, 'utf8')).toContain(`MEERA_PASSWORD=${got.meera}`);
+  });
+
+  it('uses the one public password of the evaluators’ copy, also where a random one was kept before', () => {
+    const path = file();
+    demoPasswords(path);
+    expect(new Set(Object.values(demoPasswords(path, 'one-public-password')))).toEqual(new Set(['one-public-password']));
+    expect(readFileSync(path, 'utf8')).toContain('KAVYA_PASSWORD=one-public-password');
+  });
+
+  it('gives that password to women who had another one, and leaves the others alone', async () => {
+    const rows = [{ id: 'a', passwordHash: await argon2.hash('before-this-one') }, { id: 'b', passwordHash: await argon2.hash('one-public-password') }], updated: string[] = [];
+    const users = { findMany: async () => rows, update: async (args: object) => updated.push((args as { where: { id: string } }).where.id) };
+    expect(await sharePassword(users, 'one-public-password')).toBe(1);
+    expect(updated).toEqual(['a']);
   });
 });

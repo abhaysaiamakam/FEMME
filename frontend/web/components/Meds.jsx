@@ -14,7 +14,7 @@ import { clock } from '../lib/log.js';
 import { dayWord } from '../lib/measures.js';
 import { FORM, FORMS, HOW, PARTS, WEEK, byNeed, doneWords, doseBody, firstPart, formOf, goneWords, isLive, lastWords, linesOf, partOf, planProblem, planSteps, planWords, sumWords, tapPart, timeWord } from '../lib/meds.js';
 import { Pill, useMedicine } from './Medicine.jsx';
-import { HelpNow, Icon, Nav, guidance, helpResources } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7';
 const PATH = '/health/medications', FAR = 30, zone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -93,7 +93,7 @@ export default function Meds({ today, night, covered, stamp, at = 0, onLog, onCl
   const show = (k) => { if (!sheet) last.current = document.activeElement; setErr(''); setToast(null); if (k === 'help' || k === 'warn') helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   const step = (k) => { setErr(''); setSheet(k); };
   const shut = (saved) => { if (working.current && saved !== true) return; setSheet(''); setErr(''); goBack.current = true; };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   const put = (id, fn) => { changed.current = true; setMeds((l) => l.map((m) => (m.id === id ? { ...m, ...fn(m) } : m))); };
   /** One thing at a time, so that two quick taps never save the same dose twice. */
   const run = async (what, work) => {
@@ -275,7 +275,7 @@ export default function Meds({ today, night, covered, stamp, at = 0, onLog, onCl
   return (
     <div className={`fm fu sg mj ev1 md1${night ? ' night' : ''}`}>
       <main className="scroll" ref={scroll} {...inert}>
-        <header className="dh"><button className="icon" aria-label={picked ? 'Back to your medicines' : 'Back'} onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{picked ? picked.name : 'Medicines'}</h1><button className="help" onClick={() => show('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label={picked ? 'Back to your medicines' : 'Back'} onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{picked ? picked.name : 'Medicines'}</h1><button className="help" onClick={() => show('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !meds ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your medicines</p></section>

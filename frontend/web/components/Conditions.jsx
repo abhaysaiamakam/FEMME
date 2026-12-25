@@ -9,7 +9,7 @@ import '../app/conditions.css';
 import { api } from '../lib/api';
 import { MONTHS, NOWS, already, backBody, changeBody, formOf, freshForm, holdWords, inOrder, isOver, kindOf, kindsFor, lower, nameOf, newBody, ribbon, scaleOf, spaceOf, tellOf } from '../lib/conditions.js';
 import { ICON as I } from '../lib/icons.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', RIGHT = 'M9 5l7 7-7 7', PATH = '/health/conditions', SPACES = '/health/profile/me/modules', READY = ['pcos', 'endometriosis', 'migraine', 'thyroid', 'pmdd', 'adenomyosis', 'menopause']; // the spaces that have a screen of their own
 const Chips = ({ label, list, value, onPick }) => <div className="chips" role="group" aria-label={label}>{list.map(([k, name]) => <button type="button" key={k} className="chip" aria-pressed={value === k} onClick={() => onPick(k)}>{name}</button>)}</div>;
@@ -78,7 +78,7 @@ export default function Conditions({ today, stage, night, covered, at = 0, onSpa
   const show = (k) => { if (!sheet) last.current = document.activeElement; setErr(''); setToast(null); if (k === 'help') helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   const step = (k) => { setErr(''); setSheet(k); };
   const shut = (saved) => { if (working.current && saved !== true) return; setSheet(''); setErr(''); goBack.current = true; };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   const set = (o) => { setErr(''); setForm((f) => ({ ...f, ...o })); };
   const put = (c) => setList((l) => l.map((x) => (x.id === c.id ? c : x)));
   /** One thing at a time, so that two quick taps never save twice. In a sheet, what went wrong is said there. */
@@ -190,7 +190,7 @@ export default function Conditions({ today, stage, night, covered, at = 0, onSpa
   return (
     <div className={`fm fu sg mj ev1 cd1${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Conditions</h1><button className="help" onClick={() => show('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Conditions</h1><button className="help" onClick={() => show('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !list ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your conditions</p></section> : main()}

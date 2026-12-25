@@ -3,6 +3,7 @@ import { Fragment, Component } from 'react';
 
 import '../app/today.css';
 import { api } from '../lib/api';
+import { onTheme, theme } from '../lib/theme.js';
 import { ACTIONS, buildDay, iso, shift } from '../lib/day.js';
 import { waitingOf } from '../lib/followups.js';
 import { ICON } from '../lib/icons.js';
@@ -34,10 +35,11 @@ import Patterns from './Patterns.jsx';
 import Pcos from './Pcos.jsx';
 import Pregnancy from './Pregnancy.jsx';
 import Rhythms from './Rhythms.jsx';
+import Talk from './Talk.jsx';
 import Signs from './Signs.jsx';
 import Symptoms from './Symptoms.jsx';
 import QuickLog, { LOG_AT } from './QuickLog.jsx';
-import { Face, HelpNow, Icon, LIFEBUOY, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, Face, HelpNow, Icon, LIFEBUOY, Nav, helpResources, quiet } from './parts.jsx';
 
 const STALE_AFTER = 10 * 60_000, STALE_PREGNANT = 30_000; // while pregnant, checked almost every time she comes back, so an ended pregnancy never lingers here
 const SLOW = 45; // milliseconds a picture; above it the lotus is drawn smaller
@@ -46,10 +48,11 @@ const localDay = (value) => { const d = new Date(value); return iso(d.getTime() 
 
 /** Today: one screen from her own records, in the order that fits her stage and her choices. */
 export default class Today extends Component {
-  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, labs: false, time: false, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, find: false, days: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
+  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, labs: false, time: false, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, ai: false, find: false, days: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
 
   componentDidMount() {
     this.live = true;
+    this.offTheme = onTheme(() => this.live && this.forceUpdate());
     this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     this.onKey = (e) => {
       if (!this.state.sheet) return;
@@ -67,6 +70,7 @@ export default class Today extends Component {
   }
 
   componentWillUnmount() {
+    this.offTheme?.();
     this.live = false;
     cancelAnimationFrame(this.raf);
     clearTimeout(this.timer);
@@ -199,10 +203,15 @@ export default class Today extends Component {
   /** Calendar lies over Today, so coming back is instant. */
   calendar(edit = false, day = null) { this.calFrom = document.activeElement; this.set({ cal: { edit, day }, sheet: '', toast: '' }); }
   /** What closed the Calendar may lead on: Today is home, unless something under it has to close as well. */
-  dated = (next) => { if (this.live) this.setState((s) => ({ cal: null, calStamp: s.calStamp + (s.space || s.ins || s.time || s.find || s.days ? 1 : 0) }), () => { this.calFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  dated = (next) => { if (this.live) this.setState((s) => ({ cal: null, calStamp: s.calStamp + (s.space || s.ins || s.ai || s.time || s.find || s.days ? 1 : 0) }), () => { this.calFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   /** Insights is a tab of its own; the Calendar, Log and the body map open on top of it. */
   insights = () => { this.insFrom = document.activeElement; this.set({ ins: true, sheet: '', toast: '' }); };
   insighted = (next) => { if (this.live) this.setState({ ins: false }, () => { this.insFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  /** FEMME AI is a tab of its own too. The chat she had open is there again when she comes back to it. */
+  talk = () => { this.talkFrom = document.activeElement; this.set({ ai: true, sheet: '', toast: '' }); };
+  talked = (next) => { if (this.live) this.setState({ ai: false }, () => { this.talkFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  /** The rest of an answer, or the record it came from, opens on top of the chat. */
+  openFor = (at) => ({ calendar: () => this.calendar(), labs: this.labs, meds: this.meds, conditions: this.conditions, history: this.past, timeline: this.history, measures: () => this.measure(), everyday: () => this.every(), body: () => this.body(), signs: () => this.signs(), PCOS: () => this.space('pcos') })[at]?.();
   /** The search for patterns and her daily rhythms both lie over Insights; other screens open on top of them. */
   find = () => { this.findFrom = document.activeElement; this.set({ find: true, sheet: '', toast: '' }); };
   finded = (next) => { if (this.live) this.setState((s) => ({ find: false, calStamp: s.calStamp + 1 }), () => { this.findFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
@@ -210,15 +219,15 @@ export default class Today extends Component {
   rhythmed = (next) => { if (this.live) this.setState({ days: false }, () => { this.daysFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   /** Follow-ups lies over Today as well; what she chose there can lead on to the Calendar. */
   follow() { this.folFrom = document.activeElement; this.set({ follow: true, sheet: '', toast: '' }); }
-  followed = (next) => { if (this.live) this.setState({ follow: false }, () => { this.folFrom?.focus?.({ preventScroll: true }); if (this.pass()) return; if (next === 'insights') this.lead(next); else if (next) this.calendar(next === 'periods'); }); };
+  followed = (next) => { if (this.live) this.setState({ follow: false }, () => { this.folFrom?.focus?.({ preventScroll: true }); if (this.pass()) return; if (next === 'insights' || next === 'ai') this.lead(next); else if (next) this.calendar(next === 'periods'); }); };
   /** Notifications lies over Today; a notification can lead on to Follow-ups. */
   notes() { this.noteFrom = document.activeElement; this.set({ notes: true, sheet: '', toast: '' }); }
-  noted = (next) => { if (this.live) this.setState({ notes: false }, () => { this.noteFrom?.focus?.({ preventScroll: true }); if (this.pass()) return; if (next === 'follow') this.follow(); else if (next === 'insights') this.lead(next); else if (next) this.calendar(); }); };
+  noted = (next) => { if (this.live) this.setState({ notes: false }, () => { this.noteFrom?.focus?.({ preventScroll: true }); if (this.pass()) return; if (next === 'follow') this.follow(); else if (next === 'insights' || next === 'ai') this.lead(next); else if (next) this.calendar(); }); };
   /** Her fertility signs, on a day: from the Calendar, or from Log once Log has closed. */
   signs = (day = null) => { this.sgnFrom = document.activeElement; this.set({ signs: { day }, toast: '' }); };
   signed = (next) => { if (this.live) this.setState({ signs: null }, () => { this.sgnFrom?.focus?.({ preventScroll: true }); if (this.state.trying && next) { this.onward = next; setTimeout(() => window.history.back(), 0); } else this.lead(next); }); };
   /** Where a tab pressed on a screen that lay over others leads, once that screen has closed. */
-  lead(next) { const s = this.state, on = next === 'insights'; if (next && (s.find || s.days || s.space || s.conds || s.hist || s.docs || s.labs || s.time || (s.ins && !on) || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
+  lead(next) { const s = this.state, on = next === 'insights' || next === 'ai'; if (next && (s.find || s.days || s.space || s.conds || s.hist || s.docs || s.labs || s.time || (s.ins && next !== 'insights') || (s.ai && next !== 'ai') || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (next === 'ai') { if (!s.ai) this.talk(); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
   /** The body map: from a pain button, or from Log once Log has closed. */
   body = (day = null, map, kind, marked = false) => { this.bodyFrom = document.activeElement; this.set({ body: { day, map, kind, marked }, sheet: '', toast: '' }); };
   bodied = (next) => { if (this.live) this.setState({ body: null }, () => { this.bodyFrom?.focus?.({ preventScroll: true }); this.lead(next); }); };
@@ -315,7 +324,7 @@ export default class Today extends Component {
     this.flower.draw(d.petals, this.rot, 0, this.night(), calm ? 0 : now / 1000, 0.25 + 0.75 * (1 - (1 - a) ** 3));
   }
 
-  night() { return this.state.hour >= 18 || this.state.hour < 6; }
+  night() { return theme() === 'dark'; }
   mod(i) { const n = this.shown.petals.length; return ((Math.round(i) % n) + n) % n; }
   to(i) { const n = this.shown.petals.length, d = (((i - this.aim + n / 2) % n) + n) % n - n / 2; this.aim += d; this.set({ sel: this.mod(i) }); }
   step(d) { this.aim = Math.round(this.aim) + d; this.set({ sel: this.mod(this.aim) }); }
@@ -342,7 +351,7 @@ export default class Today extends Component {
 
   // ---- what she sees
   render() {
-    const s = this.state, d = s.day, hidden = s.sheet || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins ? { inert: true } : {};
+    const s = this.state, d = s.day, hidden = s.sheet || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins || s.ai ? { inert: true } : {};
     return (
       <>
       <div className={`fm${d?.baby ? ' preg' : ''}${this.night() ? ' night' : ''}`}>
@@ -358,12 +367,13 @@ export default class Today extends Component {
           </main>
         )}
         {d ? (
-          <Nav hidden={hidden} onTab={(i, label) => (i === 0 ? (d.baby ? this.baby?.home() : this.to(d.at)) : i === 1 ? this.calendar() : i === 2 ? this.log() : i === 3 ? this.insights() : this.soon(label))} />
+          <Nav hidden={hidden} onTab={(i, label) => (i === 0 ? (d.baby ? this.baby?.home() : this.to(d.at)) : i === 1 ? this.calendar() : i === 2 ? this.log() : i === 3 ? this.insights() : this.talk())} />
         ) : null}
         {s.sheet ? this.sheet(d) : null}
         {s.toast ? <div className="toast" role="status">{s.toast}</div> : null}
       </div>
       {s.ins ? <Insights onFind={this.find} onRhythms={this.rhythms} today={this.today.date} stage={this.today.stage} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} night={this.night()} covered={s.find || s.days || !!s.cal || !!s.hist || !!s.conds || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} leaving={() => !!this.onward} onLog={() => this.log()} onDay={(day) => this.calendar(false, day)} onPeriods={() => this.calendar(true)} onBody={(map) => this.body(null, map)} onClose={this.insighted} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.ai ? <Talk today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.cal || !!s.labs || !!s.docs || !!s.time || !!s.hist || !!s.conds || !!s.space || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} chat={this.chat ?? null} onChat={(id) => { this.chat = id; }} onOpen={this.openFor} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.talked} onSignedOut={this.props.onSignedOut} /> : null}
       {s.find ? <Patterns today={this.today.date} night={this.night()} covered={!!s.cal || !!s.hist || !!s.body || !!s.conds || !!s.meds || !!s.mind || !!s.every || !!s.measure || !!s.signs || s.log !== null} stamp={s.calStamp} onDay={(day) => this.calendar(false, day)} onPeriods={() => this.calendar(true)} onHistory={this.past} onBody={(map) => this.body(null, map)} onLog={() => this.log()} onChanged={() => {}} onClose={this.finded} onSignedOut={this.props.onSignedOut} /> : null}
       {s.days ? <Rhythms today={this.today.date} night={this.night()} covered={!!s.every || !!s.cal || !!s.body || !!s.mind || !!s.measure || !!s.meds || !!s.signs || s.log !== null} stamp={s.calStamp} onEveryday={() => this.every()} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.rhythmed} onSignedOut={this.props.onSignedOut} /> : null}
       {s.time ? <Timeline today={this.today.date} night={this.night()} covered={!!s.docs || !!s.labs || !!s.cal || !!s.hist || !!s.conds || !!s.space || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.log !== null} stamp={s.calStamp} onOpen={(to) => ({ docs: () => this.papers(), labs: this.labs, meds: this.meds, conditions: this.conditions, history: this.past })[to]()} onDay={(day) => this.calendar(false, day)} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.timed} onSignedOut={this.props.onSignedOut} /> : null}
@@ -403,7 +413,7 @@ export default class Today extends Component {
       <button className="icon" aria-label="You" onClick={() => this.open('you')} style={{ background: 'var(--wine)', color: 'var(--onwine)', fontWeight: 600, fontSize: 19 }}>{s.name ? [...s.name][0].toUpperCase() : <Icon d={ICON.face} />}</button>
       <div style={{ flex: 1, minWidth: 0, lineHeight: 1.2, paddingLeft: 4 }}><div style={{ fontWeight: 600, overflowWrap: 'anywhere' }}>{greeting}</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>{d.date}</div></div>
       <button className="icon" aria-label={s.unread ? `Notifications, ${s.unread} new` : 'Notifications'} onClick={() => this.notes()}><Icon d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 7H4c0-1 2-2 2-7M10 20.500h4" />{s.unread ? <span className="dot" /> : null}</button>
-      <button className="help" onClick={() => this.open('help')}><Icon d={LIFEBUOY} size={20} width={2} />Help</button>
+      <button className="help" onClick={() => this.open('help')}><Icon d={LIFEBUOY} size={20} width={2} />Help</button><ThemeButton />
       </>
     );
   }

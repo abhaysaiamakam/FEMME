@@ -5,7 +5,7 @@ import '../app/followups.css';
 import '../app/notices.css';
 import { api } from '../lib/api';
 import { CHOICES, KINDS, LOCK, SIGN_IN, amountsWith, bandsOf, controlFor, kindOf, marksOf, noticeOf, otherClock, quietWords, sorted, whenOf } from '../lib/notices.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', LOOK_FOR = 60_000, FIRST = 6;
 const reach = (error, words) => `${words} ${error.status && error.status !== 502 ? error.message : 'FEMME can’t be reached right now.'}`;
@@ -160,13 +160,13 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
   const [title, under] = { help: ['Get help now'], quiet: ['Quiet hours', 'Nothing arrives in this time. It waits until it’s over.'], most: ['How many a day, at most?', 'The rest wait for the next day.'], kind: [KINDS[kind][1], KINDS[kind][2]],
     safe: ['Let’s keep your account safe', 'FEMME will lock your account and sign out every phone and computer, this one too. We’ll email you a link to choose a new password. If you share records with a doctor, that stops as well.'],
     locked: ['Your account is locked', 'Check your email for the link to choose a new password. Then sign in again. Your records are safe.'] }[sheet] ?? [''];
-  const tab = (i, label) => { if (i === 0) go(''); else if (i === 1) go('calendar'); else if (i === 2) onLog(''); else if (i === 3) go('insights'); else soon(label); };
+  const tab = (i, label) => { if (i === 0) go(''); else if (i === 1) go('calendar'); else if (i === 2) onLog(''); else if (i === 3) go('insights'); else go('ai'); };
   const pick = (on, name, words, tap) => <button className="op" key={name} aria-pressed={on} disabled={busy} onClick={tap}><i className="dot2" aria-hidden="true" /><span className="grow"><b>{name}</b>{words ? <span className="s">{words}</span> : null}</span></button>;
 
   return (
     <div className={`fm fu nt${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back to Today" onClick={() => go('')}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Notifications</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back to Today" onClick={() => go('')}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Notifications</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>Notifications didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !got ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your notifications</p></section> : (

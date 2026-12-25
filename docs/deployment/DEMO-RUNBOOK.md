@@ -14,7 +14,7 @@ npm run demo:reset      # drops femme_demo, creates it, migrates, loads the appr
 Or step by step: `demo:db:create`, `demo:db:migrate`, `demo:load`, `demo:check`. `demo:load` can be run again safely; it changes nothing that exists.
 
 ## Signing in as the demonstration women
-Their emails and fixed passwords are in `backend/.env.demo-logins` (git ignores it; made on the first `demo:women` or `demo:logins`). They sign in directly, with no email step, and a reset keeps the same passwords. `npm run demo:logins` puts them back if one was changed.
+Their emails and fixed passwords are in `backend/.env.demo-logins` (git ignores it; made on the first `demo:women` or `demo:logins`). They sign in directly, with no email step, and a reset keeps the same passwords. `npm run demo:logins` puts them back if one was changed. The copy that evaluators start with Docker is separate: its one public password is in the README.
 
 ## Asha's walk-through (built screens only)
 `npm run demo:women` also gives Asha what her screens need (`src/cli/demo-asha.ts`): name, skin places, Metformin doses, weight, blood pressure, two blood reports, three more papers in Documents, health history, a visit, the times and tablets of her ten latest migraines. It adds only what is missing. The intelligence service must be running for the reports to be read.

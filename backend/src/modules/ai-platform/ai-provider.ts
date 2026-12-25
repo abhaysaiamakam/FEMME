@@ -41,6 +41,8 @@ export type ProviderKey = 'disabled' | 'fake' | 'claude' | 'ollama';
 export interface AiProvider {
   readonly key: ProviderKey;
   readonly terms: ProviderTerms;
+  /** Tokens this model may use to think before its answer, on top of the answer's own limit. Paid for, so the spending cap counts them. */
+  readonly thinkingTokens?: number;
   generate(request: AiRequest, signal: AbortSignal): Promise<AiCompletion>;
   /** Asks the provider to delete anything it kept for a request (DAT-026). Returns what happened. */
   deleteVendorData(requestId: string, signal: AbortSignal): Promise<'DELETED' | 'NOTHING_STORED'>;

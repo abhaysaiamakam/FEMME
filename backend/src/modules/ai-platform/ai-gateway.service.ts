@@ -127,7 +127,7 @@ export class AiGateway {
     }
     // the spending cap: set the worst case aside before sending; a refusal falls back to her plain records and never trips the breaker
     const promptCharacters = minimised.request.system.length + minimised.request.messages.reduce((n, m) => n + m.content.length, 0);
-    const settle = this.budget ? this.budget.reserve(promptCharacters, minimised.request.maxOutputTokens) : () => undefined;
+    const settle = this.budget ? this.budget.reserve(promptCharacters, minimised.request.maxOutputTokens + (this.provider.thinkingTokens ?? 0)) : () => undefined;
     if (settle === null) return this.refuse(userId, 'BUDGET_REFUSED', new AiFailure('AI_UNAVAILABLE', 503));
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs());

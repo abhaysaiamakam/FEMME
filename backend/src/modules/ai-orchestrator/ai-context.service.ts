@@ -11,7 +11,7 @@ import { coverageLimits, coverageOf, type CategoryCoverage } from './ai-coverage
 import { arrange, linkFacts, type AiFact } from './ai-facts.js';
 import { AiFindingsContext, type FindingDropReason, type FindingsContext } from './ai-findings-context.service.js';
 import { resolveLayers, type Assertion } from './ai-layers.js';
-import { INTENT_PROFILES, MAX_WINDOW_DAYS, carryOver, identifyNeeds, type HerNames, type IdentifiedNeeds } from './ai-question.js';
+import { INTENT_PROFILES, MAX_WINDOW_DAYS, carryOver, identifyNeeds, wordsOf, type HerNames, type IdentifiedNeeds } from './ai-question.js';
 import { AiRetrievalService, type LeftOutReason, type RawRetrieval } from './ai-retrieval.service.js';
 import { safetyPrecheck, screenLimit, type SafetyPrecheck, type ScreenSummary } from './ai-safety-precheck.js';
 
@@ -183,7 +183,7 @@ export class AiContextAssembler {
     );
 
     const focus = needs.subjects.map((subject) => subject.label);
-    const arranged = arrange(resolved.allowed, focus);
+    const arranged = arrange(resolved.allowed, focus, wordsOf(input.question));
     const linked = linkFacts(arranged.facts);
     const turns = earlierTurns === null && input.conversationId ? [] : earlierTurns;
     steps.push({ step: 'turns', outcome: input.conversationId ? 'OK' : 'SKIPPED', ...(turns ? { count: turns.length } : {}), ms: 0 });

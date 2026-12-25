@@ -6,15 +6,11 @@ Start it first ([README, "Try it"](../README.md#try-it)). When **FEMME is ready*
 
 Everything here is made up and stays on your computer. Please don't enter real health information.
 
-<img src="images/opening.jpg" width="160" alt="The opening: a closed lotus and Press and hold"> <img src="images/setup.jpg" width="160" alt="The setup begins: Good to see you"> <img src="images/pregnant.jpg" width="160" alt="Today for a pregnant woman, with a 3D baby at 23 weeks"> <img src="images/patterns.jpg" width="160" alt="Find my patterns: headaches that came with night sweats"> <img src="images/rhythms.jpg" width="160" alt="My daily rhythms: late-night phone use beside her usual">
+<img src="images/opening.jpg" width="160" alt="The opening: a closed lotus and Press and hold"> <img src="images/setup.jpg" width="160" alt="The setup begins: Good to see you"> <img src="images/pregnant.jpg" width="160" alt="Today for a pregnant woman, with a 3D baby at 30 weeks"> <img src="images/patterns.jpg" width="160" alt="Find my patterns: headaches that came with night sweats"> <img src="images/rhythms.jpg" width="160" alt="My daily rhythms: late-night phone use beside her usual"> <img src="images/femme-ai.jpg" width="160" alt="FEMME AI: headaches found in her own records">
 
 ## 1. Begin as a new woman (5 minutes)
 
-| Email | Password |
-|---|---|
-| `new1@example.com` | `Hello-FEMME-2026` |
-| `new2@example.com` | `Hello-FEMME-2026` |
-| `new3@example.com` | `Hello-FEMME-2026` |
+Sign in as `new1@example.com`, `new2@example.com` or `new3@example.com`. The password of every account in this copy is `Hello-FEMME-2026`.
 
 1. Watch the opening. "Skip" is always there.
 2. Choose **I already have an account** and sign in with the first email.
@@ -29,7 +25,15 @@ To see the very first step too, choose **Create my account** with any made-up em
 
 ## 2. See what a full year looks like (10 minutes)
 
-A new account is empty, so FEMME has little to say yet. These five made-up women have months of records. Their passwords are different on every computer: they are printed when FEMME is ready, and `docker compose logs ready` shows them again.
+A new account is empty, so FEMME has little to say yet. These five made-up women have months of records. The password is the same, `Hello-FEMME-2026`.
+
+| Email | Who she is |
+|---|---|
+| `asha.menon@example.com` | PCOS and migraines |
+| `meera.iyer@example.com` | Endometriosis, trying to conceive |
+| `priya.nair@example.com` | Pregnant, about week 30 |
+| `lakshmi.rao@example.com` | Perimenopause and thyroid |
+| `kavya.pillai@example.com` | Six weeks after a birth |
 
 To change person: tap the round letter at the top of Today, then sign out.
 
@@ -41,6 +45,10 @@ To change person: tap the round letter at the top of Today, then sign out.
 5. **Today, Lab results:** tap HbA1c for two reports on one line.
 6. **Today, Timeline:** her whole history in one place, with where each thing came from.
 7. **Today, Conditions, PCOS** and **Migraine**.
+8. **FEMME AI:** ask "When do my headaches come?". Then type "I have had a headache since morning": it prepares an entry, asks how strong it was, and saves only when you say so.
+9. **FEMME AI, the clock button:** her chats, what FEMME AI remembers, and which records it may read. Switch one off and ask again.
+
+FEMME AI has no LLM API key in this copy, so it shows her records instead of writing its own answers. [How it works](../README.md#femme-ai).
 
 ### The others
 - **Priya, pregnant:** a 3D baby for each week, a movement counter, food for this week.
@@ -54,13 +62,15 @@ To change person: tap the round letter at the top of Today, then sign out.
 - **It never diagnoses**, and never tells her to change a medicine.
 - **She decides.** Permissions are asked one by one and can be taken back.
 - **It works without an AI service.** The findings are calculations on her own records.
+- **Light or dark:** the button at the top right of each screen.
 
 ## Not there yet
-- 34 of 65 planned screens are built. The others say "coming soon", among them the **FEMME AI** tab, Your profile, Privacy and permissions, the contraction timer, the birth bag, adding a visit and preparing for one.
+- 37 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions, the contraction timer, the birth bag, adding a visit and preparing for one.
+- FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.
 
 ## If something goes wrong
 - **It stops while building:** check that Docker Desktop is running and has about 6 GB of free disk, then run the start command again.
 - **"Too many attempts" when signing in:** wait 15 minutes, or use another account.
-- **Start over:** `docker compose down -v`, then the start command. This makes new passwords for the five women.
+- **Start over:** `docker compose down -v`, then the start command.

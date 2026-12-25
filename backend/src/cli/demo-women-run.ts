@@ -20,7 +20,7 @@ import { completeLakshmi } from './demo-lakshmi.js';
 import { completeMeera } from './demo-meera.js';
 import { completePriya } from './demo-priya.js';
 import { ensureNewcomers } from './demo-newcomers.js';
-import { DEMO_LOGINS_FILE, DEMO_LOGIN_EMAILS, demoPasswords } from './demo-logins.js';
+import { DEMO_LOGINS_FILE, DEMO_LOGIN_EMAILS, demoPasswords, sharePassword } from './demo-logins.js';
 import { seedDemoWomen, seedPostpartumWoman } from './demo-women.js';
 
 const ABOUT: Record<string, string> = {
@@ -39,6 +39,8 @@ async function main(): Promise<void> {
   try {
     await app.listen(0, '127.0.0.1');
     const baseUrl = (await app.getUrl()).replace('[::1]', '127.0.0.1');
+    const shared = process.env.FEMME_DEMO_WOMEN_PASSWORD;
+    if (shared) await sharePassword(app.get(PrismaService).user as unknown as Parameters<typeof sharePassword>[0], shared);
     const women = await seedDemoWomen(app, baseUrl, { passwords });
     const kavya = await seedPostpartumWoman(app, baseUrl, { password: passwords.kavya });
     if (kavya) women.push(kavya);

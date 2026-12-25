@@ -9,7 +9,7 @@ import { many, say } from '../lib/calendar.js';
 import { DOCTOR, FACTS, RESULTS, SAID, TIPS, estimatesOf, headOf, lastPeriod, pathOf, petalsOf, readDay, testLine, whereOf } from '../lib/conceive.js';
 import { shift } from '../lib/day.js';
 import { daysOf, wordsOf } from '../lib/signs.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', INFO = 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 11v5.500M12 7.500v.2', TICK = 'M5 12.500l4.500 4.500L19 7.500', STRIP = 'M7 10h50a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z';
 const PIC = {
@@ -103,8 +103,7 @@ export default function Conceive({ today, stage, night, covered, stamp, at = 0, 
     setSheet(k);
   };
   const shut = () => { setSheet(''); setErr(''); setTimeout(() => (from.current?.isConnected ? from.current : head.current)?.focus?.({ preventScroll: true }), 0); };
-  const soon = (what) => tell(`${what} is not built yet. It is coming soon.`);
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else soon(name); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
 
   // ---- saving: the server first, then the screen
   const work = async (job, done, { stay, tellAll } = {}) => {
@@ -189,7 +188,7 @@ export default function Conceive({ today, stage, night, covered, stamp, at = 0, 
   return (
     <div className={`fm fu sg tc${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Trying to conceive</h1><button className="help" onClick={() => show('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label="Back" onClick={() => go()}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>Trying to conceive</h1><button className="help" onClick={() => show('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !d ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your days</p></section> : (

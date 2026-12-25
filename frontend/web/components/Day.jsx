@@ -8,7 +8,7 @@ import { LEVELS, READ, itemsFor, nearDays, partsOf, pastOf, readBook, stripOf, s
 import { shift } from '../lib/day.js';
 import { ICON as I } from '../lib/icons.js';
 import { MOODS } from '../lib/moods.js';
-import { HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', HOLD = 5000;
 const upper = (text) => text[0].toUpperCase() + text.slice(1), rowsOf = (reply) => (Array.isArray(reply) ? reply : reply?.data ?? null);
@@ -175,7 +175,7 @@ export default function Day({ day, today, stage, cycle, due, birth, spans, est, 
   const line = dayLine({ day, today, stage, spans, est, info: days.get(day), due, birth, cycling: !!cycle }), mood = face && MOODS[face.mood], open1 = item && (rows.find((r) => r.id === item) ?? null), visited = own.filter(() => !future);
   const bare = !future && here && !rows.length && !face && !words.length && !visited.length, minute = Math.round((now - +new Date(`${day}T00:00:00`)) / 6e4), word = away === 0 ? 'today' : away === 1 ? 'tomorrow' : away === -1 ? 'yesterday' : future ? `in ${many(away, 'day')}` : `${many(-away, 'day')} ago`;
   const inert = covered || sheet ? { inert: true } : {}, name = say.long(day), title = { help: 'Get help now', care: care?.title ?? 'Please get advice about this', write: post.current?.kind === 'note' ? 'What’s behind it?' : 'Your words', item: open1?.name ?? '' }[sheet];
-  const tab = (i, label) => { if (i === 0 || i === 3) { home.current = i ? 'insights' : 'home'; window.history.back(); } else if (i === 1) window.history.back(); else if (i === 2) log(''); else soon(label); };
+  const tab = (i, label) => { if (i === 0 || i === 3 || i === 4) { home.current = ['home', '', '', 'insights', 'ai'][i]; window.history.back(); } else if (i === 1) window.history.back(); else log(''); };
   const canGo = away < 365, more = open1?.strength && open1.level !== null ? open1.detail.split(', ').slice(1).join(', ') : open1?.detail;
 
   return (
@@ -186,7 +186,7 @@ export default function Day({ day, today, stage, cycle, due, birth, spans, est, 
           <button className="icon" aria-label="The day before" onClick={() => go(shift(day, -1))}><Icon d={LEFT} width={2} /></button>
           <div className="ttl"><h1 tabIndex={-1} ref={head} aria-label={`${name}, ${word}`}>{say.date(day)}{day.slice(0, 4) === today.slice(0, 4) ? '' : ` ${day.slice(0, 4)}`}</h1><span aria-hidden="true">{name.split(' ')[0]}, {word}</span></div>
           <button className="icon" aria-label="The day after" disabled={!canGo} onClick={() => go(shift(day, 1))}><Icon d={RIGHT} width={2} /></button>
-          <button className="help" onClick={() => open('help')}>Help</button>
+          <button className="help" onClick={() => open('help')}>Help</button><ThemeButton />
         </header>
         <span className="aloud" role="status">{here || future ? `${name}, ${word}` : ''}</span>
         <div className="in">

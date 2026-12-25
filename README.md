@@ -6,7 +6,9 @@ FEMME is a privacy-first Women's Health Intelligence Platform: one health identi
 
 ## Try it
 
-You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) running (on Linux, Docker Engine with Compose 2.24 or newer), about 6 GB of free disk and an internet connection the first time.
+### 1. Start
+
+You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) open and running (on Linux, Docker Engine with Compose 2.24 or newer), about 6 GB of free disk and an internet connection the first time. Nothing else: no keys, no settings.
 
 ```bash
 git clone https://github.com/abhaysaiamakam/FEMME.git
@@ -20,19 +22,72 @@ cd FEMME
 docker compose up --build
 ```
 
-The first start downloads and builds everything, makes its own secrets, and fills the database with three new accounts and five made-up women, so it takes several minutes. It is ready when it prints **FEMME is ready**.
+The first start takes several minutes. It is ready when it prints **FEMME is ready**.
 
-**Begin as a new woman**, from the opening through the setup: choose "I already have an account" and sign in with `new1@example.com` and `Hello-FEMME-2026` (`new2` and `new3` are waiting too). Then sign in as one of the five made-up women, whose passwords are printed on your screen, to see a full year.
-
-**[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step.
+### 2. Open
 
 | Open | What it is |
 |---|---|
-| http://localhost:3000 | FEMME. It changes to fit a phone, a tablet or a computer |
+| **http://localhost:3000** | FEMME. It changes to fit a phone, a tablet or a computer |
 | http://localhost:3000/phone | The same website at phone size, to see the mobile design on a computer |
 | http://localhost:8025 | A pretend inbox. If you make your own account, its email arrives here |
 
-More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/deployment/DEMO-RUNBOOK.md).
+### 3. Sign in
+
+Choose **I already have an account**. Every account has the same password:
+
+```text
+Hello-FEMME-2026
+```
+
+| Email | Who she is | What to see |
+|---|---|---|
+| `new1@example.com` | nobody yet | Begin here: the opening, the questions, an empty Today that fits her answers |
+| `new2@example.com` | nobody yet | The same, answered as a pregnant woman |
+| `new3@example.com` | nobody yet | The same, answered as a woman in menopause |
+| `asha.menon@example.com` | PCOS and migraines | A full year: insights, patterns, lab reports, FEMME AI |
+| `meera.iyer@example.com` | Endometriosis, trying to conceive | Where it hurts, on a 3D body |
+| `priya.nair@example.com` | Pregnant, about week 30 | A 3D baby for each week, movement counter |
+| `lakshmi.rao@example.com` | Perimenopause and thyroid | Four thyroid reports, hot flushes |
+| `kavya.pillai@example.com` | Six weeks after a birth | Feeding log and recovery |
+
+These people are made up, and the accounts exist only on your own computer. The setup questions of a new account can be answered once; run the start command again for more new accounts.
+
+**[See FEMME in 15 minutes](docs/EVALUATOR-GUIDE.md)** takes you through it step by step. The button at the top right of each screen changes between the light and the dark look.
+
+### FEMME AI
+
+Open the **FEMME AI** tab and ask, or tell it what to write down. As Asha, try "When do my headaches come?" and "I have had a headache since morning".
+
+**This copy contains no LLM API key, so FEMME AI does not write its own answers here.** It says so on the screen. A key is private and paid for, so it cannot be put in a public repository. Everything around the language model does run:
+
+| Works without a key | Needs a key |
+|---|---|
+| Finding the records that fit a question, with their dates and where they came from | An answer in FEMME AI's own words |
+| Writing down what you tell it: it prepares an entry, asks what is missing, and saves only when you say so | Understanding unusual ways of saying things |
+| A sheet to take to a doctor ("What should I tell my gynaecologist?") | |
+| Chat history, memory, and choosing which records it may read | |
+
+**How it works.** A question goes through these steps:
+
+1. **Permission.** Nothing is read unless she allowed FEMME AI, and only the kinds of records she switched on.
+2. **Safety first.** Her words are checked for urgent symptoms by fixed rules, not by a model. These rules still need a clinician's approval, so in this copy the check reports that it could not run.
+3. **Her records.** FEMME picks the records that fit the question, and adds what its own calculations found.
+4. **The language model** gets only those records, without her name or contact details, and writes an answer that must name the record behind each statement.
+5. **A second check.** FEMME compares the answer with the records. A number that is not in them, a diagnosis or advice to change a medicine makes it throw the answer away.
+6. **No model, or a rejected answer?** She gets her own records, in plain words, instead. That is what you see here.
+
+**To try it with your own key** (a [Claude API](https://platform.claude.com/) key, which costs money), stop FEMME and start it like this. In Windows PowerShell, set `$env:FEMME_AI_API_KEY` first.
+
+```bash
+FEMME_AI_API_KEY=your-key docker compose up --build
+```
+
+Then what she asks and the records chosen for it are sent to Anthropic. FEMME stops at 3 US dollars. This way has been tested with stand-ins, not yet with a real key.
+
+**Speaking** to FEMME AI is built, but needs a speech model on the server that this copy does not include. The screen says so, and typing does the same.
+
+### If you need it
 
 - **See the sign-ins again:** `docker compose logs ready`
 - **Stop:** `docker compose down`. FEMME keeps running after the start command ends, until you stop it. What you entered is kept.
@@ -40,7 +95,7 @@ More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/d
 - **Get the latest version:** `git pull`, then the start command.
 - **Port 3000 or 8025 in use:** set `FEMME_PORT` or `FEMME_MAIL_PORT` first, for example `FEMME_PORT=3100 docker compose up --build`. In Windows PowerShell: `$env:FEMME_PORT=3100; docker compose up --build`.
 
-**Please use made-up data only.** This is a demonstration under development. Its health content is not clinically reviewed, and it must not hold real health information. Everything runs on your own computer. FEMME AI and Google sign-in need keys of your own and are off without them; some screens say "coming soon".
+**Please use made-up data only.** This is a demonstration under development. Its health content is not clinically reviewed, and it must not hold real health information. Without a key of your own, everything stays on your computer. Google sign-in also needs a key and is off without it; some screens say "coming soon". More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/deployment/DEMO-RUNBOOK.md).
 
 ## Repository layout
 
@@ -52,7 +107,7 @@ More detail on each made-up woman is in [docs/deployment/DEMO-RUNBOOK.md](docs/d
 | `docker-compose.yml` | All of FEMME with one command, for trying it out | see above |
 | `docker-compose.dev.yml` | For working on the code: PostgreSQL 17 (development and test servers), Redis 7, Mailpit and the intelligence service | — |
 | `.github/` | CI workflow (docs, backend, intelligence, secret scan, dependency audit) and Dependabot | runs on every push |
-| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 34 of 65 planned screens |
+| `frontend/web/` | The website (Next.js), also packed as the Android app (Capacitor) | in progress: 37 of 65 planned screens |
 
 ## Local development
 

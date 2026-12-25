@@ -104,7 +104,7 @@ export class AiAnswerPipeline {
     const requiredCare: CareCode[] = context.needs.categories.includes('MEDICATIONS') ? ['ASK_PRESCRIBER'] : [];
     // a line before the answer when she wrote in English letters and is answered in the script of her language (after any urgent guidance)
     const leadNotice = input.romanised && language !== 'en' ? wording.notices.romanisedAnswer : undefined;
-    const options = { education, requiredCare, wording, ...(leadNotice ? { leadNotice } : {}) };
+    const options = { education, requiredCare, wording, question: input.question, ...(leadNotice ? { leadNotice } : {}) };
     let answer = fallbackAnswer(context, screen, options);
     let promptVersion: string | null = null;
 
@@ -123,7 +123,7 @@ export class AiAnswerPipeline {
       // her language is not ready (no reviewed pack): her own records in English, with a notice that says so, and no model
       source = 'FIXED';
       fallbackReason = 'LANGUAGE_NOT_READY';
-      answer = fallbackAnswer(context, screen, { education, requiredCare, wording: ENGLISH_WORDING, leadNotice: ENGLISH_WORDING.notices.languageNotReady });
+      answer = fallbackAnswer(context, screen, { education, requiredCare, wording: ENGLISH_WORDING, leadNotice: ENGLISH_WORDING.notices.languageNotReady, question: input.question });
     } else if (nothing || sheet) {
       source = 'FIXED';
       fallbackReason = nothing ? 'NOTHING_RECORDED' : 'VISIT_SHEET';

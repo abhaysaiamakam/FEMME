@@ -7,7 +7,7 @@ import { api } from '../lib/api';
 import { say } from '../lib/calendar.js';
 import { NOTS, agrees, curve, dated, fromStart, halvesOf, headOf, hillOf, leadOf, listsFor, loggedOf, monthsIn, monthsOf, periodsOf, relationsOf, sameCount, startsOf, stateOf, symptomDays, topicsOf, usedOf, wayOf } from '../lib/insights.js';
 import { clock, localDay } from '../lib/log.js';
-import { HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', TICK = 'M5 12.5l4.5 4.5L19 7.5', NONE = 'M6 12h12', ROW = 68, DOTS = 68; // more headaches than this are told in numbers only
 const NEEDED = ['CROSS_CONDITION_INTELLIGENCE', 'LIFESTYLE_INSIGHTS'], LIST = { sleep: '/health/sleep', drink: '/health/hydration', checks: '/health/check-ins', move: '/health/activities' };
@@ -146,10 +146,10 @@ export default function Insights({ today, stage, due, night, covered, stamp, lea
     } catch (error) { if (!lost(error)) { setErr(reach(error, 'That didn’t save.')); load(true); } } finally { if (live.current) setBusy(false); }
   };
   const visit = () => tell('Preparing for a visit is not built yet. It is coming soon.');
-  const tab = (i, label) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) { if (view === 'ev') show('in'); else scroll.current?.scrollTo({ top: 0, behavior: 'smooth' }); } else tell(`${label} is not built yet. It is coming soon.`); };
+  const tab = (i, label) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) { if (view === 'ev') show('in'); else scroll.current?.scrollTo({ top: 0, behavior: 'smooth' }); } else go('ai'); };
 
   // ---- the parts
-  const inert = covered || sheet ? { inert: true } : {}, helpButton = <button className="help" onClick={() => open('help')}>Help</button>, near = found?.window ?? { daysBefore: 2, daysAfter: 2 };
+  const inert = covered || sheet ? { inert: true } : {}, helpButton = <><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></>, near = found?.window ?? { daysBefore: 2, daysAfter: 2 };
   const when = latest ? `Counted ${localDay(latest) === today ? 'today' : `on ${dated(localDay(latest), today)}`}, ${clock(latest)}.` : '';
   const banner = late && state !== 'off' ? <div className="ban" role="status"><b>Your records changed</b>{counting ? 'FEMME is counting again. This is from before the change.' : 'This is from before the change.'}{counting ? null : <> <button className="txt" onClick={() => count(relations)}>Count again</button></>}</div> : null;
   const texts = (list) => <details className="foot ixd"><summary>Read the full permission</summary>{list.map((p) => <div key={p.key}><b>{p.title}</b><p>{p.policy?.policyText}</p></div>)}</details>;

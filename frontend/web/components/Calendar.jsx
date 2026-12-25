@@ -9,7 +9,7 @@ import { ICON as I } from '../lib/icons.js';
 import { MOODS } from '../lib/moods.js';
 import Cycles from './Cycles.jsx';
 import Day from './Day.jsx';
-import { HelpNow, Icon, LIFEBUOY, Nav, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, LIFEBUOY, Nav, helpResources, quiet } from './parts.jsx';
 
 const DROP = 'M12 3.500c4 5 6 7.500 6 10.500a6 6 0 0 1-12 0c0-3 2-5.500 6-10.500z';
 const WEEK = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], KEYS = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 };
@@ -267,7 +267,7 @@ export default function Calendar({ today, stage, cycle, due, pregnancyId, night,
 
   const tab = (i, label) => {
     if (edit) return tell('Save or cancel your period days first.');
-    if (i === 0 || i === 3) return out(i ? 'insights' : 'home');
+    if (i === 0 || i === 3 || i === 4) return out(['home', '', '', 'insights', 'ai'][i]);
     if (i === 1) return home();
     if (i === 2) return onLog(today);
     return soon(label);
@@ -286,7 +286,7 @@ export default function Calendar({ today, stage, cycle, due, pregnancyId, night,
         <header className="top">
           <h1 tabIndex={-1} ref={head}>{edit ? 'Your period days' : 'Calendar'}</h1>
           {edit ? null : <button className="yr" onClick={() => setYear(!year)}>{year ? 'Month' : 'Year'}</button>}
-          <button className="help" onClick={() => open('help')}><Icon d={LIFEBUOY} size={20} width={2} />Help</button>
+          <button className="help" onClick={() => open('help')}><Icon d={LIFEBUOY} size={20} width={2} />Help</button><ThemeButton />
         </header>
         <section className="month" aria-label={year ? 'Year' : 'Month'}>
           {edit ? <p className="tip" role="status">{tip || 'Tap the first day of a period. Tap a marked day to clear it.'}</p> : <div className="seg" role="group" aria-label="Show on the calendar">{lenses.map(([k, label]) => <button key={k} aria-pressed={k === view} onClick={() => setLens(k)}>{label}</button>)}</div>}

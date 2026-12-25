@@ -12,7 +12,7 @@ import { clock, dayOf } from '../lib/log.js';
 import { viewsOf } from '../lib/signs.js';
 import { AMOUNT, MAPS, MOST, ORDER, QUICK, SHORT, entryLine, lately, mapsFor, nearPeriod, oneOver, otherFor, overLead, placesOver, planSave, rootOf, toComplete } from '../lib/symptoms.js';
 import BodyView, { limb } from './BodyView.jsx';
-import { HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources, quiet } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', LEFT = 'M15 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', URL = '/health/symptoms';
 const RANGES = [['all', 'All days'], ['near', 'Near my period'], ['other', 'Other days']], LEVELS = [['MILD', 'Mild'], ['MODERATE', 'Moderate'], ['SEVERE', 'Severe'], ['VERY_SEVERE', 'Very severe']];
@@ -178,7 +178,7 @@ export default function Symptoms({ today, stage, weeks, at: startDay, map: start
 
   // ---- the screen
   const inert = covered || sheet ? { inert: true } : {}, maps = mapsFor(stage, modules), showing = every ? [...maps.mine, ...maps.rest] : [...maps.mine, ...maps.rest].slice(0, Math.max(3, maps.mine.length));
-  const jump = m.jump ?? ORDER, tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(day); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const jump = m.jump ?? ORDER, tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(day); else if (i === 3) go('insights'); else go('ai'); };
   const others = otherFor(stage).map((t) => [t.display, t.display, onDay(t), () => tap(t), busy]), sheetName = { help: 'Get help now', list: 'Choose from a list', edit: edit?.rec.termDisplay ?? edit?.rec.name, warn: warn?.title ?? 'Please get advice about this' }[sheet];
   const picture = `${part ? `${PARTS[part].n}, close up` : 'A whole body'}${over ? `. ${spots.rows.slice(0, 5).map((r) => `${r.name}, ${many(r.n, 'day')}`).join('. ') || 'Nothing logged yet'}` : picking ? `. Chosen: ${names.join(', ')}` : ''}`;
   const whens = [['now', 'Just now'], ['earlier', 'Earlier today'], ['yesterday', 'Yesterday'], ['other', 'Another day']].map(([k, label]) => [k, label, when === k, () => { setWhen(k); setErr(''); }]);
@@ -187,7 +187,7 @@ export default function Symptoms({ today, stage, weeks, at: startDay, map: start
   return (
     <div className={`fm fu sg sy${night ? ' night' : ''}`}>
       <main className="scroll" {...inert}>
-        <header className="dh"><button className="icon bk" aria-label="Back" onClick={() => { if (!step()) go(''); }}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{one && group ? group.name : m.t}</h1><button className="help" onClick={() => open('help')}>Help</button></header>
+        <header className="dh"><button className="icon bk" aria-label="Back" onClick={() => { if (!step()) go(''); }}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{one && group ? group.name : m.t}</h1><button className="help" onClick={() => open('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>Your symptoms didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section> : one && single ? (
             <>

@@ -12,7 +12,7 @@ import { shift } from '../lib/day.js';
 import { hhmm, instant } from '../lib/everyday.js';
 import { ICON as I } from '../lib/icons.js';
 import { KINDS, ORDER, SPANS, chartOf, chartWords, convert, dayWord, farOff, metaFor, nearest, nudge, numberOf, problem, readingsOf, retype, shown, spark, startSpan, tagCode, tagOf, tagsOf, typed, unitWord, whenWords, wordOf, wordsOf } from '../lib/measures.js';
-import { HelpNow, Icon, Nav, guidance, helpResources } from './parts.jsx';
+import { ThemeButton, HelpNow, Icon, Nav, guidance, helpResources } from './parts.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18', LEFT = 'M15 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7';
 const PATH = '/health/measurements', ALL = ['bp', ...ORDER], few = 10;
@@ -100,7 +100,7 @@ export default function Measures({ today, night, covered, stamp, start = '', onl
   const tell = (what) => { if (!live.current) return; clearTimeout(timer.current); setToast(what); timer.current = setTimeout(() => live.current && setToast(''), 5000); };
   const show = (k) => { if (!sheet) last.current = document.activeElement; setErr(''); setToast(''); setSure(false); if (k !== 'edit') helpResources().then((r) => live.current && setHelp(r), lost); setSheet(k); };
   const shut = () => { if (busy) return; setSheet(''); setErr(''); back(); };
-  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else tell(`${name} is not built yet. It is coming soon.`); };
+  const tab = (i, name) => { if (i === 0) go('home'); else if (i === 1) go('calendar'); else if (i === 2) onLog(); else if (i === 3) go('insights'); else go('ai'); };
   const set = (part) => { setErr(''); setSure(false); setForm((f) => ({ ...f, asked: false, ...part })); };
   /** Opens the sheet for a new reading, or for one she logged. Her last number is only a hint, so an old one is never saved again by accident. */
   const open = (k, r = null, more = {}) => {
@@ -270,7 +270,7 @@ export default function Measures({ today, night, covered, stamp, start = '', onl
   return (
     <div className={`fm fu sg mj ev1 ms1${night ? ' night' : ''}`}>
       <main className="scroll" ref={page} {...inert}>
-        <header className="dh"><button className="icon" aria-label={view && view !== only ? 'Back to Measurements' : 'Back'} onClick={() => (view && view !== only ? look('') : go())}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{view ? KINDS[view].name : 'Measurements'}</h1><button className="help" onClick={() => show('help')}>Help</button></header>
+        <header className="dh"><button className="icon" aria-label={view && view !== only ? 'Back to Measurements' : 'Back'} onClick={() => (view && view !== only ? look('') : go())}><Icon d={BACK} width={2} /></button><h1 tabIndex={-1} ref={head}>{view ? KINDS[view].name : 'Measurements'}</h1><button className="help" onClick={() => show('help')}>Help</button><ThemeButton /></header>
         <div className="in">
           {failed ? <section className="whole" role="alert"><h2>This didn’t open</h2><p style={{ margin: '8px 0 14px' }}>{failed}</p><button className="go" onClick={() => load()}>Try again</button></section>
             : !lists ? <section className="whole wait1" role="status"><span className="bud" aria-hidden="true" /><p>Opening your measurements</p></section>

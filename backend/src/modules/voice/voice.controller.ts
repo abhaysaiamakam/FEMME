@@ -1,11 +1,11 @@
-import { Body, Controller, Header, HttpCode, Param, Post, Req, Res, UploadedFile, UseGuards, UseInterceptors, BadRequestException } from '@nestjs/common';
+import { Body, Controller, Get, Header, HttpCode, Param, Post, Req, Res, UploadedFile, UseGuards, UseInterceptors, BadRequestException } from '@nestjs/common';
 import { FileInterceptor } from '@nestjs/platform-express';
 import { IsString, MaxLength, MinLength } from 'class-validator';
 import type { Request, Response } from 'express';
 import { memoryStorage } from 'multer';
 
 import { JwtAuthGuard } from '../authentication/guards/jwt-auth.guard.js';
-import { MAX_AUDIO_BYTES } from './audio.js';
+import { MAX_AUDIO_BYTES, MAX_AUDIO_SECONDS } from './audio.js';
 import { toSpeakable } from './speakable.js';
 import { AnswerStreamService } from '../ai-assistant/answer-stream.js';
 import { VoiceTurnService } from './voice-turn.service.js';
@@ -28,6 +28,13 @@ export class VoiceController {
     private readonly turns: VoiceTurnService,
     private readonly streams: AnswerStreamService,
   ) {}
+
+  /** Whether a speech engine is connected, so that the app never lets her speak into nothing. Says nothing about her. */
+  @Get('status')
+  @Header('Cache-Control', 'private, no-store')
+  status() {
+    return { available: this.voice.available, maxSeconds: MAX_AUDIO_SECONDS };
+  }
 
   /** Multipart field `file`. The recording is held in memory, checked, converted in a private temporary folder and deleted; nothing is stored. */
   @Post('transcriptions')

@@ -39,7 +39,7 @@ async function send(method: string, path: string, body?: unknown, key?: string):
   if (Capacitor.isNativePlatform()) {
     try {
       if (form) headers['content-type'] = `multipart/form-data; boundary=femme${crypto.randomUUID().replaceAll('-', '')}`;
-      const response = await CapacitorHttp.request({ method, url: `${SERVER}${path}`, headers, data: form ? await formParts(form) : body, ...(form ? { dataType: 'formData' as const } : {}), connectTimeout: 10000, readTimeout: form ? 90000 : 20000 });
+      const response = await CapacitorHttp.request({ method, url: `${SERVER}${path}`, headers, data: form ? await formParts(form) : body, ...(form ? { dataType: 'formData' as const } : {}), connectTimeout: 10000, readTimeout: form || path.startsWith('/ai/') ? 90000 : 20000 });
       const found = Object.keys(response.headers).some((name) => name.toLowerCase() === 'x-femme-demonstration');
       const data = typeof response.data === 'string' ? (response.data ? parse(response.data) : null) : response.data;
       return { status: response.status, demonstration: found, data };
@@ -84,7 +84,7 @@ export async function api<T = any>(method: string, path: string, body?: unknown,
       : status >= 500 && status !== 502
         ? 'Something went wrong on our side. Try again.'
         : [data?.message].flat().filter(Boolean)[0] ?? 'That didn’t work. Try again.';
-    throw new ApiError(status, message, data?.code);
+    throw new ApiError(status, message, data?.code ?? (/^[A-Z][A-Z_]+$/.test(data?.error) ? data.error : undefined));
   }
   return data as T;
 }

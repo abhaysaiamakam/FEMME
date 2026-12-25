@@ -392,7 +392,7 @@ export default function QuickLog({ body: canMap = true, mind: canMind = false, e
       </main>
       {data ? <aside className="aside" aria-label="Saved" {...hidden}><h2>Saved for {dayWord}</h2>{last ? <p className="hint" role="status">{last.said}{last.undo ? <> <button className="txt" onClick={() => { const u = last.undo; setLast(null); u(); }}>Undo</button></> : null}</p> : null}{keptList}<button className="go" style={{ marginTop: 22, width: '100%' }} onClick={() => finish()}>Done</button></aside> : null}
       {data ? <div className="tray" {...hidden}><div className="st"><b role="status">{last?.said ?? (kept.length ? `${kept.length} saved ${dayWord}` : 'Tap what is true for you')}</b><button className="txt" onClick={() => { if (last?.undo) { const u = last.undo; setLast(null); u(); } else open('kept'); }}>{last?.undo ? 'Undo' : kept.length ? `See all ${kept.length}` : 'What gets saved?'}</button></div>{last?.undo && kept.length ? <button className="txt" onClick={() => open('kept')}>See all</button> : null}<button className="go" onClick={() => finish()}>Done</button></div> : null}
-      <Nav rail at={2} hidden={hidden} onTab={(i, label) => (i === 2 ? go(order[0]) : i === 0 ? finish() : i === 1 || i === 3 ? leadTo(i === 1 ? 'calendar' : 'insights') : soon(label))} />
+      <Nav rail at={2} hidden={hidden} onTab={(i, label) => (i === 2 ? go(order[0]) : i === 0 ? finish() : leadTo(['', 'calendar', '', 'insights', 'ai'][i]))} />
       {sheet ? (
         <>
           <button className="shade" aria-label="Close" tabIndex={-1} onClick={shut} />

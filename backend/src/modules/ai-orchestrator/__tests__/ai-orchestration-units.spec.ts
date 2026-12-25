@@ -5,7 +5,7 @@ import type { CxiDataset, DomainReport, Observation } from '../../cross-conditio
 import { AI_CONTRIBUTORS, applies, type AiContextContributor, type ContributorInput } from '../ai-contributor.js';
 import { CyclePositionContributor, MemoryContributor, PregnancyDatingContributor, SeriesContributor } from '../ai-contributors.js';
 import { coverageLimits, coverageOf } from '../ai-coverage.js';
-import { arrange, factOf, linkFacts, type AiFact } from '../ai-facts.js';
+import { arrange, factOf, linkFacts, type AiFact, MAX_ASKED_FOR, MAX_FACT_CHARACTERS } from '../ai-facts.js';
 import { INTENT_PROFILES, MAX_WINDOW_DAYS, identifyNeeds, subjectsOf, timeScopeOf, type Intent } from '../ai-question.js';
 
 describe('what a question is asking for (M13.2 strengthening)', () => {
@@ -83,6 +83,20 @@ describe('facts linked to one another, and the one she named first (strengthenin
   it('puts a fact about a record she named with what describes her', () => {
     const { facts } = arrange([fact('older', { when: '2025-01-01', subject: 'Zzzzz' }), fact('recent', { when: '2026-12-10', subject: 'Other' }), fact('named', { when: '2024-01-01', subject: 'Metformin 500' })], ['metformin']);
     expect(facts[0].ref.id).toBe('named');
+  });
+  it('brings forward the newest records the question itself names, and only so many of them', () => {
+    const old = fact('ache', { when: '2025-02-01', subject: 'Headache' }), others = Array.from({ length: 70 }, (_, i) => fact(`o${i}`, { when: '2026-12-10', subject: 'Other' }));
+    expect(arrange([...others, old]).facts.some((entry) => entry.ref.id === 'ache')).toBe(false);
+    expect(arrange([...others, old], [], ['migraine', 'headache']).facts[0].ref.id).toBe('ache');
+    const aches = Array.from({ length: 40 }, (_, i) => fact(`h${i}`, { when: `2026-11-${String((i % 28) + 1).padStart(2, '0')}`, subject: 'Headache' }));
+    expect(arrange([...others, ...aches], [], ['headache']).facts.filter((entry) => entry.subject === 'Headache')).toHaveLength(MAX_ASKED_FOR);
+  });
+  it('keeps room for the records she asked about when long notes would fill it, without changing the order', () => {
+    const notes = Array.from({ length: 30 }, (_, i) => fact(`n${i}`, { when: null, text: 'x'.repeat(MAX_FACT_CHARACTERS / 20), subject: 'Note' })), pain = fact('pain', { when: '2026-12-03', subject: 'Pelvic pain' });
+    expect(arrange([...notes, pain]).facts.some((entry) => entry.ref.id === 'pain')).toBe(false);
+    const { facts } = arrange([...notes, pain], [], ['pelvic', 'pain']);
+    expect(facts.at(-1)!.ref.id).toBe('pain');
+    expect(facts.length).toBeGreaterThan(1);
   });
   it('counts, by kind, the facts that did not fit', () => {
     const many = Array.from({ length: 70 }, (_, i) => fact(`m${String(i).padStart(3, '0')}`, { category: i < 50 ? 'MEDICATIONS' : 'CONDITIONS' }));
