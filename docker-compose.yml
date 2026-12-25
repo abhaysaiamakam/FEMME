@@ -8,7 +8,7 @@
 # Everything here is made-up data on this computer only. Not for real health information.
 # For working on the code, use docker-compose.dev.yml (README.md, "Local development").
 #
-# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (8025), GOOGLE_CLIENT_ID, FEMME_AI_API_KEY (Claude), FEMME_AI_MODEL.
+# Optional, before the command: FEMME_PORT (3000), FEMME_MAIL_PORT (18025), GOOGLE_CLIENT_ID, FEMME_AI_API_KEY (Claude), FEMME_AI_MODEL.
 
 name: femme
 
@@ -77,13 +77,13 @@ services:
     depends_on:
       secrets: { condition: service_completed_successfully }
 
-  # A pretend inbox: the emails of a new account arrive at http://localhost:8025 and nowhere else.
+  # A pretend inbox: the emails of a new account arrive at http://localhost:18025 and nowhere else.
   mailpit:
     image: axllent/mailpit:latest
     attach: false
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${FEMME_MAIL_PORT:-8025}:8025"
+      - "127.0.0.1:${FEMME_MAIL_PORT:-18025}:8025"
 
   # Reads documents and does the calculations.
   intelligence:
@@ -184,7 +184,7 @@ services:
     build:
       context: ./frontend/web
       args:
-        MAIL_URL: http://localhost:${FEMME_MAIL_PORT:-8025}
+        MAIL_URL: http://localhost:${FEMME_MAIL_PORT:-18025}
     attach: false
     restart: unless-stopped
     environment:
@@ -205,7 +205,7 @@ services:
     build: *backend
     environment:
       SITE: http://localhost:${FEMME_PORT:-3000}
-      INBOX: http://localhost:${FEMME_MAIL_PORT:-8025}
+      INBOX: http://localhost:${FEMME_MAIL_PORT:-18025}
       PASSWORD: *everyone
       FEMME_AI_PROVIDER: ${FEMME_AI_PROVIDER:-${FEMME_AI_API_KEY:+claude}}
       FEMME_AI_API_KEY: ${FEMME_AI_API_KEY:+given}

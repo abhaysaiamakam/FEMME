@@ -126,6 +126,11 @@ jobs:
       - name: Apply migrations to the e2e database
         run: node --env-file=.env.e2e ./node_modules/prisma/build/index.js migrate deploy --config prisma7.config.ts
 
+      # the voice routes convert a recording before it is read; the runner does not have this program
+      - name: Install ffmpeg
+        working-directory: .
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: E2E tests
         run: pnpm test:e2e --shard=${{ matrix.part }}/4
 
