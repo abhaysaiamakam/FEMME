@@ -48,6 +48,7 @@ To change person: tap the round letter at the top of Today, then sign out.
 8. **FEMME AI:** ask "When do my headaches come?". Then type "I have had a headache since morning": it prepares an entry, asks how strong it was, and saves only when you say so.
 9. **FEMME AI, the clock button:** her chats, what FEMME AI remembers, and which records it may read. Switch one off and ask again.
 10. **The "A" at the top left:** *Doctor summary* makes a PDF from her records, and she leaves out what she likes. *Make FEMME yours* changes the buttons and the order of Today.
+11. **The "A", Privacy and security:** each petal is one permission; switch one off and the flower changes. *Security* adds a second lock with an authenticator app. *Your data* makes a real file of everything she recorded.
 
 FEMME AI has no LLM API key in this copy, so it shows her records instead of writing its own answers. [How it works](../README.md#femme-ai).
 
@@ -61,12 +62,13 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **It says how it knows.** Findings open to the days behind them, and say what they do not prove.
 - **It says when it doesn't know.** Look for patterns as Meera ("Nothing stood out") or Lakshmi ("needs more cycles").
 - **It never diagnoses**, and never tells her to change a medicine.
-- **She decides.** Permissions are asked one by one and can be taken back.
+- **She decides.** Permissions are asked one by one and can be taken back, and what FEMME worked out can be deleted. Deleting an account waits 7 days.
 - **It works without an AI service.** The findings are calculations on her own records.
 - **Light or dark:** the welcome is always dark. Inside, FEMME starts light at every hour; the button at the top right changes it.
 
 ## Not there yet
-- 49 of 65 planned screens are built. The others say "coming soon", among them Privacy and permissions, and sharing with a doctor by code.
+- 52 of 65 planned screens are built. Not built yet, among others: sharing with a doctor by code, finding doctors, communities, and the baby’s own record.
+- This copy sends no email, so changing a password and locking an account are left out here. Everything else on Security works.
 - FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.

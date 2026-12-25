@@ -6,6 +6,7 @@ import '../app/notices.css';
 import { api } from '../lib/api';
 import { CHOICES, KINDS, LOCK, SIGN_IN, amountsWith, bandsOf, controlFor, kindOf, marksOf, noticeOf, otherClock, quietWords, sorted, whenOf } from '../lib/notices.js';
 import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.jsx';
+import { NO_EMAIL } from './Proof.jsx';
 
 const BACK = 'M20 12H4M11 5l-7 7 7 7', RIGHT = 'M9 5l7 7-7 7', X = 'M6 6l12 12M18 6L6 18', LOOK_FOR = 60_000, FIRST = 6;
 const reach = (error, words) => `${words} ${error.status && error.status !== 502 ? error.message : 'FEMME can’t be reached right now.'}`;
@@ -133,7 +134,7 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
   };
   const doubt = (n) => { setSuspect(n); open('safe'); };
   /** The server locks the account, ends every session, stops her shares and emails the link. This session ends with it. */
-  const lock = () => work(async () => { await api('POST', '/auth/lockdown'); if (live.current) setSheet('locked'); }, 'Your account is not locked yet.', true);
+  const lock = () => work(async () => { if (NO_EMAIL) { await api('DELETE', '/auth/sessions?keepCurrent=true'); if (live.current) { shut(); tell('Only this device is signed in now.'); } return; } await api('POST', '/auth/lockdown'); if (live.current) setSheet('locked'); }, 'Your account is not locked yet.', true);
 
   // ---- when FEMME may reach her
   const S = got?.settings, prefs = got?.prefs?.notifications, stands = S && prefs ? KINDS.map(([category]) => kindOf(category, S, prefs, now)) : null;
@@ -158,7 +159,7 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
   // ---- the screen
   const inert = covered || sheet ? { inert: true } : {}, some = all ? fresh : fresh.slice(0, FIRST);
   const [title, under] = { help: ['Get help now'], quiet: ['Quiet hours', 'Nothing arrives in this time. It waits until it’s over.'], most: ['How many a day, at most?', 'The rest wait for the next day.'], kind: [KINDS[kind][1], KINDS[kind][2]],
-    safe: ['Let’s keep your account safe', 'FEMME will lock your account and sign out every phone and computer, this one too. We’ll email you a link to choose a new password. If you share records with a doctor, that stops as well.'],
+    safe: ['Let’s keep your account safe', NO_EMAIL ? 'FEMME will sign out every other phone and computer. You stay signed in here. This copy of FEMME sends no email, so it can’t lock the account.' : 'FEMME will lock your account and sign out every phone and computer, this one too. We’ll email you a link to choose a new password. If you share records with a doctor, that stops as well.'],
     locked: ['Your account is locked', 'Check your email for the link to choose a new password. Then sign in again. Your records are safe.'] }[sheet] ?? [''];
   const tab = (i, label) => { if (i === 0) go(''); else if (i === 1) go('calendar'); else if (i === 2) onLog(''); else if (i === 3) go('insights'); else go('ai'); };
   const pick = (on, name, words, tap) => <button className="op" key={name} aria-pressed={on} disabled={busy} onClick={tap}><i className="dot2" aria-hidden="true" /><span className="grow"><b>{name}</b>{words ? <span className="s">{words}</span> : null}</span></button>;
@@ -232,7 +233,7 @@ export default function Notices({ onMeds, today, night, covered, stamp, onLog, o
                 <div className="sr"><span>Also send an email</span><button className="sw" role="switch" aria-checked={stands[kind].mail} aria-label="Also send an email" disabled={busy || stands[kind].is === 'OFF'} onClick={mail}><i /></button></div>
               </>
             ) : null}
-            {sheet === 'safe' ? <><button className="go wide" disabled={busy} onClick={lock}>{busy ? 'Locking…' : 'Lock my account'}</button><button className="go2 wide" style={{ marginTop: 10 }} disabled={busy} onClick={() => (suspect.dismissedAt ? shut() : clear([suspect], 'Thank you. Nothing else to do.'))}>It was me after all</button></> : null}
+            {sheet === 'safe' ? <><button className="go wide" disabled={busy} onClick={lock}>{busy ? 'One moment…' : NO_EMAIL ? 'Sign out everywhere else' : 'Lock my account'}</button><button className="go2 wide" style={{ marginTop: 10 }} disabled={busy} onClick={() => (suspect.dismissedAt ? shut() : clear([suspect], 'Thank you. Nothing else to do.'))}>It was me after all</button></> : null}
             {sheet === 'locked' ? <button className="go wide" onClick={onSignedOut}>Go to sign in</button> : null}
             {err && sheet !== 'quiet' ? <p className="err" role="alert">{err}</p> : null}
           </div>

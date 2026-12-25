@@ -17,7 +17,10 @@ let demonstration = false;
 export const setAccessToken = (token: string | null) => { accessToken = token; };
 export const isDemonstration = () => demonstration;
 /** Whose session this is, read from the token itself; only used to tell two people's unsaved answers apart. */
-export const whoIsIn = (): string | null => { try { return JSON.parse(atob(accessToken!.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))).sub ?? null; } catch { return null; } };
+const inToken = (name: string): string | null => { try { return JSON.parse(atob(accessToken!.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')))[name] ?? null; } catch { return null; } };
+/** The address she signs in with, for a link sent to it. */
+export const emailIsIn = () => inToken('email');
+export const whoIsIn = () => inToken('sub');
 
 /**
  * In a browser, calls go to this app's own /api doorway. In the phone app there
@@ -70,14 +73,20 @@ export function renewSession(): Promise<boolean> {
   return renewing;
 }
 
+/** Account pages that need her session like any other; the rest of /auth is how a session begins or is renewed. */
+const HERS = /^\/auth\/(sessions|security-events|mfa|lockdown|logout)/;
+/** Her session is fine: it is what she typed that was not right, so it must never sign her out. */
+const TYPED: Record<string, string> = { PASSWORD_INVALID: 'That password is not right.', MFA_CODE_INVALID: 'That code is not right. It changes every 30 seconds, and each one works once.' };
+
 export async function api<T = any>(method: string, path: string, body?: unknown, key?: string): Promise<T> {
   let reply = await send(method, path, body, key);
-  if (reply.status === 401 && accessToken && !path.startsWith('/auth/')) {
+  if (reply.status === 401 && accessToken && !TYPED[reply.data?.error] && (!path.startsWith('/auth/') || HERS.test(path))) {
     if (await renewSession()) reply = await send(method, path, body, key);
     else if (lost) throw new ApiError(502, UNREACHABLE);
   }
   if (reply.demonstration) demonstration = true;
   const { status, data } = reply;
+  if (status === 401 && accessToken && TYPED[data?.error]) throw new ApiError(403, TYPED[data.error], data.error);
   if (status >= 400) {
     const message = status === 429
       ? 'Too many tries. Wait a little, then try again.'
@@ -105,6 +114,17 @@ export async function openFile(path: string): Promise<Blob> {
   if (got.status === 401 && accessToken) { if (await renewSession()) got = await fetchFile(path); else if (lost) throw new ApiError(502, UNREACHABLE); }
   if (!got.file) throw new ApiError(got.status, got.status === 404 ? 'This file is no longer here.' : got.status === 502 ? UNREACHABLE : got.status === 429 ? 'Too many tries. Wait a little, then try again.' : 'The file could not be opened. Try again.');
   return got.file;
+}
+
+/** A file made for her that only leaves with her password: asked for with a POST, on the website. */
+export async function takeFile(path: string, body: unknown): Promise<Blob> {
+  const ask = () => fetch(`/api${path}`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${accessToken}` }, body: JSON.stringify(body) }).catch(() => null);
+  let got = await ask(), said = got && !got.ok ? parse(await got.text()) : null;
+  if (got?.status === 401 && !TYPED[said?.error]) { if (await renewSession()) { got = await ask(); said = got && !got.ok ? parse(await got.text()) : null; } else if (lost) got = null; }
+  if (got?.ok) return got.blob();
+  if (!got || got.status === 502) throw new ApiError(502, UNREACHABLE);
+  if (TYPED[said?.error]) throw new ApiError(403, TYPED[said.error], said.error);
+  throw new ApiError(got.status, got.status === 429 ? 'Too many tries. Wait a little, then try again.' : got.status === 410 ? 'Its time is over. Please ask for a new one.' : got.status >= 500 ? 'Something went wrong on our side. Try again.' : [said?.message].flat().filter(Boolean)[0] ?? 'That didn’t work. Try again.', said?.error);
 }
 
 /** Android's web view cannot show a PDF, so the phone draws one page at a time as a picture. The file it draws from is removed at once. */

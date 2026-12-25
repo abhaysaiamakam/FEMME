@@ -61,7 +61,7 @@ export function useSpace({ covered, stamp, load, up = UP, back, onChanged, onLog
     working.current = true; setBusy(what); setErr('');
     try { await work(); } catch (error) {
       if (lost(error)) return;
-      if (error.status === 404 || error.status === 409) { working.current = false; if (sheet) shut(); load(true); tell('This changed somewhere else, so it was read again. Please check it.'); } else if (inSheet) setErr(words(error, what === 'read' ? 'That didn’t open.' : 'That didn’t save.')); else tell(words(error, 'That didn’t save.'), error.status === 500 ? again : undefined);
+      if (error.status === 404 || error.status === 409) { working.current = false; if (sheet) shut(); load(true); tell('This changed somewhere else, so it was read again. Please check it.'); } else if (inSheet) setErr(/^(PASSWORD|MFA_CODE)_INVALID$/.test(error.code) ? error.message : words(error, what === 'read' ? 'That didn’t open.' : 'That didn’t save.')); else tell(words(error, 'That didn’t save.'), error.status === 500 ? again : undefined);
     } finally { working.current = false; if (live.current) setBusy(''); }
   };
   /** The same key until it is answered, so trying again after a lost connection never adds it twice. */

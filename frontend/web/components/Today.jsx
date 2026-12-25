@@ -43,7 +43,10 @@ import Kicks from './Kicks.jsx';
 import Pains from './Pains.jsx';
 import Personal from './Personal.jsx';
 import Pregnancy from './Pregnancy.jsx';
+import Privacy from './Privacy.jsx';
 import Profile from './Profile.jsx';
+import MyData from './MyData.jsx';
+import Security from './Security.jsx';
 import Visits from './Visits.jsx';
 import Weeks from './Weeks.jsx';
 import { counting } from '../lib/kicks.js';
@@ -62,7 +65,7 @@ const localDay = (value) => { const d = new Date(value); return iso(d.getTime() 
 
 /** Today: one screen from her own records, in the order that fits her stage and her choices. */
 export default class Today extends Component {
-  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, labs: false, time: false, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, ai: false, me: false, pers: false, docr: null, find: false, days: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
+  state = { day: null, failed: '', sel: null, mood: -1, picked: false, moodId: null, saving: false, sheet: '', log: null, logDay: null, cal: null, docs: null, labs: false, time: false, follow: false, notes: false, signs: null, trying: false, body: null, mind: null, every: null, measure: null, meds: false, conds: false, hist: false, space: '', ins: false, ai: false, me: false, pers: false, trust: [], docr: null, find: false, days: false, due: 0, calStamp: 0, attack: null, why: false, shut: false, toast: '', note: '', noteErr: '', sure: false, help: [], name: '', email: '', unread: 0, flat: false, hour: new Date().getHours() };
 
   componentDidMount() {
     this.live = true;
@@ -249,7 +252,7 @@ export default class Today extends Component {
   signs = (day = null) => { this.sgnFrom = document.activeElement; this.set({ signs: { day }, toast: '' }); };
   signed = (next) => { if (this.live) this.setState({ signs: null }, () => { this.sgnFrom?.focus?.({ preventScroll: true }); if (this.state.trying && next) { this.onward = next; setTimeout(() => window.history.back(), 0); } else this.lead(next); }); };
   /** Where a tab pressed on a screen that lay over others leads, once that screen has closed. */
-  lead(next) { const s = this.state, on = next === 'insights' || next === 'ai'; if (next && (s.me || s.pers || s.docr || s.weeks || s.find || s.days || s.space || s.conds || s.hist || s.docs || s.labs || s.time || (s.ins && next !== 'insights') || (s.ai && next !== 'ai') || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (next === 'ai') { if (!s.ai) this.talk(); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
+  lead(next) { const s = this.state, on = next === 'insights' || next === 'ai'; if (next && (s.me || s.trust.length || s.pers || s.docr || s.weeks || s.find || s.days || s.space || s.conds || s.hist || s.docs || s.labs || s.time || (s.ins && next !== 'insights') || (s.ai && next !== 'ai') || (on && (s.cal || s.follow || s.notes || s.trying)))) { this.onward = next; setTimeout(() => window.history.back(), 0); return; } if (next === 'ai') { if (!s.ai) this.talk(); return; } if (on) { if (!s.ins) this.insights(); return; } if ((next === 'home' || next === 'pregnant') && this.state.cal) setTimeout(() => window.history.back(), 0); else if (next === 'calendar' && !this.state.cal) this.calendar(); if (next === 'pregnant') this.say('Your pregnancy is set up. Today now follows your weeks.'); }
   /** The body map: from a pain button, or from Log once Log has closed. */
   body = (day = null, map, kind, marked = false) => { this.bodyFrom = document.activeElement; this.set({ body: { day, map, kind, marked }, sheet: '', toast: '' }); };
   bodied = (next) => { if (this.live) this.setState({ body: null }, () => { this.bodyFrom?.focus?.({ preventScroll: true }); this.lead(next); }); };
@@ -300,6 +303,9 @@ export default class Today extends Component {
   profiled = (next) => { if (this.live) this.setState({ me: false }, () => { this.meFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   personal = () => { this.persFrom = document.activeElement; this.set({ pers: true, sheet: '', toast: '' }); };
   personaled = (next) => { if (this.live) this.setState({ pers: false }, () => { this.persFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  /** Privacy, security and her data. One can lie over another, so each remembers what led to it. */
+  trust = (what) => { (this.trustFrom ??= []).push(document.activeElement); this.set((s) => ({ trust: [...s.trust, what], sheet: '', toast: '' })); };
+  trusted = (next) => { if (this.live) this.setState((s) => ({ trust: s.trust.slice(0, -1) }), () => { this.trustFrom.pop()?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   doctor = (start = null) => { this.docrFrom = document.activeElement; this.set({ docr: { start }, sheet: '', toast: '' }); };
   doctored = (next) => { if (this.live) this.setState({ docr: null }, () => { this.docrFrom?.focus?.({ preventScroll: true }); if (next && this.state.kicks) { this.onward = next; setTimeout(() => window.history.back(), 0); } else if (!this.pass()) this.lead(next); }); };
   kicks = () => this.tool('kicks');
@@ -364,7 +370,7 @@ export default class Today extends Component {
 
   paint(now) {
     const d = this.shown;
-    if (!this.flower || !d || this.state.log !== null || this.state.me || this.state.pers || this.state.docr || this.state.weeks || this.state.kicks || this.state.cal || this.state.follow || this.state.notes || this.state.trying || this.state.signs || this.state.body || this.state.mind || this.state.every || this.state.measure || this.state.meds || this.state.conds || this.state.hist || this.state.space || this.state.ins || document.hidden || !this.el?.clientWidth) return;
+    if (!this.flower || !d || this.state.log !== null || this.state.me || this.state.trust.length || this.state.pers || this.state.docr || this.state.weeks || this.state.kicks || this.state.cal || this.state.follow || this.state.notes || this.state.trying || this.state.signs || this.state.body || this.state.mind || this.state.every || this.state.measure || this.state.meds || this.state.conds || this.state.hist || this.state.space || this.state.ins || document.hidden || !this.el?.clientWidth) return;
     const calm = this.mq.matches, age = now - this.born, moving = this.held || Math.abs(this.aim - this.rot) > 0.002 || age < 1800;
     // at rest it only sways, so half the pictures are enough and the battery lasts longer
     if (now - (this.last ?? 0) < (moving ? 12 : 30)) return;
@@ -403,7 +409,7 @@ export default class Today extends Component {
 
   // ---- what she sees
   render() {
-    const s = this.state, d = s.day, top = s.log !== null || !!s.docr, over = top || !!(s.kicks || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins || s.ai || s.weeks), hidden = s.docr || s.me || s.pers || s.sheet || s.kicks || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins || s.ai || s.weeks ? { inert: true } : {};
+    const s = this.state, d = s.day, top = s.log !== null || !!s.docr, over = top || !!(s.kicks || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins || s.ai || s.weeks), hidden = s.docr || s.me || s.trust.length || s.pers || s.sheet || s.kicks || s.log !== null || s.cal || s.follow || s.notes || s.trying || s.signs || s.body || s.mind || s.every || s.measure || s.meds || s.conds || s.hist || s.docs || s.labs || s.time || s.space || s.ins || s.ai || s.weeks ? { inert: true } : {};
     return (
       <>
       <div className={`fm${d?.baby ? ' preg' : ''}${this.night() ? ' night' : ''}`}>
@@ -425,8 +431,9 @@ export default class Today extends Component {
         {s.sheet ? this.sheet(d) : null}
         {s.toast ? <div className="toast" role="status">{s.toast}</div> : null}
       </div>
-      {s.me ? <Profile today={this.today.date} night={this.night()} covered={over || s.pers} stamp={s.calStamp} onOpen={(to) => ({ history: this.past, conditions: this.conditions, medicines: this.meds, weeks: this.weeks, personal: this.personal, doctor: () => this.doctor() })[to]()} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.profiled} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.me ? <Profile today={this.today.date} night={this.night()} covered={over || s.pers || !!s.trust.length} stamp={s.calStamp} onOpen={(to) => ({ history: this.past, conditions: this.conditions, medicines: this.meds, weeks: this.weeks, personal: this.personal, doctor: () => this.doctor(), privacy: () => this.trust('privacy'), security: () => this.trust('security'), data: () => this.trust('data') })[to]()} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.profiled} onSignedOut={this.props.onSignedOut} /> : null}
       {s.pers ? <Personal stage={this.today.stage} night={this.night()} covered={over} stamp={s.calStamp} onLog={() => this.log()} onChanged={() => { this.count.again(); this.load(true); }} onClose={this.personaled} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.trust.map((k, i) => { const All = { privacy: Privacy, security: Security, data: MyData }[k]; return <All key={k} today={this.today.date} night={this.night()} covered={top || i < s.trust.length - 1} stamp={0} onOpen={this.trust} onLog={() => this.log()} onChanged={() => { this.count.again(); this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.trusted} onSignedOut={this.props.onSignedOut} />; })}
       {s.ins ? <Insights onFind={this.find} onRhythms={this.rhythms} today={this.today.date} stage={this.today.stage} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} night={this.night()} covered={s.find || s.days || !!s.cal || !!s.hist || !!s.conds || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.kicks || top} stamp={s.calStamp} leaving={() => !!this.onward} onLog={() => this.log()} onDay={(day) => this.calendar(false, day)} onPeriods={() => this.calendar(true)} onBody={(map) => this.body(null, map)} onClose={this.insighted} onSignedOut={this.props.onSignedOut} /> : null}
       {s.ai ? <Talk today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.cal || !!s.labs || !!s.docs || !!s.time || !!s.hist || !!s.conds || !!s.space || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.kicks || top} stamp={s.calStamp} chat={this.chat ?? null} onChat={(id) => { this.chat = id; }} onOpen={this.openFor} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.talked} onSignedOut={this.props.onSignedOut} /> : null}
       {s.find ? <Patterns today={this.today.date} night={this.night()} covered={!!s.cal || !!s.hist || !!s.body || !!s.conds || !!s.meds || !!s.mind || !!s.every || !!s.measure || !!s.signs || s.kicks || top} stamp={s.calStamp} onDay={(day) => this.calendar(false, day)} onPeriods={() => this.calendar(true)} onHistory={this.past} onBody={(map) => this.body(null, map)} onLog={() => this.log()} onChanged={() => {}} onClose={this.finded} onSignedOut={this.props.onSignedOut} /> : null}
@@ -637,7 +644,7 @@ export default class Today extends Component {
           {k === 'you' ? (
             <>
               {s.name ? <p style={{ marginTop: 6, color: 'var(--soft)' }}>Signed in as {s.name}</p> : null}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 18 }}><button className="go" onClick={this.profile}>Your profile</button><button className="go2" onClick={this.personal}>Make FEMME yours</button><button className="go2" onClick={() => this.doctor()}>Doctor summary</button><button className="go2" onClick={() => this.soon('Privacy and permissions')}>Privacy and permissions</button><button className="go2" onClick={() => this.signOut()}>Sign out</button></div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 18 }}><button className="go" onClick={this.profile}>Your profile</button><button className="go2" onClick={this.personal}>Make FEMME yours</button><button className="go2" onClick={() => this.doctor()}>Doctor summary</button><button className="go2" onClick={() => this.trust('privacy')}>Privacy and security</button><button className="go2" onClick={() => this.signOut()}>Sign out</button></div>
             </>
           ) : null}
           {k === 'note' ? (

@@ -33,6 +33,13 @@ const ABOUT: Record<string, string> = {
   kavya: 'about six weeks after a birth: her feeding log, two postnatal visits, recovery',
 };
 
+/** This program's own sign-ins must not stand in her list of devices. A browser she signed in with stays signed in. */
+async function signOutScripts(baseUrl: string, token: string): Promise<void> {
+  const call = (method: string, path: string) => fetch(`${baseUrl}${path}`, { method, headers: { authorization: `Bearer ${token}` } });
+  const { data } = (await (await call('GET', '/auth/sessions')).json()) as { data: { id: string; current: boolean; userAgent: string | null }[] };
+  for (const { id } of data.filter((d) => d.userAgent === 'node').sort((x, y) => Number(x.current) - Number(y.current))) await call('DELETE', `/auth/sessions/${id}`);
+}
+
 async function main(): Promise<void> {
   const name = assertDemoDatabase(process.env.DATABASE_URL);
   const passwords = demoPasswords();
@@ -50,8 +57,10 @@ async function main(): Promise<void> {
     for (const [key, complete] of [['asha', completeAsha], ['meera', completeMeera], ['priya', completePriya], ['lakshmi', completeLakshmi], ['kavya', completeKavya]] as const) {
       const login = await fetch(`${baseUrl}/auth/login`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: DEMO_LOGIN_EMAILS[key], password: passwords[key] }) });
       if (!login.ok) { process.stdout.write(`${key}: her sign-in did not work, run demo:logins first\n`); continue; }
-      const added = await complete({ baseUrl, token: ((await login.json()) as { accessToken: string }).accessToken, lastDay: new Date(Date.now() - 86_400_000).toISOString().slice(0, 10) });
+      const { accessToken: token } = (await login.json()) as { accessToken: string };
+      const added = await complete({ baseUrl, token, lastDay: new Date(Date.now() - 86_400_000).toISOString().slice(0, 10) });
       process.stdout.write(`${key}: ${added.length ? `added ${added.join('; ')}` : 'nothing was missing'}\n`);
+      await signOutScripts(baseUrl, token);
     }
     // the evaluators' copy (docker-compose.yml) also gets accounts nobody has used, to begin from the first page
     const newcomerPassword = process.env.FEMME_DEMO_NEW_PASSWORD;
