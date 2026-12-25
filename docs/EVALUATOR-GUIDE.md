@@ -54,7 +54,7 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **Priya, pregnant:** a 3D baby for each week, Week by week (a body that grows, and what she noticed), a kick counter, a contraction timer, a hospital bag and birth plan, a book of words and pictures, food for this week.
 - **Meera, endometriosis, trying to conceive:** Conditions, Endometriosis: where it hurts, on a 3D body.
 - **Lakshmi, perimenopause and thyroid:** Conditions, Thyroid: each result beside the range on its own report.
-- **Kavya, six weeks after a birth:** a short record.
+- **Kavya, six weeks after a birth:** Your recovery (bleeding day by day, mood), the feeding log with its two-sided timer, and her visits: questions before, what was said after.
 
 ## What to notice
 - **It says how it knows.** Findings open to the days behind them, and say what they do not prove.
@@ -65,7 +65,7 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 - **Light or dark:** the welcome is always dark. Inside, FEMME starts light at every hour; the button at the top right changes it.
 
 ## Not there yet
-- 43 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions, adding a visit and preparing for one.
+- 46 of 65 planned screens are built. The others say "coming soon", among them Your profile, Privacy and permissions.
 - FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.

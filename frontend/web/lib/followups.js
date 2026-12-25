@@ -111,7 +111,7 @@ const STEPS = {
   FOLLOW_UP_EPISODE: [['It has stopped', { end: true }], ['Still there', { week: true }]], INCOMPLETE_RECORD: [['Add the end day', { periods: true }]],
   MILESTONE_EDUCATION: [['See the articles', { soon: 'Help and learn' }]], PERIODIC_SUMMARY: [SUMMARY], UPCOMING_EXPECTED: [['See my calendar', { calendar: true }]],
   DOCUMENT_REVIEW_PENDING: [['Check it', { soon: 'Checking a report' }]], MEDICATION_LIST_CHECK: [['Look at my list', { meds: true }]], GOAL_PROGRESS: [AI],
-  APPOINTMENT_PREP: [['Prepare for it', { soon: 'Preparing for a visit' }], ['See my calendar', { calendar: true }]], MORE_NEEDED: [['Log something', { log: '' }]], ROUTINE_CHANGE: [['Log my sleep', { log: 'sleep' }]],
+  APPOINTMENT_PREP: [['Prepare for it', { visit: true }], ['See my calendar', { calendar: true }]], MORE_NEEDED: [['Log something', { log: '' }]], ROUTINE_CHANGE: [['Log my sleep', { log: 'sleep' }]],
 };
 export const stepsOf = (item) => STEPS[item.kind] ?? [AI];
 

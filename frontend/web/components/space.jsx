@@ -11,9 +11,9 @@ import { ThemeButton, HelpNow, Icon, Nav, helpResources, quiet } from './parts.j
 const BACK = 'M20 12H4M11 5l-7 7 7 7', X = 'M6 6l12 12M18 6L6 18';
 export const RIGHT = 'M9 5l7 7-7 7', TICK = 'M6 12.5l4 4 8-9', native = () => Capacitor.isNativePlatform();
 
-/** `up` says which sheet a sheet was opened from: Back returns there, the cross closes them all. */
+/** `up` says which sheet a sheet was opened from: Back returns there, the cross closes them all. `back` may take Back for itself, by returning true. */
 const UP = { paper: 'doc' };
-export function useSpace({ covered, stamp, load, up = UP, onChanged, onLog, onClose, onSignedOut }) {
+export function useSpace({ covered, stamp, load, up = UP, back, onChanged, onLog, onClose, onSignedOut }) {
   const [sheet, setSheet] = useState(''), [one, setOne] = useState(null), [err, setErr] = useState(''), [busy, setBusy] = useState(''), [toast, setToast] = useState(null), [help, setHelp] = useState([]), [warn, setWarn] = useState(null);
   const live = useRef(true), timer = useRef(0), box = useRef(null), head = useRef(null), last = useRef(null), closed = useRef(false), then = useRef(''), leave = useRef(null), working = useRef(false), mine = useRef(false), keys = useRef(new Map()), goBack = useRef(false), seen = useRef(stamp);
   const lost = (error) => { if (error.status === 401) { onSignedOut(); return true; } return !live.current; };
@@ -37,6 +37,7 @@ export function useSpace({ covered, stamp, load, up = UP, onChanged, onLog, onCl
   leave.current = () => {
     if (covered || closed.current) return;
     if (sheet && !then.current) { window.history.pushState({ space: true }, ''); if (working.current) return; if (up[sheet]) { setErr(''); setSheet(up[sheet]); } else shut(); return; }
+    if (!then.current && back?.()) { window.history.pushState({ space: true }, ''); return; }
     closed.current = true;
     onClose(then.current);
   };

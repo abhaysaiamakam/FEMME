@@ -67,7 +67,7 @@ export const dueLine = (due, today) => (due < today ? `Your estimated due date w
 /** Four buttons under the baby: the quick actions she chose come first, then the ones for her stage. `[icon, what it opens, its action if it is built]` */
 const TOOL = {
   Movements: [ICON.kick, 'Counting movements', 'movements'], Contractions: ['M12 5.500a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15M12 9v4l2.500 2M9.500 3h5', 'Timing contractions', 'contractions'], 'Birth bag': ['M4.500 9h15v11h-15zM9 9V6.500a3 3 0 0 1 6 0V9M12 12v5M9.500 14.500h5', 'Your birth bag', 'birth-bag'],
-  Journal: ['M12 6.500C10 5 7 4.500 4 5v13.500c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.500-6 0-8 1.500zM12 6.500V20', 'Your journal', 'journal'], Symptom: [ICON.pulse, 'Logging a symptom', 'log-symptom'], Visits: [ICON.visit, 'Your visits'], Medicine: [ICON.pillc, 'Logging medicine', 'log-medication'],
+  Journal: ['M12 6.500C10 5 7 4.500 4 5v13.500c3-.500 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.500-6 0-8 1.500zM12 6.500V20', 'Your journal', 'journal'], Symptom: [ICON.pulse, 'Logging a symptom', 'log-symptom'], Visits: [ICON.visit, 'Your visits', 'visits'], Medicine: [ICON.pillc, 'Logging medicine', 'log-medication'],
 };
 export function toolsFor(week, own = []) {
   const tools = own.filter((key) => ACTIONS[key]).map((key) => ({ name: ACTIONS[key][1], icon: ACTIONS[key][2], key }));

@@ -210,7 +210,7 @@ export default class Pregnancy extends Component {
             {text ? <p className="lede">{text.mind}</p> : null}
             {P.visit ? null : <div className="row" style={{ borderBottom: '1px solid var(--line)', marginTop: 16 }}><Icon d={ICON.visit} size={26} width={1.7} />
               <div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}><div style={{ fontWeight: 600 }}>No visit added yet</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>Add your next check so you can prepare</div></div>
-              <button className="small" onClick={() => P.onSoon('Adding a visit')}>Add</button></div>}
+              <button className="small" onClick={() => P.onVisit({ add: true })}>Add</button></div>}
           </section>
           {P.coming}
           <section className="panel warn" aria-label="When to call">

@@ -17,6 +17,7 @@ import { PrismaService } from '../database/prisma/prisma.service.js';
 import { assertDemoDatabase } from '../modules/demo/demo-mode.js';
 import { completeAsha } from './demo-asha.js';
 import { completeLakshmi } from './demo-lakshmi.js';
+import { completeKavya } from './demo-kavya.js';
 import { completeMeera } from './demo-meera.js';
 import { completePriya } from './demo-priya.js';
 import { OnboardingService } from '../modules/onboarding/onboarding.service.js';
@@ -46,7 +47,7 @@ async function main(): Promise<void> {
     const kavya = await seedPostpartumWoman(app, baseUrl, { password: passwords.kavya });
     if (kavya) women.push(kavya);
     // what their screens need beyond their generated lives; adds only what is missing
-    for (const [key, complete] of [['asha', completeAsha], ['meera', completeMeera], ['priya', completePriya], ['lakshmi', completeLakshmi]] as const) {
+    for (const [key, complete] of [['asha', completeAsha], ['meera', completeMeera], ['priya', completePriya], ['lakshmi', completeLakshmi], ['kavya', completeKavya]] as const) {
       const login = await fetch(`${baseUrl}/auth/login`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: DEMO_LOGIN_EMAILS[key], password: passwords[key] }) });
       if (!login.ok) { process.stdout.write(`${key}: her sign-in did not work, run demo:logins first\n`); continue; }
       const added = await complete({ baseUrl, token: ((await login.json()) as { accessToken: string }).accessToken, lastDay: new Date(Date.now() - 86_400_000).toISOString().slice(0, 10) });

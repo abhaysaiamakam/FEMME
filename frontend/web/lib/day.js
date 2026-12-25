@@ -151,17 +151,17 @@ function rowsFor({ today, card, experience }) {
   const rows = [], T = today.date;
   for (const visit of (card('coming-up')?.visits ?? []).slice(0, 2)) {
     const n = gap(T, visit.day);
-    rows.push({ d: I.visit, a: `Your visit is ${n <= 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`}`, b: long(visit.day), go: 'Prepare', soon: 'Preparing for a visit' });
+    rows.push({ d: I.visit, a: `Your visit is ${n <= 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`}`, b: long(visit.day), go: 'Prepare', visit: visit.id });
   }
   const review = card('to-review');
-  if (review) rows.push({ d: I.paper, a: `${many(review.documents, 'report')} to check`, b: 'Confirm the values first', go: 'Check', soon: 'Checking a report' });
+  if (review) rows.push({ d: I.paper, a: `${many(review.documents, 'report')} to check`, b: 'Confirm the values first', go: 'Check', docs: true });
   const steps = card('steps');
   if (steps) rows.push({ d: I.steps, a: `${steps.steps.toLocaleString('en-IN')} steps ${steps.day === shift(T, -1) ? 'yesterday' : `on ${short(steps.day)}`}`, b: 'Add them to your activity?', go: 'Add', steps: steps.day });
   let title = 'Coming up';
   const needed = card('cycle')?.firstEstimate?.periodDatesStillNeeded ?? 0;
   if (!rows.length && (needed || experience?.coldStart)) title = 'Good first steps';
   if (needed) rows.push({ d: I.drop, a: `${many(needed, needed === 4 ? 'period date' : 'more period date')} needed`, b: 'Then FEMME can use your own history', go: 'Add', periods: true });
-  if (experience?.coldStart && !review) rows.push({ d: I.paper, a: 'Have a medical report?', b: 'Upload a PDF or a photo', go: 'Upload', soon: 'Uploading a report' });
+  if (experience?.coldStart && !review) rows.push({ d: I.paper, a: 'Have a medical report?', b: 'Upload a PDF or a photo', go: 'Upload', docs: true });
   return { rows, title };
 }
 
@@ -185,5 +185,5 @@ export function buildDay(data) {
   const tiles = [...new Set([...lead, ...TILES])].filter((key) => !(stage === 'PREGNANT' && key === 'log-period')).slice(0, 9);
   const { rows, title: listTitle } = rowsFor({ today, card, experience });
   const items = card('noticed')?.items ?? [];
-  return { ...hero, date: long(today.date), go, go2, own: chosen ? own : [], tiles, rows, listTitle, note: items[0] ?? null, reasons: reasonsFor({ today, experience }), missing: today.unavailable.length > 0 };
+  return { ...hero, date: long(today.date), go, go2, own: chosen ? own : [], tiles, rows, listTitle, note: items[0] ?? null, reasons: reasonsFor({ today, experience }), birthId: overview?.birth?.pregnancyId ?? null, feeding: overview?.birth?.outcome === 'LIVE_BIRTH', missing: today.unavailable.length > 0 };
 }

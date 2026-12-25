@@ -16,7 +16,7 @@ const reach = (error, words) => `${words} ${error.status && error.status !== 502
 const Small = ({ mood }) => <span className="fc" style={{ background: mood.bg }}><svg viewBox="23 21 54 54" fill="none" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ display: 'block', width: '100%', height: '100%' }}>{mood.art.map((p, i) => <path key={i} d={p.d} fill={p.f} stroke={p.s} strokeWidth={p.w} opacity={p.o} />)}</svg></span>;
 
 /** Follow-ups and check-ins: the question she asked to be asked, the one thing FEMME noticed, and her say over both. It lies over Today. */
-export default function FollowUps({ onMeds, today, stage, night, covered, stamp, onLog, onChanged, onClose, onSignedOut }) {
+export default function FollowUps({ onVisit, onMeds, today, stage, night, covered, stamp, onLog, onChanged, onClose, onSignedOut }) {
   const [got, setGot] = useState(null), [failed, setFailed] = useState(''), [missing, setMissing] = useState(false), [now, setNow] = useState(() => Date.now());
   const [mine, setMine] = useState(null), [picked, setPicked] = useState(false), [early, setEarly] = useState(''), [names, setNames] = useState({});
   const [sheet, setSheet] = useState(''), [form, setForm] = useState(null), [amount, setAmount] = useState('BALANCED'), [draft, setDraft] = useState(''), [sure, setSure] = useState(false), [why, setWhy] = useState(null);
@@ -172,6 +172,7 @@ export default function FollowUps({ onMeds, today, stage, night, covered, stamp,
     if (to.end) return stopped();
     if (to.week) return nextWeek();
     quiet(act('act')).catch(() => null);
+    if (to.visit) { if (sheet) shut(); return onVisit(); }
     if (to.meds) { if (sheet) shut(); return onMeds(); }
     if (to.log !== undefined) return log(to.log);
     return go(to.periods ? 'periods' : 'calendar');

@@ -16,7 +16,7 @@ const Art = ({ mood }) => <svg viewBox="23 21 54 54" fill="none" strokeLinecap="
 const Petals = ({ level }) => <i className="pets" aria-hidden="true">{STRONG.map((s, i) => <i key={s} className={i <= level ? 'leaf' : 'leaf off'} />)}</i>;
 
 /** Day details: everything she recorded on one day, where each thing came from, and a way to put it right. It lies over the Calendar. */
-export default function Day({ day, today, stage, cycle, due, birth, spans, est, days, visits, pregnancyId, night, covered, stamp, onDay, onClose, onLog, onMind, onEvery, onPeriods, onChanged, onFail, onSignedOut }) {
+export default function Day({ onVisit, day, today, stage, cycle, due, birth, spans, est, days, visits, pregnancyId, night, covered, stamp, onDay, onClose, onLog, onMind, onEvery, onPeriods, onChanged, onFail, onSignedOut }) {
   const [got, setGot] = useState(null), [failed, setFailed] = useState(''), [missing, setMissing] = useState(false), [prep, setPrep] = useState({});
   const [sheet, setSheet] = useState(''), [item, setItem] = useState(null), [past, setPast] = useState(null), [gone, setGone] = useState(() => new Set()), [busy, setBusy] = useState(false);
   const [toast, setToast] = useState(null), [help, setHelp] = useState([]), [care, setCare] = useState(null), [draft, setDraft] = useState(''), [err, setErr] = useState(''), [now, setNow] = useState(() => Date.now());
@@ -196,7 +196,7 @@ export default function Day({ day, today, stage, cycle, due, birth, spans, est, 
                 <section className="a1"><h2 className="big2">{line.split('. ')[0].replace(/\.$/, '') || (own.length ? 'You have a visit' : 'A day to come')}</h2>{line.includes('. ') ? <p className="under">{line.slice(line.indexOf('. ') + 2)}</p> : null}</section>
                 {own.map((v) => { const { take, ask } = takeOf(prep[v.id]); return (
                   <section className="a2" key={v.id} aria-label={v.title || 'Your visit'}>
-                    <div className="panel"><h2>{v.title || 'Your visit'}</h2><p>{[v.startTime && whenOf({ t: Number(v.startTime.slice(0, 2)) * 60 + Number(v.startTime.slice(3, 5)) }, day), v.clinicianName, v.place].filter(Boolean).join(', ') || 'No time added yet'}</p><button className="pgo" style={{ margin: '14px 0 8px' }} onClick={() => soon('Preparing for a visit')}>Prepare for this visit</button></div>
+                    <div className="panel"><h2>{v.title || 'Your visit'}</h2><p>{[v.startTime && whenOf({ t: Number(v.startTime.slice(0, 2)) * 60 + Number(v.startTime.slice(3, 5)) }, day), v.clinicianName, v.place].filter(Boolean).join(', ') || 'No time added yet'}</p><button className="pgo" style={{ margin: '14px 0 8px' }} onClick={() => onVisit({ id: v.id })}>Prepare for this visit</button></div>
                     {take.length ? <><h2 className="gap">Ready to take with you</h2><ul className="lst">{take.map((x) => <li key={x}>{x}</li>)}</ul></> : null}
                     {ask.length ? <><h2 className="gap">Your questions</h2><ul className="lst">{ask.map((x, i) => <li key={i}>{x}</li>)}</ul></> : null}
                     {prep[v.id]?.note && take.length ? <p className="foot">{prep[v.id].note}</p> : null}
@@ -228,7 +228,7 @@ export default function Day({ day, today, stage, cycle, due, birth, spans, est, 
                 </section>
                 {rows.length || visited.length ? (
                   <section className="a2" aria-label="What you logged">
-                    {visited.length ? <div className="grp"><h3>Visits</h3><ul>{visited.map((v) => <li key={v.id}><button className="ent" onClick={() => soon('Opening a visit')}><Icon d={I.visit} size={26} width={1.7} /><span className="tx"><b>{v.title || 'Visit'}</b><span>{v.status === 'ATTENDED' ? 'You went' : 'Planned'}</span></span><Icon d={RIGHT} size={20} width={2} /></button></li>)}</ul></div> : null}
+                    {visited.length ? <div className="grp"><h3>Visits</h3><ul>{visited.map((v) => <li key={v.id}><button className="ent" onClick={() => onVisit({ id: v.id })}><Icon d={I.visit} size={26} width={1.7} /><span className="tx"><b>{v.title || 'Visit'}</b><span>{v.status === 'ATTENDED' ? 'You went' : 'Planned'}</span></span><Icon d={RIGHT} size={20} width={2} /></button></li>)}</ul></div> : null}
                     {parts.map((g) => (
                       <div className="grp" key={g.name}><h3>{g.name}</h3><ul>
                         {g.list.map((r) => (
@@ -250,7 +250,7 @@ export default function Day({ day, today, stage, cycle, due, birth, spans, est, 
         </div>
       </main>
       <Nav hidden={inert} at={1} rail onTab={tab} />
-      <div className="tray" {...inert}>{future ? <button className="go" onClick={() => soon('Adding a visit')}>Add a visit</button> : <><button className="go" onClick={() => log('')}>Add to this day</button><button className="go2" onClick={() => write(words.find((w) => w.kind === 'journal'))}>Write about it</button></>}</div>
+      <div className="tray" {...inert}>{future ? <button className="go" onClick={() => onVisit({ add: true, day })}>Add a visit</button> : <><button className="go" onClick={() => log('')}>Add to this day</button><button className="go2" onClick={() => write(words.find((w) => w.kind === 'journal'))}>Write about it</button></>}</div>
       {sheet && (sheet !== 'item' || open1) ? (
         <>
           <button className="shade" aria-label="Close" tabIndex={-1} onClick={shut} />

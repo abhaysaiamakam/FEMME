@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { birthLine, flowOf, flowWords, moodsOf, noticed, sinceOf } from './after.js';
+
+test('since the birth, in words', () => { assert.deepEqual([0, 6, 7, 43].map(sinceOf), ['0 days', '6 days', '1 week', '6 weeks and 1 day']); assert.match(birthLine({ deliveryMode: 'CAESAREAN', gestationWeeksAtEnd: 38, endedOn: '2026-11-13' }), /^Caesarean at 38 weeks on 13 November/); assert.match(birthLine({ endedOn: '2026-11-13' }), /^The birth on/); });
+test('a bar for each day, and none where nothing was written', () => { const f = flowOf([{ day: '2026-12-01', intensity: 'HEAVY' }, { day: '2026-12-02', intensity: 'HEAVY' }, { day: '2026-12-04', intensity: 'LIGHT' }, { day: '2026-11-20', intensity: 'HEAVY' }], '2026-12-01', '2026-12-05'); assert.equal(f.bars.length, 21); assert.equal(f.days, 3); assert.equal(f.bars[2].level, null); assert.equal(f.bars[5].ahead, true); assert.equal(f.last.day, '2026-12-04'); assert.equal(flowWords(f), 'Bleeding you wrote down. Heavy on day 1 to 2, Light on day 4.'); });
+test('twelve weeks at most, and an empty one says so', () => { const f = flowOf([], '2026-01-01', '2026-12-05'); assert.equal(f.bars.length, 84); assert.match(flowWords(f), /^No bleeding/); });
+test('what she noticed, most often first', () => assert.deepEqual(noticed([{ name: 'Tiredness', day: '2026-12-02' }, { name: 'Back ache', day: '2026-12-03' }, { name: 'Tiredness', day: '2026-12-01' }]), [{ name: 'Tiredness', n: 2, last: '2026-12-02' }, { name: 'Back ache', n: 1, last: '2026-12-03' }]));
+test('moods: newest given wins, a day without one stays empty', () => { const m = moodsOf([{ kind: 'MOOD', rating: 4, occurredOn: { value: '2026-12-05' } }, { kind: 'MOOD', rating: 1, occurredOn: { value: '2026-12-05' } }, { kind: 'ENERGY', rating: 2, occurredOn: { value: '2026-12-04' } }], '2026-12-05'); assert.equal(m.at(-1).mood, 3); assert.equal(m.at(-2).mood, null); });

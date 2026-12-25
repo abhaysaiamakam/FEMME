@@ -33,11 +33,14 @@ import Meno from './Meno.jsx';
 import { attacksOf, clockOf } from '../lib/migraine.js';
 import Patterns from './Patterns.jsx';
 import Pcos from './Pcos.jsx';
+import After from './After.jsx';
 import Bag from './Bag.jsx';
 import Book from './Book.jsx';
+import Feeds from './Feeds.jsx';
 import Kicks from './Kicks.jsx';
 import Pains from './Pains.jsx';
 import Pregnancy from './Pregnancy.jsx';
+import Visits from './Visits.jsx';
 import Weeks from './Weeks.jsx';
 import { counting } from '../lib/kicks.js';
 import { timing } from '../lib/pains.js';
@@ -277,8 +280,14 @@ export default class Today extends Component {
   weeked = (next) => { if (this.live) this.setState({ weeks: false }, () => { this.weekFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   /** The tools of a pregnancy, over whatever is open: the kick counter, the contraction timer, the bag and plan, and her book. A running count goes on when she leaves it. */
   tool = (what) => { const id = this.pregnancy()?.pregnancyId; if (!id) return; this.kickFrom = document.activeElement; this.set({ kicks: { what, id }, sheet: '', toast: '' }); };
+  /** Her visits, the feeding log and her recovery, over whatever is open; one opened from her recovery goes back there. */
+  place = (what, start = null) => { const s = this.state; if (!s.kicks) this.kickFrom = document.activeElement; this.set({ kicks: { what, id: this.pregnancy()?.pregnancyId ?? null, start, from: s.kicks?.what === 'after' ? 'after' : '' }, sheet: '', toast: '' }); };
+  visits = (start) => this.place('visits', start);
   kicks = () => this.tool('kicks');
-  kicked = (next) => { if (this.live) this.setState({ kicks: '' }, () => { this.kickFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
+  kicked = (next) => { const from = this.state.kicks?.from;
+    if (this.live && from) return this.setState({ kicks: { what: from, id: null } }, () => { if (next) { this.onward = next; setTimeout(() => window.history.back(), 0); } });
+    if (this.live && next === 'mind') return this.setState({ kicks: '' }, () => this.mind());
+    if (this.live) this.setState({ kicks: '' }, () => { this.kickFrom?.focus?.({ preventScroll: true }); if (!this.pass()) this.lead(next); }); };
   logged = (saved, next) => { if (this.live) this.setState({ log: null }, () => { this.from?.focus?.({ preventScroll: true }); if (next?.tab) this.lead(next.tab); else if (next?.kicks) { if (!this.state.kicks) this.kicks(); } else if (next?.meds) { if (!this.state.meds) this.meds(); } else if (next?.measure) { if (!this.state.measure) this.measure(next.measure); } else if (next?.every) { if (!this.state.every) this.every(next.day, 'move'); } else if (next?.mind) { if (!this.state.mind) this.mind(next.day); } else if (next?.body) { if (!this.state.body) this.body(next.day); } else if (next && !this.state.signs) this.signs(next.day); }); if (saved) { this.load(true); this.setState((s) => ({ calStamp: s.calStamp + 1 })); } };
   soon(what) { this.say(`${what} is not built yet. It is coming soon.`); }
   act(key) {
@@ -287,6 +296,8 @@ export default class Today extends Component {
     if (key === 'contractions') return this.tool('pains');
     if (key === 'birth-bag') return this.tool('bag');
     if (key === 'movements') return this.kicks();
+    if (key === 'visits') return this.visits();
+    if (key === 'feed') return this.place('feeds');
     if (key === 'log-measurement') return this.measure();
     if (LOG_AT[key] && key !== 'log-mood') return this.log(LOG_AT[key]);
     if (key !== 'log-mood') return this.soon(ACTIONS[key][0]);
@@ -407,8 +418,8 @@ export default class Today extends Component {
       {s.space === 'menopause' ? <Meno today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.cal || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.kicks || s.log !== null} stamp={s.calStamp} onBody={() => this.body(null, 'meno')} onPeriods={() => this.calendar(true)} onMeds={this.meds} onMeasure={() => this.measure('', 'kg')} onEvery={() => this.every()} onMind={() => this.mind()} onConditions={() => window.history.back()} onLog={() => this.log()} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.spaced} onSignedOut={this.props.onSignedOut} /> : null}
       {s.space === 'endometriosis' ? <Endo today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.cal || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.kicks || s.log !== null} stamp={s.calStamp} onBody={(which) => (which === 'all' ? this.body() : this.body(null, 'endo'))} onPeriods={() => this.calendar(true)} onMeds={this.meds} onLog={() => this.log()} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.spaced} onSignedOut={this.props.onSignedOut} /> : null}
       {s.space === 'migraine' ? <Migraine today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.cal || !!s.signs || !!s.body || !!s.mind || !!s.every || !!s.measure || !!s.meds || s.trying || s.kicks || s.log !== null} stamp={s.calStamp} onBody={() => this.body(null, 'head', 0, true)} onPeriods={() => this.calendar(true)} onMeds={this.meds} onLog={() => this.log()} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.spaced} onSignedOut={this.props.onSignedOut} /> : null}
-      {s.cal ? <Calendar today={this.today.date} stage={this.today.stage} cycle={this.today.cards.find((c) => c.key === 'cycle')?.data ?? null} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} pregnancyId={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.pregnancyId ?? null} night={this.night()} startEdit={s.cal.edit} startDay={s.cal.day} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || s.trying || !!s.body} onSigns={this.signs} onTrying={this.trying} onMind={this.mind} onEvery={this.every} stamp={s.calStamp} onLog={(day, part = '') => this.log(part, day)} onChanged={() => this.load(true)} onClose={this.dated} onSignedOut={this.props.onSignedOut} /> : null}
-      {s.follow ? <FollowUps onMeds={this.meds} today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || s.trying || !!s.body} stamp={s.calStamp} onLog={(part) => this.log(part)} onChanged={() => this.load(true)} onClose={this.followed} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.cal ? <Calendar onVisit={this.visits} today={this.today.date} stage={this.today.stage} cycle={this.today.cards.find((c) => c.key === 'cycle')?.data ?? null} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} pregnancyId={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.pregnancyId ?? null} night={this.night()} startEdit={s.cal.edit} startDay={s.cal.day} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || s.trying || !!s.body} onSigns={this.signs} onTrying={this.trying} onMind={this.mind} onEvery={this.every} stamp={s.calStamp} onLog={(day, part = '') => this.log(part, day)} onChanged={() => this.load(true)} onClose={this.dated} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.follow ? <FollowUps onVisit={this.visits} onMeds={this.meds} today={this.today.date} stage={this.today.stage} night={this.night()} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || s.trying || !!s.body} stamp={s.calStamp} onLog={(part) => this.log(part)} onChanged={() => this.load(true)} onClose={this.followed} onSignedOut={this.props.onSignedOut} /> : null}
       {s.notes ? <Notices onMeds={this.meds} today={this.today.date} night={this.night()} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || s.trying || !!s.body} stamp={s.calStamp} onLog={(part) => this.log(part)} onCount={(unread) => this.set({ unread })} onClose={this.noted} onSignedOut={this.props.onSignedOut} /> : null}
       {s.trying ? <Conceive today={this.today.date} stage={this.today.stage} night={this.night()} at={s.cal ? 1 : 0} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.signs || !!s.body} stamp={s.calStamp} onLog={() => this.log()} onSigns={() => this.signs()} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.tried} onSignedOut={this.props.onSignedOut} /> : null}
       {s.signs ? <Signs today={this.today.date} stage={this.today.stage} cycle={this.today.cards.find((c) => c.key === 'cycle')?.data ?? null} due={this.today.cards.find((c) => c.key === 'pregnancy')?.data?.estimatedDueDate ?? null} at={s.signs.day} night={this.night()} covered={!!s.mind || !!s.every || !!s.measure || !!s.meds || s.kicks || s.log !== null || !!s.body} stamp={s.calStamp} onLog={(day) => this.log('', day)} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.signed} onSignedOut={this.props.onSignedOut} /> : null}
@@ -418,7 +429,8 @@ export default class Today extends Component {
       {s.measure ? <Measures today={this.today.date} start={s.measure.start} only={s.measure.only} at={s.cal ? 1 : 0} night={this.night()} covered={s.meds || s.kicks || s.log !== null} stamp={s.calStamp} onLog={() => this.log()} onClose={this.measured} onSignedOut={this.props.onSignedOut} /> : null}
       {s.meds ? <Meds today={this.today.date} at={s.cal ? 1 : 0} night={this.night()} covered={s.kicks || s.log !== null} stamp={s.calStamp} onLog={() => this.log()} onClose={this.dosed} onSignedOut={this.props.onSignedOut} /> : null}
       {s.weeks ? <Weeks today={this.today.date} night={this.night()} covered={s.kicks || s.log !== null} stamp={s.calStamp} onLog={() => this.log()} onKicks={this.kicks} onChanged={() => { this.load(true); this.setState((x) => ({ calStamp: x.calStamp + 1 })); }} onClose={this.weeked} onSignedOut={this.props.onSignedOut} /> : null}
-      {s.kicks ? (() => { const Tool = { kicks: Kicks, pains: Pains, bag: Bag, book: Book }[s.kicks.what]; return <Tool today={this.today.date} weeks={this.pregnancy()?.weeks ?? 0} pregnancyId={s.kicks.id} night={this.night()} covered={s.log !== null} stamp={s.calStamp} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.kicked} onSignedOut={this.props.onSignedOut} />; })() : null}
+      {s.kicks && 'after' === (s.kicks.from || s.kicks.what) ? <After today={this.today.date} night={this.night()} covered={s.log !== null || !!s.kicks.from} stamp={s.calStamp} onFeeds={() => this.place('feeds')} onVisits={this.visits} onLog={(part) => this.log(typeof part === 'string' ? part : '')} onChanged={() => this.load(true)} onClose={this.kicked} onSignedOut={this.props.onSignedOut} /> : null}
+      {s.kicks && s.kicks.what !== 'after' ? (() => { const Tool = { kicks: Kicks, pains: Pains, bag: Bag, book: Book, visits: Visits, feeds: Feeds }[s.kicks.what]; return <Tool stage={this.today.stage} start={s.kicks.start} birthId={d?.birthId} today={this.today.date} weeks={this.pregnancy()?.weeks ?? 0} pregnancyId={s.kicks.id} night={this.night()} covered={s.log !== null} stamp={s.calStamp} onLog={() => this.log()} onChanged={() => this.load(true)} onClose={this.kicked} onSignedOut={this.props.onSignedOut} />; })() : null}
       {s.log !== null ? <QuickLog list={!s.meds} top={!s.mind && !s.every && !s.measure && !s.meds} every={!s.measure && !s.meds} mind={!s.mind && !s.every && !s.measure && !s.meds && !s.signs && !s.trying && !s.body} body={!s.signs && !s.trying && !s.mind && !s.every && !s.measure && !s.meds} stage={this.today.stage} pregnancy={this.pregnancy()} start={s.log} at={s.logDay} night={this.night()} onClose={this.logged} onSignedOut={this.props.onSignedOut} /> : null}
       </>
     );
@@ -444,7 +456,7 @@ export default class Today extends Component {
     const card = this.today.cards.find((c) => c.key === 'pregnancy').data;
     return (
       <Pregnancy ref={(el) => { this.baby = el; }} hidden={hidden} date={this.today.date} card={card} own={d.own} stamp={this.loadedAt} sheet={this.state.sheet} visit={d.rows.some((r) => r.go === 'Prepare')} top={this.top(d)} mood={<>{this.attack()}{this.mood(d)}</>} noticed={this.noticed(d)} coming={this.coming(d)}
-        missing={this.missing(d)} why={this.whyLink()} onOpen={(k) => this.open(k)} onAct={(key) => this.act(key)} onWeeks={this.weeks} counting={!!counting(card.pregnancyId)} timing={!!timing(card.pregnancyId).from} onSoon={(what) => this.soon(what)} onSay={(text) => this.say(text)} onSheetChange={() => this.live && this.forceUpdate()} onSignedOut={this.props.onSignedOut} />
+        missing={this.missing(d)} why={this.whyLink()} onOpen={(k) => this.open(k)} onAct={(key) => this.act(key)} onWeeks={this.weeks} counting={!!counting(card.pregnancyId)} timing={!!timing(card.pregnancyId).from} onSoon={(what) => this.soon(what)} onVisit={(start) => this.visits(start)} onSay={(text) => this.say(text)} onSheetChange={() => this.live && this.forceUpdate()} onSignedOut={this.props.onSignedOut} />
     );
   }
 
@@ -510,7 +522,7 @@ export default class Today extends Component {
             </div>
           ) : null}
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 20px' }}><button className="txt" onClick={() => this.mind()}>Energy, stress and journal</button><button className="txt" onClick={() => this.every()}>Sleep, water, food and activity</button><button className="txt" onClick={() => this.measure()}>Blood pressure, weight and more</button><button className="txt" onClick={this.meds}>Medicines</button><button className="txt" onClick={this.conditions}>Conditions</button><button className="txt" onClick={this.past}>Health history</button><button className="txt" onClick={() => this.papers()}>Documents</button><button className="txt" onClick={this.labs}>Lab results</button><button className="txt" onClick={this.history}>Timeline</button></div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 20px' }}><button className="txt" onClick={() => this.mind()}>Energy, stress and journal</button><button className="txt" onClick={() => this.every()}>Sleep, water, food and activity</button><button className="txt" onClick={() => this.measure()}>Blood pressure, weight and more</button><button className="txt" onClick={this.meds}>Medicines</button><button className="txt" onClick={this.conditions}>Conditions</button><button className="txt" onClick={this.past}>Health history</button><button className="txt" onClick={() => this.papers()}>Documents</button><button className="txt" onClick={this.labs}>Lab results</button><button className="txt" onClick={this.history}>Timeline</button><button className="txt" onClick={() => this.visits()}>Appointments</button>{this.today.stage === 'POSTPARTUM' ? <button className="txt" onClick={() => this.place('after')}>Recovery after birth</button> : null}{this.today.stage === 'POSTPARTUM' && this.state.day?.feeding ? <button className="txt" onClick={() => this.place('feeds')}>Feeding log</button> : null}</div>
       </section>
     );
   }
@@ -538,6 +550,7 @@ export default class Today extends Component {
     );
   }
 
+  afterRow() { return <li className="row" key="after"><Icon d="M12 20.500C6 16 3.500 13 3.500 9.500a4.500 4.500 0 0 1 8.500-2 4.500 4.500 0 0 1 8.500 2c0 3.500-2.500 6.500-8.500 11z" size={26} width={1.7} /><div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}><div style={{ fontWeight: 600 }}>Your recovery</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>Bleeding, mood and who to call</div></div><button className="small" aria-label="Open: Your recovery" onClick={() => this.place('after')}>Open</button></li>; }
   coming(d) {
     const title = d.rows.length ? d.listTitle : 'For you', due = this.state.due > 0;
     return (
@@ -545,9 +558,10 @@ export default class Today extends Component {
         <h2 style={{ marginBottom: 10 }}>{title}</h2>
         <ul>
           {this.today.stage === 'CONCEIVING' ? this.tryRow() : null}
+          {this.today.stage === 'POSTPARTUM' ? this.afterRow() : null}
           {due ? this.askRow() : null}
           {d.rows.map((r) => (
-            <li className="row" key={r.a + r.b}><Icon d={r.d} size={26} width={1.7} /><div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}><div style={{ fontWeight: 600 }}>{r.a}</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>{r.b}</div></div><button className="small" aria-label={`${r.go}: ${r.a}`} onClick={() => (r.steps ? this.addSteps(r.steps) : r.periods ? this.calendar(true) : this.soon(r.soon))}>{r.go}</button></li>
+            <li className="row" key={r.a + r.b}><Icon d={r.d} size={26} width={1.7} /><div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}><div style={{ fontWeight: 600 }}>{r.a}</div><div style={{ color: 'var(--soft)', fontSize: 15 }}>{r.b}</div></div><button className="small" aria-label={`${r.go}: ${r.a}`} onClick={() => (r.steps ? this.addSteps(r.steps) : r.periods ? this.calendar(true) : r.visit ? this.visits({ id: r.visit }) : r.docs ? this.papers() : this.soon(r.soon))}>{r.go}</button></li>
           ))}
           {due ? null : this.askRow()}
         </ul>

@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 
 import { addDays } from './demo-data/life-generator.js';
+import { visitNotes } from './demo-kavya.js';
 
 /**
  * What Priya's screens need beyond her generated life. Without a dating basis nothing can work out her week, so her pregnancy home never opens.
@@ -94,6 +95,11 @@ export async function completePriya({ baseUrl, token, lastDay, picturesDir = 'sr
     }
     did.push('pictures');
   }
+
+  // her questions for the next visit, and what was said at the last one
+  const checks: Row[] = [...visits].sort((a, b) => (a.day < b.day ? -1 : 1));
+  did.push(...(await visitNotes(send, checks.find((v) => v.day > lastDay), [['QUESTION', 'My back hurts when I stand for long. What can I do?'], ['QUESTION', 'Is it all right to travel by train next month?'], ['QUESTION', 'When should I call you once labour starts?']])));
+  did.push(...(await visitNotes(send, checks.filter((v) => v.day <= lastDay).at(-1), [['VISIT_SUMMARY', 'Blood pressure was taken and we heard the heartbeat. Next scan is booked.'], ['FOLLOW_UP', 'Pick up the blood test report', true], ['FOLLOW_UP', 'Ask at work about leave dates']])));
 
   // the last days, so nothing stops short of yesterday
   if (!(await get('/health/journal')).data.length) { for (const [ago, content] of [[15, 'Clinic visit today. Wrote down my questions before going, and it helped.'], [6, 'So many kicks after dinner. We sat and counted them together.'], [1, 'Slept with a pillow under my side. Better night than last week.']] as const) await send('POST', '/health/journal', { content, occurredOn: on(back(ago)) }); did.push('journal'); }
