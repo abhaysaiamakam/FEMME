@@ -33,6 +33,9 @@ export async function isFemme(at: string): Promise<boolean> {
   try { const got = await CapacitorHttp.request({ method: 'GET', url: `${at}/api/auth/google/client`, connectTimeout: 10000, readTimeout: 10000 }); return got.status === 200 && Object.keys(got.headers).some((name) => name.toLowerCase() === 'x-femme-demonstration'); } catch { return false; }
 }
 
+/** Which phone app the laptop offers. */
+export const phoneApp = () => send('GET', '/phone-app');
+
 /** A file as plain text, which is how the phone app carries one. */
 export const base64Of = (file: Blob): Promise<string> => new Promise((done, fail) => { const reader = new FileReader(); reader.onload = () => done(String(reader.result).split(',')[1] ?? ''); reader.onerror = () => fail(reader.error); reader.readAsDataURL(file); });
 /** Android writes a file's name one byte per letter, so each byte is given as its own letter. */

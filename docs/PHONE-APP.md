@@ -75,6 +75,18 @@ The first start with voice takes a few minutes longer. English works best. Witho
 FEMME_SPEECH_MODEL=/full/path/to/ggml-small.bin docker compose -f docker-compose.yml -f docker-compose.voice.yml up --build
 ```
 
+## Updating the app
+
+From version 1.2 the app looks for a newer one on your laptop when she opens it, and in **Settings, Check for an update**. She taps **Update**, the phone fetches it, and Android asks her to confirm. The first time, Android also asks to allow installs from FEMME; Google Play Protect may offer to scan it. She stays signed in.
+
+To offer a new version: raise `versionCode` and `versionName` in `frontend/web/android/app/build.gradle`, build it as below, then from `frontend/web`:
+
+```bash
+npm run apk:share -- "What is new, in one sentence"
+```
+
+That puts it in `phone/latest/`, which is not on GitHub. No restart is needed. Build it on the same computer as the last one: Android refuses an update signed by another.
+
 ## Build the app yourself
 
 Needs Android Studio. From `frontend/web`:

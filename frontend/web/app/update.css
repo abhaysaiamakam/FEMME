@@ -1,0 +1,4 @@
+/* The offer of a newer phone app: a sheet over whatever is open */
+.fm.up1{background:none;z-index:60}
+.up1 .upb{height:8px;border-radius:8px;background:var(--well);overflow:hidden;margin:18px 0 8px}.up1 .upb i{display:block;height:100%;border-radius:8px;background:var(--wine);transition:width .2s}
+.up1 .upa{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px}

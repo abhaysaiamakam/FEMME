@@ -32,3 +32,9 @@ Android 17 emulator, through a Cloudflare address: a new account and its questio
 - **Android emulator:** microphone permission, refusing it, listening, reading back, sending, and the unsaved entry. The sentence was fed into the app's recorder; nobody has spoken into a real phone yet.
 - **Fixed:** the chat showed through the speaking screen as a hairline (`app/talk.css`).
 - **Sample papers:** `docs/sample-reports/`, made by `make.py`. The reader found 32 of 32 values; the blurred photo gave none. A photo of a three-row table could not be read reliably, so there is none in the set.
+
+## Updating from inside the app (26 December 2026)
+
+- **What:** the website serves `phone/latest/` at `/api/phone-app` (version, checksum) and `/api/phone-app/file`. `AppUpdatePlugin.java` fetches over HTTPS only, and uses the file only when its checksum, package and version are as told. Android then checks the signature and asks her.
+- **Emulator:** no offer on the opening scene; offered on Today; Later; the permission page; Android's "Update this app?". There Play Protect wanted to send the app to Google, so that step was left to the owner and version 1.3 was put over 1.2 directly: still signed in, no further offer.
+- **Fixed on the way:** a sign-in could be lost when the app was stopped soon after it (Android writes cookies late). `MainActivity.onPause` now writes them at once.

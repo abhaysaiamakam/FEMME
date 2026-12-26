@@ -183,6 +183,9 @@ services:
     restart: unless-stopped
     environment:
       FEMME_API_URL: http://api:4000
+    # The newest phone app, for phones that have an older one (docs/PHONE-APP.md). Empty is fine.
+    volumes:
+      - ./phone/latest:/phone-app:ro
     ports:
       - "127.0.0.1:${FEMME_PORT:-3000}:3000"
     healthcheck:

@@ -10,6 +10,7 @@ import { isDemonstration, api, renewSession, setAccessToken, unreachable } from 
 
 const LiveFlow = dynamic(() => import('./LiveFlow.jsx'), { ssr: false });
 const Lost = dynamic(() => import('./Lost.jsx'), { ssr: false });
+const Update = dynamic(() => import('./Update.jsx'), { ssr: false });
 const Today = dynamic(() => import('./Today.jsx'), { ssr: false });
 
 /** Someone who signed in before goes straight to her day, or back to the start of setting up when she had not finished it. */
@@ -69,7 +70,7 @@ export default function Stage() {
   const again = () => { setAt('checking'); (checked = signedInBefore()).then(setAt); };
   const toDay = useCallback(() => setAt('today'), []);
   const signedOut = useCallback(() => { setAccessToken(null); setAt('flow'); }, []);
-  if (at === 'today') return <Today onSignedOut={signedOut} />;
+  if (at === 'today') return <><Today onSignedOut={signedOut} />{Capacitor.isNativePlatform() ? <Update /> : null}</>;
   if (at === 'lost') return <Lost onAgain={again} onWelcome={() => setAt('flow')} />;
   return <main style={{ position: 'fixed', inset: 0, overflow: 'hidden', background: 'var(--o-back)' }}>{at === 'flow' || at === 'setup' ? <Welcome onDay={toDay} setup={at === 'setup'} /> : null}</main>;
 }
