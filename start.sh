@@ -23,10 +23,18 @@ if ! docker info >/dev/null 2>&1; then
 fi
 
 say "Starting FEMME. The first time takes several minutes."
-docker compose up --build -d || { say "FEMME did not start. The lines above say why."; exit 1; }
+# speaking to FEMME AI: on when the speech model is on this computer
+SPEECH="${FEMME_SPEECH_MODEL:-$(setting FEMME_SPEECH_MODEL)}"; SPEECH="${SPEECH:-$HOME/femme-models/whisper/ggml-small.bin}"; voice=off
+if [ -f "$SPEECH" ]; then
+  extra=""; [ -f docker-compose.override.yml ] && extra="-f docker-compose.override.yml"
+  # shellcheck disable=SC2086
+  FEMME_SPEECH_MODEL="$SPEECH" docker compose -f docker-compose.yml $extra -f docker-compose.voice.yml up --build -d && voice=on || say "Voice could not be added. Starting FEMME without it."
+fi
+[ "$voice" = on ] || docker compose up --build -d || { say "FEMME did not start. The lines above say why."; exit 1; }
 for _ in $(seq 120); do answers "$LOCAL" && break; sleep 3; done
 answers "$LOCAL" || { say "FEMME is taking too long. See: docker compose logs --tail 50"; exit 1; }
 say "FEMME is ready on this computer: http://localhost:$PORT"
+[ "$voice" = on ] && echo "Speaking to FEMME AI is on." || echo "Speaking to FEMME AI is off: no speech model here (docs/PHONE-APP.md)."
 [ "$mode" = --local ] && exit 0
 
 command -v cloudflared >/dev/null || { say "The phone app also needs cloudflared. On a Mac: brew install cloudflared. Then run ./start.sh again."; exit 1; }

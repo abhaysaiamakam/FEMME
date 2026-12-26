@@ -97,7 +97,7 @@ Made-up lab reports, photos, a prescription, a scan and a discharge summary are 
 ## Not there yet
 - 55 of 65 planned screens are built. Not built yet, among others: sharing with a doctor by code, finding doctors, communities, and the baby’s own record.
 - This copy sends no email, so changing a password and locking an account are left out here. Everything else on Security works.
-- FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included.
+- FEMME AI writes its own answers only with an LLM API key, which this copy does not include. Speaking to it needs a speech model, also not included ([how to add it](PHONE-APP.md#speaking-to-femme-ai)).
 - Google sign-in needs a key of your own.
 - The health content is not clinically reviewed.
 

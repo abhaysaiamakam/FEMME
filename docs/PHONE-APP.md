@@ -59,6 +59,22 @@ GOOGLE_CLIENT_ID=your-id.apps.googleusercontent.com
 
 For the button on the **website** at the permanent address, also add that address to the same Google client, under authorised JavaScript origins and redirect URIs. The app does not need this.
 
+## Speaking to FEMME AI
+
+`./start.sh` turns voice on by itself when the speech model is on the laptop. The recording is turned into words on the laptop and then deleted; it is sent to no one else. She reads what was heard before it is used.
+
+The model is free: `ggml-small.bin` (488 MB) from [the whisper.cpp models](https://huggingface.co/ggerganov/whisper.cpp/tree/main). Put it at `femme-models/whisper/ggml-small.bin` in your home folder, or anywhere, with its place in `.env`:
+
+```text
+FEMME_SPEECH_MODEL=/full/path/to/ggml-small.bin
+```
+
+The first start with voice takes a few minutes longer. English works best. Without `start.sh`, on any system:
+
+```bash
+FEMME_SPEECH_MODEL=/full/path/to/ggml-small.bin docker compose -f docker-compose.yml -f docker-compose.voice.yml up --build
+```
+
 ## Build the app yourself
 
 Needs Android Studio. From `frontend/web`:

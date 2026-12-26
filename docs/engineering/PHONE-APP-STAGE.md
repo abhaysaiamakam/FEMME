@@ -24,3 +24,11 @@ Android 17 emulator, through a Cloudflare address: a new account and its questio
 - `start.sh` is for macOS and Linux. On Windows, use `docker compose up --build`.
 - No urgent-text rules are approved in the demonstration, so FEMME AI treats "I have chest pain and I can't breathe" as an ordinary symptom. Needs the owner's decision.
 - The new Hindi, Telugu and Kannada words of the summary are drafts.
+
+## Voice and sample papers (26 December 2026)
+
+- **Voice:** `backend/Dockerfile` has an optional `demo-voice` stage (whisper.cpp 1.9.6, pinned by checksum, and ffmpeg). `docker-compose.voice.yml` uses it, and `start.sh` adds that file when the speech model is on the computer. Without the model nothing changes. If voice cannot be built, FEMME starts without it. No application code changed for this.
+- **Measured** on the owner's laptop, computer voices: five English sentences right, 2.6 to 2.8 s each. One Hindi sentence came back with spelling mistakes. Near-silence was refused, not guessed.
+- **Android emulator:** microphone permission, refusing it, listening, reading back, sending, and the unsaved entry. The sentence was fed into the app's recorder; nobody has spoken into a real phone yet.
+- **Fixed:** the chat showed through the speaking screen as a hairline (`app/talk.css`).
+- **Sample papers:** `docs/sample-reports/`, made by `make.py`. The reader found 32 of 32 values; the blurred photo gave none. A photo of a three-row table could not be read reliably, so there is none in the set.

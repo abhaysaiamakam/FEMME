@@ -92,7 +92,7 @@ FEMME_AI_API_KEY=your-key docker compose up --build
 
 Then what she asks and the records chosen for it are sent to Anthropic. FEMME stops at 3 US dollars. This way has been tested with stand-ins, not yet with a real key.
 
-**Speaking** to FEMME AI is built, but needs a speech model on the server that this copy does not include. The screen says so, and typing does the same.
+**Speaking** to FEMME AI needs a speech model, a file of about 488 MB that this copy does not include. The screen says so, and typing does the same. To turn it on, see [Speaking to FEMME AI](docs/PHONE-APP.md#speaking-to-femme-ai).
 
 ### If you need it
 

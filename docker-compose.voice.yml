@@ -1,0 +1,13 @@
+# Speaking to FEMME AI, added to docker-compose.yml by ./start.sh when the speech model is on this computer (docs/PHONE-APP.md).
+# The recording is turned into words here, by whisper.cpp, and then deleted. It never leaves this computer.
+services:
+  api:
+    image: femme-demo-backend-voice:local
+    build:
+      target: demo-voice
+    environment:
+      FEMME_VOICE_ENGINE: local
+      FEMME_WHISPER_BIN: /usr/local/bin/whisper-cli
+      FEMME_WHISPER_MODEL: /models/speech.bin
+    volumes:
+      - ${FEMME_SPEECH_MODEL:?the speech model file}:/models/speech.bin:ro

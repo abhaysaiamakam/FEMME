@@ -42,3 +42,5 @@
 @keyframes tkz{50%{transform:translateY(-6px) rotate(20deg)}}
 @keyframes tvb{50%{transform:rotate(var(--a)) translateY(-34px) scaleY(.9)}}
 .fm.tk1 .tkok{margin-top:14px;padding:10px 0;border-top:1px solid var(--line)}
+/* Android can leave a hairline between the pieces it draws: while she speaks, the chat behind must not show through it */
+.fm:has(+.tv1)>:is(.scroll,.tkp){visibility:hidden}
