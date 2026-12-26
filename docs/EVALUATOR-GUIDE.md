@@ -91,6 +91,9 @@ FEMME AI has no LLM API key in this copy, so it shows her records instead of wri
 
 Without an LLM key it answers with her own records and their dates. General questions ("What is PCOS?") and other languages need the key.
 
+## Papers to upload
+Made-up lab reports, photos, a prescription, a scan and a discharge summary are in [docs/sample-reports](sample-reports/README.md), with what FEMME should do with each.
+
 ## Not there yet
 - 55 of 65 planned screens are built. Not built yet, among others: sharing with a doctor by code, finding doctors, communities, and the baby’s own record.
 - This copy sends no email, so changing a password and locking an account are left out here. Everything else on Security works.
