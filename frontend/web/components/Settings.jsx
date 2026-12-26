@@ -19,7 +19,8 @@ import { UNITS, setUnits } from '../lib/units.js';
 import { HelpNow, Icon } from './parts.jsx';
 import { Flip } from './Reminders.jsx';
 import { RIGHT, Space, native, useSpace } from './space.jsx';
-import { aloudWanted, canSpeak, keepAloud } from './TalkVoice.jsx';
+import { aloudWanted, canSpeak, keepAloud, onVoices } from '../lib/voice.js';
+import VoiceMaker from './VoiceMaker.jsx';
 import { lookForUpdate, showUpdate } from './Update.jsx';
 
 const PREFS = '/health/profile/me/preferences', here = () => Intl.DateTimeFormat().resolvedOptions().timeZone, town = (zone) => (zone ?? '').split('/').at(-1).replace(/_/g, ' '), SUN = 'M12 7.500a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9zM12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400', MOON = 'M19 14.500A8 8 0 0 1 9.500 5 8 8 0 1 0 19 14.500z';
@@ -35,7 +36,7 @@ export default function Settings({ night, covered, stamp, onOpen, onLog, onChang
   const sp = useSpace({ covered, stamp, load, up: {}, onChanged, onLog, onClose, onSignedOut }), { run, tell, wait, sheet } = sp;
   useEffect(() => onDevice(() => setMine(device())), []);
   // some browsers find their voices a moment later
-  useEffect(() => { const s = window.speechSynthesis, look = () => setVoice(canSpeak()); s?.addEventListener?.('voiceschanged', look); return () => s?.removeEventListener?.('voiceschanged', look); }, []);
+  useEffect(() => onVoices(() => setVoice(canSpeak())), []);
 
   const put = async (body) => { const now = await api('GET', PREFS), got = await api('PATCH', PREFS, { expectedVersion: now.version, ...body }); if (!sp.live.current) return; setPrefs((p) => ({ ...p, ...got })); setUnits(got); };
   const unit = (key, code, name) => { const old = prefs[key]; if (old === code) return undefined; return run(key, async () => { await put({ [key]: code }); tell(`New entries start in ${name}`, sp.undone(() => put({ [key]: old }))); }); };
@@ -50,7 +51,8 @@ export default function Settings({ night, covered, stamp, onOpen, onLog, onChang
       <section className="sta" aria-label="Size of the words"><div role="radiogroup" aria-label="Size of the words">{SIZES.map(([k, n], i) => <button key={k} role="radio" aria-checked={mine.size === k} aria-label={n} onClick={() => setDevice('size', k)}><span style={{ fontSize: [24, 32, 42][i] }} aria-hidden="true">Aa</span><b>{n}</b></button>)}</div></section></div>
     <div className="wkr"><section aria-label="Movement and sound"><h2>Movement and sound</h2><div className="stw"><Flip name="Less movement" sub="Flowers and pages stay still" on={mine.calm} onFlip={() => setDevice('calm', !mine.calm)} />
       {touch ? <Flip name="A small buzz when I tap" sub="For moods, kicks and timers" on={!mine.still} onFlip={() => setDevice('still', !mine.still)} /> : null}
-      {voice ? <Flip name="Read answers aloud" sub="FEMME AI speaks with a voice on this device" on={aloud} onFlip={speak} /> : null}</div><p className="foot">These stay on this device.</p></section>
+      {voice ? <Flip name="FEMME AI speaks back" sub="When you speak to it, it answers aloud" on={aloud} onFlip={speak} /> : null}</div><p className="foot">These stay on this device.</p></section>
+      {voice ? <section aria-label="FEMME’s voice"><h2>FEMME’s voice</h2><VoiceMaker /></section> : null}
       <section aria-label="Units"><h2>Units</h2>{prefs ? <><p className="cdo">For new entries. What you saved stays as you wrote it.</p>{UNITS.map(([key, name, list]) => <div className="stu" key={key}><span id={key}>{name}</span><div className="seg" role="group" aria-labelledby={key}>{list.map(([code, word]) => <button key={code} aria-pressed={(prefs[key] ?? list[0][0]) === code} disabled={wait} onClick={() => unit(key, code, word)}>{word}</button>)}</div></div>)}</> : failed ? <p className="cdo" role="alert">{failed} <button className="txt" onClick={() => load()}>Try again</button></p> : <p className="cdo" role="status">Opening…</p>}</section>
       {prefs ? <section aria-label="Time and language"><h2>Time and language</h2><dl className="pfl"><div><dt>Your time</dt><dd>{prefs.timeZone ? town(prefs.timeZone) : 'Not set'}</dd></div><div><dt>Language</dt><dd>English</dd></div></dl>{!prefs.timeZone || otherClock(prefs.timeZone, Date.now()) ? <><p className="foot">{prefs.timeZone ? `This device is in ${town(here())}. Reminders and quiet hours follow the time above.` : 'Reminders and quiet hours need to know your time.'}</p><button className="ln trg" disabled={wait} onClick={clock}>Use the time in {town(here())}</button></> : null}</section> : null}
       <section aria-label="More choices"><h2>More choices</h2><ul className="yul">{go('Reminders', 'When and how often', 'reminders')}{go('Make FEMME yours', 'Your buttons, and the order of Today', 'personal')}{go('Privacy and security', 'Permissions, devices and your data', 'privacy')}{go('Help and learn', 'Short articles, and answers about FEMME', 'learn')}</ul></section>

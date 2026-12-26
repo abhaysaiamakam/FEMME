@@ -61,7 +61,11 @@ For the button on the **website** at the permanent address, also add that addres
 
 ## Speaking to FEMME AI
 
-`./start.sh` turns voice on by itself when the speech model is on the laptop. The recording is turned into words on the laptop and then deleted; it is sent to no one else. She reads what was heard before it is used.
+`./start.sh` turns voice on by itself when the speech model is on the laptop. The recording is turned into words on the laptop and then deleted; it is sent to no one else. It is a conversation: FEMME listens, answers in a kind voice, and listens again, until she says goodbye or presses End.
+
+- **Voice:** made by the phone or the computer itself, so nothing is sent away. Settings, FEMME's voice, changes how it sounds.
+- **Checking:** doubtful words, and numbers in a question, are said back first. An entry is read out whole, and saved only when she says yes or presses Save it. Anything clinical has to be read and saved in the chat.
+- **What it can say:** her own records, the calming pages, and warm fixed phrases. It does not make up medical answers.
 
 The model is free: `ggml-small.bin` (488 MB) from [the whisper.cpp models](https://huggingface.co/ggerganov/whisper.cpp/tree/main). Put it at `femme-models/whisper/ggml-small.bin` in your home folder, or anywhere, with its place in `.env`:
 

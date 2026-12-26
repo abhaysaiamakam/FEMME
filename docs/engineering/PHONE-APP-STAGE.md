@@ -38,3 +38,13 @@ Android 17 emulator, through a Cloudflare address: a new account and its questio
 - **What:** the website serves `phone/latest/` at `/api/phone-app` (version, checksum) and `/api/phone-app/file`. `AppUpdatePlugin.java` fetches over HTTPS only, and uses the file only when its checksum, package and version are as told. Android then checks the signature and asks her.
 - **Emulator:** no offer on the opening scene; offered on Today; Later; the permission page; Android's "Update this app?". There Play Protect wanted to send the app to Google, so that step was left to the owner and version 1.3 was put over 1.2 directly: still signed in, no further offer.
 - **Fixed on the way:** a sign-in could be lost when the app was stopped soon after it (Android writes cookies late). `MainActivity.onPause` now writes them at once.
+
+## Your year, and talking with FEMME AI (26 December 2026)
+
+- **Your year** (`Year.jsx`, `Garden.jsx`, `lib/garden.js`, `lib/year.js`): reads `GET /health/wrap`, which already existed. The garden was redrawn at the owner's word ("so dull"): moonrise, moving plants, fireflies for the weeks she logged. Each part is painted once and then only moved. Reached from Today, and from You; Today mentions it in December and January. The shared picture holds only the garden and the number of days.
+- **Conversation** (`TalkVoice.jsx`, `lib/kind.js`, `lib/voice.js`): it finds the end of her sentence by the pause (1.3 s, against the room's own noise), then uses the existing transcription, message and draft routes. No backend change. Kindness is fixed wording in `lib/kind.js`; what is said about her health comes only from the checked answer. A spoken yes saves only an ordinary entry whose every value was read out; clinical statements and settings still need the chat.
+- **Self-harm words** open the existing Help list and stop the conversation. This is FEMME's own wording, not clinically reviewed. The owner should have it reviewed.
+- **Local model tried and not used:** gemma4:12b through Ollama took 6 to 12 s, and the output guard rejected 4 of 4 answers. The guard was not loosened.
+- **Checked:** Chrome with computer-spoken clips: 17 turns, 2.6 to 3.2 s from pause to answer, feelings, headache, saving, sleep, next period, relaxing, goodbye. Android 17 emulator: two turns with its built-in voice, the microphone reopening after each turn, saving and sharing the picture. Garden at 60 frames a second in both.
+- **Not tried:** a person's own voice in a noisy room, a real phone, and a conversation in Hindi, Telugu or Kannada.
+- **Fixed on the way:** `Learn.jsx` imported the voice from a file that no longer had it, which stopped the production build.

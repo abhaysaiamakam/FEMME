@@ -137,6 +137,9 @@ export async function takeFile(path: string, body: unknown): Promise<Blob> {
 
 /** Android's web view cannot show a PDF, so the phone draws one page at a time as a picture. The file it draws from is removed at once. */
 const pages = registerPlugin<{ draw(options: { data: string; page: number; width: number }): Promise<{ pages: number; image: string }> }>('PdfPages');
+const pictures = registerPlugin<Record<'share' | 'save', (file: { data: string; name: string }) => Promise<void>>>('Picture');
+/** Hands a picture to the phone: to share it, or to keep it with her photos. */
+export const picture = async (how: 'share' | 'save', file: Blob, name: string) => pictures[how]({ data: await base64Of(file), name });
 export const drawPage = (data: string, page: number) => pages.draw({ data, page, width: 1400 });
 
 /** What the phone counted about its own use, one number a day. Only the Android app can read it, and only after she allows it in the phone's settings. */

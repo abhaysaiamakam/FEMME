@@ -13,6 +13,8 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(AppUpdatePlugin.class);
         registerPlugin(PdfPagesPlugin.class);
         registerPlugin(PhoneDaysPlugin.class);
+        registerPlugin(PicturePlugin.class);
+        registerPlugin(SpeakerPlugin.class);
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         // The page knows its own screens. When it has none to go back to, the app steps aside and stays signed in.

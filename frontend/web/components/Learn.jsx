@@ -16,7 +16,7 @@ import { many } from '../lib/calendar.js';
 import { ASKED, TOPICS, forHer, found, partsOf, shelvesOf, topicOf, weekOf } from '../lib/learn.js';
 import { HelpNow, Icon, quiet } from './parts.jsx';
 import { RIGHT, Space, useSpace } from './space.jsx';
-import { canSpeak, hush, speak } from './TalkVoice.jsx';
+import { canSpeak, hush, speak } from '../lib/voice.js';
 
 const FIND = 'M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20 20';
 

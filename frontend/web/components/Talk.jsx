@@ -14,7 +14,9 @@ import { daysSaid, draftRows, editorOf, gathered, leadsFor, nothingOf, quickFor,
 import { HelpNow, Icon, Nav, ThemeButton, guidance, quiet } from './parts.jsx';
 import { RIGHT, useSpace } from './space.jsx';
 import TalkPast from './TalkPast.jsx';
-import TalkVoice, { aloudWanted, canSpeak, hush, speak } from './TalkVoice.jsx';
+import { aloudWanted, canSpeak, hush, onVoices, speak } from '../lib/voice.js';
+import TalkVoice from './TalkVoice.jsx';
+import VoiceMaker from './VoiceMaker.jsx';
 
 const SEND = 'M12 19V5M5.500 11.500L12 5l6.500 6.500', MIC = 'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3M5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21', PAST = 'M12 7.500V12l3 2M3.500 12a8.500 8.500 0 1 0 2.700-6.200M3.500 4v3.500H7', X = 'M6 6l12 12M18 6L6 18', NEW = 'M12 5v14M5 12h14';
 const KINDS = { REPRODUCTIVE: 'Cycle and period records', CONDITIONS: 'Conditions and symptoms', MEDICATIONS: 'Medicines', LABS_AND_DOCUMENTS: 'Lab results', MEASUREMENTS: 'Measurements', PROFILE: 'Profile, allergies and family history', PREGNANCY: 'Pregnancy records', PREGNANCY_TRACKING: 'Pregnancy tools and feeding', DOCUMENT_EXTRACTS: 'Text from your documents', LIFESTYLE: 'Sleep, food, water and activity', BEHAVIOUR: 'Phone rhythms', JOURNAL: 'Your journal' };
@@ -22,7 +24,7 @@ const WHY = [['NOT_HELPFUL', 'It didn’t answer my question'], ['WRONG_RECORD',
 const ALLOW = ['AI_HEALTH_ASSISTANCE', 'AI_CATEGORY_ACCESS'];
 
 /** FEMME AI: she asks about her own records, or tells it something to write down. Nothing is saved until she says so, and every answer says where it came from. */
-export default function Talk({ today, stage, night, covered, stamp, chat, onChat, onOpen, onLog, onChanged, onClose, onSignedOut }) {
+export default function Talk({ today, period, stage, night, covered, stamp, chat, onChat, onOpen, onLog, onChanged, onClose, onSignedOut }) {
   const [ready, setReady] = useState('wait'), [failed, setFailed] = useState(''), [model, setModel] = useState(false), [permits, setPermits] = useState([]), [starters, setStarters] = useState([]);
   const [said, setSaid] = useState([]), [cards, setCards] = useState({}), [right, setRight] = useState({}), [waiting, setWaiting] = useState([]), [asking, setAsking] = useState(false), [text, setText] = useState(''), [over, setOver] = useState(''), [all, setAll] = useState({}), [form, setForm] = useState({}), [aloud, setAloud] = useState('');
   const id = useRef(chat), end = useRef(null), field = useRef(null), busyAsk = useRef(false), fresh = useRef(0);
@@ -42,7 +44,8 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
   const sp = useSpace({ covered: covered || !!over, stamp, load, up: {}, onChanged, onLog, onClose, onSignedOut }), { sheet, open, shut, run, tell, wait, one, err } = sp;
   const keep = (next) => { id.current = next; onChat(next); };
   const kept = (m) => ({ key: m.id, id: m.id, mine: m.role === 'USER', content: m.content });
-  useEffect(() => () => hush(), []);
+  const [, voiced] = useState(0);
+  useEffect(() => { const stop = onVoices(() => voiced((n) => n + 1)), away = () => { if (document.hidden) { hush(); setAloud(''); } }; document.addEventListener('visibilitychange', away); return () => { stop(); document.removeEventListener('visibilitychange', away); hush(); }; }, []);
   // the newest words are what she came for
   useEffect(() => { if (said.length && !over) end.current?.scrollIntoView({ block: said.at(-1).mine || asking ? 'end' : 'nearest', behavior: 'instant' }); }, [asking]);
   useEffect(() => { const last = said.at(-1); if (last && !last.mine && last.fresh && last.fresh !== fresh.current) { fresh.current = last.fresh; document.querySelector(`[data-said="${last.key}"]`)?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); } }, [said]);
@@ -61,7 +64,8 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
       setCards((c) => ({ ...c, ...Object.fromEntries((r.drafts ?? []).map((d) => [d.id, d])) }));
       setWaiting((w) => w.filter((d) => !(r.drafts ?? []).some((x) => x.id === d.id)));
       setSaid((s) => [...s, m]);
-      if (spoken && aloudWanted()) say(m);
+      if (spoken === true && aloudWanted()) say(m);
+      return r;
     } catch (error) {
       if (sp.lost(error)) return;
       if (error.status === 403) { load(); return; }
@@ -72,7 +76,7 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
   const fresh1 = () => { if (asking) return; hush(); keep(null); setSaid([]); setAll({}); setWaiting([]); quiet(api('GET', '/ai/drafts')).then((r) => sp.live.current && setWaiting(r?.drafts ?? []), sp.lost); field.current?.focus(); };
   const say = (m) => {
     if (aloud === m.key) { hush(); setAloud(''); return; }
-    const a = readAnswer(m.content, today, m.reply?.screen?.guidanceShown), words = [...a.urgent, ...a.text.map((t) => t.text), ...a.groups.flatMap((g) => [g.title, ...g.lines.slice(0, 6).map((l) => `${l.title}. ${l.more} ${daysSaid(l.days, today)}`)]), ...a.questions].filter(Boolean).join('. ');
+    const a = readAnswer(m.content, today, m.reply?.screen?.guidanceShown), words = [...a.urgent, ...a.text.map((t) => t.text), ...a.groups.flatMap((g) => [g.title, ...g.lines.slice(0, 6).map((l) => `${l.title}. ${l.more} ${daysSaid(l.days, today)}`)]), ...a.questions, ...(a.kind === 'draft' ? (m.reply?.drafts ?? []).flatMap((d) => [`${d.label}. ${draftRows(d, today).map((r) => `${r.label}: ${r.value}`).join('. ')}`, d.question ?? 'Is this right?']) : [])].filter(Boolean).join('. ').replace(/([.?!])\. /g, '$1 ');
     if (!speak(words, () => sp.live.current && setAloud(''))) return tell('This device has no voice to read with.');
     setAloud(m.key);
   };
@@ -81,17 +85,16 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
   // ---- what she told it to write down
   const put = (d) => { setCards((c) => ({ ...c, [d.id]: d })); setWaiting((w) => w.map((x) => (x.id === d.id ? d : x))); };
   const gone = async (d, error) => { if (error.status === 409 || error.status === 410 || error.status === 404) { const now = await quiet(api('GET', `/ai/drafts/${d.id}`)).catch(() => null); if (sp.live.current) { if (now) put(now); if (sheet) shut(true); tell(error.status === 410 ? error.message : 'This changed since you saw it. Please look at it again.'); } return; } throw error; };
-  const save = (d) => run(`save${d.id}`, async () => {
-    try {
-      const token = d.action ? (await api('POST', `/ai/drafts/${d.id}/confirmation`, { expectedRevision: d.revision })).token : undefined;
-      const got = await api('POST', `/ai/drafts/${d.id}/confirm`, { expectedRevision: d.revision, ...(token ? { confirmationToken: token } : {}) });
-      if (!sp.live.current) return;
-      put(got.draft);
-      if (got.needsSecondConfirm) return;
-      sp.changed(); tell(d.action ? 'Changed' : 'Saved to your records');
-      const found = await guidance(got).catch(() => null); if (found && sp.live.current) sp.urgent(found);
-    } catch (error) { await gone(d, error); }
-  });
+  /** Saves one entry: 'again' when it needs a second look, the help to show when what she saved calls for it, otherwise 'saved'. */
+  const write = async (d) => {
+    const token = d.action ? (await api('POST', `/ai/drafts/${d.id}/confirmation`, { expectedRevision: d.revision })).token : undefined;
+    const got = await api('POST', `/ai/drafts/${d.id}/confirm`, { expectedRevision: d.revision, ...(token ? { confirmationToken: token } : {}) });
+    if (!sp.live.current) return 'saved';
+    put(got.draft);
+    if (got.needsSecondConfirm) return 'again';
+    sp.changed(); return (await guidance(got).catch(() => null)) ?? 'saved';
+  };
+  const save = (d) => run(`save${d.id}`, async () => { try { const got = await write(d); if (!sp.live.current || got === 'again') return; tell(d.action ? 'Changed' : 'Saved to your records'); if (got !== 'saved') sp.urgent(got); } catch (error) { await gone(d, error); } });
   const drop = (d) => run(`drop${d.id}`, async () => { try { put(await api('DELETE', `/ai/drafts/${d.id}`)); } catch (error) { await gone(d, error); } });
   /** She says it is right before it can be saved. A changed draft has to be read again; one with a second step stays agreed. */
   const agreed = (d) => d.reviewed || right[d.id] === d.revision;
@@ -168,7 +171,7 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
     <details className="foot ixd"><summary>Read it exactly as FEMME wrote it</summary><p style={{ whiteSpace: 'pre-line' }}>{one.content}</p></details></>; };
   const edit = () => <>{one.fields.map((f) => { const e = editorOf(f), v = form[f.name] ?? f.value; if (!e) return null; const set = (x) => setForm({ ...form, [f.name]: x }); return e.type === 'pick' ? <div className="fld" key={f.name}><h3 id={`tk-${f.name}`}>{f.label}</h3><div className="chips" role="group" aria-labelledby={`tk-${f.name}`}>{e.of.map(([k, n]) => <button className="chip" key={String(k)} aria-pressed={v === k} onClick={() => set(k)}>{n}</button>)}</div></div> : <label className="cdf" key={f.name}>{f.label}<input className="inp" type={e.type} inputMode={e.type === 'number' ? 'decimal' : undefined} max={e.type === 'date' && !/^(startsOn)$/.test(f.name) ? today : undefined} maxLength={e.type === 'text' ? 160 : undefined} value={v} onChange={(ev) => set(ev.target.value)} /></label>; })}
     {err ? <p className="err" role="alert">{err}</p> : null}<div className="two"><button className="go" disabled={wait} onClick={store}>{wait ? 'Saving…' : 'Use this'}</button></div><p className="foot">It is still a draft. Save it from the chat.</p></>;
-  const titles = { help: 'When to get help', warn: sp.warn?.title ?? 'Please get advice about this', about: 'Where this came from', edit: one?.label, why: 'What was wrong?' };
+  const titles = { help: 'When to get help', warn: sp.warn?.title ?? 'Please get advice about this', about: 'Where this came from', edit: one?.label, why: 'What was wrong?', voice: 'FEMME’s voice' };
   const typed = (ev) => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.nativeEvent.isComposing) { ev.preventDefault(); ev.currentTarget.form?.requestSubmit(); } };
   const back = (next) => { setOver(''); if (next && next !== 'ai') setTimeout(() => sp.go(next), 0); };
 
@@ -190,6 +193,7 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
           </div>
         </main>
         {ready === 'open' ? <form className="tkp" {...inert} onSubmit={(ev) => { ev.preventDefault(); if (matchMedia('(pointer: coarse)').matches) field.current?.blur(); send(text); }}>
+          {aloud ? <p className="tkq" role="status"><i /><i /><i /><span>FEMME AI is speaking</span><button type="button" className="txt" onClick={() => open('voice')}>Voice</button><button type="button" className="txt" onClick={() => { hush(); setAloud(''); }}>Stop</button></p> : null}
           <label className="vh" htmlFor="tk-ask">Ask, or tell FEMME AI something</label>
           <div><textarea id="tk-ask" ref={field} rows={1} maxLength={2000} placeholder="Ask, or tell it something" value={text} onKeyDown={typed} onChange={(ev) => setText(ev.target.value)} />
             {text.trim() ? <button className="tkr" type="submit" aria-label="Send" disabled={asking}><Icon d={SEND} width={2.2} /></button> : <button className="tkr" type="button" aria-label="Speak instead" disabled={asking} onClick={() => { hush(); setAloud(''); setOver('voice'); }}><Icon d={MIC} width={2} /></button>}</div>
@@ -200,13 +204,13 @@ export default function Talk({ today, stage, night, covered, stamp, chat, onChat
           <button className="shade" aria-label="Close" tabIndex={-1} onClick={() => shut()} />
           <div className="sheet" role="dialog" aria-modal="true" aria-label={titles[sheet]} ref={sp.box} {...(covered ? { inert: true } : {})}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}><h2 style={{ fontSize: 24 }}>{titles[sheet]}</h2><button className="icon" aria-label="Close" autoFocus onClick={() => shut()}><Icon d={X} width={2} /></button></div>
-            {sheet === 'help' ? <HelpNow resources={sp.help} /> : sheet === 'warn' ? <><p role="alert" style={{ marginTop: 10, fontSize: 18 }}>{sp.warn.body}</p><p className="foot">Your entry is saved.</p><HelpNow resources={sp.help} /></> : sheet === 'about' ? about() : sheet === 'edit' ? edit() : <><div className="cdl">{WHY.map(([k, n]) => <button key={k} disabled={wait} onClick={() => rate(one, k)}><b>{n}</b></button>)}</div>{err ? <p className="err" role="alert">{err}</p> : null}</>}
+            {sheet === 'help' ? <HelpNow resources={sp.help} /> : sheet === 'voice' ? <VoiceMaker /> : sheet === 'warn' ? <><p role="alert" style={{ marginTop: 10, fontSize: 18 }}>{sp.warn.body}</p><p className="foot">Your entry is saved.</p><HelpNow resources={sp.help} /></> : sheet === 'about' ? about() : sheet === 'edit' ? edit() : <><div className="cdl">{WHY.map(([k, n]) => <button key={k} disabled={wait} onClick={() => rate(one, k)}><b>{n}</b></button>)}</div>{err ? <p className="err" role="alert">{err}</p> : null}</>}
           </div>
         </> : null}
         {sp.toast ? <div className="toast" role="status"><span>{sp.toast.what}</span></div> : null}
       </div>
       {over === 'past' ? <TalkPast today={today} night={night} covered={covered} now={id.current} onPick={(next) => { keep(next); setAll({}); load(); }} onGone={(which) => { if (which === 'all' || which === id.current) { keep(null); setSaid([]); } }} onOff={() => load()} onLog={onLog} onChanged={() => {}} onClose={back} onSignedOut={onSignedOut} /> : null}
-      {over === 'voice' ? <TalkVoice night={night} covered={covered} onSaid={(words) => { back(); send(words, undefined, true); }} onClose={back} onLog={onLog} onSignedOut={onSignedOut} /> : null}
+      {over === 'voice' ? <TalkVoice today={today} period={period} night={night} covered={covered} onAsk={(words) => send(words, undefined, 'live')} onKeep={write} onChange={async (d, fields) => { const got = await api('PATCH', `/ai/drafts/${d.id}`, { expectedRevision: d.revision, fields }); put(got); return got; }} onDrop={async (d) => put(await api('DELETE', `/ai/drafts/${d.id}`))} onClose={back} onLog={onLog} onSignedOut={onSignedOut} /> : null}
     </>
   );
 }
